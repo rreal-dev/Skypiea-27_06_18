@@ -1,0 +1,86 @@
+groups:
+  Member:
+    options:
+      default: 'true'
+      prefix: '&7'
+    permissions:
+    - essentials.msg
+    - essentials.kit
+    - essentials.kits
+    - essentials.kit.Noob
+    - essentials.kits.Noob
+    - essentials.kit.Newbie
+    - essentials.kits.Newbie
+    - essentials.signs.use.balance
+    - essentials.signs.use.buy
+    - essentials.signs.use.disposal
+    - essentials.signs.use.enchant
+    - essentials.signs.use.free
+    - essentials.signs.use.heal
+    - essentials.signs.use.kit
+    - essentials.signs.use.repair
+    - essentials.signs.use.sell
+    - essentials.signs.use.trade
+    - essentials.recipe
+    - essentials.pay
+    - essentials.balance
+    - bountyhunters.gui
+    - bountyhunters.add
+    - bountyhunters.claim
+    - bountyhunters.leaderboard-gui
+    - crazyauctions.access
+    - crazyauctions.sell
+    - crazyauctions.sell.5
+    - crazyauctions.bid
+    inheritance: []
+  VIP:
+    options:
+      default: 'false'
+      prefix: '&3&lVIP &7'
+    permissions:
+    - essentials.msg.color
+    - essentials.kit.Recruit
+    - essentials.kits.Recruit
+    inheritance:
+    - Member
+  MOD:
+    options:
+      default: 'false'
+      prefix: '&6&lMOD &7'
+    permissions:
+    - server.staff
+    - essentials.ban
+    - essentials.tempban
+    - essentials.mute
+    - essentials.tempute
+    - essentials.kick
+    - essentials.banip
+    - essentials.vanish
+    inheritance:
+    - Member
+  ADMIN:
+    options:
+      default: 'false'
+      prefix: '&9ADMIN &7'
+    permissions:
+    - server.staff
+    - essentials.ban
+    - essentials.tempban
+    - essentials.mute
+    - essentials.tempute
+    - essentials.kick
+    - essentials.banip
+    - essentials.vanish
+    inheritance:
+    - Member
+  Owner:
+    options:
+      default: 'false'
+      prefix: '&4OWNER &7'
+    permissions:
+    - '*'
+    inheritance:
+    - Member
+schema-version: 2
+users:
+

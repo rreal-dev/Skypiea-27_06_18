@@ -1,0 +1,23 @@
+lastAccountName: Luisomar0361
+timestamps:
+  login: 1518044159209
+  logout: 1518043675365
+  lastteleport: 1518042868771
+  kits:
+    mega: 1518040992405
+ipAddress: 127.0.0.1
+logoutlocation:
+  world: Lobby
+  x: 118.103971097501
+  y: 136.0
+  z: 18.086247842450256
+  yaw: -180.20549
+  pitch: 5.0648923
+lastlocation:
+  world: pvp
+  x: -12.815387734900069
+  y: 183.0
+  z: 7.515670289392304
+  yaw: -10.255558
+  pitch: 9.829097
+afk: false

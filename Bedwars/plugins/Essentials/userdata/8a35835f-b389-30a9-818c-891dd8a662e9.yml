@@ -1,0 +1,24 @@
+afk: false
+lastAccountName: EliteZuggets
+timestamps:
+  login: 1464264390655
+  lastteleport: 1464101655283
+  kits:
+    color: 1463499223410
+  logout: 1463935342211
+ipAddress: 127.0.0.1
+lastlocation:
+  world: bw7
+  x: -948.2710663608045
+  y: 151.0
+  z: 236.7496867355893
+  yaw: 12.599996
+  pitch: 8.70001
+logoutlocation:
+  world: world
+  x: -435.78304574745744
+  y: 181.0
+  z: 549.3669827967825
+  yaw: 226.94989
+  pitch: 2.8499985
+money: '0.0'

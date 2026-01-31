@@ -1,0 +1,14 @@
+#Estes opciones son usado en todo de un servidor.  Si hay multiworld, son los predeterminados por todos los mundos; si no, son los reales opciones.
+#Wed Feb 15 09:45:21 ART 2017
+Messages.enableAll=true
+Messages.REMOVE_ENTITY=false
+Messages.UPDATES=true
+Messages.PLUGIN_CHANNEL_MESSAGE=false
+Messages.INFO=true
+LinkedWorlds=
+Messages.UPDATE_DEBUG=false
+ServerName=CubeCraft
+LastSaved=1487162721615
+Messages.SAVING=true
+Messages.ON_CHUNK_NO_LONGER_NEEDED=false
+Messages.ON_WORLD_LOAD=false

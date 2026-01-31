@@ -1,0 +1,65 @@
+# === Skript's variable storage ===
+# Please do not modify this file manually!
+#
+# version: 2.2-dev27
+
+deaths.37a9b123-c587-3180-9614-aa425f00c61e, long, 0000000000000000
+deaths.ed09f74a-4743-3595-8285-2a165ea93335, long, 0000000000000002
+kills.37a9b123-c587-3180-9614-aa425f00c61e, long, 0000000000000002
+kills.ed09f74a-4743-3595-8285-2a165ea93335, long, 0000000000000000
+points.37a9b123-c587-3180-9614-aa425f00c61e, long, 000000000000000A
+points.ed09f74a-4743-3595-8285-2a165ea93335, long, 0000000000000000
+tp-spawn.hinatayt, boolean, 01
+
+tp-spawn.uzumakiyt, null, 
+tp-spawn.uzumakiyt, null, 
+tp-spawn.uzumakiyt, boolean, 01
+tp-spawn.uzumakiyt, null, 
+kills.c69cc246-4c33-33ff-a728-430bac7c4f68, long, 0000000000000000
+points.c69cc246-4c33-33ff-a728-430bac7c4f68, long, 0000000000000000
+deaths.c69cc246-4c33-33ff-a728-430bac7c4f68, long, 0000000000000000
+tp-spawn.eltuerkas_ol, boolean, 01
+tp-spawn.eltuerkas_ol, null, 
+tp-spawn.eltuerkas_ol, boolean, 01
+tp-spawn.eltuerkas_ol, null, 
+tp-spawn.eltuerkas_ol, boolean, 01
+tp-spawn.eltuerkas_ol, null, 
+tp-spawn.eltuerkas_ol, boolean, 01
+tp-spawn.eltuerkas_ol, null, 
+kills.<none>, long, 0000000000000001
+deaths.c69cc246-4c33-33ff-a728-430bac7c4f68, long, 0000000000000001
+points.<none>, long, 0000000000000005
+kills.<none>, long, 0000000000000002
+deaths.c69cc246-4c33-33ff-a728-430bac7c4f68, long, 0000000000000002
+points.<none>, long, 000000000000000A
+kills.<none>, long, 0000000000000003
+deaths.c69cc246-4c33-33ff-a728-430bac7c4f68, long, 0000000000000003
+points.<none>, long, 000000000000000F
+kills.<none>, long, 0000000000000004
+deaths.c69cc246-4c33-33ff-a728-430bac7c4f68, long, 0000000000000004
+points.<none>, long, 0000000000000014
+kills.<none>, long, 0000000000000005
+deaths.c69cc246-4c33-33ff-a728-430bac7c4f68, long, 0000000000000005
+points.<none>, long, 0000000000000019
+kills.<none>, long, 0000000000000006
+deaths.c69cc246-4c33-33ff-a728-430bac7c4f68, long, 0000000000000006
+points.<none>, long, 000000000000001E
+kills.<none>, long, 0000000000000007
+deaths.c69cc246-4c33-33ff-a728-430bac7c4f68, long, 0000000000000007
+points.<none>, long, 0000000000000023
+kills.<none>, long, 0000000000000008
+deaths.c69cc246-4c33-33ff-a728-430bac7c4f68, long, 0000000000000008
+points.<none>, long, 0000000000000028
+kills.<none>, long, 0000000000000009
+deaths.c69cc246-4c33-33ff-a728-430bac7c4f68, long, 0000000000000009
+points.<none>, long, 000000000000002D
+tp-spawn.eltuerkas_ol, null, 
+kills.b42a1449-42f2-4d89-b8c3-a050dd128dd5, long, 0000000000000000
+points.b42a1449-42f2-4d89-b8c3-a050dd128dd5, long, 0000000000000000
+deaths.b42a1449-42f2-4d89-b8c3-a050dd128dd5, long, 0000000000000000
+kills.<none>, long, 000000000000000A
+deaths.b42a1449-42f2-4d89-b8c3-a050dd128dd5, long, 0000000000000001
+points.<none>, long, 0000000000000032
+tp-spawn.eltuerkas_ol, null, 
+tp-spawn.eltuerkas_ol, null, 
+tp-spawn.eltuerkas_ol, null, 

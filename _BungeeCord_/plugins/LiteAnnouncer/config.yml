@@ -1,0 +1,47 @@
+ConfigVersion: 3.1
+Settings:
+  messagesOrder: NORMAL
+  interval: 100
+  minOnlineCountForWork: 1
+  noPermMessage: §cYou don't have permissions!
+  alertMessageGlobal: true
+  enableVariables: true
+Messages:
+  '1':
+    SHOWMODE: NORMAL
+    CENTERED: false
+    LINES:
+    - '&3 Donate to the staff&5:&c https://www.tipeeestream.com/eltuerkas/donation'
+  '2':
+    SHOWMODE: NORMAL
+    CENTERED: false
+    LINES:
+    - '&fYa puedes tener &aAmigos&f solo usa &6/Amigos'
+  '3':
+    SHOWMODE: NORMAL
+    CENTERED: false
+    LINES:
+    - '&fSiguenos en el &3FORO &fpara enterarte de nuevas cosas'
+    - '&fy de sorteos!&9  http://tuerkraft.foroactivo.com/'
+    - '&4&k::&3 buscamos admis y moderadores para el foro &4&k::'
+  '4':
+    SHOWMODE: NORMAL
+    CENTERED: false
+    LINES:
+    - '&fPara reportar a un jugador usa &c/report nick razon'
+  '5':
+    SHOWMODE: NORMAL
+    CENTERED: false
+    LINES:
+    - '&3 Unete a nuestro servidor de Discord!&4:&c https://discord.gg/UXcGXf7'
+  '6':
+    SHOWMODE: NORMAL
+    CENTERED: false
+    LINES:
+    - '&fCambia tu &9Skin&F con el comando &3/skin nombre'
+    
+    
+Disabled Servers:
+- AuthLobby
+- AuthLobby2
+- UnRegister

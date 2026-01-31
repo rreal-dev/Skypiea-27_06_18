@@ -1,0 +1,7 @@
+prefix: "&f&lCHATSTAFF&8 :"
+plugin-reloaded-msg: "The plugin has been reloaded."
+plugin-player-only: "Only players can use staff chat."
+plugin-doesnt-exist: "Unknown command. Type \"/help\" for help."
+user-entered-chat: "Tu has entrado al chat staff."
+user-left-chat: "Has salido del chat staff."
+user-logged-in-chat: "Aun sigues conectado en el Chat Staff."

@@ -1,0 +1,241 @@
+[22:15:47] - [AntiBotDeluxeEX] > Licensing to IPv4-Address 187.225.75.132
+[22:15:49] - [AntiBotDeluxeEX] > You do not have connection to the internet, starting in safe mode!
+[22:15:49] - [AntiBotDeluxeEX] > java.io.FileNotFoundException: https://pastebin.com/XdPRtuPB18722575132version812license1731674185uid183709usernameaddada
+	at sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1872)
+	at sun.net.www.protocol.http.HttpURLConnection.access$200(HttpURLConnection.java:91)
+	at sun.net.www.protocol.http.HttpURLConnection$9.run(HttpURLConnection.java:1466)
+	at sun.net.www.protocol.http.HttpURLConnection$9.run(HttpURLConnection.java:1464)
+	at java.security.AccessController.doPrivileged(Native Method)
+	at java.security.AccessController.doPrivilegedWithCombiner(AccessController.java:782)
+	at sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1463)
+	at sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:254)
+	at a.b.c.d.e.f.g.h.i.j.k.l.m.n.o.p.q.r.s.t.u.v.w.x.y.z.1.2.3.4.5.6.7.8.9.0.w.z.e.f.z.u.h.f.e.s.d.g.u.z.g.d.f.v.g.j.z.z.d.a.b.c.d.e.f.g.h.i.j.k.l.m.n.o.p.q.r.s.t.u.v.w.x.y.z.1.2.3.4.5.6.7.8.9.0.w.z.e.f.z.u.h.f.e.s.d.g.u.z.g.d.f.v.g.j.z.z.d.a.b.c.d.e.f.g.h.i.j.k.l.m.n.o.p.q.r.s.t.u.v.w.x.y.z.1.2.3.4.5.6.7.8.9.0.w.z.e.f.z.u.h.f.e.s.d.g.u.z.g.d.f.v.g.j.z.z.d..IIllIIlIIllIIlIIllIIllIIIllIlllIIlIllIIlIllIIIlIIlIIllIllIIIllIIlIIlllIIIlllIIIlIllIIlIIlIlIllIlIIlIIllIlIIIllIIlIIlIlllIIlIIlllIIIlllIlllIlllIIlIlIIlIIlllIIIllIIllIlIIllIIllIIIllIIlIlIIIlIIIllIlIlIIlIlIIIlIIllIIlllIlIlIIIllIIlIllIIlIIlIIllIllIlllIIIlIIIlIIllIIlllIllIllIIllIlIl.IIllIIlIllIIlIlllIIllIIIllIIIllIlIIlIIIllIIlllIIllIllIlIIlllIIlllIlIlIIlllIIlllIIIllIIllIIlIIIllIIIlllIIIllIllIIIlllIIllIllIlllIIIllIIIllIIlIlIIllIIlIIIlllIIllIIllIllIlllIIIlIIlIIIlIIllIlIIllIlllIlIIIllIIIlIIIllIIIlIlIllIIllIlIllIIllIIIlIIIllIIIlIlIllIIllIlIll(LicenseRepository.java)
+	at de.deluxedevs.antibotdeluxeex.bungee.AntiBotDeluxeEX.onEnable(AntiBotDeluxeEX.java)
+	at net.md_5.bungee.api.plugin.PluginManager.enablePlugins(PluginManager.java:227)
+	at net.md_5.bungee.BungeeCord.start(BungeeCord.java:273)
+	at net.md_5.bungee.BungeeCordLauncher.main(BungeeCordLauncher.java:55)
+	at net.md_5.bungee.Bootstrap.main(Bootstrap.java:15)
+
+[22:15:49] - [AntiBotDeluxeEX] > Webpanel server started...
+[22:15:49] - [AntiBotDeluxeEX] > Couldn't find GeoLite2-City.mmdb, starting download-operation
+[22:15:49] - [AntiBotDeluxeEX] > Loaded Countries [Germany, Bulgaria, Austria, Switzerland, Czech Republic]
+[22:15:50] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=15&bots=0&players=0&ram=7&maxram=494&cpu=57.9&hour=10&uuid=183709&
+[22:16:27] - [AntiBotDeluxeEX] > [Ping] Ping from [187.225.75.132] has been catched!
+[22:16:46] - [AntiBotDeluxeEX] > Player [ImJelly_] has joined!
+[22:16:46] - [AntiBotDeluxeEX] > 
+---------------------------------------------------------------
+[Task] Starting Check for [ImJelly_]
+Client will be checked with IP [187.225.75.132]
+Client [ImJelly_] has failed Whitelist [INTERN] 
+Preparing AlreadyOnlinePrevention [INTERN]
+He absolved checking AlreadyOnlinePrevention [INTERN] 
+Preparing MaxPlayersPerSecond [INTERN]
+He absolved checking MaxPlayersPerSecond [INTERN] 
+Preparing MaxConnections [INTERN]
+He absolved checking MaxConnections [INTERN] 
+Preparing GeoCheck [INTERN]
+He absolved checking GeoCheck [INTERN] 
+Preparing MaxPlayersPerIP [INTERN]
+He absolved checking MaxPlayersPerIP [INTERN] 
+Preparing APNDetection [WEBBASED]
+He absolved checking APNDetection [WEBBASED] 
+Check done in 1037ms
+---------------------------------------------------------------
+
+  
+
+[22:16:46] - [AntiBotDeluxeEX] > 
+---------------------------------------------------------------
+[Task] Starting Check for [ImJelly_]
+Client will be checked with IP [187.225.75.132]
+Client [ImJelly_] has failed Whitelist [INTERN] 
+Preparing AlreadyOnlinePrevention [INTERN]
+He absolved checking AlreadyOnlinePrevention [INTERN] 
+Preparing MaxPlayersPerSecond [INTERN]
+He absolved checking MaxPlayersPerSecond [INTERN] 
+Preparing MaxConnections [INTERN]
+He absolved checking MaxConnections [INTERN] 
+Preparing GeoCheck [INTERN]
+He absolved checking GeoCheck [INTERN] 
+Preparing MaxPlayersPerIP [INTERN]
+He absolved checking MaxPlayersPerIP [INTERN] 
+Preparing APNDetection [WEBBASED]
+He absolved checking APNDetection [WEBBASED] 
+Check done in 1539ms
+---------------------------------------------------------------
+
+  
+
+[22:16:49] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=16&bots=0&players=0&ram=10&maxram=494&cpu=25.3&hour=10&uuid=183709&
+[22:16:54] - [AntiBotDeluxeEX] > 
+---------------------------------------------------------------
+[Task] Starting Check for [ImJelly_]
+Client will be checked with IP [187.225.75.132]
+Client [ImJelly_] has failed Whitelist [INTERN] 
+Preparing AlreadyOnlinePrevention [INTERN]
+He absolved checking AlreadyOnlinePrevention [INTERN] 
+Preparing MaxPlayersPerSecond [INTERN]
+He absolved checking MaxPlayersPerSecond [INTERN] 
+Preparing MaxConnections [INTERN]
+He absolved checking MaxConnections [INTERN] 
+Preparing GeoCheck [INTERN]
+He absolved checking GeoCheck [INTERN] 
+Preparing MaxPlayersPerIP [INTERN]
+He absolved checking MaxPlayersPerIP [INTERN] 
+Preparing APNDetection [WEBBASED]
+He absolved checking APNDetection [WEBBASED] 
+Check done in 77ms
+---------------------------------------------------------------
+
+  
+
+[22:16:54] - [AntiBotDeluxeEX] > Player [ImJelly_] has joined!
+[22:17:01] - [AntiBotDeluxeEX] > 
+---------------------------------------------------------------
+[Task] Starting Check for [ImJelly_]
+Client will be checked with IP [187.225.75.132]
+Client [ImJelly_] has failed Whitelist [INTERN] 
+Preparing AlreadyOnlinePrevention [INTERN]
+He absolved checking AlreadyOnlinePrevention [INTERN] 
+Preparing MaxPlayersPerSecond [INTERN]
+He absolved checking MaxPlayersPerSecond [INTERN] 
+Preparing MaxConnections [INTERN]
+He absolved checking MaxConnections [INTERN] 
+Preparing GeoCheck [INTERN]
+He absolved checking GeoCheck [INTERN] 
+Preparing MaxPlayersPerIP [INTERN]
+He absolved checking MaxPlayersPerIP [INTERN] 
+Preparing APNDetection [WEBBASED]
+He absolved checking APNDetection [WEBBASED] 
+Check done in 301ms
+---------------------------------------------------------------
+
+  
+
+[22:17:01] - [AntiBotDeluxeEX] > Player [ImJelly_] has joined!
+[22:17:49] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=17&bots=0&players=0&ram=13&maxram=494&cpu=24.4&hour=10&uuid=183709&
+[22:18:49] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=18&bots=0&players=0&ram=13&maxram=494&cpu=29.8&hour=10&uuid=183709&
+[22:19:35] - [AntiBotDeluxeEX] > [Ping] Ping from [190.152.179.83] has been catched!
+[22:19:50] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=19&bots=0&players=0&ram=10&maxram=494&cpu=31.1&hour=10&uuid=183709&
+[22:19:54] - [AntiBotDeluxeEX] > 
+---------------------------------------------------------------
+[Task] Starting Check for [Angorcraft]
+Client will be checked with IP [190.152.179.83]
+Client [Angorcraft] has failed Whitelist [INTERN] 
+Preparing AlreadyOnlinePrevention [INTERN]
+He absolved checking AlreadyOnlinePrevention [INTERN] 
+Preparing MaxPlayersPerSecond [INTERN]
+He absolved checking MaxPlayersPerSecond [INTERN] 
+Preparing MaxConnections [INTERN]
+He absolved checking MaxConnections [INTERN] 
+Preparing GeoCheck [INTERN]
+He absolved checking GeoCheck [INTERN] 
+Preparing MaxPlayersPerIP [INTERN]
+He absolved checking MaxPlayersPerIP [INTERN] 
+Preparing APNDetection [WEBBASED]
+He absolved checking APNDetection [WEBBASED] 
+Check done in 408ms
+---------------------------------------------------------------
+
+  
+
+[22:19:54] - [AntiBotDeluxeEX] > Player [Angorcraft] has joined!
+[22:20:31] - [AntiBotDeluxeEX] > 
+---------------------------------------------------------------
+[Task] Starting Check for [Angorcraft]
+Client will be checked with IP [190.152.179.83]
+Client [Angorcraft] has failed Whitelist [INTERN] 
+Preparing AlreadyOnlinePrevention [INTERN]
+He absolved checking AlreadyOnlinePrevention [INTERN] 
+Preparing MaxPlayersPerSecond [INTERN]
+He absolved checking MaxPlayersPerSecond [INTERN] 
+Preparing MaxConnections [INTERN]
+He absolved checking MaxConnections [INTERN] 
+Preparing GeoCheck [INTERN]
+He absolved checking GeoCheck [INTERN] 
+Preparing MaxPlayersPerIP [INTERN]
+He absolved checking MaxPlayersPerIP [INTERN] 
+Preparing APNDetection [WEBBASED]
+He absolved checking APNDetection [WEBBASED] 
+Check done in 553ms
+---------------------------------------------------------------
+
+  
+
+[22:20:31] - [AntiBotDeluxeEX] > Player [Angorcraft] has joined!
+[22:20:44] - [AntiBotDeluxeEX] > 
+---------------------------------------------------------------
+[Task] Starting Check for [Angorcraft]
+Client will be checked with IP [190.152.179.83]
+Client [Angorcraft] has failed Whitelist [INTERN] 
+Preparing AlreadyOnlinePrevention [INTERN]
+He absolved checking AlreadyOnlinePrevention [INTERN] 
+Preparing MaxPlayersPerSecond [INTERN]
+He absolved checking MaxPlayersPerSecond [INTERN] 
+Preparing MaxConnections [INTERN]
+He absolved checking MaxConnections [INTERN] 
+Preparing GeoCheck [INTERN]
+He absolved checking GeoCheck [INTERN] 
+Preparing MaxPlayersPerIP [INTERN]
+He absolved checking MaxPlayersPerIP [INTERN] 
+Preparing APNDetection [WEBBASED]
+He absolved checking APNDetection [WEBBASED] 
+Check done in 229ms
+---------------------------------------------------------------
+
+  
+
+[22:20:44] - [AntiBotDeluxeEX] > Player [Angorcraft] has joined!
+[22:20:50] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=20&bots=0&players=0&ram=13&maxram=494&cpu=30.0&hour=10&uuid=183709&
+[22:21:27] - [AntiBotDeluxeEX] > [Ping] Ping from [187.225.75.132] ran out!
+[22:21:50] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=21&bots=0&players=0&ram=13&maxram=494&cpu=27.6&hour=10&uuid=183709&
+[22:22:01] - [AntiBotDeluxeEX] > [Ping] Ping from [186.129.150.213] has been catched!
+[22:22:39] - [AntiBotDeluxeEX] > 
+---------------------------------------------------------------
+[Task] Starting Check for [Angorcraft]
+Client will be checked with IP [190.152.179.83]
+Client [Angorcraft] has failed Whitelist [INTERN] 
+Preparing AlreadyOnlinePrevention [INTERN]
+He absolved checking AlreadyOnlinePrevention [INTERN] 
+Preparing MaxPlayersPerSecond [INTERN]
+He absolved checking MaxPlayersPerSecond [INTERN] 
+Preparing MaxConnections [INTERN]
+He absolved checking MaxConnections [INTERN] 
+Preparing GeoCheck [INTERN]
+He absolved checking GeoCheck [INTERN] 
+Preparing MaxPlayersPerIP [INTERN]
+He absolved checking MaxPlayersPerIP [INTERN] 
+Preparing APNDetection [WEBBASED]
+He absolved checking APNDetection [WEBBASED] 
+Check done in 422ms
+---------------------------------------------------------------
+
+  
+
+[22:22:39] - [AntiBotDeluxeEX] > Player [Angorcraft] has joined!
+[22:22:50] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=22&bots=0&players=0&ram=9&maxram=494&cpu=27.5&hour=10&uuid=183709&
+[22:22:53] - [AntiBotDeluxeEX] > [Ping] Ping from [187.225.75.132] has been catched!
+[22:22:57] - [AntiBotDeluxeEX] > 
+---------------------------------------------------------------
+[Task] Starting Check for [ImJelly_]
+Client will be checked with IP [187.225.75.132]
+Client [ImJelly_] has failed Whitelist [INTERN] 
+Preparing AlreadyOnlinePrevention [INTERN]
+He absolved checking AlreadyOnlinePrevention [INTERN] 
+Preparing MaxPlayersPerSecond [INTERN]
+He absolved checking MaxPlayersPerSecond [INTERN] 
+Preparing MaxConnections [INTERN]
+He absolved checking MaxConnections [INTERN] 
+Preparing GeoCheck [INTERN]
+He absolved checking GeoCheck [INTERN] 
+Preparing MaxPlayersPerIP [INTERN]
+He absolved checking MaxPlayersPerIP [INTERN] 
+Preparing APNDetection [WEBBASED]
+He absolved checking APNDetection [WEBBASED] 
+Check done in 470ms
+---------------------------------------------------------------
+
+  
+
+[22:22:57] - [AntiBotDeluxeEX] > Player [ImJelly_] has joined!
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      

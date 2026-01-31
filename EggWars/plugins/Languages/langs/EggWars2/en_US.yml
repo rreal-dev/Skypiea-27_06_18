@@ -1,0 +1,1012 @@
+prefix: '&6[&9EggWars&6] &f'
+game:
+    lobby:
+        join: '&6{0} &ahas joined the battle! &9(&e{1}&9/&e{2}&9)'
+        leave: '&6{0} &aleft the game! &9(&e{1}&9/&e{2}&9)'
+        countdown: '&aThe arena will start in &e{0} &aseconds!'
+        countdownS: '&aThe arena will start in &e1 &asecond!'
+        stopped: '&cNot enough players! Waiting for people...'
+        team:
+            join: '&aYou''ve joined to the team {0}&a!'
+            balancer: '&cYou can''t join to this team right now! Try again later!'
+            full: '&cThis team is full!'
+            inTeam: '&cYou are a member of this team!'
+        leaveItem:
+            activate: |-
+                &a&lTeleporting you to the lobby. Please wait &e&l{0} &a&lseconds!
+                &e&lClick again to cancel!
+            deactivate: '&c&lTeleport cancelled!'
+    cells:
+        countdown: '&aYou''ll drop in &e{0} &aseconds!'
+        countdownS: '&aYou''ll drop in &e1 &asecond!'
+        countdownTitle: '{0}'
+        countdownSubtitle: '&7Prepare to fight!'
+    finish:
+        finished: '&cGame Over'
+        winner: '&6Winner: {0}'
+        draw: '&7Draw!'
+        notFound: '&c---'
+        summary: |-
+            &6&m-----------------------&a[&9Summary&a]&6&m----------------------
+            &f
+            &f
+            &fWinner: &6<WINNER>
+            &f
+            &f&61st: &f<FIRST> &6- &e<1KILLS> &6kills.
+            &f&e2nd: &f<SECOND> &6- &e<2KILLS> &6kills.
+            &f&c3rd: &f<THIRD> &6- &e<3KILLS> &6kills.
+            &f
+            &3You have just played on the match ID &b<MATCH>º&3.
+            &f
+            &6You won &e<COINS>&6 coins
+            &f
+            &6&m-----------------------------------------------------
+    ingame:
+        start: '&2Arena started!'
+        startTitle: '&aFight!'
+        startSubtitle: '&7It''s time to win!'
+        kills:
+            killed: '&e{0} &dhas been killed by &e{1}&d!'
+            shot: '&e{0} &dwas shot by &e{1}&d!'
+            unknown: '&e{0} &ddied!'
+            left: '&e{0} &dleft the game!'
+        playerEliminated: '&e{0} &chas been eliminated!'
+        teamEliminated: '&6Team {0} &6has been eliminated!'
+        bowHit: '&a{0} &7is on &c{1} &7HP!'
+        coins: '&6+{0} coins!'
+        deaths:
+          deadTitle: '&cGame over'
+          deadSubtitle: '&8You died!'
+          respawningTitle: '&c¡You died!'
+          respawningSubtitle: '&7Respawning in &e{0} &7seconds.'
+        eggDestroyed: '&aThe {0}&a''s egg has been destroyed!'
+        ownEggDestroyed: '&4&l¡Your egg has been destroyed!'
+        cantBreak: '&cYou can only break blocks placed during the game'
+        cantBreakTeam: '&cThere is a team member above this block!'
+        villagerName: '&6&lVillager''s shop'
+    chatFormat:
+        normal: '&7[&a<ARENA>&7] &8<PLAYER>&f: <MESSAGE>'
+        shout: '&6[&a<TEAM>&6] &8<PLAYER>&f: <MESSAGE>'
+        team: '&7[&aTEAM&7] &f<PLAYER>&f: <MESSAGE>'
+        spect: '&8[SPECT] <PLAYER>&8: &7<MESSAGE>'
+        solo: '&a<PLAYER>&7: <MESSAGE>'
+    countdown:
+        green: '&2{0}'
+        yellow: '&6{0}'
+        red: '&4{0}'
+    scoreboard:
+        notFound: '&cNot found.&f'
+        eggAlive: '&a✓  {0}'
+        eggBroken: '&c✗  {0}'
+        lobbySolo:
+            title: '&6&lEggWars &a[<COUNTDOWN>&a]'
+            scoreboard: |-
+                &f
+                &aPlayers: &f<PLAYERS>&a/&f<MAXPLAYERS>
+                &aPlayers required: &f<MINPLAYERS>
+                &f
+                &aArena: &f<ARENA>
+                &f
+                &6Coins: &f<COINS>
+                &f
+                &2www.yourwebsite.com
+        lobbyTeam:
+            title: '&6&lEggWars &a[<COUNTDOWN>&a]'
+            scoreboard: |-
+                &f
+                &aPlayers: &f<PLAYERS>&a/&f<MAXPLAYERS>
+                &aPlayers required: &a<MINPLAYERS>
+                &f
+                &aArena: &f<ARENA>
+                &f
+                &6Coins: &f<COINS>
+                &f
+                &aYour team: <TEAM>
+                &f
+                &2www.yourwebsite.com
+        cellsSolo:
+            title: '&6&lEggWars &a[<COUNTDOWN>&a]'
+            scoreboard: |-
+                &f
+                &aPlayers: &f<PLAYERS>
+                &f
+                &2www.yourwebsite.com
+        cellsTeam:
+            title: '&6&lEggWars &a[<COUNTDOWN>&a]'
+            scoreboard: |-
+                &f
+                &aPlayers:  &f<PLAYERS>
+                &f
+                &aYour team: &f<TEAM>
+                &f
+                &2www.yourwebsite.com
+        ingameSolo:
+            title: '&6&lEggWars &a[<COUNTDOWN>&a]'
+            scoreboard: |-
+                &f
+                &aPlayers: &f<PLAYERS>
+                &f
+                <TEAMS>
+                &f
+                &aNext event:
+                &f<EVENT> <ETIME>
+                &f
+                &2www.yourwebsite.com
+        ingameTeam:
+            title: '&6&lEggWars &a[<COUNTDOWN>&a]'
+            scoreboard: |-
+                &f
+                &aPlayers: &f<PLAYERS>
+                &f
+                <TEAMS>
+                &f
+                &aNext event:
+                &f<EVENT> <ETIME>
+                &f
+                &aYour team: &f<TEAM>
+                &aAlive teammates: &f<TEAMMATES>
+                &f
+                &2www.yourwebsite.com
+        finishingSolo:
+            title: '&6&lEggWars'
+            scoreboard: |-
+                &f
+                &aWinner: &f<WINNER>
+                &f
+                &2www.yourwebsite.com
+        finishingTeam:
+            title: '&6&lEggWars'
+            scoreboard: |-
+                &f
+                &aWinner: &f<WINNER>
+                &f
+                &aYour team: &f<TEAM>
+                &f
+                &2www.yourwebsite.com
+arenaEvents:
+    refill:
+        name: 'Refill chests'
+        startWarning: '&aChests &erefilled&a!'
+    spawnWither: 'Spawn Wither'
+    killWither: 'Wither killed'
+    annoyingDog: 'WOOF!'
+    stopAnnoyingDog: 'Stop annoying dog'
+    arenaFinish:
+         name: '&6Finish'
+         timeWarning: '&e{0} &aminutes left!'
+         timeWarningS: '&e1 &aminute left!'
+    nuke:
+        name: '&4NUKE'
+        startWarning: '&4&lNUKE incoming!'
+    tntRain: '&4TNT Rain'
+    stopTntRain: 'Stop TNT rain'
+    anvilRain: 'Anvil rain'
+    acidRain: 'Acid rain'
+    randomEffect: 'Random effect'
+    crumble:
+        name: 'Crumble'
+    randomBow:
+        name: 'Random Bow'
+        startWarning: '&aNow you''ll shoot random mobs!'
+    stopRandomBow:
+        name: 'Stop random bow'
+        startWarning: '&aNow you''ll shoot normal arrows!'
+    extra:
+        scoreboardDisplay: '&f<EVENT>'
+        scoreboardTime: '<TIME>'
+    general:
+        actionBar: '&a<NAME> <TIME>'
+        separator: ' &6- '
+signs:
+    lobby:
+        1: '&a[&eEggWars&a]'
+        2: '<STATUS>'
+        3: '&5<ARENA>'
+        4: '&a<PLAYERS>&6/&a<MAX>'
+        arenaRemoved: '&c-Arena removed-'
+    created: '&aSign created!'
+    generator:
+        created: '&aGenerator created!'
+        destroyed: '&cGenerator destroyed!'
+        1: '&a[&eGenerator&a]'
+        2: '&6Level &8<LEVEL>'
+        3: '&c<TYPE>'
+        4: '&e<SPEED> &8s&e/&8item'
+        broken:
+          1: '&a[&eGenerator&a]'
+          2: '&cBroken'
+          3: '&c<TYPE>'
+          4: '&cXX &8s&e/&8item'
+status:
+    setting: '&3SETTING'
+    lobby: '&aIN LOBBY'
+    starting: '&6STARTING'
+    ingame: '&4IN GAME'
+    finishing: '&5FINISHING'
+commands:
+    error:
+        noPerm: '&cYou don''t have permissions for this!'
+        playerCommand: '&cThis command is only for players!'
+        arenaAlreadyExists: '&cThis arena already exists!'
+        arenaNoExist: '&cThis arena doesn''t exist!'
+        bungeeMode: '&cThis isn''t available in bungee mode!'
+        noSetup: '&cThis arena isn''t set up!'
+        noTeamsToDelete: '&cThere aren''t any team to delete!'
+        invalidWorld: '&cYou must be in the arena''s world!'
+        teamNotExist: '&cThe team {0} doesn''t exist!'
+        invalidNumber: '&cInvalid number!'
+        invalidType: '&cInvalid type!'
+        needEditMode: '&cThe arena must be in edit mode!'
+        setupMode: '&cThis arena is in setup mode!'
+        arenaFull: '&cThis arena is full!'
+        arenaInGame: '&cThis arena is in game!'
+        notInArena: '&cYou aren''t playing in an arena to do this!'
+        inArena: '&cYou can''t do this when you are in an arena!'
+        noArenas: '&cThere aren''t any arena to join!'
+        inArenaCmd: '&cYou cannot execute this command while you are in an arena!'
+        needsChest: '&cThis command requires a chest in your hand!'
+        needsName: '&cThis command requires that the item in your hand has a name!'
+        invEmpty: '&cThe inventory of the chest is empty!'
+        chestAlreadyExists: '&cThis chest already exists! Please change its name!'
+        kitMainItemIsNotSet: '&cMain item isn''t set!'
+        kitSlotCaught: '&cThis slot is already caught!'
+        kitNoTarget: '&cYou must have a targeted kit to do this!'
+        arenaStarting: '&cYou can''t do this because the arena is staring!'
+        matchNotFound: '&cCouldn''t find this match in the database!'
+        playerNotFound: '&cCouldn''t find this player in the database!'
+        chestInHand: '&cYou must have a eggwars chest in your main hand!'
+        randomEvents: '&aThis arena is using random events!'
+        arenaSaving: '&cThe arena is saving!'
+        arenaFinishing: '&cThe arena is finishing!'
+        generatorTypeDoesntExist: '&cThis generator type doesn''t exist!'
+        invalidLevel: '&cThat generator level doesn''t exist!'
+        villagerDoesntExist: '&cThat villager doesn''t exist!'
+    globalChat:
+        enabled: '&aGlobal chat has been enabled!'
+        disabled: '&aGlobal chat has been disabled!'
+    forceStart:
+        started: '&aThe arena &e{0} &ahas been started!'
+        notEnoughPlayers: '&cThere aren''t enough players to start!'
+        use: '&6Use: &9/ew forceStart [ARENA]'
+    setup:
+        help:
+            top: |-
+                &6&m----------&r&5[&6EggWars&5]&6&m----------
+                &f  &aSetup commands:
+            bottom: '&6&m---------------------------------'
+            addTeam: |-
+                &7/ews addTeam <Arena name> <Team name>
+                &aThis command adds a team to the selected arena.
+            arrowList: |-
+                &7/ews arrowList
+                &aThis command opens a list with all arrow particles!
+                &6You can also edit them!
+            cellList: |-
+                &7/ews cellList
+                &aThis command opens a list with all cells!
+                &6You can also edit them!
+            chestList: |-
+                &7/ews chestList
+                &aThis command opens a list with all chests!
+                &6You can also edit them!
+            villagerList: |-
+                &7/ews villagerList
+                &aThis command opens a list with all villagers!
+                &6You can also edit them!
+            generatorList: |-
+                &7/ews generatorList
+                &aThis command opens a list with all generator types!
+                &6You can also edit them!
+            cloneArena: |-
+                &7/ews cloneArena <Arena to clone> <New arena>
+                &aThis command clones an arena.
+            createArena: |-
+                &7/ews createArena <Arena name>
+                &aThis command creates a new arena.
+            kitList: |-
+                &7/ews kitList
+                &aThis command opens a list with all kits!
+                &6You can also edit them!
+            removeArena: |-
+                &7/ews removeArena <Arena name>
+                &aThis command removes an arena.
+            removeTeam: |-
+                &7/ews removeTeam <Arena name>
+                &aThis command removes the last team of an arena!
+            setBungeeLobby: |-
+                &7/ews setBungeeLobby <Server name>
+                &aThis command sets the server where players will be
+                &asent after the game ends.
+            setCellsCountdown: |-
+                &7/ews setCellsCountdown <Arena name> <Number>
+                &aThis command sets a countdown for cells in an arena.
+            setCenter: |-
+                &7/ews setCenter <Arena name>
+                &aThis command sets the center of an arena.
+                &cYou must be in that location!
+            setLobbyCountdown: |-
+                &7/ews setLobbyCountdown <Arena name> <Number>
+                &aThis command sets the countdown of the lobby of an arena.
+            setFinishDelay: |-
+                &7/ews setFinishDelay <Arena name> <Number>
+                &aThis command sets the amount of seconds to "celebrate"
+                &abefore an arena reset when it finishes.
+                &aIn this time also SkyWars will show a summary of the game.
+            setFullCountdown: |-
+                &7/ews setFullCountdown <Arena name> <Number>
+                &aThis command sets the countdown of the lobby of an arena
+                &aif it's full!
+            setIngameCountdown: |-
+                &7/ews setIngameCountdown <Arena name> <Number>
+                &aThis command sets the countdown of an arena when it's in game.
+            setMaxItemsPerLucky: |-
+                &7/ews setMaxItemsPerLucky <Arena name> <Number>
+                &aThis command sets the maximum amount of items that a lucky block drops.
+                &cOnly lucky mode.
+            setMinItemsPerLucky: |-
+                &7/ews setMinItemsPerLucky <Arena name> <Number>
+                &aThis command sets the minimum amount of items that a lucky block drops.
+                &cOnly lucky mode.
+            setLobby: |-
+                &7/ews setLobby <Arena name>
+                &aThis command sets the arena lobby.
+                &cYou must be in that location!
+            setMainLobby: |-
+                &7/ews setMainLobby
+                &aThis command sets the lobby of SkyWars.
+                &aPlayers will be teleported here when a game finishes.
+                &cYou must be in that location!
+            setMaxPlayersPerTeam: |-
+                &7/ews setMaxPlayerPerTeam <Arena name> <Number>
+                &aThis command sets the amount of players who can have a team.
+                &aIf you set this amount to 1, the Arena will become
+                &6solo &amode!
+            setMinPlayers: |-
+                &7/ews setMinPlayers <Arena name> <Number>
+                &aThis command sets the amount of players who needs an Arena to start.
+            setTeamDisplayName: |-
+                &7/ews setTeamDisplayName <Arena name> <Team number> <Team name>
+                &aThis command sets a name of a team.
+            setTeamSpawn: |-
+                &7/ews setTeamSpawn <Arena name> <Team number>
+                &aThis command sets the spawn of a team.
+                &a¡The spawn of the team is the location where
+                &acells will spawn!
+                &cYou must be in that location!
+            setTeamRespawn: |-
+                &7/ews setTeamRespawn <Arena name> <Team number>
+                &aThis command sets the respawn of a team.
+                &a¡The respawn of the team is the location where
+                &aplayers will spawn when they die!
+                &cYou must be in that location!
+            setTeamEggLocation: |-
+                &7/ews setTeamEggLocation <Arena name> <Team number>
+                &aThis command sets the egg location of a team.
+                &aThis location will be the egg spawn.
+                &cYou must be in that location!
+            setTeamVillagerLocation: |-
+                &7/ews setTeamVillagerLocation <Arena name> <Team number>
+                &aThis command sets the villager location of a team.
+                &aThis location will be the villager spawn.
+                &cYou must be in that location!
+            setTime: |-
+                &7/ews setTime <Arena name> <Number>
+                &aThis command sets the time of an arena.
+            teamList: |-
+                &7/ews teamList <Arena name>
+                &aThis command shows a list of teams of an arena.
+            toggleEditMode: |-
+                &7/ews toggleEditMode <Arena name>
+                &aThis command deactivates or activates the setup mode
+                &aof an arena. This command also saves an
+                &arena!
+            toggleLuckyChests: |-
+                &7/ews toggleLuckyChests <Arena name>
+                &aThis command toggles the lucky block type.
+                &aChests: Lucky blocks are chests that drops
+                &a items when you open them.
+                &aLucky block: Lucky blocks are normal
+                &a lucky blocks.
+            toggleLuckyMode: |-
+                &7/ews toggleLuckyMode <Arena name>
+                &aThis command toggles if an arena is in lucky mode.
+                &aIn normal mode chests are.. normal chests!
+                &aIn lucky mode chests will be converted in
+                &a lucky blocks that drops items.
+            toggleOldMode: |-
+                &7/ews toggleOldMode <Arena name>
+                &aThis command toggles the combat system of an arena.
+                &a1.8 mode: In this mode weapons haven''t cooldown.
+                &a1.9 mode: In this mode weapons have cooldown.
+            tpArena: |-
+                &7/ews tpArena <Arena name>
+                &aTransports you to an arena.
+            eventList: |-
+                &7/ews openEventList <Arena name>
+                &aThis command opens a list with all events in an arena!
+                &6You can also edit them!
+            setSpawnLobby: |-
+                &7/ews setSpawnLobby
+                &aPlayers will spawn here when the game finish if
+                &athis location is set. If not, players will spawn
+                &ain the &emain lobby&a.
+                &cYou must be in that location!
+                &coptional.
+            setupChests: |-
+                &7/ews setupChests <Radius>
+                &aThis is a fast way to setup chests
+                &ain an arena. Only hold a skywars
+                &achest in your hand and execute
+                &athis command!
+                &cYou must be in the center!
+            setRandomEventProbability: |-
+                &7/ews setRandomProbability <Arena> <Number>
+                &aSets the random event probability
+                &aevery second of the arena has an X
+                &aprobability to have an event if
+                &arandom events are actived!
+                &6Supports decimals!
+            toggleRandomEvents: |-
+                &7/ews toggleRandomEvents <Arena>
+                &aActivates or deactivates the
+                &arandom events of an arena.
+            setRespawnDelay: |-
+                &7/ews setRespawnDelay <Arena> <Number>
+                &aSets the respawn cooldown of an arena.
+            setEgg: |-
+                &7/ews setEgg <Arena>
+                &aSets the egg of an arena.
+                &aPut a block on your main hand
+                &aand run the command.
+            setVillagerMenu: |-
+                &7/ews setVillagerMenu <Arena> <ID>
+                &aSets the villager menu
+                &aof an arena.
+        setMainLobby: '&aMain lobby set!'
+        createArena: '&aArena {0} created!'
+        removeArena: '&aArena {0} removed!'
+        preparingArena: '&aPreparing arena {0}...'
+        saveArena: '&aArena {0} saved!'
+        savingArena: '&aSaving arena {0}...'
+        editMode: '&aNow arena {0} is in edit mode!'
+        addTeam: '&aTeam {0} added!'
+        removeTeam: '&aTeam {0} removed!'
+        setLobby: '&a{0}''s lobby set!'
+        setCenter: '&a{0}''s center set!'
+        setTeamSpawn: '&aTeam {0}''s spawn location set!'
+        setTeamrespawn: '&aTeam {0}''s respawn location set!'
+        setTeamEggLocation: '&aTeam {0}''s egg location location set!'
+        setTeamVillagerLocation: '&aTeam {0}''s villager location location set!'
+        setTeamName: '&aTeam {0}''s display name set!'
+        setCountdown: '&a{0}''s lobby countdown set!'
+        setIngameCountdown: '&a{0}''s ingame countdown set!'
+        setFullCountdown: '&a{0}''s full countdown set!'
+        setFinishDelay: '&aFinish delay of the arena {0} set!'
+        setMaxPlayersPerTeam: '&a{0}''s max players per team number set!'
+        setMinPlayers: '&a{0}''s min players number set!'
+        setTime: '&a{0}''s time set!'
+        teamListTeleport: '&2[Teleport]'
+        setBungeeLobby: '&aBungee lobby set! (&e{0}&a)'
+        setOldMode: '&aNow this arena is in old mode! (Mc 1.8)'
+        setNewMode: '&aNow this arena is in new mode! (Mc 1.9)'
+        kitCreated: '&aKit created!'
+        cloning: '&aCloning arena...'
+        cloned: '&aCloned! (New arena: &e{0}&a)'
+        setSpawnLobby: '&aSpawnlobby set!'
+        setRandomProbability: '&aRandom event probability of the arena &e{0} &ais now &6{1}&a!'
+        setRandomEvents: '&aNow the events of this arena are random!'
+        setNormalEvents: '&aNow the events of this arena aren''t random!'
+        setRespawnDelay: '&a{0}''s respawn delay set!'
+        setEgg: '&aThe egg of the arena {0} has been set!'
+        setVillagerMenu: '&aThe villager menu of the arena {0} has been set!'
+        toDo:
+            toDo: '&aThings to do:'
+            setLobby: '&3Set the lobby. (&2/ews setLobby {0}&3)'
+            addTeams: '&3Add 2 teams or more. (&2/ews addTeam {0} <Name>&3)'
+            setCenter: '&3Set the arena center. (&2/ews setCenter {0}&3)'
+            setCountdown: '&3Set coundown. (&2/ews setLobbyCountdown {0} <number>&3)'
+            setMinPlayers: '&3Set min players number. (&2/ews setMinPlayers {0} <number>&3)'
+            setMaxPlayersPerTeam: '&3Set max players per team number. (&2/ews setMaxPlayersPerTeam {0} <number>&3)'
+            setCellsCountdown: '&3Set cells countdown. (&2/ews setCellsCountdown {0} <number>&3)'
+            setFullCountdown: '&3Set full countdown. (Countdown when the game is full). (&2/ews setFullCountdown {0} <number>&3)'
+            setFinishDelay: '&3Set the finish delay. (&2/ews setFinishDelay {0} <number>&3)'
+            setTeamSpawn: '&3Set the cell spawn of the team &e{0}&3. (&2/ews setTeamSpawn {1} {0}&3)'
+            setTeamRespawn: '&3Set the respawn of the team &e{0}&3. (&2/ews setTeamRespawn {1} {0}&3)'
+            setTeamEggLocation: '&3Set the egg location of the team &e{0}&3. (&2/ews setTeamEggLocation {1} {0}&3)'
+            setTeamVillagerLocation: '&3Set the villager location of the team &e{0}&3. (&2/ews setTeamVillagerLocation {1} {0}&3)'
+            save: '&dSave the arena with &e/ews toggleEditMode {0}&d!'
+            setIngameCountdown: '&3Set the ingame countdown. (&2/ews setIngameCountdown {0} <number>'
+    help:
+         top: |-
+             &6&m----------&r&5[&6EggWars&5]&6&m----------
+             &f  &aCommands:
+         bottom: '&6&m---------------------------------'
+         leave: |-
+             &7/ew leave
+             &aLeave an arena.
+         lobby: |-
+             &7/ew lobby
+             &aGo to the lobby.
+         join: |-
+             &7/ew join <Arena name>
+             &aJoin an arena.
+         forceStart: |-
+             &7/ew forceStart
+             &2      or
+             &7/ew forceStart <Arena name>
+             &aForce an arena to start.
+         findMatch: |-
+             &7/ew findMatch <ID>
+             &aWith this command you can see
+             &aa summary of an arena! You
+             &aonly must have his match id.
+         extras: |-
+             &7/ew extras
+             &aWith this command you can open
+             &athe extras menu!
+         kits: |-
+             &7/ew kits
+             &aWith this command you can open
+             &athe kit menu!
+         stats: |-
+             &7/ew stats
+             &aShows all your stats!
+         toggleGlobalChat: |-
+             &7/ew toggleGlobalChat
+             &aToggles your chat.
+             &aIf you're in global chat, you can
+             &aread all players, and all players
+             &acan read you!
+    matchFinder:
+         top: |-
+            &3&m-----------------------------------------------------
+            &f
+            &3Match id: &b<ID>
+            &3Arena: &b<ARENA>
+            &f
+            &3Start date: &b<SDATE>
+            &3Finish date: &b<FDATE>
+            &3Duration: &b<DURATION>
+            &f
+            &3Winner: &b<WINNER>
+            &f
+            &3Players
+            &f
+         player: |-
+             &3Name: &b<NAME>
+             &3UUID: &b<UUID>
+             &f
+             &3Kills: &b<KILLS>
+             &3Killed by: &b<KILLED>
+             &3Seconds alive: &b<SALIVE>
+             &3Kill date: &b<SALIVET>
+             &f
+             &3Shots: &b<SHOTS>
+             &3Successful shots: &b<SFSHOTS>
+             &f
+             &3Kit: &b<KIT>
+         bottom: '&3&m-----------------------------------------------------'
+    importer:
+        help: |-
+            &aWith this command you can import players from
+            &a others EggWars plugins!
+            &aIt doesn't matter if your other plugin isn't loaded,
+            &a EggWars just needs his folder.
+            &7/ewi <Plugin>
+        supported: '&9 Supported plugins: &6{0}'
+        imported: '&aCompleted!'
+        error: '&cAn error has occurred while importing!'
+    economy:
+        help:
+            top: |-
+                &6&m----------&r&5[&6EggWars&5]&6&m----------
+                &f  &aStats manager commands:
+            bottom: '&6&m---------------------------------'
+            add: |-
+                &7/ewe add <player> <stat> <amount>
+                &aAdds stat points to a player.
+                &aYou can use &e<TAB> &ato see all stats.
+            set: |-
+                &7/ewe set <player> <stat> <amount>
+                &aSet stat points to a player.
+                &aYou can use &e<TAB> &ato see all stats.
+            remove: |-
+                &7/ewe remove <player> <stat> <amount>
+                &aRemove stat points from a player.
+                &aYou can use &e<TAB> &ato see all stats.
+            clear: |-
+                &7/ewe clear <player> <stat>
+                &aClear all stat point from a player.
+                &aYou can use &e<TAB> &ato see all stats.
+            see: |-
+                &7/ewe see <player> <stat>
+                &aShows you a player''s stat.
+                &aYou can use &e<TAB> &ato see all stats.
+        done: '&aDone! Now &e{0} &ahas &6{1} &b{2}&a!'
+        see: '&aDone! &e{0} &ahas &6{1} &b{2}&a!'
+    admin:
+        help:
+            top: |-
+                &6&m----------&r&5[&6EggWars&5]&6&m----------
+                &f  &aAdmin commands:
+            bottom: '&6&m---------------------------------'
+            forceAdd: |-
+                &7/ewa forceAdd <player> <kit:cell:arrow> <ID>
+                &aAdds a kit, cell or arrow to a player.
+            forceRemove: |-
+                &7/ewa forceRemove <player> <kit:cell:arrow> <ID>
+                &aRemoves a kit, cell or arrow from a player.
+            forceSelect: |-
+                &7/ewa forceSelect <player> <kit:cell:arrow> <ID>
+                &aForces a player to select a kit, cell or arrow.
+            forceBuy: |-
+                &7/ewa forceBuy <player> <kit:cell:arrow> <ID>
+                &aForces a player to buy and select a kit, cell or arrow.
+            editInventory: |-
+                &7/ew editInventory <inventory>
+                &aWith this command you can edit inventories of EggWars.
+                &aUse &e<TAB> &ato see all editable inventories!
+        inventorySaved: '&aInventory saved!'
+inventory:
+    team:
+        title: '&6Team''s Menu'
+    player:
+        teamItem: '&6&lTeams'
+        kitItem: '&a&lKits'
+        extras: '&dExtras'
+        leave: '&e&lLeave'
+        votes: '&3Vote options'
+    kitSetup:
+        title: '&6Kit Setup'
+        slotFree: '&aSlot: &e'
+        slotCaught: '&cSlot: &e'
+        bin: '&cBin'
+        helmet: '&aHelmet'
+        chestPlate: '&aChestPlate'
+        leggings: '&aLeggings'
+        boots: '&aBoots'
+        mainItem: '&6Main item (Set also the lore!)'
+        team: '&aTeam'
+        solo: '&6Solo'
+        done: '&aDone'
+        hotBar: '&aHotBar - Save your items here!'
+        price: '&aPrice: &6'
+        speedMod: '&cChange the speed modifier'
+        currentSpeedMod: '&aCurrent modifier: &7'
+        healthMod: '&cChange the health modifier'
+        currentHealthMod: '&aCurrent modifier: &7'
+        modSign:
+            2: '^^^^^^^^'
+            3: 'Insert a'
+            4: 'number!'
+        saved: '&aKit saved!'
+    kitEdit:
+        mainTitle: '&2Select an edit option'
+        delete: '&cDelete kit'
+        edit: '&aEdit kit'
+        copyTeam: '&aCopy kit into team kits'
+        copySolo: '&aCopy kit into solo kits'
+        usePlayerInv: '&aUse your inventory'
+        useKitInv: '&aUse the inventory of the kit'
+        playerInv: |-
+            &aNow you are in
+            &ayour inventory.
+        kitInv: |-
+            &aNow you are in
+            &athe inventory of
+            &athe kit.
+        newKit: '&aNEW'
+    kitList:
+        mainTitle: '&aSelect a kit type'
+        teamTitle: '&aTeam kits'
+        soloTitle: '&6Solo kits'
+    kitGameList:
+        title: '&aSelect a kit'
+        price: '&6Price: &a{0} &6coins'
+        clearKit: '&aClear current kit'
+        soloKitCleared: '&aYou cleared your &esolo &akit!'
+        teamKitCleared: '&aYou cleared your &eteam &akit!'
+        kitSelected: '&aKit selected: &6{0}'
+        kitBought: '&aKit &6{0}&a bought and selected!'
+        noCoins: '&cThis kit is too expensive for you!'
+        noKits: '&cThere aren''t kits to show!'
+        noPerm: '&cYou can''t buy this kit!'
+    cellList:
+        title: '&aCells'
+        newCell: '&aNEW'
+    cellEdit:
+        mainTitle: '&2Select an option for this cell'
+        title: '&aCell editor'
+        delete: '&cDelete cell'
+        edit: '&aEdit cell'
+        price: '&aPrice: &e'
+        block: '&6Cell block'
+        secBlock: '&6Secondary block'
+        displayedItem: '&6Displayed item'
+    eventEdit:
+        listTitle: 'Arena events'
+        title: '&aEventEditor'
+        startSecond: '&aStart second: &e'
+        finishSecond: '&aFinish second: &e'
+        delete: '&cClick to delete!'
+        newEvent: '&aNEW'
+        done: '&aDone'
+    arrowEdit:
+        title: '&aArrow editor'
+        itemLore: |-
+            &e&lRight click: &aChange name and price.
+            &e&lLeft click: &aActivate / deactivate.
+            &e&lMiddle click: &aChange item. &c(Requires item in hand)
+        saved: '&aArrow saved!'
+        active: '&aACTIVE'
+        signLine1: '^^ NAME ^^'
+        signLine2: '^^ PRICE ^^'
+    extras:
+        mainTitle: '&6Extras'
+        cells: '&aCells'
+        arrows: '&aArrows'
+        cellMenu:
+            cellSelected: '&aYou selected the cell &e{0}&a!'
+            cellBought: '&aYou bought and selected the cell &e{0}&a!'
+            noCoins: '&cThis cell is too expensive for you!'
+            price: '&6Price: &a{0} &6coins'
+            noPerm: '&cYou can''t buy this cell!'
+        arrowMenu:
+            price: '&6Price: &a{0} &6coins'
+            noPerm: '&cYou can''t buy this particle!'
+            arrowSelected: '&aYou selected the particle &e{0}&a!'
+            arrowBought: '&aYou bought and selected the particle &e{0}&a!'
+            noCoins: '&cThis particle is too expensive for you!'
+    villager:
+        name: '&2Villager menu'
+        noPerm: '&cYou don''t have permission to open this section!'
+    villagerEditor:
+        name: '&2Villager editor'
+        newVillager: '&aNEW'
+        villagerMenu: '&a{0}'
+        optionsMenu:
+            name: '&cSelect an option'
+            edit: '&aEdit'
+            delete: '&4Delete'
+            deleteWarning: '&c&lAre you sure?'
+            cantDelete: '&4&mDelete'
+            cantDeleteLore: |-
+                &cYou can't delete the
+                &cdefault villager menu!
+            return: '&cReturn'
+        typeSelection:
+            name: '&cSelect a villager type'
+            return: '&cReturn'
+        opBasicSelection:
+            name: '&cSelect an option'
+            notSet: 'not set'
+            opName: '&cOp villager'
+            opLore: '&cCurrent op villager: &e{0}'
+            basicName: '&cBasic villager'
+            basicLore: '&cCurrent basic villager: &e{0}'
+            return: '&cReturn'
+        opBasicList:
+            name: '&cSelect a menu'
+        mainEditor:
+            name: '&2Editing: &a{0}'
+            editSections: '&6Edit sections'
+            changeType: '&bChange type'
+            typeOptions: '&aType options'
+            opBasicSelector: '&dOp / Basic selector'
+            rename: '&8Rename'
+            cantRename: '&8&mRename'
+            cantRenameLore: |-
+                &cYou can't rename the
+                &cdefault villager menu!
+            return: '&cReturn'
+        sectionList:
+            name: '&2Sections'
+            return: '&cReturn'
+            newSection: '&aNEW'
+        sectionMenu:
+            name: '&2Current section: &a{0}'
+            return: '&cReturn'
+            newItem: '&aNEW'
+            deleteSection: '&4Delete section'
+            deleteWarning: '&c&lAre you sure?'
+            rename: '&8Rename'
+            displayedItem: '&6Displayed item'
+            displayedItemLore: |-
+                &7Insert here your
+                &7Displayed item!
+        itemMenu:
+            name: '&2Current item: &a{0}'
+            return: '&cReturn'
+            deleteItem: '&4Delete Item'
+            deleteWarning: '&c&lAre you sure?'
+            rename: '&8Rename'
+            displayedItem: '&6Displayed item'
+            displayedItemLore: |-
+                &7Insert here your
+                &7Displayed item!
+            requiredItems: '&c&l<- Required items'
+            receivedItems: '&a&lReceived items ->'
+            info: '&3Info'
+            infoLore: |-
+                &bYou can also edit
+                &bvillager menus on the
+                &bfile &3villagers.dat&b!
+                &b(Lores, longer names...)
+        typeOptionsMenu:
+            name: '&aSelect an option'
+            invalidNumber: '&cThe input number is invalid!'
+            set: '&aDone!'
+    generatorEditor:
+        mainList:
+            name: '&2Generator list'
+            newGenerator: '&aNEW'
+            generatorName: '&a{0}'
+        options:
+            name: '&2Select an option:'
+            edit: '&aEdit'
+            delete: '&4Delete'
+            deleteWarning: '&4&lAre you sure?'
+            return: '&cReturn'
+        editor:
+            name: '&2Editing: &a{0}'
+            levelName: '&8Level &e{0}'
+            return: '&cReturn'
+            addLevel: '&aAdd Level'
+            deleteLevel: '&cDelete level'
+            cantDeleteMoreLevels: |-
+                &cYou can't delete
+                &cmore levels!
+            rename: '&8Rename'
+            generatorItem: '&6GeneratorItem'
+            generatorItemLore: |-
+                &7Insert here the
+                &7generator item!
+        level:
+            name: '&2Current level: &a{0}'
+            maxItems: '&2Max items: &a{0}'
+            ticksPerItem: '&2Ticks per item: &a{0}'
+            requiredItems: '&8Required items'
+            cantHaveRequiredItems: |-
+                &4Level 0 can't
+                &4have required items!
+            return: '&cReturn'
+    generator:
+        name: '&aGenerator'
+        infoName: '&aGenerator info'
+        requiredItems: '&c&lRequired items ->'
+        infoLore: |-
+            &aName: &7<NAME>
+            &aLevel: &7<LEVEL>
+            &aSpawns every &7<SPEED> &aseconds.
+        infoLoreBroken: |-
+            &aName: &7<NAME>
+            &cBroken
+        upgradeName: '&6Update generator'
+        upgradeLore: |-
+            &7Upgrade to &8Level &e<NEXTLEVEL>&7.
+            &cYou require these items!
+        maxLevel: |-
+            &aThis generator has reached
+            &aits &cmaximun level&a!
+    editor:
+        changeSize: '&aChange inventory size'
+        changeSign:
+            2: '^^^^^^^^'
+            3: 'Insert a number'
+            4: 'Between 1 and 5'
+    generic:
+        yesItem: '&a&lYES'
+        noItem: '&c&lNO'
+        first: '&a<<--'
+        previous: '&a<-'
+        next: '&a->'
+        last: '&a-->>'
+        return: '&6Return'
+        rename: '&aClick to rename!'
+        renameLine1: 'Insert a new'
+        renameLine2: 'name!'
+        coins: '&aCoins: &6{0}'
+        unknown:
+            name: '&c???'
+            lore: '&cA mystery item'
+helper:
+    permissions:
+        kit: '&3This kit requires the permission &e{0}'
+        cell: '&3This cell requires the permission &e{0}'
+        arrow: '&3This arrow requires the permission &e{0}'
+        vote: '&3This item requires the permission &e{0}'
+        command: '&3{0}'
+        commandSetup: '&3All these commands require the permission &e{0}'
+    id: '&3ID: &e{0}'
+    invEdit:
+        itemName: '&3Setup help'
+        kit: |-
+            &b[ESC] Exit without saving.
+            &b(DONE) Save your kit and exit.
+            &bClick barriers to add items.
+        chest: |-
+            &b[ESC] Save and exit.
+            &bAdd items renaming them
+            &bin the item converter. (Gold block)
+            &bChange its slot probability to find
+            &bmore / less items!
+        cell: |-
+            &b[ESC] Save and kit.
+            &bPut blocks into the
+            &b"cell blocks" to set them.
+            &bYou can also rename this cell,
+            &bset it a price and select its shape!
+            &bSelect its shape with the buttons upside!
+specialItems:
+    invTitle: '&aSpecial items'
+    specialItemDelay: '&cPlease wait &e{0} &cseconds to use a special item again!'
+    specialItemDelayS: '&cPlease wait &e1 &csecond to use a special item again!'
+    compass:
+       teamActionBar: '&6Targeted team: {0} &2- &6Player: &e{1} &2- &6Distance: &b{2} &6blocks'
+       soloActionBar: '&6Player: &e{0} &2- &6Distance: &b{1} &6blocks'
+    invisibility:
+        actionBar: '&5&lInvisible: &d&l{0}'
+stats:
+    menu:
+        title: '&9Your stats'
+        coins: '&6Coins: &a{0}'
+        soloWins: '&6Solo wins: &a{0}'
+        soloPlayed: '&6Solo played: &a{0}'
+        soloKills: '&6Solo kills: &a{0}'
+        soloDeaths: '&6Solo deaths: &a{0}'
+        soloAssists: '&6Solo assists: &a{0}'
+        teamWins: '&6Team wins: &a{0}'
+        teamPlayed: '&6Team played: &a{0}'
+        teamKills: '&6Team kills: &a{0}'
+        teamDeaths: '&6Team deaths: &a{0}'
+        teamAssists: '&6Team assists: &a{0}'
+        shots: '&6Shots: &a{0}'
+        successfulShots: '&6Successful shots: &a{0}'
+    stats:
+        coins: 'coins'
+        soloWins: 'Solo wins'
+        soloPlayed: 'Solo played'
+        soloKills: 'Solo kills'
+        soloDeaths: 'Solo deaths'
+        soloAssists: 'Solo assists'
+        teamWins: 'Team wins'
+        teamPlayed: 'Team played'
+        teamKills: 'Team kills'
+        teamDeaths: 'Team deaths'
+        teamAssists: 'Team assists'
+        shots: 'shots'
+        successfulShots: 'successful shots'
+    sign:
+        1: '&a<PLAYER>'
+        2: '<POSITION>'
+        3: '<STAT>'
+        4: '--<VALUE>--'
+votes:
+    mainInventory: '&aVote menu'
+    general:
+        noPermission: '&cYou don''t have permissions for vote this item!'
+        selected: '&a&lSelected'
+        activated: '&e{0} &afrom the section &d{1} &ahas been activated!'
+    weather:
+        displayName: '&3Weather'
+        items:
+            sun: '&3Sun'
+            rain: '&3Rain'
+            storm: '&3Storm'
+    time:
+        displayName: '&eTime'
+        items:
+            day: '&3Day'
+            night: '&3Night'
+            dawn: '&3Dawn'
+            dusk: '&3Dusk'
+    health:
+        displayName: '&3Health'
+        items:
+            hearts: '&e{0} &3hearts'
+    villagerType:
+        displayName: '&6Villager type'
+        items:
+            op: '&6Op villager'
+            basic: '&cBasic villager'
+            normal: '&eNormal villager'

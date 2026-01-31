@@ -1,0 +1,627 @@
+groups:
+  usuario:
+    permissions:
+    - modifyworld.*
+    - Pet.help
+    - Pet.name.*
+    - Pet.PetToHat
+    - Pet.name
+    - Pet.name.color
+    - Pet.PetToMount
+    - Pet.name.magic
+    - Pet.PetToMount
+    - Pet.cow
+    - Pet.chicken
+    - Pet.horse
+    - Pet.mooshroom
+    - Pet.ocelot
+    - Pet.pig
+    - Pet.rabbit
+    - Pet.sheep
+    - Pet.villager
+    - Pet.wolf
+    - Pet.squid
+    - Pet.polarbear
+    - Pet.mule
+    - Pet.llama
+    - jobs.use
+    - essentials.pay
+    - essentials.balance
+    - creativegates.use
+    - essentials.worlds.Lobby
+    - essentials.worlds.islas
+    - essentials.worlds.islas_nether
+    - essentials.worlds.pvp
+    - essentials.worlds.AridLake
+    - essentials.worlds.Skywars
+    - skinsrestorer.playercmds
+    - sr.set
+    - skinsrestorer.cmds
+    - authme.player.*
+    - skyblockores.info
+    - skyblockores.default
+    - askyblock.island.go
+    - askyblock.island.create
+    - askyblock.island.info
+    - askyblock.island.topten
+    - askyblock.island.controlpanel
+    - askyblock.island.biomes
+    - askyblock.island.challenges
+    - askyblock.island.sethome
+    - askyblock.island.warp
+    - askyblock.island.minishop
+    - askyblock.island.expel
+    - askyblock.island.ban
+    - askyblock.island.settings
+    - askyblock.team.*
+    - askyblock.team.maxsize.3
+    - auctionhouse
+    - AuctionHouse.limit.1
+    - AuctionHouse.use
+    - AuctionHouse.bid
+    - AuctionHouse.sell
+    - CrazyCrates.Access
+    - shopchest.external.bypass
+    - shopchest.create.buy
+    - shopchest.create.sell
+    - shopchest.buy
+    - shopchest.sell
+    - shopchest.create.protected
+    - shopchest.worldguard.bypass
+    - duckhunt.hunt
+    - essentials.signs.use.disposal
+    - essentials.msg.url
+    - essentials.chat.url
+    - essentials.msg
+    - essentials.ignore
+    - essentials.helpop
+    - essentials.msg.url
+    - essentials.build.*
+    - essentials.list
+    - essentials.tpa
+    - essentials.tpaccept
+    - essentials.tpdeny
+    - essentials.sethome
+    - essentials.warp
+    - essentials.warp.list
+    - essentials.warps.mercado
+    - essentials.warps.pvp
+    - essentials.warps.skyblock
+    - essentials.warps.tutorial
+    - essentials.rules
+    - essentials.recipe
+    - essentials.sethome.multiple.default
+    - essentials.home
+    - essentials.kit
+    - essentials.spawn
+    - essentials.kits.Carbon
+    - essentials.kits.Color
+    - essentials.pay
+    - multiverse.access.Lobby
+    - multiverse.access.islas
+    - multiverse.access.islas_nether
+    - multiverse.access.pvp
+    - multiverse.portal.Lobby
+    - multiverse.portal.islas
+    - multiverse.portal.islas_nether
+    - multiverse.portal.pvp
+    - -bukkits.command.plugins
+    - -essentials.kickall
+    - -essentials.kill
+    - -essentials.socialspy
+    - -essentials.socialspy.others
+    - -essentials.remove
+    - -essentials.setspawn
+    - -essentials.tpaall
+    - -essentials.tpohere
+    - -essentials.oversizedstacks
+    - -essentials.invsee.preventmodify
+    - -essentials.gamemode.others
+    - -essentials.give
+    - -essentials.kits.others
+    - -essentials.speed
+    - -essentials.exp
+    - -bukkits.command.reload
+    - -minecraft.command.whitelist
+    - -minecraft.command.seed
+    - -minecraft.command.difficulty
+    - -minecraft.command.effect
+    - -minecraft.command.stop
+    - -permissions.manage.users.prefix.<user>
+    - -permissions.manage.users
+    - -permissions.manage.users
+    - -permissions.manage.users.permissions.<user>
+    - -permissions.manage.users.permissions.<user>
+    - -permissions.manage.users.permissions.<user>
+    - -permissions.manage.groups.inheritance
+    worlds:
+      pvp:
+        permissions:
+        - creativegates.use
+        - -essentials.heal
+        - -essentials.enderchest
+        - -essentials.fly
+        - -essentials.fly.safelogin
+        - -AuctionHouse.use
+        - -AuctionHouse.sell
+        - -citizens.admin
+        - -citizens.npc.*
+      Lobby_the_end:
+        permissions:
+        - -creativegates.use
+        - -essentials.tpa
+        - -essentials.tpaccept
+        - -essentials.tpdeny
+        - -essentials.tpahere
+        - -essentials.sethome
+        - -modifyworld.*
+        - -essentials.build
+        - -essentials.break
+    build: true
+    options:
+      prefix: '&7&l⬗&8&ki&7Usuario&8&ki&7&l⬗ &8'
+      default: true
+  yt:
+    inheritance:
+    - usuario
+    permissions:
+    - AuctionHouse.limit.2
+    - vip.1
+    - multiverse.access.Lobby_the_end
+    - multiverse.portal.Lobby_the_end
+    - essentials.warps.end
+    - essentials.afk
+    - askyblock.island.addwarp
+    - essentials.msg
+    - essentials.joinfullserver
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.nick.format
+    - essentials.nick.magic
+    - essentials.enderchest
+    - essentials.workbench
+    - essentials.sethome.multiple.vip
+    - essentials.clearinventory
+    - essentials.back
+    - essentials.backondeath
+    - essentials.tpahere
+    - essentials.kits.vip
+    - essentials.kits.color
+    - Pet.bat
+    - Pet.parrot
+    - Pet.snowman
+    - Pet.slime
+    - Pet.stray
+    - Pet.vex
+    - Pet.evoker
+    - Pet.vindicator
+    worlds:
+      pvp:
+        permissions:
+        - creativegates.use
+        - -marry.home
+        - -essentials.heal
+        - -essentials.enderchest
+        - -essentials.fly
+        - -essentials.fly.safelogin
+        - -AuctionHouse.use
+        - -AuctionHouse.sell
+        - -citizens.admin
+        - -citizens.npc.*
+      Lobby_the_end:
+        permissions:
+        - -creativegates.use
+        - -essentials.tpa
+        - -essentials.tpaccept
+        - -essentials.tpdeny
+        - -essentials.tpahere
+        - -essentials.sethome
+    options:
+      prefix: '&f&l◄&c&lYouTuber&f&l► &r&a&l'
+  vip:
+    inheritance:
+    - yt
+    permissions:
+    - essentials.clearinventory
+    - essentials.tpahere
+    - skyblock.vip
+    worlds:
+      pvp:
+        permissions:
+        - creativegates.use
+        - -marry.home
+        - -essentials.heal
+        - -essentials.enderchest
+        - -essentials.fly
+        - -essentials.fly.safelogin
+        - -AuctionHouse.use
+        - -AuctionHouse.sell
+        - -citizens.admin
+        - -citizens.npc.*
+      Lobby_the_end:
+        permissions:
+        - -creativegates.use
+        - -essentials.tpa
+        - -essentials.tpaccept
+        - -essentials.tpdeny
+        - -essentials.tpahere
+        - -essentials.sethome
+    options:
+      prefix: '&a■&3&ki&a&lVip&3&ki&a■ &a&l'
+  elite:
+    inheritance:
+    - vip
+    permissions:
+    - AuctionHouse.limit.3
+    - Pet.blaze
+    - Pet.creeper
+    - Pet.irongolem
+    - Pet.pigman
+    - Pet.silverfish
+    - Pet.spider
+    - Pet.zombie
+    - essentials.sethome.multiple.elite
+    - essentials.kits.elite
+    - essentials.hat
+    - essentials.heal
+    - skyblock.elite
+    worlds:
+      pvp:
+        permissions:
+        - creativegates.use
+        - -marry.home
+        - -essentials.heal
+        - -essentials.enderchest
+        - -essentials.fly
+        - -essentials.fly.safelogin
+        - -AuctionHouse.use
+        - -AuctionHouse.sell
+        - -citizens.admin
+        - -citizens.npc.*
+      Lobby_the_end:
+        permissions:
+        - -creativegates.use
+        - -essentials.tpa
+        - -essentials.tpaccept
+        - -essentials.tpdeny
+        - -essentials.tpahere
+        - -essentials.sethome
+    options:
+      prefix: '&6⚡&e&kii&6&lElite&e&kii&6⚡ &6&l'
+  ultimate:
+    inheritance:
+    - elite
+    permissions:
+    - AuctionHouse.limit.4
+    - Pet.ghast
+    - Pet.endermite
+    - Pet.enderman
+    - Pet.witch
+    - Pet.guardian
+    - Pet.husk
+    - Pet.magmacude
+    - Pet.witherskeleton
+    - essentials.fly
+    - essentials.fly.safelogin
+    - askyblock.team.maxsize.5
+    - essentials.sethome.multiple.ultimate
+    - essentials.kits.ultimate
+    - essentials.suicide
+    - essentials.repair
+    - essentials.skull
+    - essentials.skull.others
+    - essentials.repair.all
+    - skyblock.ultimate
+    worlds:
+      pvp:
+        permissions:
+        - creativegates.use
+        - -marry.home
+        - -essentials.heal
+        - -essentials.enderchest
+        - -essentials.fly
+        - -essentials.fly.safelogin
+        - -AuctionHouse.use
+        - -AuctionHouse.sell
+        - -citizens.admin
+        - -citizens.npc.*
+      Lobby_the_end:
+        permissions:
+        - -creativegates.use
+        - -essentials.tpa
+        - -essentials.tpaccept
+        - -essentials.tpdeny
+        - -essentials.tpahere
+        - -essentials.sethome
+    options:
+      prefix: '&b&l⚓&3&kii&b&lUltimate&3&kii&b&l⚓ &b'
+  mega:
+    inheritance:
+    - ultimate
+    permissions:
+    - AuctionHouse.limit.5
+    - essentials.sethome.multiple.mega
+    - essentials.kits.mega
+    - essentials.invsee
+    - Pet.zombiehorse
+    - Pet.skeletonhorse
+    - Pet.elderguardian
+    - Pet.cavespider
+    worlds:
+      pvp:
+        permissions:
+        - creativegates.use
+        - -marry.home
+        - -essentials.heal
+        - -essentials.enderchest
+        - -essentials.fly
+        - -essentials.fly.safelogin
+        - -AuctionHouse.use
+        - -AuctionHouse.sell
+        - -citizens.admin
+        - -citizens.npc.*
+      Lobby_the_end:
+        permissions:
+        - -creativegates.use
+        - -essentials.tpa
+        - -essentials.tpaccept
+        - -essentials.tpdeny
+        - -essentials.tpahere
+        - -essentials.sethome
+    options:
+      prefix: '&f&l☪&0&kO&7&lMega&0&kO&f&l☪ &d'
+  yt+:
+    inheritance:
+    - mega
+    permissions:
+    - essentials.jump
+    worlds:
+      pvp:
+        permissions:
+        - creativegates.use
+        - -marry.home
+        - -essentials.heal
+        - -essentials.enderchest
+        - -essentials.fly
+        - -essentials.fly.safelogin
+        - -AuctionHouse.use
+        - -AuctionHouse.sell
+        - -citizens.admin
+        - -citizens.npc.*
+      Lobby_the_end:
+        permissions:
+        - -creativegates.use
+        - -essentials.tpa
+        - -essentials.tpaccept
+        - -essentials.tpdeny
+        - -essentials.tpahere
+        - -essentials.sethome
+    options:
+      prefix: '&f◄&c&lYouTuber&6+&f►&r &c&l'
+  helper:
+    inheritance:
+    - yt+
+    permissions:
+    - lagg.unloadchunks
+    - lagg.clear
+    - lagg.check
+    - lagg.killmobs
+    - lagg.tps
+    - lagg.halt
+    - essentials.geoip.hide
+    - essentials.kick.notify
+    - essentials.kick
+    - essentials.ban.notify
+    options:
+      prefix: '&7&ki&f&l⬨&7&lHelper&f&l⬨&7&ki&r &8&l'
+  moderador:
+    inheritance:
+    - helper
+    permissions:
+    - chatformat.Moderador
+    - tab.color.darkaqua
+    - essentials.fly
+    - essentials.gc
+    - essentials.vanish
+    - essentials.vanish.interact
+    - essentials.tp
+    - essentials.tp.others
+    - essentials.afk.others
+    - essentials.whois
+    - essentials.broadcast
+    - essentials.invsee
+    - essentials.remove
+    - essentials.unban
+    - essentials.unbanip
+    - essentials.banip
+    - essentials.geoip.show
+    - essentials.geoip.hide
+    - essentials.silentjoin
+    - essentials.ban
+    - essentials.ban.offline
+    - essentials.ban.exempt
+    - essentials.silentquit
+    - essentials.whois
+    - essentials.mute
+    - essentials.mute.exempt
+    - essentials.mute.notify
+    - essentials.mute.offline
+    - essentials.socialspy
+    - minecraft.command.ban
+    - minecraft.command.banlist
+    - bukkits.command.unban
+    - bukkits.command.ban
+    - essentials.broadcast
+    worlds:
+      pvp:
+        permissions:
+        - creativegates.use
+        - -marry.home
+        - -essentials.heal
+        - -essentials.enderchest
+        - -essentials.fly
+        - -essentials.fly.safelogin
+        - -AuctionHouse.use
+        - -AuctionHouse.sell
+        - -citizens.admin
+        - -citizens.npc.*
+      Lobby_the_end:
+        permissions:
+        - -creativegates.use
+        - -essentials.tpa
+        - -essentials.tpaccept
+        - -essentials.tpdeny
+        - -essentials.tpahere
+        - -essentials.sethome
+    options:
+      prefix: '&3&ki&7&l⬧&3&lMod&7&l⬧&3&ki&r &b&o'
+  moderadora:
+    inheritance:
+    - moderador
+    permissions:
+    - essentials.broadcast
+    worlds:
+      pvp:
+        permissions:
+        - creativegates.use
+        - -marry.home
+        - -essentials.heal
+        - -essentials.enderchest
+        - -essentials.fly
+        - -essentials.fly.safelogin
+        - -AuctionHouse.use
+        - -AuctionHouse.sell
+        - -citizens.admin
+        - -citizens.npc.*
+      Lobby_the_end:
+        permissions:
+        - -creativegates.use
+        - -essentials.tpa
+        - -essentials.tpaccept
+        - -essentials.tpdeny
+        - -essentials.tpahere
+        - -essentials.sethome
+    options:
+      prefix: '&d&ki&7&l⬧&d&lMod&7&l⬧&d&ki&r &5'
+  constructor:
+    inheritance:
+    - Moderadora
+    permissions:
+    - worldedit.*
+    - essentials.gamemode
+    - -ChestShop.mod
+    worlds:
+      pvp:
+        permissions:
+        - creativegates.use
+        - -marry.home
+        - -essentials.heal
+        - -essentials.enderchest
+        - -essentials.fly
+        - -essentials.fly.safelogin
+        - -AuctionHouse.use
+        - -AuctionHouse.sell
+        - -citizens.admin
+        - -citizens.npc.*
+      Lobby_the_end:
+        permissions:
+        - -creativegates.use
+        - -essentials.tpa
+        - -essentials.tpaccept
+        - -essentials.tpdeny
+        - -essentials.tpahere
+        - -essentials.sethome
+    options:
+      prefix: '&a&lBuilder &a&l'
+  admin:
+    inheritance:
+    - constructor
+    permissions:
+    - authme.*
+    - placeholderapi.admin
+    - placeholderapi.injector.chat.bypass
+    - placeholderapi.injector.signs.bypass
+    - placeholderapi.injector.anvil.bypass
+    - chatformat.Admin
+    - CrazyCrates.Admin
+    - auction.admin.expire
+    - auction.reload
+    - creativegates.create
+    - creativegates.destroy
+    - worldguard.locate
+    - worldguard.fire-toggle.*
+    - worldguard.halt-activity
+    - worldguard.region.define
+    - worldguard.region.redefine.*
+    - worldguard.region.redefine
+    - worldguard.region.claim
+    - worldguard.region.info.*
+    - worldguard.region.removeowner.*
+    - worldguard.region.list
+    - worldguard.region.flag.regions.*
+    - worldguard.region.setpriority.*
+    - worldguard.region.setparent.*
+    - worldguard.region.teleport.*
+    - worldguard.region.remove.*
+    - worldguard.reload
+    - askyblock.command.*
+    - askyblock.mod.*
+    - askyblock.admin.*
+    - citizens.admin
+    - citizens.npc.*
+    - shopchest.create.admin
+    - essentials.enchant
+    - essentials.fly.others
+    - essentials.ptime
+    - essentials.god
+    - essentials.tp
+    - essentials.tp.others
+    - essentials.home.others
+    - essentials.weather
+    - essentials.spawnmob.*
+    - essentials.remove
+    - essentials.kit.exemptdelay
+    - essentials.kit.others
+    - essentials.kill
+    - essentials.gc
+    - essentials.clearinventory
+    - essentials.clearinventory.all
+    - essentials.clearinventory.others
+    - essentials.feed
+    - essentials.feed.others
+    - essentials.backup
+    - essentials.fireball
+    - essentials.invsee.modify
+    - essentials.invsee.preventmodify
+    - animatedmenu.command.reload
+    - animatedmenu.command.help
+    - animatedmenu.economy.bypass
+    - essentials.gamemode
+    - shopchest.removeOther
+    - shopchest.worldguard.bypass
+    - essentials.*
+    - enjin.push
+    - enjin.inform
+    - enjin.broadcast
+    - enjin.lag
+    - enjin.tags
+    - enjin.updateheads
+    options:
+      prefix: '&c&ki&4&l⚫&c&lAdmin&4&l⚫&c&ki&r &c'
+  owner:
+    inheritance:
+    - Admin
+    permissions:
+    - essentials.*
+    - jobs.*
+    options:
+      prefix: '&d&ki&2&l⬥&a&lDueño&2&l⬥&d&ki&r &a&l'
+schema-version: 1
+users:
+  33fad23c-db20-37ce-a208-acfc569c541c:
+    group:
+    - owner
+    permissions:
+    - '*'
+    options:
+      name: Luisomar0361

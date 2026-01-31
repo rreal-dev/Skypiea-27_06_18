@@ -1,0 +1,226 @@
+Gadgets:
+  Paintball Gun:
+    Name: '&ePaintball Gun Gadget'
+    Radius: 2
+    BlackList:
+    - SAND
+    - GRAVEL
+    Cooldown: 1
+    Credits: 10
+    Enabled: true
+    Lore:
+    - '&7What better way to spruce up'
+    - '&7the lobby than with a'
+    - '&7little color? Or a lot,'
+    - '&7who''''s counting?'
+  Explosive Bow:
+    Name: '&eExplosive Bow Gadget'
+    Cooldown: 8
+    Credits: 10
+    Enabled: true
+    Lore:
+    - '&7Teleport Sticks are for'
+    - '&7losers. All the cool kids'
+    - '&7use the Explosive Bow'
+  Bat Launcher:
+    Name: '&eBat Launcher Gadget'
+    Cooldown: 10
+    Credits: 20
+    Enabled: true
+    Lore:
+    - '&7Launcher a wave of bats'
+    - '&7to which people you do'
+    - '&7not like!'
+  Let It Snow:
+    Name: '&eLet It Snow Gadget'
+    Cooldown: 80
+    Credits: 60
+    Enabled: true
+    Lore:
+    - '&7Release a small snowstorm'
+    - '&7around you, covering the'
+    - '&7area in white for a short'
+    - '&7amount of time!'
+  Fire Trail:
+    Name: '&eFire Trail Gadget'
+    Cooldown: 50
+    Credits: 20
+    Enabled: true
+    Lore:
+    - '&7Gives you Speed II and'
+    - '&7give a trail of blazing'
+    - '&7fire behind you.'
+  Party Popper:
+    Name: '&eParty Popper Gadget'
+    Cooldown: 60
+    Credits: 50
+    Enabled: true
+    Lore:
+    - '&7Explodes you into a confetti'
+    - '&7complete with noises and!'
+    - '&7everything to make your lobby'
+    - '&7party amazing.'
+  TNT Fountain:
+    Name: '&eTNT Fountain Gadget'
+    Cooldown: 80
+    Credits: 90
+    Enabled: true
+    Lore:
+    - '&7Spawns an animated fountain'
+    - '&7that rains down primed TNT.'
+  Teleport Stick:
+    Name: '&eTeleport Stick Gadget'
+    Cooldown: 5
+    Credits: 18
+    Enabled: true
+    Lore:
+    - '&7Allows you to teleport'
+    - '&7anywhere by right-clicking'
+    - '&7and pointing with this'
+    - '&7magical stick!'
+  Melon Launcher:
+    Name: '&eMelon Launcher Gadget'
+    Cooldown: 3
+    Credits: 10
+    Enabled: true
+    Lore:
+    - '&7Eat the melon slices for'
+    - '&7a temporary speed boost!'
+  Paint Trail:
+    Name: '&ePaint Trail Gadget'
+    Cooldown: 35
+    Credits: 22
+    Enabled: true
+    Lore:
+    - '&7Leaves a trail of randomly'
+    - '&7colored clay behind you'
+    - '&7that disappears a few'
+    - '&7seconds later.'
+  Exploding Sheep:
+    Name: '&eExploding Sheep Gadget'
+    Cooldown: 30
+    Credits: 25
+    Enabled: true
+    Lore:
+    - '&7Right out of Farm Hunt,'
+    - '&7it''s the one and only'
+    - '&7Explosive Sheep back and'
+    - '&7more explosive that ever.'
+  Creeper Astronaut:
+    Name: '&eCreeper Astronaut Gadget'
+    Cooldown: 40
+    Credits: 30
+    Enabled: true
+    Lore:
+    - '&7Shoot a creeper into the'
+    - '&7air, if it makes it to the'
+    - '&7top, enjoy the spectacular'
+    - '&7show!'
+  Ghosts:
+    Name: '&eGhosts Gadget'
+    Cooldown: 40
+    Credits: 30
+    Enabled: true
+    Lore:
+    - '&7Spawns floating ghost heads'
+    - '&7that fly away before'
+    - '&7disappearing as soon as'
+    - '&7they came.'
+  Poop Bomb:
+    Name: '&ePoop Bomb Gadget'
+    Cooldown: 30
+    Credits: 45
+    Enabled: true
+    Lore:
+    - '&7If the name doesn''t say'
+    - '&7enough, this is pretty much'
+    - '&7just a bomb that explodes'
+    - '&7releasing poop everywhere.'
+    - '&7Yup.'
+  Parachute:
+    Name: '&eParachute Gadget'
+    Cooldown: 60
+    Credits: 40
+    Enabled: true
+    Lore:
+    - '&7Rockets you into the sky,'
+    - '&7shortly before deploying'
+    - '&7your parachute for a soft'
+    - '&7landing.'
+  Disco Ball:
+    Name: '&eDisco Ball Gadget'
+    Cooldown: 80
+    Credits: 60
+    Enabled: true
+    Lore:
+    - '&7Spawns a Disco Ball,'
+    - '&7complete with fancy effects'
+    - '&7and music.'
+  Rocket:
+    Name: '&eRocket Gadget'
+    Cooldown: 120
+    Credits: 125
+    Enabled: true
+    Lore:
+    - '&7Blast off to the moon with'
+    - '&7this large scale rocket'
+    - '&7complete with countdown,'
+    - '&7sounds and an explosive'
+    - '&7ending.'
+  Gold Fountain:
+    Name: '&eGold Fountain Gadget'
+    Cooldown: 60
+    Credits: 70
+    Enabled: true
+    Lore:
+    - '&7What''s the best thing to do'
+    - '&7with Gold? Making it rain'
+    - '&7Gold.'
+  CATapult:
+    Name: '&eCATapult Gadget'
+    Cooldown: 50
+    Credits: 25
+    Enabled: true
+    Lore:
+    - '&7Attack your enemies with'
+    - '&7their worst fear, cats!'
+    - '&7Launches 5 exploding cats'
+    - '&7in the direction you aim.'
+  Cowboy:
+    Name: '&eCowboy Gadget'
+    Cooldown: 5
+    Credits: 30
+    Enabled: true
+    Lore:
+    - '&7Allows you to ride the'
+    - '&7nearest player. Create'
+    - '&7towers by riding other'
+    - '&7players!'
+  Cryotube:
+    Name: '&eCryotube Gadget'
+    Cooldown: 45
+    Credits: 25
+    Enabled: true
+    Lore:
+    - '&7Freezes you inside ice,'
+    - '&7great if you''re planning on'
+    - '&7surviving any random'
+    - '&7apocalypses.'
+  Diamond Shower:
+    Name: '&eDiamond Shower Gadget'
+    Cooldown: 60
+    Credits: 75
+    Enabled: true
+    Lore:
+    - '&7Showers you in Diamonds,'
+    - '&7fantastic for showing off'
+    - '&7your amazing wealth.'
+  Dracula:
+    Name: '&eDracula Gadget'
+    Cooldown: 30
+    Credits: 15
+    Enabled: true
+    Lore:
+    - '&7Launcher a wave of bats'
+    - '&7and give you a temporary'
+    - '&7invisibility.'

@@ -1,0 +1,611 @@
+# Skellett the addon with the beast name!
+# By LimeGlass
+# 
+# This file generates all new syntax registered for Skellett.
+# 
+# Currently working on making this editable and also adding every single syntax to auto generate in it
+
+MathExpressions:
+- absolute [value] of %number%
+PistonPower:
+- '[skellett] piston[s] (power|toggle) [state] of %block%'
+- '%block%''s piston (power|toggle) [state]'
+TeleportCause:
+- '[the] teleport cause'
+BlockStates:
+- '[(the|all)] [of] [the] [possible] drop[(ped|s)] [items] (from|of) [block [at]]
+  %location% [(with|using) %-itemstack%]'
+- '[redstone] power [[being] receiv(ed|ing)] [(from|at)] %location%'
+- '%location% [redstone] power [[being] received]'
+BetterPotion:
+- '[skellett] apply [potion[s]] [of] %potioneffecttype% [potion] [[[of] tier] %-number%]
+  to %livingentities% [for %-timespan%] [[and] ambient %-boolean% [hide [particle
+  [effects] %-boolean% [colo[u]r %-color%]]]]'
+ItemframeRotation:
+- '[skellett] rotation (of|from) item[ ]frame %entity%'
+- '[skellett] %entity%''s item[ ]frame rotation'
+- '[skellett] item[ ]frame %entity%''s rotation'
+Main:
+  Shooting:
+  - '[the] [skellett] [(event|get)] bow'
+  - (arrow|shot|velocity) speed [of (shot|arrow)]
+  - '[the] [skellett] [(event|get)] [the] shot (arrow|projectile)'
+  ChatComponent:
+  - '[a] [new] text component [with [text]] %string%'
+  - message text components %textcomponents% to %players%
+  - add click event with action %clickeventaction% (and|with|to) [(execute|text|link)] %string% to [text component] %textcomponent%
+  - add hover event with action %hovereventaction% (and|with) [(value|text)] %string% to [text component] %textcomponent%
+  - add text component[s] %textcomponents% to [book] %itemstack%
+  Maps:
+  - '[skellett] map cursor direction (of|for) [[map][ ]cursor] %mapcursor%'
+  - '[skellett] [(the|all)] [of] [the] map cursors (in|on|for) [skellett] [map] %map%'
+  - "[skellett] map cursor (1\xc2\xa6x|2\xc2\xa6y)(-| )(coord[inate]|pos[ition]|loc[ation])[s]\
+    \ of [[map][ ]cursor] %mapcursor%"
+  - "center (1\xc2\xa6x|2\xc2\xa6z)[( |-)][(position|coord[inate])] (of|from|in) [map]\
+    \ %map%"
+  - "%map%'s center (1\xc2\xa6x|2\xc2\xa6z)[( |-)][(position|coord[inate])]"
+  - world of map %map%
+  - map %map%'s world
+  - draw [map] cursor %string% pointing %number% at [coordinate[s]] [x] %number%(,| and) [y] %number% on [skellett] map %map%
+  - "[map] %map% (1\xc2\xa6is|2\xc2\xa6is(n't| not)) being handled [by skellett]"
+  - (manage|override|overwrite|create) [skellett] map %map% [[and] [with] override %-boolean%]
+  - '[skellett] map cursor type (of|for) [[map][ ]cursor] %mapcursor%'
+  - map (scale|size) of %map%
+  - map %map%'s (scale|size)
+  - (scale|size) of map %map%
+  - '[skellett] [the] image (of|from) [the] file [(location|path)] %string%'
+  - draw text %string% at [coordinate[s]] [x] %number%(,| and) [y] %number% on [skellett] map %map%
+  - '[skellett] [the] event[(-| )]map'
+  - draw [buffered] image %mapimage% [at [coordinate[s]] [x] %number%(,| and) [y] %number%] on [skellett] map %map%
+  - (show|send|display) [skellett] [custom] map %map% to %players%
+  - "[map] %map% (1\xc2\xa6is|2\xc2\xa6is(n't| not)) virtual"
+  - (erase|clear|remove|delete|unregister) [skellett] map %map%
+  - '[skellett] map pixle [colo[u]r] at [coordinate[s]] [x] %number%(,| and) [y] %number%
+    (on|in) [skellett] map %map%'
+  - '[skellett] [a] new map[[ ]view] (for|from|with) [world] %world%'
+  - '[skellett] map cursor visibl(e|ity) [state] (of|for) [[map][ ]cursor] %mapcursor%'
+  - "[skellett] regenerator with id %string% (1\xc2\xa6does|2\xc2\xa6does(n't| not))\
+    \ exist"
+  - unlimited [tracking] state (of|from|in) [map] %map%
+  - '[map] %map%''s unlimited [tracking] state'
+  - "[skellett] regenerator with id %string% (1\xa6does|2\xa6does(n't| not)) exist"
+  - "[map] %map% (1\xa6is|2\xa6is(n't| not)) being handled [by skellett]"
+  - "[skellett] map cursor (1\xa6x|2\xa6y)(-| )(coord[inate]|pos[ition]|loc[ation])[s]\
+    \ of [[map][ ]cursor] %mapcursor%"
+  - "[map] %map% (1\xa6is|2\xa6is(n't| not)) virtual"
+  - "center (1\xa6x|2\xa6z)[( |-)][(position|coord[inate])] (of|from|in) [map] %map%"
+  - "%map%'s center (1\xa6x|2\xa6z)[( |-)][(position|coord[inate])]"
+  Files:
+  - '[skellett] c[reate][ ][f][ile] %string%'
+  - d[elete[ ]]f[ile] %string%
+  - '[skellett] move file [path] %string% to [path] %string%'
+  - '[skellett] unzip %string% to %string%'
+  - '[skellett] copy file [path] %string% to [path] %string%'
+  ReturnType:
+  - '[(the|all)] [of] [the] methods (from|of|in) [the] [expression] %object%'
+  - '[(the|all)] [of] [the] [event] methods'
+  - '[(|skript|skellett)] [the] return (type[s]|value[s]) [(from|of|in)] [the] [expression]
+    %object%'
+  - '[event] method %string% [is [a] loop[able] %-boolean%] [(from|of) [(expression|type|class)]
+    %-object%] [with parameter[s] %-objects%]'
+  - (invoke|execute|run) method %string% [(from|of) [(expression|type|class)] %*-object%] [with parameter[s] %-objects%]
+  Brewing:
+  - (fuel|burning) [item] (of|in) [brew[ing] stand] [inventory] %brewerinventory%
+  - '[brew[ing] stand] %brewerinventory%''s (fuel|burning) [item]'
+  - ingredient [item] (of|in) [brew[ing] stand] [inventory] %brewerinventory%
+  - '[brew[ing] stand] %brewerinventory%''s ingredient [item]'
+  - '[brew[ing]] time (of|in) brew[ing] [stand] [inventory] %brewerinventory%'
+  - brew[ing] [stand] %brewerinventory%'s [brew[ing]] time
+  - '[skellett] [event] brew[ing] [stand] inventory'
+  - '[skellett] event-brewinginventory'
+  - '[brew[ing]] fuel time (of|in) [brew[ing] stand] [inventory] %brewerinventory%'
+  - '[brew[ing] stand] %brewerinventory%''s [brew[ing]] fuel time'
+  Fishing:
+  - '[the] [fish[ing]] (xp|experience) [earned]'
+  - '[skellett] caught (fish|item|entity)'
+  - '[skellett] [fish[ing]] state'
+  - '[skellett] [fishing] hook'
+  StylishBoards:
+  - '[the] (stylish|style|simple) [score][ ][board] of %player%'
+  - '%player%''s (stylish|style|simple) [score][ ][board]'
+  - "(stylish|style|simple) [score][ ]board %string% (1\xc2\xa6(is set|[does] exist[s])|2\xc2\
+    \xa6(is(n't| not) set|does(n't| not) exist[s]))"
+  - '[skellett] (delete|remove) [the] (stylish|style|simple) [score][ ][board] [with]
+    [name[d]] %string%'
+  - '[skellett] create [a] [new] (stylish|style|simple) [score][ ]board [with] [name[d]]
+    %string%'
+  - '[skellett] [(update|edit)] [the] (text|name|display|data|string) [of] id [based]
+    [score] [(with [id]|named)] %string%'
+  - '[skellett] (delete|remove) [the] id [based] [score] [(with [id]|named)] %string%
+    (in|from|for|of) (stylish|style|simple) [score][ ]board [with] [name[d]] %string%'
+  - '[skellett] create [a[n]] [new] id [based] [score] [(with [id]|named)] %string%
+    [(with|and)] [(text|string)] %string% [(in|with|for|and)] slot %number% (in|for|of)
+    (stylish|style|simple) [score][ ]board [with] [name[d]] %string%'
+  - '[skellett] [(update|edit)] [the] [display] title of (stylish|style|simple) [score][
+    ][board] [named] %string%'
+  - '[skellett] [(update|edit)] [the] (stylish|style|simple) [score][ ][board] %string%[''s]
+    [display] title'
+  - '[skellett] [(update|edit)] [the] [(stylish|style|simple)] [score][ ]board [of]
+    id [based] [score] [(with [id]|named)] %string%'
+  - '[skellett] [(update|edit)] [the] slot [of] id [based] [score] [(with [id]|named)]
+    %string%'
+  - "(stylish|style|simple) [score][ ]board %string% (1\xa6(is set|[does] exist[s])|2\xa6\
+    (is(n't| not) set|does(n't| not) exist[s]))"
+  ClientWorldBorders:
+  - '[client [side]] [world] border center [location] (for|of) %player%'
+  - '%player%''s [client [side]] [world] border center [location]'
+  - '[client [side]] [world] border [damage] buffer (for|of) %player%'
+  - '%player%''s [client [side]] [world] border [damage] buffer'
+  - '[client [side]] [world] border warning [time] (for|of) %player%'
+  - '%player%''s [client [side]] [world] border warning [time]'
+  - '[client [side]] [world] border warning distance (for|of) %player%'
+  - '%player%''s [client [side]] [world] border warning distance'
+  - '[client [side]] [world] border damage [amount] (for|of) %player%'
+  - '%player%''s [client [side]] [world] border damage [amount]'
+  - '[client [side]] [world] border size (for|of) %player%'
+  - '%player%''s [client [side]] [world] border size'
+  Books:
+  - '[the] [book[''s]] title of %itemstack%'
+  - '%itemstack%''s [book] title'
+  - add [a] page [with] [(text|data)] [%-string%] to [book] %itemstack%
+  - open book %itemstack% to %player%
+  - "book %itemstack% (1\xc2\xa6(ha(s[n[']t]|ve)|contain[s])|2\xc2\xa6(do[es](n't|\
+    \ not) have| do[es](n't| not) contain)) [had] [a] [book [meta]] title"
+  - '[the] [book[''s]] author of %itemstack%'
+  - '%itemstack%''s [book] author'
+  - '[a] new [written] book'
+  - '[the] [book[''s]] page %number% (of|in) [book] %itemstack%'
+  - '%itemstack%''s [book] page %number%'
+  - "book %itemstack% (1\xc2\xa6(ha(s[n[']t]|ve)|contain[s])|2\xc2\xa6(do[es](n't|\
+    \ not) have| do[es](n't| not) contain)) [had] [an] [book [meta]] author"
+  - '[(the|all)] [of] [the] [book] pages [(from|of)] [book] %itemstack%'
+  - '[the] [book[''s]] generation %itemstack%'
+  - '%itemstack%''s [book] generation'
+  - "book %itemstack% (1\xc2\xa6(ha(s[n[']t]|ve)|contain[s])|2\xc2\xa6(do[es](n't|\
+    \ not) have| do[es](n't| not) contain)) [had] [a] [book [meta]] generation"
+  - "book %itemstack% (1\xa6(ha(s[n[']t]|ve)|contain[s])|2\xa6(do[es](n't| not) have|\
+    \ do[es](n't| not) contain)) [had] [an] [book [meta]] author"
+  - "book %itemstack% (1\xa6(ha(s[n[']t]|ve)|contain[s])|2\xa6(do[es](n't| not) have|\
+    \ do[es](n't| not) contain)) [had] [a] [book [meta]] title"
+  ArmorStands:
+  - armo[u]r stand leg[ging][s] of %entity%
+  - armo[u]r stand %entity%'s leg[ging][s]
+  - armo[u]r stand boots of %entity%
+  - armo[u]r stand %entity%'s boots
+  - armo[u]r stand chest[ ][plate] of %entity%
+  - armo[u]r stand %entity%'s chest[ ][plate]
+  - armo[u]r stand (helmet|hat) of %entity%
+  - armo[u]r stand %entity%'s (helmet|hat)
+  Regenerator:
+  - '[(the|all)] [of] [the] [skellett] regenerator[s] [ids]'
+  - pos[ition][ ]2 of [skellett] regenerator [[with] id] %string%
+  - re(generate|[ ]build) [the] [skellett] regenerator with ID %string%
+  - (delete|remove) [the] [skellett] regenerator with ID %string% [re[ ]build %-boolean%]
+  - (create|make) [a] [new] [skellett] regenerator with ID %string% (from|within) [location[s]] %location% (to|and) %location%
+  - block[s] of [skellett] regenerator [[with] id] %string%
+  - re[ ]configure [the] [skellett] regenerator with ID %string%
+  - pos[ition][ ]1 of [skellett] regenerator [[with] id] %string%
+  - (create|make) [a] [new] [skellett] regenerator with ID %string% with %blocks%
+  Spawners:
+  - (make|force) spawner [at] %block% to spawn [[a[n]] entit(y|ies)]
+  - (entity|mob|creature) [type] (of|from) spawner [at] %block%
+  - '%block%''s spawn[er] (entity|mob|creature) [type]'
+  - delay (of|from) spawner [at] %block%
+  - '%block%''s spawn[er] delay'
+  - spawn[er] delay (of|from) %block%
+  Jukebox:
+  - "juke[ ]box %block% (1\xc2\xa6is|2\xc2\xa6is(n't| not)) playing [a] (record|track|song)"
+  - '[(force|make)] [the] juke[ ]box %block% eject [[it['']s] (record|track|song)]'
+  - "juke[ ]box %block% (1\xa6is|2\xa6is(n't| not)) playing [a] (record|track|song)"
+  Packets:
+  - '[the] [skellett] packet (data|value|field) %string% [[is] [a] loop[able] %-boolean%]'
+  PrepareEnchant:
+  - '[the] enchant[ment] of [enchant[ment]] offer %enchantmentoffer%'
+  - offer %enchantmentoffer%'s [enchant[ment]] enchant[ment]
+  - '[the] level of [enchant[ment]] offer %enchantmentoffer%'
+  - offer %enchantmentoffer%'s [enchant[ment]] level
+  - '[(the|all)] [of] [the] enchant[ment] offers'
+  - '[the] cost of [enchant[ment]] offer %enchantmentoffer%'
+  - offer %enchantmentoffer%'s [enchant[ment]] cost
+  Bossbars:
+  - '[the] last created [boss[ ]]bar'
+Syntax:
+  Effects:
+    World:
+    - world folder of %world%
+  Events:
+    Hanging:
+    - '[the] [un](hung|hang)[(ed|ing)] cause'
+    - '[the] (hung|hang)[(ed|ing)] remover [entity]'
+    AnvilPrepare:
+    - '[the] [skellett] [anvil[s]] repair cost (of|from|in) [anvil] [inventory] %anvilinventory%'
+    - '[skellett] [anvil] [inventory] %anvilinventory%''s [anvil] repair cost'
+    - '[the] [skellett] [event] anvil[['']s] inv[entory]'
+    - event-anvilinventory
+    BrewingFuel:
+    - '[skellett] [the] brew[ing] [stand[['']s]] fuel [power]'
+    - '[skellett] [the] fuel [power] of [the] brew[ing] [stand]'
+    - '[skellett] event-fuel[power]'
+    - '[(the|is)] brew[ing] [stand[s]] consuming [state]'
+  Expressions:
+    Unbreakable:
+    - "%itemstack% (1\xc2\xa6is|2\xc2\xa6is(n't| not)) unbreakable"
+AmountOfVariables:
+- (size|amount) of [all] variables
+Actionbar:
+- (send|show) [a[n]] action[ ]bar [(with|from)] [string] %string% to %players%
+Whitelist:
+- '[set] white[ ]list [to] %boolean%'
+- "[server] (1\xc2\xa6is|2\xc2\xa6is(n't| not)) whitelisted"
+- reload [the] white[ ]list
+- "[server] (1\xa6is|2\xa6is(n't| not)) whitelisted"
+ItemsWithin:
+- '[skellett] [get] item[s] (of|in|inside|within) entity %entity%'
+FallDistance:
+- '[the] fall distance (from|of) %entity%'
+- '%entity%''s fall distance'
+PistonReaction:
+- '[the] piston [move] reaction (of|from) %block%'
+- '%block%''s piston [move] reaction'
+Chunks:
+- '[skellett] unload chunk %chunk% [[with] sav(e|ing) %-boolean%]'
+- '[skellett] load chunk %chunk% [[with] generat(e|ing) %-boolean%]'
+InstaBreak:
+- '[event] inst(ant|a) break [state]'
+EventCancelled:
+- "[(the|this)] event (1\xc2\xa6is|2\xc2\xa6is(n't| not)) cancelled"
+- "[(the|this)] event (1\xa6is|2\xa6is(n't| not)) cancelled"
+SizeOfInventory:
+- '[skellett] (gui|menu|inventory|chest|window) (size|number|slots) (of|from) %inventory%'
+- '%inventory%''s (gui|menu|inventory|chest|window) (size|number|slots)'
+Spectate:
+- (spec[tat(e|or|ing)]|view[ing]) [(target|state)] of %player%
+- '%player%''s (spec[tat(e|or|ing)]|view[ing]) [(target|state)]'
+NewInventory:
+- '[a] new inv[entory] [with type] %string% [with %-number% row[s]] [named %-string%]'
+SneakingState:
+- sneak[ing] [state] of %player%
+ActivePotionEffects:
+- '[(the|all)] [of] [the] [active] potion[s] [effects] (on|of) %entity%'
+OfflinePlayers:
+- '[(the|all)] [of] [the] offline[ ]player[s]'
+CustomName:
+- '[skellett] custom name of %entity%'
+- '[skellett] custom name visib(le|ility) of %entity%'
+- '[skellett] visib(le|ility) of %entity%''s custom name'
+LineOfSight:
+- "%entity% (1\xc2\xa6can|2\xc2\xa6can([ ]no|')t) [visibly] see %entity%"
+- "%entity% (1\xa6can|2\xa6can([ ]no|')t) [visibly] see %entity%"
+ClearSlot:
+- (clear|empty|reset) (inventory|menu|gui) [slot %-integer%] [(of|in)] %inventory%
+FinalDamage:
+- '[skellett] final damage'
+SpreadSource:
+- '[spread] source block'
+NextEmptySlot:
+- (next|first) empty slot of %inventory%
+HitboxSize:
+- '[the] hitbox length of %entity%'
+- '%entity%''s hitbox length'
+- '[the] length of %entity%''s hitbox'
+- '[the] hitbox width of %entity%'
+- '%entity%''s hitbox width'
+- '[the] width of %entity%''s hitbox'
+MaxDamageTicks:
+- '[skellett] [maximum] damage delay of %entity%'
+- '[skellett] %entity%''s [maximum] damage delay'
+SkullRotation:
+- "[the] [skellett] skull[ ]rotation of [skull] %block% [in (1\xc2\xa6direction|2\xc2\
+  \xa6blockface)]"
+- "[skellett] [skull] %block%'s skull[ ]rotation [in (1\xc2\xa6direction|2\xc2\xa6\
+  blockface)]"
+- '[the] [block[ ]]face of [block] %block% from %direction%'
+- '[block] %block%''s [block[ ]]face from %direction%'
+- "[the] [skellett] skull[ ]rotation of [skull] %block% [in (1\xa6direction|2\xa6\
+  blockface)]"
+- "[skellett] [skull] %block%'s skull[ ]rotation [in (1\xa6direction|2\xa6blockface)]"
+EnchantsOnItem:
+- '[(the|all)] [of] [the] enchant[ment]s (on|of|from) %itemstack%'
+CropState:
+- crop state of %block%
+- '%block%''s crop state'
+TeleportPlayerWorldSpawn:
+- teleport %players% to [world] spawn (of|in) [world] %string%
+- '[skellett] teleport %players% to world %string% [spawn]'
+TargetReason:
+- '[the] target reason'
+LocationWorld:
+- '[skellett] world (of|from) [location] %location%'
+CollidableState:
+- '[set] collid(e|able) [state] [of] %entity% to %boolean%'
+- collid(e|able) [state] [of] %entity%
+DataWatcher:
+- data watcher type (of|from) %*object%
+- data watcher value %number% from %entity%
+ClickedItem:
+- '[the] [skellett] [click[ed]] item'
+ClickedRow:
+- '[the] click[ed] row'
+PlayerCanSee:
+- "[player] %player% (1\xc2\xa6can|2\xc2\xa6can([ ]no|')t) see [player] %player%"
+- "[player] %player% (1\xa6can|2\xa6can([ ]no|')t) see [player] %player%"
+ItemInSlots:
+- '[items (from|of|in)] slots %numbers% (from|of|in) %inventory%'
+ClickedRawSlot:
+- click[ed] raw slot
+Download:
+- '[skellett] d[ownload][l] [from] [url] %string% to %string%'
+ClientWeather:
+- '[skellett] [client] weather of %player%'
+MaterialName:
+- '[the] [spigot] material [name] (from|of) %itemtype%'
+- '%itemtype%''s [spigot] material [name]'
+EnderCrystalBase:
+- '[ender] crystal base [visib(le|ility)] [state] of %entity%'
+- '%entity%''s [ender] crystal base [visib(le|ility)] [state]'
+Statistics:
+- '[the] stat[istic][s] %string% (of|from) %player% [[(with|from|for|of)] entity[[
+  ]type] %-string%] [[(with|from|for|of)] material %-string%]'
+ClickedType:
+- '[the] [skellett] click[ed] type'
+PlayerInventoryCursor:
+- '[current [inventory]] cursor of %player%'
+- '%player%''s [current [inventory]] cursor'
+NumbersInString:
+- '[get] [the] (digit|num[ber])[s] (of|from|in) %string%'
+Adult:
+- "[entity] %entity% (1\xc2\xa6is|2\xc2\xa6is(n't| not)) [a[n]] adult"
+- "[entity] %entity% (1\xa6is|2\xa6is(n't| not)) [a[n]] adult"
+ProjectileBounce:
+- '[skellett] %entity%[['']s] bounc(e|ing) [state]'
+FileExistance:
+- '[file] exist(s|ance) [(at|of)] %string% [is %-boolean%]'
+GroundState:
+- '[(is|are)] [on] [the] ground [state] [of] [entity] %entity%'
+- '[entity] %entity% [(is|are)] [on] [the] ground [state]'
+Age:
+- '[skellett] age of [entity] %entity%'
+- '[entity] %entity%''s age'
+LeashBlock:
+- (leash|lead) %livingentities% to %block%
+TickFromTime:
+- '[the] tick[s] (of|from) [time[span]] %timespan%'
+- '[time[span]] %timespan%''s tick[s]'
+UpdateInventory:
+- update [the] (inventory|menu|gui) %inventory%
+RedstonePower:
+- "[block] %block% (1\xc2\xa6(is|has)|2\xc2\xa6(is|has)(n't| not)) [got] [redstone]\
+  \ powered"
+- "[block] %block% (1\xa6(is|has)|2\xa6(is|has)(n't| not)) [got] [redstone] powered"
+PistonSticky:
+- "[piston] %block% (1\xc2\xa6is|2\xc2\xa6is(n't| not)) [a] sticky [piston]"
+- "[piston] %block% (1\xa6is|2\xa6is(n't| not)) [a] sticky [piston]"
+TNTFuseTime:
+- '[skellett] (fuse time|time until blowup) of [the] [primed] [tnt] %entity%'
+- '[skellett] [primed] [tnt] %entity%[''s] (fuse time|time until blowup)'
+Sound:
+- "[skellett] play [(skellett|better)] [sound] (1\xc2\xa6%-sound%|2\xc2\xa6%-string%)\
+  \ (for|to) %players% (with|at|and) volume %number% (and|with|at) pitch %number%"
+- "[skellett] play [(skellett|better)] [sound] (1\xc2\xa6%-sound%|2\xc2\xa6%-string%)\
+  \ at %locations% (with|at|and) volume %number% (and|with|at) pitch %number%"
+- "[skellett] play [(skellett|better)] [sound] (1\xa6%-sound%|2\xa6%-string%) at %locations%\
+  \ (with|at|and) volume %number% (and|with|at) pitch %number%"
+- "[skellett] play [(skellett|better)] [sound] (1\xa6%-sound%|2\xa6%-string%) (for|to)\
+  \ %players% (with|at|and) volume %number% (and|with|at) pitch %number%"
+ClientTime:
+- "[client] relative time of %player% (1\xc2\xa6is|2\xc2\xa6is(n't| not)) relative\
+  \ [to server]"
+- "[client] relative time of %player% (1\xa6is|2\xa6is(n't| not)) relative [to server]"
+BlockConstructor:
+- (create|start|make|build|construct) %string% with %itemtype% at %location% [[with effect[s]] %-boolean%]
+Breed:
+- "[entity] %entity% (1\xc2\xa6can|2\xc2\xa6can([ ]no|')t) [be] breed"
+- "[entity] %entity% (1\xa6can|2\xa6can([ ]no|')t) [be] breed"
+InventoryType:
+- inventory type of %inventory%
+- '%inventory%''s inventory type'
+ClickedCursor:
+- '[the] [skellett] [click[ed]] cursor'
+OpenInventory:
+- '[skellett] open [[better] inventory [type]] %string% [with %-number% row[s]] [named
+  %-string%] to %players%'
+BabyAdult:
+- "[(make|set)] [entity] %entity% [to] [a[n]] (1\xc2\xa6baby|2\xc2\xa6adult)"
+- "[(make|set)] [entity] %entity% [to] [a[n]] (1\xa6baby|2\xa6adult)"
+ItemCooldown:
+- "%player% (1\xc2\xa6(has|does)|2\xc2\xa6(has|does)(n't| not)) [(have|got)] [a] cool[\
+  \ ]down for [(item|material)] %string%"
+- '[the] cool[ ]down of [(item|material)] %string% (for|of) %players%'
+- '[(item|material)] %string%''s cool[ ]down (for|of) %players%'
+- "%player% (1\xa6(has|does)|2\xa6(has|does)(n't| not)) [(have|got)] [a] cool[ ]down\
+  \ for [(item|material)] %string%"
+World:
+- '[skellett] (load|create) world %string% [with generator %-string%] [[and] [with]
+  [fawe] async[hronous]]'
+NoNBT:
+- '%itemstacks% with [all] removed NBT'
+- remove[ed] [all] NBT [from] %itemstacks%
+- '%itemstacks% with hid(den|ing) enchant[ment][s]'
+- '[skellett] (shiny|hidden enchant[ment][s]|glow|glowing) [item] %itemstack%'
+- '%itemstacks% with(out [any]| no) NBT'
+CenterMessage:
+- (message|send [message]) center[ed] %strings% to %players% [[with[ text]] %-string%]
+BreakBlockNaturally:
+- '[skellett] break %block% [naturally] [(with|using) %-itemstack%]'
+- '[skellett] [naturally] break %block% [(with|using) %-itemstack%]'
+OfRow:
+- "[slot] %number% (1\xc2\xa6is|2\xc2\xa6is(n't| not)) (within|of|in) row %number%\
+  \ [(of|in|from) [inventory] %-inventory%]"
+- "[slot] %number% (1\xa6is|2\xa6is(n't| not)) (within|of|in) row %number% [(of|in|from)\
+  \ [inventory] %-inventory%]"
+SleepIgnored:
+- ignored sleep[ing] [state] of %player%
+EntityUUID:
+- '[skellett] entity (uuid|[universal] unique id) of [entity] %entity%'
+- '[entity] %entity%''s entity (uuid|[universal] unique id)'
+- '[skellett] entity (from [the]|of) (uuid|[universal] unique id) %string%'
+EntityRemoveWhenFarAway:
+- '[skellett] [(despawn|remove|clear)] [get] %entity% when [it(['']s| is)] far away
+  [state]'
+HideShowPlayers:
+- '[skellett] (show|reveal) [player] %player% to %players%'
+- '[skellett] hide [player] %player% from %player%'
+RedstoneCurrent:
+- "[the] [skellett] (1\xc2\xa6(new|future)|2\xc2\xa6(old|past)) [event] [redstone]\
+  \ current"
+- "[the] [skellett] (1\xa6(new|future)|2\xa6(old|past)) [event] [redstone] current"
+ScoreboardExists:
+- "score[ ][board] %string% (1\xc2\xa6(is set|[does] exist[s])|2\xc2\xa6(is(n't| not)\
+  \ set|does(n't| not) exist[s]))"
+- "score[ ][board] %string% (1\xa6(is set|[does] exist[s])|2\xa6(is(n't| not) set|does(n't|\
+  \ not) exist[s]))"
+BreedState:
+- '[skellett] breeding state of [entity] %entity%'
+- '[entity] %entity%''s breeding state'
+AmountOfItem:
+- '[skellett] (size|number|amount) of item[[ ]stack] %itemstack%'
+- '[skellett] [get] (size|number|amount) of dropped %entity%'
+ServerTick:
+- '[the] server tick[s]'
+- '[the] server''s tick[s]'
+- '[the] tick[s] of [the] server'
+ItemframeItem:
+- '[skellett] item (in|inside|within|of|from) item[ ]frame %entity%'
+- '[skellett] %entity%''s item[ ]frame item'
+- '[skellett] item[ ]frame %entity%''s item'
+SlimeSize:
+- '[skellett] slime size of %entity%'
+- '[skellett] %entity%''s slime size'
+ChunkOutlineBlocks:
+- '[(the|all)] [of] [the] blocks [in [a[n]]] (around|outlin(e|ing)) [of] chunk %chunk%
+  [[at] [y(-| )coordinate] %-number%]'
+InventoryRows:
+- '[skellett] (gui|menu|inventory|chest|window) row[s] (of|from) %inventory%'
+- '%inventory%''s (gui|menu|inventory|chest|window) row[s]'
+InventoryViewers:
+- '[(the|all)] [of] [the] [player['']s] view(er[s]|ing) [of] %inventory%'
+NearbyEntities:
+- '[skellett] [(the|all)] [of] [the] [nearby] entit(y|ies) (within|in) [a] radius
+  [of] %number%[(,| and) %-number%(,| and) %-number%] (within|around|near) %location%'
+SprintingState:
+- (sprint|run)[ing] [state] of %player%
+PlayerPing:
+- '[skellett] ping of [player] %player%'
+- '[skellett] %player%''s ping'
+AbsorptionHearts:
+- '[skellett] absorption hearts of %player%'
+- '[skellett] %player%''s absorption hearts'
+Metadata:
+- '[(skellett|fixed)] meta[ ]data [value] %string% (of|in|within) %object%'
+RoundDecimal:
+- '[Skellett] %number% round[ed] [to] [the] [nearest] %number% decimal (digit[s]|place[s])'
+EntityEffect:
+- '[skellett] (make|force) %entity% [to] [(perform|do)] [entity] effect %entityeffect%'
+AgeLock:
+- '[skellett] age lock of [entity] %entity%'
+- '[entity] %entity%''s age lock'
+TitleAndSubtitle:
+- (send|show) [a] title [from] %string% [(with|and) [subtitle] %-string%] (to|for) %players% for %timespan%(,| and| with) %timespan% [fade[ ]in](,| and| with) %timespan% [fade[ ]out]
+- (send|show) %players% [a] title [(with|from)] %string% [(with|and) [subtitle] %-string%] for %timespan%(,| and| with) %timespan% [fade[ ]in](,| and| with) %timespan% [fade[ ]out]
+- remove [(the|all)] [of] [the] arrows stuck in %player%
+ClickedTypeNumber:
+- click[ed] type num[ber]
+Serialize:
+- '[skellett] serialize [variable] %object%'
+ViewingCredits:
+- "[player] %player% (1\xc2\xa6is|2\xc2\xa6is(n't| not)) viewing [the] credits"
+- "[player] %player% (1\xa6is|2\xa6is(n't| not)) viewing [the] credits"
+Exhaustion:
+- exhaustion of %player%
+- '%player%''s exhaustion'
+SkullOwner:
+- '[the] [skellett] skull[ ]owner of [skull] %block%'
+- '[skellett] [skull] %block%''s skull[ ]owner'
+Indexes:
+- '[(the|all)] [of] [the] indexes (of|[with]in) %~objects%'
+RepeaterDelay:
+- '[skellett] [redstone] repeater[s] [(redstone|power)] delay of %block%'
+- '[redstone] repeater %block%''s [(redstone|power)] delay'
+ClientChest:
+- "[skellett] (1\xc2\xa6open|2\xc2\xa6close) [the] %block% for %players%"
+- "[skellett] make [the] %block% (appear|look) (1\xc2\xa6open|2\xc2\xa6closed) for\
+  \ %players%"
+- "[skellett] play chest (1\xc2\xa6open|2\xc2\xa6close) animation at %block% for %players%"
+- "[skellett] (1\xa6open|2\xa6close) [the] %block% for %players%"
+- "[skellett] make [the] %block% (appear|look) (1\xa6open|2\xa6closed) for %players%"
+- "[skellett] play chest (1\xa6open|2\xa6close) animation at %block% for %players%"
+EntityID:
+- '[the] [entity] [number] id (of|from) %entities%'
+- '%entities%''s [entity] [number] id'
+ClickedAction:
+- (click[ed]|inventory) action
+ClickedSlotType:
+- click[ed] slot type
+ClickedInventory:
+- click[ed] inventory
+PlayerWindowProperty:
+- (set|change) %player%['s] (window|[current] inventory) property [of] %inventoryproperty% to %number%
+EnchantmentLevel:
+- '[skellett] enchant[ment] level (from|of) %enchantment% (of|in|on) %itemstack%'
+- '[skellett] %itemstack%''s enchant[ment] level (from|of|on) %enchantment%'
+InWater:
+- "[entity] %entity% (1\xc2\xa6is|2\xc2\xa6is(n't| not)) in water"
+- "[entity] %entity% (1\xa6is|2\xa6is(n't| not)) in water"
+LongDate:
+- date (from|of) [(long|milliseconds)] %number%
+Operators:
+- '[(the|all)] [of] [the] Op[erator](s|ed) [players]'
+Dyed:
+- '[skellett] [dye[d]] [colo[u]r] [of] %itemstack% [to] (colo[u]r[ed]|dyed) %color%'
+ForceRespawn:
+- '[skellett] [force] respawn [of] %player%'
+- '[skellett] force [the] %player% to respawn'
+GetParticles:
+- '[(the|all)] [of] [the] particle[[ ]types]'
+SpawnReason:
+- '[the] spawn reason'
+RemoveEffects:
+- (clear|remove) [all] [potion] effects (from|of) %players%
+- milk %players%
+BlockHardness:
+- '[the] block (break delay|durability|hardness) of [all] %block%'
+- '[all] %block%''s block (break delay|durability|hardness)'
+OS-Stuff:
+- '[the] server[['']s] java version'
+- '[the] java version of [the] server'
+ClickedSlot:
+- '[the] click[ed] slot'
+EnderCrystalBeam:
+- '[ender] crystal (target|beam) [location] of %entity%'
+- '%entity%''s [ender] crystal (target|beam) [location]'
+LlamaInventoryDecor:
+- '[Llama] decor (of|in) [inventory] [of] [Llama] %llamainventory%'
+- '[Llama] %llamainventory%''s [inventory] decor'
+LlamaInventory:
+- inventory of Llama %entity%
+- Llama inventory of %entity%
+InvulnerableState:
+- invulnerable state of %entity%
+- '%entity%''s silent invulnerable'
+EntityScoreboardTag:
+- '[(the|all)] [of] [the] scoreboard tag[s] (of|from) %entity%'
+- '%entity%''s scoreboard tag[s]'
+Unbreakable:
+- '[skellett] [a[n]] %itemstacks% [to be] unbreakable'
+- '[skellett] [a[n]] unbreak(ing|able) %itemstacks%'
+- '[skellett] [a[n]] %itemstacks% [to be] breakable'
+- '[skellett] [a[n]] break(ing|able) %itemstacks%'
+GravityState:
+- '[skellett] gravity [state[s]] [(of|for)] [entit(y|ies)] %entities%'
+- '[skellett] %entities%''s gravity [state[s]]'
+SpectralArrow:
+- '[spectral] arrow glowing time of %entity%'
+- '%entity%''s [spectral] arrow glowing time'
+SilentState:
+- (silent|quiet) [state] [of] [entit(y|ies)] %entities%
+GlideState:
+- glide [state] [(of|for)] [entit(y|ies)] %entity%
+LlamaColour:
+- Llama colo[u]r of %entity%
+- Llama %entity%'s colo[u]r
+- '%entity%[''s] Llama colo[u]r'

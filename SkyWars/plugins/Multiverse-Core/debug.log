@@ -1,0 +1,52 @@
+2017-07-12 21:47:15 [INFORMACIÓN] [Multiverse-Core] - Version 2.4-b527 (API v14) Enabled - By Rigby, fernferret, lithium3141 and main--
+2017-07-12 21:47:15 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'LobbySW' - Env: NORMAL - Type: FLAT & seed: 0
+2017-07-12 21:47:15 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'LobbySW_nether' - Env: NETHER - Type: FLAT & seed: 0
+2017-07-12 21:47:15 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'LobbySW_the_end' - Env: THE_END - Type: FLAT & seed: 0
+2017-07-12 21:47:15 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'LobbySW' - Env: NORMAL - Type: FLAT & seed: 0
+2017-07-12 21:47:15 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'LobbySW_nether' - Env: NETHER - Type: FLAT & seed: 0
+2017-07-12 21:47:15 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'LobbySW_the_end' - Env: THE_END - Type: FLAT & seed: 0
+2017-07-12 21:47:15 [INFORMACIÓN] [Multiverse-Core] 3 - World(s) loaded.
+2017-07-12 21:48:09 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Lobby' - Env: NORMAL - Type: null
+2017-07-12 21:51:02 [INFORMACIÓN] [Multiverse-Core] - Version 2.4-b527 (API v14) Enabled - By Rigby, fernferret, lithium3141 and main--
+2017-07-12 21:51:02 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'LobbySW' - Env: NORMAL - Type: FLAT & seed: 0
+2017-07-12 21:51:02 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'LobbySW_nether' - Env: NETHER - Type: FLAT & seed: 0
+2017-07-12 21:51:02 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'LobbySW_the_end' - Env: THE_END - Type: FLAT & seed: 0
+2017-07-12 21:51:02 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Lobby' - Env: NORMAL - Type: FLAT & seed: 0
+2017-07-12 21:51:03 [INFORMACIÓN] [Multiverse-Core] 4 - World(s) loaded.
+2017-07-12 21:53:39 [INFORMACIÓN] [Multiverse-Core] - Version 2.4-b527 (API v14) Enabled - By Rigby, fernferret, lithium3141 and main--
+2017-07-12 21:53:39 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'LobbySW' - Env: NORMAL - Type: FLAT & seed: 0
+2017-07-12 21:53:39 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'LobbySW_nether' - Env: NETHER - Type: FLAT & seed: 0
+2017-07-12 21:53:39 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'LobbySW_the_end' - Env: THE_END - Type: FLAT & seed: 0
+2017-07-12 21:53:39 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Lobby' - Env: NORMAL - Type: FLAT & seed: 0
+2017-07-12 21:53:40 [INFORMACIÓN] [Multiverse-Core] 4 - World(s) loaded.
+2017-07-12 21:59:50 [INFORMACIÓN] [Multiverse-Core] - Version 2.4-b527 (API v14) Enabled - By Rigby, fernferret, lithium3141 and main--
+2017-07-12 21:59:50 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Lobby_nether' - Env: NETHER - Type: NORMAL & seed: 7022124786863936582
+2017-07-12 21:59:50 [ADVERTENCIA] [Multiverse-Core] Spawn location from world.dat file was unsafe. Adjusting...
+2017-07-12 21:59:50 [ADVERTENCIA] [Multiverse-Core] Original Location: X: 0 Y: 0 Z: 0 P: 0 Y: 0 
+2017-07-12 21:59:50 [INFORMACIÓN] [Multiverse-Core] New Spawn for 'Lobby_nether' is Located at: Lobby_nether:0,00,46,00,0,00:0,00:0,00
+2017-07-12 21:59:50 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Lobby_the_end' - Env: THE_END - Type: NORMAL & seed: 7022124786863936582
+2017-07-12 21:59:50 [ADVERTENCIA] [Multiverse-Core] Spawn location from world.dat file was unsafe. Adjusting...
+2017-07-12 21:59:50 [ADVERTENCIA] [Multiverse-Core] Original Location: X: 0 Y: 0 Z: 0 P: 0 Y: 0 
+2017-07-12 21:59:51 [INFORMACIÓN] [Multiverse-Core] New Spawn for 'Lobby_the_end' is Located at: Lobby_the_end:0,00,65,00,0,00:0,00:0,00
+2017-07-12 21:59:51 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'LobbySW' - Env: NORMAL - Type: FLAT & seed: 0
+2017-07-12 21:59:51 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'LobbySW_nether' - Env: NETHER - Type: FLAT & seed: 0
+2017-07-12 21:59:52 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'LobbySW_the_end' - Env: THE_END - Type: FLAT & seed: 0
+2017-07-12 21:59:52 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Lobby' - Env: NORMAL - Type: FLAT & seed: 0
+2017-07-12 21:59:52 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Lobby_nether' - Env: NETHER - Type: NORMAL & seed: 7022124786863936582
+2017-07-12 21:59:52 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Lobby_the_end' - Env: THE_END - Type: NORMAL & seed: 7022124786863936582
+2017-07-12 21:59:53 [INFORMACIÓN] [Multiverse-Core] 6 - World(s) loaded.
+2017-07-12 22:02:12 [INFORMACIÓN] [Multiverse-Core] World 'LobbySW' was unloaded from memory.
+2017-07-12 22:02:12 [INFORMACIÓN] [Multiverse-Core] World 'LobbySW' was removed from config.yml
+2017-07-12 22:02:12 [INFORMACIÓN] [Multiverse-Core] World LobbySW was DELETED.
+2017-07-12 22:02:17 [INFORMACIÓN] [Multiverse-Core] World 'LobbySW_the_end' was unloaded from memory.
+2017-07-12 22:02:17 [INFORMACIÓN] [Multiverse-Core] World 'LobbySW_the_end' was removed from config.yml
+2017-07-12 22:02:17 [INFORMACIÓN] [Multiverse-Core] World LobbySW_the_end was DELETED.
+2017-07-12 22:02:22 [INFORMACIÓN] [Multiverse-Core] World 'LobbySW_nether' was unloaded from memory.
+2017-07-12 22:02:22 [INFORMACIÓN] [Multiverse-Core] World 'LobbySW_nether' was removed from config.yml
+2017-07-12 22:02:22 [INFORMACIÓN] [Multiverse-Core] World LobbySW_nether was DELETED.
+2017-07-12 22:07:54 [INFORMACIÓN] [Multiverse-Core] - Version 2.4-b527 (API v14) Enabled - By Rigby, fernferret, lithium3141 and main--
+2017-07-12 22:07:55 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Lobby' - Env: NORMAL - Type: FLAT & seed: 0
+2017-07-12 22:07:55 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Lobby_nether' - Env: NETHER - Type: NORMAL & seed: 7022124786863936582
+2017-07-12 22:07:55 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Lobby_the_end' - Env: THE_END - Type: NORMAL & seed: 7022124786863936582
+2017-07-12 22:07:55 [INFORMACIÓN] [Multiverse-Core] 3 - World(s) loaded.
+2017-07-12 22:07:55 [ADVERTENCIA] [Multiverse-Core] The world specified as the spawn world (LobbySW) did not exist!!

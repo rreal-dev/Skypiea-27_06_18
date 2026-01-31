@@ -1,0 +1,51 @@
+#   Variables available:
+#   %newline% - New line for any messages (can be used in message vortex-completed).
+#   %player% - Replaces with player's username (can be used in message vortex-completed).
+#   %hoops% - Replaces the number of hoops (can be used in message vortex-progress).
+# 
+#   Useful links:
+#   Bukkit sound names: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html
+#   Bukkit effect names: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Effect.html
+#   Bukkit color codes: http://ess.khhq.net/mc/
+# 
+#   Explication options:
+#   hoops - Specific number of hoops.
+#   enabled-world - Specific the world that the plugin works.
+#   enabled-messages - Enable or disable messages.
+
+options:
+  hoops: 3
+  enabled-world: LobbyLI
+  custom-permision: vortex.admin
+  enabled-messages: true
+options-sounds:
+  sound-completed: LEVEL_UP
+  sound-progress: BAT_TAKEOFF
+options-effects:
+  effect-completed: STEP_SOUND
+  effect-progress: STEP_SOUND
+messages:
+  vortex-help-line1: '&a#VortexJumpLite help commands:'
+  vortex-help-line2: '    '
+  vortex-help-line3: '&f- &e/vortex setwin &aFor setting the spawn location when winning.'
+  vortex-help-line4: '&f- &e/vortex setlose &aFor setting the spawn location when
+    losing.'
+  vortex-help-line5: '&f- &e/vortex reload &aFor update the configuration.'
+  vortex-completed: '&aVortex Jump: &64/4 %newline%&7* &aCongratulations &e%player%
+    &afor finished the Vortex Jump.'
+  vortex-progress: '&aVortex Jump: &6%hoops%/4'
+  vortex-reload: '&7* &aConfiguration successfully reloaded.'
+  set-win: '&7* &aThe winning spawn location has been set to your current location.'
+  set-lose: '&7* &aThe losing spawn location has been set to your current location.'
+losespawn:
+  location:
+    X: -26.691106537884423
+    Y: 72.0
+    Z: -34.64335936354466
+    YAW: -21.86154
+    PITCH: 33.66294
+winspawn:
+  location:
+    X: 41.51210957507457
+    Y: 73.0
+    Z: -0.5826168121891575

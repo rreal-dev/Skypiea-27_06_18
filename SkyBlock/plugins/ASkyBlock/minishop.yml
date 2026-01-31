@@ -1,0 +1,77 @@
+# This is a minishop. Minishop can be allowed via permissions
+# See examples for the format
+# If selling is allowed, right click will sell the item to the shop
+# description can include color codes using & and new lines using |
+
+config:
+   allowselling: false
+# Add items in the same format to sell or buy more
+items:
+   item1:
+      material: RED_ROSE
+      quantity: 1
+      price: 100
+      description: '&eFlor Roja'
+   item2:
+      material: YELLOW_FLOWER
+      quantity: 1
+      price: 100
+      description: '&eFlor amarilla'
+   item3:
+      material: RED_ROSE
+      quantity: 1
+      extra: 1
+      price: 100
+      description: '&bFlor azul'
+   item4:
+      material: RED_ROSE
+      quantity: 1
+      extra: 2
+      price: 100
+      description: '&5Flor magenta'
+   item5:
+      material: RED_ROSE
+      quantity: 1
+      extra: 3
+      price: 100
+      description: '&8Flor gris'
+   item6:
+      material: RED_ROSE
+      quantity: 1
+      extra: 4
+      price: 100
+      description: '&4Flor Roja'
+   item7:
+      material: RED_ROSE
+      quantity: 1
+      extra: 5
+      price: 100
+      description: '&6Flor naranja'
+   item8:
+      material: RED_ROSE
+      quantity: 1
+      extra: 6
+      price: 100
+      description: '&fFlor blanca'
+   item9:
+      material: RED_ROSE
+      quantity: 1
+      extra: 7
+      price: 100
+      description: '&dFlor rosa'
+   item10:
+      material: RED_ROSE
+      quantity: 1
+      extra: 8
+      price: 100
+      description: '&7Flor gris claro'
+   item11:
+      material: RED_MUSHROOM
+      quantity: 1
+      price: 100
+      description: '&cHongo rojo'
+   item12:
+      material: BROWN_MUSHROOM 
+      quantity: 1
+      price: 100
+      description: '&9Hongo cafe'

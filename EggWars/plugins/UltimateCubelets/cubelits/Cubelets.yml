@@ -1,0 +1,59 @@
+open-costs: 1
+tiers:
+  '1':
+    name: "Common"
+    color: "&b"
+    chance: 45
+  '2':
+    name: "Uncommon"
+    color: "&5"
+    chance: 30
+  '3':
+    name: "Rare"
+    color: "&e"
+    chance: 15
+  '4':
+    name: "Mythical"
+    color: "&4"
+    chance: 10
+rewards:
+  diamond_reward:
+    display:
+      item: stained_glass
+      name: "Cristal Naranja"
+      enchanted: false
+      data: 1
+    general:
+      tier: 1
+      commands:
+      - "pex user %player_name add swr.colorglass.orange"
+  god-sword:
+    display:
+      item: iron_sword
+      name: "Kit Espadachin"
+      enchanted: true
+      data: 2
+    general:
+      tier: 2
+      commands:
+      - "pex user %player_name add swr.kit.free.Espadachin"
+  eco_reward:
+    display:
+      item: emerald
+      name: "$5.000 Cash"
+      enchanted: false
+      data: 0
+    general:
+      tier: 3
+      commands:
+      - "eco give %player_name 5000"
+  vip_rank_reward:
+    display:
+      item: paper
+      name: "Heroe Rank"
+      enchanted: true
+      data: 0
+    general:
+      tier: 4
+      commands:
+      - "pex user %player_name group set Heroe"

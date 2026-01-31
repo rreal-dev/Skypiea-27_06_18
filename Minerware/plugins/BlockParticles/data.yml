@@ -1,0 +1,31 @@
+Locations:
+  Box_1:
+    World: Lobby
+    X: -31
+    Y: 45
+    Z: 12
+    Particle: Potion
+  Chest:
+    World: Lobby
+    X: -57
+    Y: 44
+    Z: -17
+    Particle: Fog
+  Hits:
+    World: Lobby
+    X: -42
+    Y: 45
+    Z: 1
+    Particle: Rainbow
+  Vestibulo:
+    World: Lobby
+    X: -44
+    Y: 46
+    Z: -19
+    Particle: AngryVillager
+  vagon:
+    World: Lobby
+    X: -34
+    Y: 44
+    Z: -7
+    Particle: FireSpew

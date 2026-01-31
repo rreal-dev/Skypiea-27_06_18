@@ -1,0 +1,52 @@
+rotation: true
+change_block: true
+converted: true
+format:
+  game:
+  - '&lSkyWars'
+  - '%state%'
+  - '&nMap: %map%'
+  - '&8%players%/%maxplayers%'
+  searching:
+  - '&l----------'
+  - SEARCHING
+  - GAMES
+  - '&l----------'
+state:
+  waiting: '95:5'
+  starting: '95:4'
+  full: '95:10'
+  ingame: '95:14'
+  searching: '95:0'
+signs:
+- Skywars,1013.0,68.0,4.0,0.0,0.0;beach
+- Skywars,1013.0,68.0,4.0,0.0,0.0;beach
+- Skywars,1013.0,68.0,5.0,0.0,0.0;birdhouse
+- Skywars,1013.0,68.0,5.0,0.0,0.0;birdhouse
+- Skywars,1013.0,68.0,6.0,0.0,0.0;mushroom
+- Skywars,1013.0,68.0,6.0,0.0,0.0;mushroom
+- Skywars,1013.0,68.0,7.0,0.0,0.0;music
+- Skywars,1013.0,68.0,7.0,0.0,0.0;music
+- Skywars,1013.0,67.0,4.0,0.0,0.0;candy
+- Skywars,1013.0,67.0,4.0,0.0,0.0;candy
+- Skywars,1013.0,67.0,5.0,0.0,0.0;glass
+- Skywars,1013.0,67.0,5.0,0.0,0.0;glass
+- Skywars,1013.0,67.0,6.0,0.0,0.0;jungle
+- Skywars,1013.0,67.0,6.0,0.0,0.0;jungle
+- Skywars,1013.0,67.0,7.0,0.0,0.0;nether
+- Skywars,1013.0,67.0,7.0,0.0,0.0;nether
+- Skywars,1013.0,68.0,13.0,0.0,0.0;raimbow
+- Skywars,1013.0,68.0,13.0,0.0,0.0;raimbow
+- Skywars,1013.0,67.0,13.0,0.0,0.0;swords
+- Skywars,1013.0,67.0,13.0,0.0,0.0;swords
+- Skywars,1013.0,67.0,14.0,0.0,0.0;taiga
+- Skywars,1013.0,67.0,14.0,0.0,0.0;taiga
+- Skywars,1013.0,67.0,15.0,0.0,0.0;time
+- Skywars,1013.0,67.0,15.0,0.0,0.0;time
+- Skywars,1013.0,68.0,14.0,0.0,0.0;sport
+- Skywars,1013.0,68.0,14.0,0.0,0.0;sport
+- Skywars,1013.0,68.0,15.0,0.0,0.0;savannah
+- Skywars,1013.0,68.0,15.0,0.0,0.0;savannah
+- Skywars,1013.0,68.0,16.0,0.0,0.0;stars
+- Skywars,1013.0,68.0,16.0,0.0,0.0;stars
+- Skywars,1013.0,67.0,16.0,0.0,0.0;trees

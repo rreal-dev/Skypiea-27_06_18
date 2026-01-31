@@ -1,0 +1,221 @@
+Particles:
+  Water Splash:
+    Name: '&eWater Splash'
+    Credits: 15
+    Enabled: true
+    Lore:
+    - '&7Display a custom Water'
+    - '&7Splash particles around'
+    - '&7you in lobby.'
+  Drip Water:
+    Name: '&eDrip Water'
+    Credits: 25
+    Enabled: true
+    Lore:
+    - '&7Display a custom Drip'
+    - '&7Water particles around'
+    - '&7you in lobby.'
+  Drip Lava:
+    Name: '&eDrip Lava'
+    Credits: 25
+    Enabled: true
+    Lore:
+    - '&7Display a custom Drip'
+    - '&7Lava particles around'
+    - '&7you in lobby.'
+  Crit:
+    Name: '&eCrit'
+    Credits: 22
+    Enabled: true
+    Lore:
+    - '&7Display a custom Crit'
+    - '&7particles around you'
+    - '&7in lobby.'
+  Magic Crit:
+    Name: '&eMagic Crit'
+    Credits: 20
+    Enabled: true
+    Lore:
+    - '&7Display a custom Magic'
+    - '&7Crit particles around'
+    - '&7you in lobby.'
+  Spell:
+    Name: '&eSpell'
+    Credits: 30
+    Enabled: true
+    Lore:
+    - '&7Display a custom Spell'
+    - '&7particles around you'
+    - '&7in lobby.'
+  Instant Spell:
+    Name: '&eInstant Spell'
+    Credits: 32
+    Enabled: true
+    Lore:
+    - '&7Display a custom Instant'
+    - '&7Spell particles around'
+    - '&7you in lobby.'
+  Mob Spell:
+    Name: '&eMob Spell'
+    Credits: 35
+    Enabled: true
+    Lore:
+    - '&7Display a custom Mob'
+    - '&7Spell particles around'
+    - '&7you in lobby.'
+  Witch Spell:
+    Name: '&eWitch Spell'
+    Credits: 40
+    Enabled: true
+    Lore:
+    - '&7Display a custom Witch'
+    - '&7Spell particles around'
+    - '&7you in lobby.'
+  Angry Villager:
+    Name: '&eAngry Villager'
+    Credits: 32
+    Enabled: true
+    Lore:
+    - '&7Display a custom Angry'
+    - '&7Villager particles around'
+    - '&7you in lobby.'
+  Happy Villager:
+    Name: '&eHappy Villager'
+    Credits: 35
+    Enabled: true
+    Lore:
+    - '&7Display a custom Happy'
+    - '&7Villager particles around'
+    - '&7you in lobby.'
+  Town Aura:
+    Name: '&eTown Aura'
+    Credits: 25
+    Enabled: true
+    Lore:
+    - '&7Display a custom Town'
+    - '&7Aura particles around'
+    - '&7you in lobby.'
+  Note:
+    Name: '&eNote'
+    Credits: 35
+    Enabled: true
+    Lore:
+    - '&7Display a custom Note'
+    - '&7particles around you'
+    - '&7in lobby.'
+  Portal:
+    Name: '&ePortal'
+    Credits: 28
+    Enabled: true
+    Lore:
+    - '&7Display a custom Portal'
+    - '&7particles around you'
+    - '&7in lobby.'
+  Enchantment Table:
+    Name: '&eEnchantment Table'
+    Credits: 28
+    Enabled: true
+    Lore:
+    - '&7Display a custom Enchantment'
+    - '&7Table particles around'
+    - '&7you in lobby.'
+  Flame:
+    Name: '&eFlame'
+    Credits: 45
+    Enabled: true
+    Lore:
+    - '&7Display a custom Flame'
+    - '&7particles around you'
+    - '&7in lobby.'
+  Redstone:
+    Name: '&eRedstone'
+    Credits: 48
+    Enabled: true
+    Lore:
+    - '&7Display a custom Redstone'
+    - '&7particles around you'
+    - '&7in lobby.'
+  Heart:
+    Name: '&eHeart'
+    Credits: 28
+    Enabled: true
+    Lore:
+    - '&7Display a custom Heart'
+    - '&7particles around you'
+    - '&7in lobby.'
+  Fireworks Spark:
+    Name: '&eFireworks Spark'
+    Credits: 52
+    Enabled: true
+    Lore:
+    - '&7Display a custom Fireworks'
+    - '&7Spark particles around'
+    - '&7you in lobby.'
+  Smoke:
+    Name: '&eSmoke'
+    Credits: 25
+    Enabled: true
+    Lore:
+    - '&7Display a custom Smoke'
+    - '&7particles around you'
+    - '&7in lobby.'
+Particles Types:
+  Halo:
+    Name: '&eHalo'
+    Material: '377:0'
+    Enabled: true
+    Lore:
+    - '&7Display a Halo {PARTICLE}'
+    - '&7particle effects around you'
+    - '&7in lobby.'
+  Random:
+    Name: '&eRandom'
+    Material: '371:0'
+    Enabled: true
+    Lore:
+    - '&7Display a Random {PARTICLE}'
+    - '&7particle effects around you'
+    - '&7in lobby.'
+  Feet:
+    Name: '&eFeet'
+    Material: '317:0'
+    Enabled: true
+    Lore:
+    - '&7Display a Feet {PARTICLE}'
+    - '&7particle effects around you'
+    - '&7in lobby.'
+  Circle:
+    Name: '&eCircle'
+    Material: '138:0'
+    Enabled: true
+    Lore:
+    - '&7Display a Circle {PARTICLE}'
+    - '&7particle effects around you'
+    - '&7in lobby.'
+  Star:
+    Name: '&eStar'
+    Material: '384:0'
+    Enabled: true
+    Lore:
+    - '&7Display a Star {PARTICLE}'
+    - '&7particle effects around you'
+    - '&7in lobby. To activate them,'
+    - '&7stand still for 1 second.'
+  Helix:
+    Name: '&eHelix'
+    Material: '378:0'
+    Enabled: true
+    Lore:
+    - '&7Display a Helix {PARTICLE}'
+    - '&7particle effects around you'
+    - '&7in lobby. To activate them,'
+    - '&7stand still for 1 second.'
+  Wings:
+    Name: '&eWings'
+    Material: '288:0'
+    Enabled: true
+    Lore:
+    - '&7Display a Wings {PARTICLE}'
+    - '&7particle effects around you'
+    - '&7in lobby. To activate them,'
+    - '&7stand still for 1 second.'

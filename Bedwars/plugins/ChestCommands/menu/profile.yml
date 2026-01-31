@@ -1,0 +1,81 @@
+#############################
+#+                         +#
+#    TIENDA DE ALIMENTOS    #
+#+                         +#
+#############################
+
+
+menu-settings:
+  name: 'Mi perfil'
+  rows: 4
+  command: 'profile'
+
+######################
+#+                  +#
+#       ITEMS        #
+#+                  +#
+######################
+
+
+1:
+  COMMAND: 'tell:&cPróximamente'
+  NAME: '&9&lEstadísticas'
+  ID: 403
+  DATA-VALUE: 94
+  POSITION-X: 4
+  POSITION-Y: 2
+2:
+  COMMAND: 'tell:&9&lWebsite: &7wwww.orbitamc.com/stats'
+  NAME: '&aPerfil de {player}'
+  ID: 379
+  LORE:
+  - '&7Rango: &8&lUnknow'
+  - '&7Logros: &a0/25'
+  - '&7Nivel: &a11'
+  - ' '
+  - '&7Visita &dwww.orbitamc.com &7para más información'
+  DATA-VALUE: 0
+  POSITION-X: 5
+  POSITION-Y: 2
+3:
+  COMMAND: 'tell:&cPróximamente'
+  NAME: '&b&lMisiones'
+  ID: 373
+  DATA-VALUE: 0
+  POSITION-X: 6
+  POSITION-Y: 2
+8:
+  COMMAND: 'tell:&cPróximamente'
+  NAME: '&7&k::&e&lAmigos&7&k::'
+  ID: 339
+  DATA-VALUE: 0
+  POSITION-X: 7
+  POSITION-Y: 2
+4:
+  COMMAND: 'tell:&cPróximamente'
+  NAME: '&5&lIdioma de jugador'
+  ID: 264
+  DATA-VALUE: 0
+  POSITION-X: 3
+  POSITION-Y: 2
+5:
+  COMMAND: 'tell:&cPróximamente'
+  NAME: '&9&k::&b&lFiestas&9&k::'
+  ID: 145
+  DATA-VALUE: 0
+  POSITION-X: 4
+  POSITION-Y: 3
+6:
+  COMMAND: 'tell:&cPróximamente'
+  NAME: '&a&lE-mail'
+  ID: 321
+  DATA-VALUE: 0
+  POSITION-X: 5
+  POSITION-Y: 3
+7:
+  COMMAND: 'tell:&cPróximamente'
+  NAME: '&7Logros'
+  ID: 404
+  DATA-VALUE: 0
+  POSITION-X: 6
+  POSITION-Y: 3

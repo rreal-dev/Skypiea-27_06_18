@@ -1,0 +1,93 @@
+default:
+  panelname: '&f&kii&2&lSkyblock&f&kii'
+  buttons:
+    1:
+      material: Stained_Glass_Pane:5
+      description: '&b*'
+      command: ''
+      nextsection: ''
+    2:
+      material: Stained_Glass_Pane:5
+      description: '&b*'
+      command: ''
+      nextsection: ''
+    3:
+      material: Stained_Glass_Pane:5
+      description: '&b*'
+      command: ''
+      nextsection: ''
+    4:
+      material: Stained_Glass_Pane:5
+      description: '&b*'
+      command: ''
+      nextsection: ''
+    5:
+      material: Grass
+      description: '&b ♪ Regresa a tu isla'
+      command: '[island] go'
+      nextsection: ''
+    6:
+      material: Stained_Glass_Pane:5
+      description: '&b*'
+      command: ''
+      nextsection: ''
+    7:
+      material: Stained_Glass_Pane:5
+      description: '&b*'
+      command: ''
+      nextsection: ''
+    8:
+      material: Stained_Glass_Pane:5
+      description: '&b*'
+      command: ''
+      nextsection: ''
+    9:
+      material: Stained_Glass_Pane:5
+      description: '&b*'
+      command: ''
+      nextsection: ''
+    10:
+      material: Gold_ingot
+      description: '&b ♪ Abre la tienda de items'
+      command: '[island] ms'
+      nextsection: ''
+    11:
+      material: SKULL_ITEM:3
+      description: '&b ♪ Lista de invitados en tu isla'
+      command: '[island] team'
+      nextsection:
+    12:
+      material: BED
+      description: '&b ♪ Marca un lugar de spawneo en tu isla'
+      command: '[island] sethome'
+      nextsection:
+    13:
+      material: BLAZE_ROD
+      description: '&b ♪ Mira el nivel de tu isla'
+      command: '[island] level'
+      nextsection:
+    14:
+      material: Totem
+      description: '&b ♪ Top 10 islas'
+      command: '[island] top'
+      nextsection:
+    15:
+      material: Prismarine_Shard
+      description: '&b ♪ Lista de islas'
+      command: '[island] warps'
+      nextsection:
+    16:
+      material: NETHER_STAR
+      description: '&b ♪ Ir al spawn de skyblock'
+      command: '[island] spawn'
+      nextsection:
+    17:
+      material: WATER_LILY
+      description: '&b ♪ Cambia el bioma de tu isla'
+      command: '[island] biomes'
+      nextsection: ''
+    18:
+      material: ENCHANTMENT_TABLE
+      description: '&b ♪ Retos'
+      command: 'asc'
+      nextsection: ''

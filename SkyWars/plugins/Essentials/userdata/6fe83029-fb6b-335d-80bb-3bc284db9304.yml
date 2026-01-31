@@ -1,0 +1,22 @@
+lastAccountName: ELTuerkas777
+timestamps:
+  login: 1527896894480
+  logout: 1527896899585
+  lastteleport: 1527601444384
+ipAddress: 192.168.1.40
+money: '119360.0'
+logoutlocation:
+  world: Skywars
+  x: 998.5141344358271
+  y: 65.0
+  z: -9.521209098458147
+  yaw: -3.3269348
+  pitch: 5.4000015
+lastlocation:
+  world: Volcan
+  x: 12.821427467571375
+  y: -10.543486541005949
+  z: 43.70135571032112
+  yaw: 266.44913
+  pitch: 0.84975547
+afk: false

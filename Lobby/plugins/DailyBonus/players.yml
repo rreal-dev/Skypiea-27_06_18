@@ -1,0 +1,89 @@
+# ======================================================
+# 
+# DailyBonus Version: 2.2.1.8 build: 1 Cracked by: T0R
+# 
+# ======================================================
+# 
+# Player File
+# 
+# This file is used to store all player data based on their UUID.
+# If the server is ever stopped or restarted it will save all of
+# the current players delay times whether it be the day timer or
+# the waiting timer and restart all of them upon starting the server.
+# 
+# Because the plugin depends on this file to save vital data on stops/restarts
+# it is highly recommended that you DO NOT edit this fie while the server is on!
+# 
+# ======================================================
+
+players:
+  ae5cbc80-4e7e-3ced-af3d-5fe73cdb7bd5:
+    name: SoulDanniels
+    joined_today: false
+    consecutive_days: -1
+    date: 2017/08/25 21:10:22
+  93f695f0-6f71-3491-9b88-83288342dc29:
+    name: ItsJelly_
+    joined_today: false
+    consecutive_days: -1
+    date: 2017/08/25 21:10:23
+  22cccb5a-377f-3af5-bef6-1cf8c395c74a:
+    name: ItsCheat_
+    joined_today: false
+    consecutive_days: -1
+    date: 2017/08/25 16:37:47
+  678cd8b6-c9e4-3bf6-9c4e-50da160d5a06:
+    name: GabrielGamerPvPz
+    joined_today: false
+    consecutive_days: -1
+    date: 2017/08/25 19:45:16
+  670cfd3a-477a-336f-bd38-498e7fc09801:
+    name: ImJelly_
+    joined_today: false
+    consecutive_days: -1
+    date: 2017/09/09 17:49:07
+  095215f3-569c-3313-a722-52ea1b486ff9:
+    name: xX_AlezSwagYT_Xx
+    joined_today: false
+    consecutive_days: -1
+    date: 2017/09/13 20:12:29
+  973c8e38-d27b-3b97-869a-63f8d408da8c:
+    name: YannickGamer
+    joined_today: false
+    consecutive_days: -1
+    date: 2017/09/13 20:26:23
+  069044c8-488b-315a-8f90-4edd0c0a0414:
+    name: iSamir_
+    joined_today: false
+    consecutive_days: -1
+    date: 2017/10/15 19:54:33
+  882343f7-769b-38f2-8fc5-7877eed1922d:
+    name: DrRickyRB
+    joined_today: false
+    consecutive_days: -1
+    date: 2017/10/15 20:46:04
+  6fe83029-fb6b-335d-80bb-3bc284db9304:
+    name: ELTuerkas777
+    joined_today: false
+    consecutive_days: -1
+    date: 2018/05/28 20:54:51
+  1f7847e3-fd9a-3ccd-8257-e727670746ca:
+    name: OB_Stevecrak
+    joined_today: false
+    consecutive_days: -1
+    date: 2018/05/29 21:07:30
+  c69cc246-4c33-33ff-a728-430bac7c4f68:
+    name: ElTuerkas_OL
+    joined_today: false
+    consecutive_days: -1
+    date: 2018/06/22 23:41:29
+  7e19c408-ad32-3adb-8125-6f977877d5b7:
+    name: Woozl
+    joined_today: false
+    consecutive_days: -1
+    date: 2018/06/15 16:41:24
+  29ac4f81-1b61-39ac-9dbb-e5d0c3ecf4ae:
+    name: Emy2012
+    joined_today: false
+    consecutive_days: -1
+    date: 2018/06/17 17:44:05

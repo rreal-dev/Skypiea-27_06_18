@@ -1,0 +1,475 @@
+Crate:
+  CrateType: CSGO
+  CrateName: '&6&l⚠&8&kii&6&lCaja basica&8&kii&6&l⚠'
+  StartingKeys: 1
+  InGUI: true
+  Slot: 3
+  OpeningBroadCast: true
+  BroadCast: '%Prefix%&6&l%Player% &bHa abierto Una caja basica&'
+  Item: '409'
+  Name: '&e&kii&b&lCaja basica&e&kii'
+  Lore:
+  - '&bEsta caja contiene premios nivel ❶'
+  - '&8Tu tienes &6%Keys% &8llaves de este tipo'
+  - '&e&l(&6&l!&e&l) &6Click izquierdo para ver posibles premios'
+  PhysicalKey:
+    Name: '&6&l⚠&8&kii&6&lLlave basica&8&kii&6&l⚠'
+    Lore:
+    - '&e► Premios nivel ❶'
+    Item: '409'
+    Glowing: true
+  Prizes:
+    '1':
+      DisplayName: '&6&l⚠&8&kii&6&lPremio&8&kii&6&l⚠ &a&lDotacion de tierra'
+      DisplayItem: '2'
+      DisplayAmount: 5
+      Lore:
+      - '&bPremio de tierra'
+      - '&6&lChance: &b&l20%'
+      MaxRange: 100
+      Chance: 20
+      Firework: true
+      Glowing: false
+      Items:
+      - Item:2, Amount:5, Name:&aDotacion de tierra
+      Commands:
+      - broadcast &6&l⚠&8&kii&6&lCajas misteriosas&8&kii&6&l⚠ &6&l%Player% &eha ganado &a[Dotacion de tierra]
+      Messages:
+      - '&6&l⚠&8&kii&6&lCaja basica&8&kii&6&l⚠ &bHas ganado &aDotacion de tierra'
+    '2':
+      DisplayName: '&6&l⚠&8&kii&6&lPremio&8&kii&6&l⚠ &6&lSpawner de conejos'
+      DisplayItem: '52'
+      DisplayAmount: 1
+      Lore:
+      - '&bPremio mob spawner'
+      - '&6&lChance: &b&l5%'
+      MaxRange: 100
+      Chance: 5
+      Firework: true
+      Glowing: false
+      Commands:
+      - broadcast &6&l⚠&8&kii&6&lCajas misteriosas&8&kii&6&l⚠ &6&l%Player% &eha ganado &6[Spawner de conejos]
+      - give %Player% 52:101 1
+      Messages:
+      - '&6&l⚠&8&kii&6&lCaja basica&8&kii&6&l⚠ &bHas ganado &aSpawner de conejos'
+    '3':
+      DisplayName: '&6&l⚠&8&kii&6&lPremio&8&kii&6&l⚠ &c&lMechero'
+      DisplayItem: '259'
+      DisplayAmount: 1
+      Lore:
+      - '&bPremio mechero'
+      - '&6&lChance: &b&l40%'
+      MaxRange: 100
+      Chance: 40
+      Firework: true
+      Glowing: false
+      Items:
+      - Item:259, Amount:1, Name:&cMechero
+      Commands:
+      - broadcast &6&l⚠&8&kii&6&lCajas misteriosas&8&kii&6&l⚠ &6&l%Player% &eha ganado &c[Mechero]
+      Messages:
+      - '&6&l⚠&8&kii&6&lCaja basica&8&kii&6&l⚠ &bHas ganado &cMechero'
+    '4':
+      DisplayName: '&6&l⚠&8&kii&6&lPremio&8&kii&6&l⚠ &e&l100 Pesos'
+      DisplayItem: '175'
+      DisplayAmount: 1
+      Lore:
+      - '&bPremio Dinero'
+      - '&6&lChance: &b&l25%'
+      MaxRange: 100
+      Chance: 25
+      Firework: true
+      Glowing: false
+      Commands:
+      - eco give %Player% 100
+      - broadcast &6&l⚠&8&kii&6&lCajas misteriosas&8&kii&6&l⚠ &6&l%Player% &eha ganado &e[100 pesos]
+      Messages:
+      - '&6&l⚠&8&kii&6&lCaja basica&8&kii&6&l⚠ &bHas ganado &e100 Pesos'
+    '5':
+      DisplayName: '&6&l⚠&8&kii&6&lPremio&8&kii&6&l⚠ &7&lPack rocoso'
+      DisplayItem: '4'
+      DisplayAmount: 32
+      Lore:
+      - '&bPremio pack de piedras'
+      - '&6&lChance: &b&l40%'
+      MaxRange: 100
+      Chance: 40
+      Firework: true
+      Glowing: false
+      Items:
+      - Item:4, Amount:32, Name:&7Piedra :v
+      Commands:
+      - broadcast &6&l⚠&8&kii&6&lCajas misteriosas&8&kii&6&l⚠ &6&l%Player% &eha ganado &7[Pack rocoso]
+      Messages:
+      - '&6&l⚠&8&kii&6&lCaja basica&8&kii&6&l⚠ &bHas ganado &7pack rocoso'
+    '6':
+      DisplayName: '&6&l⚠&8&kii&6&lPremio&8&kii&6&l⚠ &d&lMochila Mochila'
+      DisplayItem: '229'
+      DisplayAmount: 1
+      Lore:
+      - '&bPremio Mochila'
+      - '&6&lChance: &b&l20%'
+      MaxRange: 100
+      Chance: 20
+      Firework: true
+      Glowing: false
+      Items:
+      - Item:229, Amount:1, Name:&dMochila
+      Commands:
+      - broadcast &6&l⚠&8&kii&6&lCajas misteriosas&8&kii&6&l⚠ &6&l%Player% &eha ganado &d[Mochila]
+      Messages:
+      - '&6&l⚠&8&kii&6&lCaja basica&8&kii&6&l⚠ &bHas ganado &dMochila'
+    '7':
+      DisplayName: '&6&l⚠&8&kii&6&lPremio&8&kii&6&l⚠ &b&lDiamantes!'
+      DisplayItem: '264'
+      DisplayAmount: 3
+      Lore:
+      - '&bPremio Diamantes'
+      - '&6&lChance: &b&l30%'
+      MaxRange: 100
+      Chance: 30
+      Firework: true
+      Glowing: false
+      Items:
+      - Item:264, Amount:3, Name:&bDiamantes
+      Commands:
+      - broadcast &6&l⚠&8&kii&6&lCajas misteriosas&8&kii&6&l⚠ &6&l%Player% &eha ganado &b[Diamantes!]
+      Messages:
+      - '&6&l⚠&8&kii&6&lCaja basica&8&kii&6&l⚠ &bHas ganado &bDiamantes!'
+    '8':
+      DisplayName: '&6&l⚠&8&kii&6&lPremio&8&kii&6&l⚠ &5&lPortal'
+      DisplayItem: '120'
+      DisplayAmount: 1
+      Lore:
+      - '&bPremio portal'
+      - '&6&lChance: &b&l20%'
+      MaxRange: 100
+      Chance: 20
+      Firework: true
+      Glowing: true
+      Items:
+      - Item:120, Amount:1, Name:&5Parte de portal
+      Commands:
+      - broadcast &6&l⚠&8&kii&6&lCajas misteriosas&8&kii&6&l⚠ &6&l%Player% &eha ganado &5[&a&kii&5&lPortal&a&kii&5]
+      Messages:
+      - '&6&l⚠&8&kii&6&lCaja basica&8&kii&6&l⚠ &bHas ganado &a&kii&5Portal&a&kii'
+    '9':
+      DisplayName: '&6&l⚠&8&kii&6&lPremio&8&kii&6&l⚠ &6&lPatatas'
+      DisplayItem: '392'
+      DisplayAmount: 15
+      Lore:
+      - '&bPremio patatas'
+      - '&6&lChance: &b&l40%'
+      MaxRange: 100
+      Chance: 40
+      Firework: true
+      Glowing: false
+      Items:
+      - Item:392, Amount:15, Name:&6patata
+      Commands:
+      - broadcast &6&l⚠&8&kii&6&lCajas misteriosas&8&kii&6&l⚠ &6&l%Player% &eha ganado &6[Patatas]
+      Messages:
+      - '&6&l⚠&8&kii&6&lCaja basica&8&kii&6&l⚠ &bHas ganado &6Patatas'
+    '10':
+      DisplayName: '&6&l⚠&8&kii&6&lPremio&8&kii&6&l⚠ &a&lSlime balls'
+      DisplayItem: '341'
+      DisplayAmount: 8
+      Lore:
+      - '&bPremio slime balls'
+      - '&6&lChance: &b&l30%'
+      MaxRange: 100
+      Chance: 30
+      Firework: true
+      Glowing: false
+      Items:
+      - Item:341, Amount:8, Name:&aSlime ball
+      Commands:
+      - broadcast &6&l⚠&8&kii&6&lCajas misteriosas&8&kii&6&l⚠ &6&l%Player% &eha ganado &a[Slime balls]
+      Messages:
+      - '&6&l⚠&8&kii&6&lCaja basica&8&kii&6&l⚠ &bHas ganado &aSlime balls'
+    '11':
+      DisplayName: '&6&l⚠&8&kii&6&lPremio&8&kii&6&l⚠ &dBotellas de xp'
+      DisplayItem: '384'
+      DisplayAmount: 32
+      Lore:
+      - '&bPremio xp'
+      - '&6&lChance: &b&l25%'
+      MaxRange: 100
+      Chance: 25
+      Firework: true
+      Glowing: false
+      Items:
+      - Item:384, Amount:32, Name:&aXP
+      Commands:
+      - broadcast &6&l⚠&8&kii&6&lCajas misteriosas&8&kii&6&l⚠ &6&l%Player% &eha ganado &d[XP]
+      Messages:
+      - '&6&l⚠&8&kii&6&lCaja basica&8&kii&6&l⚠ &bHas ganado &DXP'
+    '12':
+      DisplayName: '&6&l⚠&8&kii&6&lPremio&8&kii&6&l⚠ &dPeto de diamante'
+      DisplayItem: '311'
+      DisplayAmount: 1
+      Lore:
+      - '&bPremio peto de diamante'
+      - '&6&lChance: &b&l15%'
+      MaxRange: 100
+      Chance: 15
+      Firework: true
+      Glowing: true
+      Items:
+      - Item:311, Amount:1, Name:&f&kii&bPeto de la suerte&f&kii, PROTECTION_ENVIRONMENTAL:1, UNBREAKING:3
+      Commands:
+      - broadcast &6&l⚠&8&kii&6&lCajas misteriosas&8&kii&6&l⚠ &6&l%Player% &eha ganado &b[Peto de la suerte]
+      Messages:
+      - '&6&l⚠&8&kii&6&lCaja basica&8&kii&6&l⚠ &bHas ganado &bPeto de la suerte'
+    '13':
+      DisplayName: '&6&l⚠&8&kii&6&lPremio&8&kii&6&l⚠ &dBotellas de xp'
+      DisplayItem: '384'
+      DisplayAmount: 32
+      Lore:
+      - '&bPremio xp'
+      - '&6&lChance: &b&l25%'
+      MaxRange: 100
+      Chance: 25
+      Firework: true
+      Glowing: false
+      Items:
+      - Item:384, Amount:32, Name:&aXP
+      Commands:
+      - broadcast &6&l⚠&8&kii&6&lCajas misteriosas&8&kii&6&l⚠ &6&l%Player% &eha ganado &d[XP]
+      Messages:
+      - '&6&l⚠&8&kii&6&lCaja basica&8&kii&6&l⚠ &bHas ganado &DXP'
+    '14':
+      DisplayName: '&6&l⚠&8&kii&6&lPremio&8&kii&6&l⚠ &f&lSpawner oso polar'
+      DisplayItem: '52'
+      DisplayAmount: 1
+      Lore:
+      - '&bPremio spawner'
+      - '&6&lChance: &b&l5%'
+      MaxRange: 100
+      Chance: 5
+      Firework: true
+      Glowing: false
+      Commands:
+      - broadcast &6&l⚠&8&kii&6&lCajas misteriosas&8&kii&6&l⚠ &6&l%Player% &eha ganado &f[Spawner de osos]
+      - give %Player% 52:102 1
+      Messages:
+      - '&6&l⚠&8&kii&6&lCaja basica&8&kii&6&l⚠ &bHas ganado &f&lSpawner de osos'
+    '15':
+      DisplayName: '&6&l⚠&8&kii&6&lPremio&8&kii&6&l⚠ &4&lSpawner gallinas'
+      DisplayItem: '52'
+      DisplayAmount: 1
+      Lore:
+      - '&bPremio spawner'
+      - '&6&lChance: &b&l5%'
+      MaxRange: 100
+      Chance: 5
+      Firework: true
+      Glowing: false
+      Commands:
+      - broadcast &6&l⚠&8&kii&6&lCajas misteriosas&8&kii&6&l⚠ &6&l%Player% &eha ganado &4[Spawner de gallinas]
+      - give %Player% 52:93 1
+      Messages:
+      - '&6&l⚠&8&kii&6&lCaja basica&8&kii&6&l⚠ &bHas ganado &4&lSpawner de gallinas'
+    '16':
+      DisplayName: '&6&l⚠&8&kii&6&lPremio&8&kii&6&l⚠ &e&lPack de pays'
+      DisplayItem: '400'
+      DisplayAmount: 64
+      Lore:
+      - '&bPremio pack de pays'
+      - '&6&lChance: &b&l25%'
+      MaxRange: 100
+      Chance: 25
+      Firework: true
+      Glowing: false
+      Items:
+      - Item:400, Amount:64, Name:&6&kii&ePay op&6&kii
+      Commands:
+      - broadcast &6&l⚠&8&kii&6&lCajas misteriosas&8&kii&6&l⚠ &6&l%Player% &eha ganado &e[Pack de pays]
+      Messages:
+      - '&6&l⚠&8&kii&6&lCaja basica&8&kii&6&l⚠ &bHas ganado &e&lPack de pays'
+    '17':
+      DisplayName: '&6&l⚠&8&kii&6&lPremio&8&kii&6&l⚠ &f&lElytra'
+      DisplayItem: '443'
+      DisplayAmount: 1
+      Lore:
+      - '&bPremio Elytra'
+      - '&6&lChance: &b&l5%'
+      MaxRange: 100
+      Chance: 5
+      Firework: true
+      Glowing: false
+      Items:
+      - Item:443, Amount:1, Name:&7&kii&fAlas&7&kii
+      Commands:
+      - broadcast &6&l⚠&8&kii&6&lCajas misteriosas&8&kii&6&l⚠ &6&l%Player% &eha ganado &F[Elytra]
+      Messages:
+      - '&6&l⚠&8&kii&6&lCaja basica&8&kii&6&l⚠ &bHas ganado &F&lElytra'
+    '18':
+      DisplayName: '&6&l⚠&8&kii&6&lPremio&8&kii&6&l⚠ &b&lTotem'
+      DisplayItem: '449'
+      DisplayAmount: 1
+      Lore:
+      - '&bPremio Elytra'
+      - '&6&lChance: &b&l15%'
+      MaxRange: 100
+      Chance: 15
+      Firework: true
+      Glowing: false
+      Items:
+      - Item:449, Amount:1, Name:&7&kii&bTotem&7&kii
+      Commands:
+      - broadcast &6&l⚠&8&kii&6&lCajas misteriosas&8&kii&6&l⚠ &6&l%Player% &eha ganado &b[Totem]
+      Messages:
+      - '&6&l⚠&8&kii&6&lCaja basica&8&kii&6&l⚠ &bHas ganado &b&lTotem'
+    '19':
+      DisplayName: '&6&l⚠&8&kii&6&lPremio&8&kii&6&l⚠ &e&l1000 Pesos'
+      DisplayItem: '175'
+      DisplayAmount: 2
+      Lore:
+      - '&bPremio Dinero'
+      - '&6&lChance: &b&l20%'
+      MaxRange: 100
+      Chance: 20
+      Firework: true
+      Glowing: false
+      Commands:
+      - broadcast &6&l⚠&8&kii&6&lCajas misteriosas&8&kii&6&l⚠ &6&l%Player% &eha ganado &6&l[pack de monedas mediano]
+      - eco give %Player% 1000
+      Messages:
+      - '&6&l⚠&8&kii&6&lCaja basica&8&kii&6&l⚠ &bHas ganado &6&lPack de monedas mediano
+        1000 pesos'
+    '20':
+      DisplayName: '&6&l⚠&8&kii&6&lPremio&8&kii&6&l⚠ &5&lHuevo de dragon'
+      DisplayItem: '122'
+      DisplayAmount: 1
+      Lore:
+      - '&bPremio Huevo de dragon'
+      - '&6&lChance: &b&l2%'
+      MaxRange: 100
+      Chance: 2
+      Firework: true
+      Glowing: false
+      Items:
+      - Item:122, Amount:1, Name:&0&kii&5Trofeo&0&kii
+      Commands:
+      - broadcast &6&l⚠&8&kii&6&lCajas misteriosas&8&kii&6&l⚠ &6&l%Player% &eha ganado &5&l[Huevo de dragon]
+      Messages:
+      - '&6&l⚠&8&kii&6&lCaja basica&8&kii&6&l⚠ &bHas ganado &5&lHuevo de dragon'
+    '21':
+      DisplayName: '&6&l⚠&8&kii&6&lPremio&8&kii&6&l⚠ &3&lMadera de acacia'
+      DisplayItem: '162'
+      DisplayAmount: 1
+      Lore:
+      - '&bPremio madera'
+      - '&6&lChance: &b&l20%'
+      MaxRange: 100
+      Chance: 20
+      Firework: true
+      Glowing: false
+      Items:
+      - Item:162, Amount:64
+      Commands:
+      - broadcast &6&l⚠&8&kii&6&lCajas misteriosas&8&kii&6&l⚠ &6&l%Player% &eha ganado &3&l[Madera acacia]
+      Messages:
+      - '&6&l⚠&8&kii&6&lCaja basica&8&kii&6&l⚠ &bHas ganado &3&lMadera acacia'
+    '22':
+      DisplayName: '&6&l⚠&8&kii&6&lPremio&8&kii&6&l⚠ &4&lManzanas de oro'
+      DisplayItem: '322:1'
+      DisplayAmount: 6
+      Lore:
+      - '&bPremio manzanas de oro'
+      - '&6&lChance: &b&l20%'
+      MaxRange: 100
+      Chance: 20
+      Firework: true
+      Glowing: false
+      Items:
+      - Item:322:1, Amount:6
+      Commands:
+      - broadcast &6&l⚠&8&kii&6&lCajas misteriosas&8&kii&6&l⚠ &6&l%Player% &eha ganado &4&l[Manzanas de oro]
+      Messages:
+      - '&6&l⚠&8&kii&6&lCaja basica&8&kii&6&l⚠ &bHas ganado &4&lManzanas de oro'
+    '23':
+      DisplayName: '&6&l⚠&8&kii&6&lPremio&8&kii&6&l⚠ &2&lLibrerias'
+      DisplayItem: '47'
+      DisplayAmount: 6
+      Lore:
+      - '&bPremio librerias'
+      - '&6&lChance: &b&l30%'
+      MaxRange: 100
+      Chance: 30
+      Firework: true
+      Glowing: false
+      Items:
+      - Item:47, Amount:10
+      Commands:
+      - broadcast &6&l⚠&8&kii&6&lCajas misteriosas&8&kii&6&l⚠ &6&l%Player% &eha ganado &2&l[Librerias]
+      Messages:
+      - '&6&l⚠&8&kii&6&lCaja basica&8&kii&6&l⚠ &bHas ganado &2&lLibrerias'
+    '24':
+      DisplayName: '&6&l⚠&8&kii&6&lPremio&8&kii&6&l⚠ &8&lMicelio'
+      DisplayItem: '110'
+      DisplayAmount: 10
+      Lore:
+      - '&bPremio Micelio'
+      - '&6&lChance: &b&l20%'
+      MaxRange: 100
+      Chance: 20
+      Firework: true
+      Glowing: false
+      Items:
+      - Item:110, Amount:10
+      Commands:
+      - broadcast &6&l⚠&8&kii&6&lCajas misteriosas&8&kii&6&l⚠ &6&l%Player% &eha ganado &8&l[Micelio]
+      Messages:
+      - '&6&l⚠&8&kii&6&lCaja basica&8&kii&6&l⚠ &bHas ganado &8&lMicelio'
+    '25':
+      DisplayName: '&6&l⚠&8&kii&6&lPremio&8&kii&6&l⚠ &a&lMena de esmeralda'
+      DisplayItem: '129'
+      DisplayAmount: 6
+      Lore:
+      - '&bPremio Esmeraldas'
+      - '&6&lChance: &b&l15%'
+      MaxRange: 100
+      Chance: 15
+      Firework: true
+      Glowing: false
+      Items:
+      - Item:129, Amount:6
+      Commands:
+      - broadcast &6&l⚠&8&kii&6&lCajas misteriosas&8&kii&6&l⚠ &6&l%Player% &eha ganado &a&l[Menas de esmeralda]
+      Messages:
+      - '&6&l⚠&8&kii&6&lCaja basica&8&kii&6&l⚠ &bHas ganado &a&lMenas de esmeralda'
+    '26':
+      DisplayName: '&6&l⚠&8&kii&6&lPremio&8&kii&6&l⚠ &b&lMena de diamante'
+      DisplayItem: '56'
+      DisplayAmount: 8
+      Lore:
+      - '&bPremio Diamante'
+      - '&6&lChance: &b&l5%'
+      MaxRange: 100
+      Chance: 5
+      Firework: true
+      Glowing: false
+      Items:
+      - Item:56, Amount:8
+      Commands:
+      - broadcast &6&l⚠&8&kii&6&lCajas misteriosas&8&kii&6&l⚠ &6&l%Player% &eha ganado &b&l[Menas de diamante]
+      Messages:
+      - '&6&l⚠&8&kii&6&lCaja basica&8&kii&6&l⚠ &bHas ganado &b&lMenas de diamante'
+    '27':
+      DisplayName: '&6&l⚠&8&kii&6&lPremio&8&kii&6&l⚠ &f&lSpawner de llamas'
+      DisplayItem: '52'
+      DisplayAmount: 1
+      Lore:
+      - '&bPremio mob spawner'
+      - '&6&lChance: &b&l5%'
+      MaxRange: 100
+      Chance: 5
+      Firework: true
+      Glowing: false
+      Commands:
+      - broadcast &6&l⚠&8&kii&6&lCajas misteriosas&8&kii&6&l⚠ &6&l%Player% &eha ganado &f[Spawner de llamas]
+      - give %Player% 52:103 1
+      Messages:
+      - '&6&l⚠&8&kii&6&lCaja basica&8&kii&6&l⚠ &bHas ganado &f&lSpawner de llamas'

@@ -1,0 +1,29 @@
+b1:
+  location: LobbyLI, 9.500, 16.000, -8.500
+  lines:
+  - '&aClick to open rewards'
+  - You have 1 reward
+b2:
+  location: LobbyLI, 9.700, 14.904, 5.553
+  lines:
+  - '&aClick to open rewards'
+  - You have 1 reward
+cube:
+  location: LobbyLI, -4.333, 14.865, -9.384
+  lines:
+  - '&aClick to open a Cubelet!'
+cube2:
+  location: LobbyLI, -4.658, 14.865, 6.494
+  lines:
+  - '&aClick to open a Cubelet!'
+maps2:
+  location: LobbyLI, 7.509, 16.600, -11.560
+  lines:
+  - '&e&lLucky Island'
+  - '&7Kits + Habilidades'
+  - ' '
+  - '&dClick Izquierdo'
+  - '&7Partida Random'
+  - ' '
+  - '&dClick Derecho'
+  - '&7Seleccionar Mapa'

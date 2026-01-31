@@ -1,0 +1,656 @@
+Hats:
+  Hamburger:
+    Name: '&eHamburger Hat'
+    Credits: 12
+    Enabled: true
+    Lore: ''
+  Chocolate Donut:
+    Name: '&eChocolate Donut Hat'
+    Credits: 15
+    Enabled: true
+    Lore: ''
+  Sandwich:
+    Name: '&eSandwich Hat'
+    Credits: 15
+    Enabled: true
+    Lore: ''
+  Computer:
+    Name: '&eComputer Hat'
+    Credits: 12
+    Enabled: true
+    Lore: ''
+  Gold Steve:
+    Name: '&eGold Steve Hat'
+    Credits: 15
+    Enabled: true
+    Lore: ''
+  Diamond Steve:
+    Name: '&eDiamond Steve Hat'
+    Credits: 18
+    Enabled: true
+    Lore: ''
+  Emerald Steve:
+    Name: '&eEmerald Steve Hat'
+    Credits: 20
+    Enabled: true
+    Lore: ''
+  Scared:
+    Name: '&eScared Hat'
+    Credits: 8
+    Enabled: true
+    Lore: ''
+  Angel:
+    Name: '&eAngel Hat'
+    Credits: 8
+    Enabled: true
+    Lore: ''
+  Embarrassed:
+    Name: '&eEmbarrassed Hat'
+    Credits: 8
+    Enabled: true
+    Lore: ''
+  Sad:
+    Name: '&eSad Hat'
+    Credits: 8
+    Enabled: true
+    Lore: ''
+  Cool:
+    Name: '&eCool Hat'
+    Credits: 8
+    Enabled: true
+    Lore: ''
+  Surprised:
+    Name: '&eSurprised Hat'
+    Credits: 8
+    Enabled: true
+    Lore: ''
+  Dead:
+    Name: '&eDead Hat'
+    Credits: 8
+    Enabled: true
+    Lore: ''
+  Cry:
+    Name: '&eCry Hat'
+    Credits: 8
+    Enabled: true
+    Lore: ''
+  Grin:
+    Name: '&eGrin Hat'
+    Credits: 8
+    Enabled: true
+    Lore: ''
+  Wink:
+    Name: '&eWink Hat'
+    Credits: 8
+    Enabled: true
+    Lore: ''
+  Derp:
+    Name: '&eDerp Hat'
+    Credits: 8
+    Enabled: true
+    Lore: ''
+  Mustache:
+    Name: '&eMustache Hat'
+    Credits: 8
+    Enabled: true
+    Lore: ''
+  Big Smile:
+    Name: '&eBig Smile Hat'
+    Credits: 8
+    Enabled: true
+    Lore: ''
+  Smile:
+    Name: '&eSmile Hat'
+    Credits: 8
+    Enabled: true
+    Lore: ''
+  Netherlands:
+    Name: '&eNetherlands Hat'
+    Credits: 15
+    Enabled: true
+    Lore: ''
+  Norway:
+    Name: '&eNorway Hat'
+    Credits: 15
+    Enabled: true
+    Lore: ''
+  Sweden:
+    Name: '&eSweden Hat'
+    Credits: 15
+    Enabled: true
+    Lore: ''
+  Chile:
+    Name: '&eChile Hat'
+    Credits: 15
+    Enabled: true
+    Lore: ''
+  Monaco:
+    Name: '&eMonaco Hat'
+    Credits: 15
+    Enabled: true
+    Lore: ''
+  Canada:
+    Name: '&eCanada Hat'
+    Credits: 15
+    Enabled: true
+    Lore: ''
+  United States:
+    Name: '&eUnited States Hat'
+    Credits: 15
+    Enabled: true
+    Lore: ''
+  Italy:
+    Name: '&eItaly Hat'
+    Credits: 15
+    Enabled: true
+    Lore: ''
+  England:
+    Name: '&eEngland Hat'
+    Credits: 15
+    Enabled: true
+    Lore: ''
+  Germany:
+    Name: '&eGermany Hat'
+    Credits: 15
+    Enabled: true
+    Lore: ''
+  Singapore:
+    Name: '&eSingapore Hat'
+    Credits: 15
+    Enabled: true
+    Lore: ''
+  France:
+    Name: '&eFrance Hat'
+    Credits: 15
+    Enabled: true
+    Lore: ''
+  Letter-A:
+    Name: '&e''''A'''' Hat'
+    Credits: 7
+    Enabled: true
+    Lore: ''
+  Letter-B:
+    Name: '&e''''B'''' Hat'
+    Credits: 7
+    Enabled: true
+    Lore: ''
+  Letter-C:
+    Name: '&e''''C'''' Hat'
+    Credits: 7
+    Enabled: true
+    Lore: ''
+  Letter-D:
+    Name: '&e''''D'''' Hat'
+    Credits: 7
+    Enabled: true
+    Lore: ''
+  Letter-E:
+    Name: '&e''''E'''' Hat'
+    Credits: 7
+    Enabled: true
+    Lore: ''
+  Letter-F:
+    Name: '&e''''F'''' Hat'
+    Credits: 7
+    Enabled: true
+    Lore: ''
+  Letter-G:
+    Name: '&e''''G'''' Hat'
+    Credits: 7
+    Enabled: true
+    Lore: ''
+  Letter-H:
+    Name: '&e''''H'''' Hat'
+    Credits: 7
+    Enabled: true
+    Lore: ''
+  Letter-I:
+    Name: '&e''''I'''' Hat'
+    Credits: 7
+    Enabled: true
+    Lore: ''
+  Letter-J:
+    Name: '&e''''J'''' Hat'
+    Credits: 7
+    Enabled: true
+    Lore: ''
+  Letter-K:
+    Name: '&e''''K'''' Hat'
+    Credits: 7
+    Enabled: true
+    Lore: ''
+  Letter-L:
+    Name: '&e''''L'''' Hat'
+    Credits: 7
+    Enabled: true
+    Lore: ''
+  Letter-M:
+    Name: '&e''''M'''' Hat'
+    Credits: 7
+    Enabled: true
+    Lore: ''
+  Letter-N:
+    Name: '&e''''N'''' Hat'
+    Credits: 7
+    Enabled: true
+    Lore: ''
+  Letter-O:
+    Name: '&e''''O'''' Hat'
+    Credits: 7
+    Enabled: true
+    Lore: ''
+  Letter-P:
+    Name: '&e''''P'''' Hat'
+    Credits: 7
+    Enabled: true
+    Lore: ''
+  Letter-Q:
+    Name: '&e''''Q'''' Hat'
+    Credits: 7
+    Enabled: true
+    Lore: ''
+  Letter-R:
+    Name: '&e''''R'''' Hat'
+    Credits: 7
+    Enabled: true
+    Lore: ''
+  Letter-S:
+    Name: '&e''''S'''' Hat'
+    Credits: 7
+    Enabled: true
+    Lore: ''
+  Letter-T:
+    Name: '&e''''T'''' Hat'
+    Credits: 7
+    Enabled: true
+    Lore: ''
+  Letter-U:
+    Name: '&e''''U'''' Hat'
+    Credits: 7
+    Enabled: true
+    Lore: ''
+  Letter-V:
+    Name: '&e''''V'''' Hat'
+    Credits: 7
+    Enabled: true
+    Lore: ''
+  Letter-W:
+    Name: '&e''''W'''' Hat'
+    Credits: 7
+    Enabled: true
+    Lore: ''
+  Letter-X:
+    Name: '&e''''X'''' Hat'
+    Credits: 7
+    Enabled: true
+    Lore: ''
+  Letter-Y:
+    Name: '&e''''Y'''' Hat'
+    Credits: 7
+    Enabled: true
+    Lore: ''
+  Letter-Z:
+    Name: '&e''''Z'''' Hat'
+    Credits: 7
+    Enabled: true
+    Lore: ''
+  Number-0:
+    Name: '&e''''0'''' Hat'
+    Credits: 7
+    Enabled: true
+    Lore: ''
+  Number-1:
+    Name: '&e''''1'''' Hat'
+    Credits: 7
+    Enabled: true
+    Lore: ''
+  Number-2:
+    Name: '&e''''2'''' Hat'
+    Credits: 7
+    Enabled: true
+    Lore: ''
+  Number-3:
+    Name: '&e''''3'''' Hat'
+    Credits: 7
+    Enabled: true
+    Lore: ''
+  Number-4:
+    Name: '&e''''4'''' Hat'
+    Credits: 7
+    Enabled: true
+    Lore: ''
+  Number-5:
+    Name: '&e''''5'''' Hat'
+    Credits: 7
+    Enabled: true
+    Lore: ''
+  Number-6:
+    Name: '&e''''6'''' Hat'
+    Credits: 7
+    Enabled: true
+    Lore: ''
+  Number-7:
+    Name: '&e''''7'''' Hat'
+    Credits: 7
+    Enabled: true
+    Lore: ''
+  Number-8:
+    Name: '&e''''8'''' Hat'
+    Credits: 7
+    Enabled: true
+    Lore: ''
+  Number-9:
+    Name: '&e''''9'''' Hat'
+    Credits: 7
+    Enabled: true
+    Lore: ''
+  Symbol-Question:
+    Name: '&e''''?'''' Hat'
+    Credits: 7
+    Enabled: true
+    Lore: ''
+  Symbol-Exclamation:
+    Name: '&e''''!'''' Hat'
+    Credits: 7
+    Enabled: true
+    Lore: ''
+  Blaze:
+    Name: '&eBlaze Hat'
+    Credits: 12
+    Enabled: true
+    Lore: ''
+  Enderman:
+    Name: '&eEnderman Hat'
+    Credits: 12
+    Enabled: true
+    Lore: ''
+  Slime:
+    Name: '&eSlime Hat'
+    Credits: 12
+    Enabled: true
+    Lore: ''
+  Ocelot:
+    Name: '&eOcelot Hat'
+    Credits: 12
+    Enabled: true
+    Lore: ''
+  Ender Dragon:
+    Name: '&eEnder Dragon Hat'
+    Credits: 18
+    Enabled: true
+    Lore: ''
+  Cave Spider:
+    Name: '&eCave Spider Hat'
+    Credits: 12
+    Enabled: true
+    Lore: ''
+  Pig Zombie:
+    Name: '&ePig Zombie Hat'
+    Credits: 12
+    Enabled: true
+    Lore: ''
+  Chicken:
+    Name: '&eChicken Hat'
+    Credits: 12
+    Enabled: true
+    Lore: ''
+  Pig:
+    Name: '&ePig Hat'
+    Credits: 12
+    Enabled: true
+    Lore: ''
+  Cow:
+    Name: '&eCow Hat'
+    Credits: 12
+    Enabled: true
+    Lore: ''
+  Squid:
+    Name: '&eSquid Hat'
+    Credits: 20
+    Enabled: true
+    Lore: ''
+  Horse:
+    Name: '&eHorse Hat'
+    Credits: 15
+    Enabled: true
+    Lore: ''
+  Bird:
+    Name: '&eBird Hat'
+    Credits: 12
+    Enabled: true
+    Lore: ''
+  Poke Ball:
+    Name: '&ePoke Ball Hat'
+    Credits: 12
+    Enabled: true
+    Lore: ''
+  Mario:
+    Name: '&eMario Hat'
+    Credits: 8
+    Enabled: true
+    Lore: ''
+  Freddy Fazbear:
+    Name: '&eFreddy Fazbear Hat'
+    Credits: 12
+    Enabled: true
+    Lore: ''
+  Bonnie:
+    Name: '&eBonnie Hat'
+    Credits: 12
+    Enabled: true
+    Lore: ''
+  Jake:
+    Name: '&eJake Hat'
+    Credits: 7
+    Enabled: true
+    Lore: ''
+  Doge:
+    Name: '&eDoge Hat'
+    Credits: 9
+    Enabled: true
+    Lore: ''
+  Polar Bear:
+    Name: '&ePolar Bear Hat'
+    Credits: 12
+    Enabled: true
+    Lore: ''
+  Koala:
+    Name: '&eKoala Hat'
+    Credits: 9
+    Enabled: true
+    Lore: ''
+  Bee:
+    Name: '&eBee Hat'
+    Credits: 7
+    Enabled: true
+    Lore: ''
+  Clownfish:
+    Name: '&eClownfish Hat'
+    Credits: 7
+    Enabled: true
+    Lore: ''
+  Ferret:
+    Name: '&eFerret Hat'
+    Credits: 9
+    Enabled: true
+    Lore: ''
+  Walrus:
+    Name: '&eWalrus Hat'
+    Credits: 12
+    Enabled: true
+    Lore: ''
+  Monkey:
+    Name: '&eMonkey Hat'
+    Credits: 12
+    Enabled: true
+    Lore: ''
+  Cactus:
+    Name: '&eCactus Hat'
+    Credits: 7
+    Enabled: true
+    Lore: ''
+  Duck:
+    Name: '&eDuck Hat'
+    Credits: 12
+    Enabled: true
+    Lore: ''
+  Earth:
+    Name: '&eEarth Hat'
+    Credits: 9
+    Enabled: true
+    Lore: ''
+  Snowglobe:
+    Name: '&eSnowglobe Hat'
+    Credits: 12
+    Enabled: true
+    Lore: ''
+  Toaster:
+    Name: '&eToaster Hat'
+    Credits: 12
+    Enabled: true
+    Lore: ''
+  Cheese:
+    Name: '&eCheese Hat'
+    Credits: 15
+    Enabled: true
+    Lore: ''
+  Mars:
+    Name: '&eMars Hat'
+    Credits: 15
+    Enabled: true
+    Lore: ''
+  Penguin:
+    Name: '&ePenguin Hat'
+    Credits: 12
+    Enabled: true
+    Lore: ''
+  Elephant:
+    Name: '&eElephant Hat'
+    Credits: 12
+    Enabled: true
+    Lore: ''
+  Astronaut:
+    Name: '&eAstronaut Hat'
+    Credits: 15
+    Enabled: true
+    Lore: ''
+  Clown:
+    Name: '&eClown Hat'
+    Credits: 15
+    Enabled: true
+    Lore: ''
+  Otter:
+    Name: '&eOtter Hat'
+    Credits: 20
+    Enabled: true
+    Lore: ''
+  Mummy:
+    Name: '&eMummy Hat'
+    Credits: 20
+    Enabled: true
+    Lore: ''
+  Orc:
+    Name: '&eOrc Hat'
+    Credits: 18
+    Enabled: true
+    Lore: ''
+  Minotaur:
+    Name: '&eMinotaur Hat'
+    Credits: 18
+    Enabled: true
+    Lore: ''
+  Demon Knight:
+    Name: '&eDemon Knight Hat'
+    Credits: 21
+    Enabled: true
+    Lore: ''
+  White Wizard:
+    Name: '&eWhite Wizard Hat'
+    Credits: 15
+    Enabled: true
+    Lore: ''
+  Miner:
+    Name: '&eMiner Hat'
+    Credits: 15
+    Enabled: true
+    Lore: ''
+  Monk:
+    Name: '&eMonk Hat'
+    Credits: 15
+    Enabled: true
+    Lore: ''
+  Wood Elf:
+    Name: '&eWood Elf Hat'
+    Credits: 15
+    Enabled: true
+    Lore: ''
+  Pirate:
+    Name: '&ePirate Hat'
+    Credits: 18
+    Enabled: true
+    Lore: ''
+  Odin:
+    Name: '&eOdin Hat'
+    Credits: 18
+    Enabled: true
+    Lore: ''
+  Ghost:
+    Name: '&eGhost Hat'
+    Credits: 20
+    Enabled: true
+    Lore: ''
+  Scarecrow:
+    Name: '&eScarecrow Hat'
+    Credits: 20
+    Enabled: true
+    Lore: ''
+  Fox:
+    Name: '&eFox Hat'
+    Credits: 18
+    Enabled: true
+    Lore: ''
+  Ghast:
+    Name: '&eGhast Hat'
+    Credits: 25
+    Enabled: true
+    Lore: ''
+  Candy Cane:
+    Name: '&eCandy Cane Hat'
+    Credits: 25
+    Enabled: true
+    Lore: ''
+  Pug:
+    Name: '&ePug Hat'
+    Credits: 18
+    Enabled: true
+    Lore: ''
+  Owl:
+    Name: '&eOwl Hat'
+    Credits: 20
+    Enabled: true
+    Lore: ''
+  Panda:
+    Name: '&ePanda Hat'
+    Credits: 20
+    Enabled: true
+    Lore: ''
+  Sloth:
+    Name: '&eSloth Hat'
+    Credits: 25
+    Enabled: true
+    Lore: ''
+  Gorilla:
+    Name: '&eGorilla Hat'
+    Credits: 25
+    Enabled: true
+    Lore: ''
+  Snowman:
+    Name: '&eSnowman Hat'
+    Credits: 23
+    Enabled: true
+    Lore: ''
+  Reindeer:
+    Name: '&eReindeer Hat'
+    Credits: 23
+    Enabled: true
+    Lore: ''

@@ -1,0 +1,21 @@
+timestamps:
+  lastteleport: 1508177615912
+  login: 1508177617010
+  logout: 1508173338486
+lastlocation:
+  world: Halloween
+  x: 2000.5
+  y: 46.0
+  z: -3.5
+  yaw: 178.7905
+  pitch: -4.6176023
+lastAccountName: DrRickyRB
+ipAddress: 127.0.0.1
+logoutlocation:
+  world: Halloween
+  x: 2000.5
+  y: 46.0
+  z: -3.5
+  yaw: 178.7905
+  pitch: -4.6176023
+afk: false

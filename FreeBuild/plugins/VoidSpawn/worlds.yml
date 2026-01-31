@@ -1,0 +1,10 @@
+version: 1
+Skywars:
+  spawn:
+    x: -28.522650813239718
+    y: 68.0
+    z: 5.292591575866374
+    pitch: -0.500848
+    yaw: 182.4707
+    world: Skywars
+  mode: Spawn

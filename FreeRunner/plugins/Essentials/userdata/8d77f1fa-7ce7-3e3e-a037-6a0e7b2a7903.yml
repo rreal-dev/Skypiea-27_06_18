@@ -1,0 +1,22 @@
+timestamps:
+  lastteleport: 1529080698272
+  login: 1529080698416
+  logout: 1529080857469
+lastlocation:
+  world: Lobby
+  x: 314.58634349488295
+  y: 86.73901678930444
+  z: 147.88331491040563
+  yaw: 135.30972
+  pitch: 63.69054
+lastAccountName: vatikin
+ipAddress: 192.168.1.40
+nickname: "\xa79\xa7lWoozlPro"
+logoutlocation:
+  world: Lobby
+  x: 332.9659866712018
+  y: 97.84821269856445
+  z: 248.50282731540858
+  yaw: 18.179037
+  pitch: 88.58193
+afk: false

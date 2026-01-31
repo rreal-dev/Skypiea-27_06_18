@@ -1,0 +1,112 @@
+2017-06-03 21:50:52 [INFORMACIÓN] [Multiverse-Core] - Version 2.4-b527 (API v14) Enabled - By Rigby, fernferret, lithium3141 and main--
+2017-06-03 21:50:52 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Lobby' - Env: NORMAL - Type: FLAT & seed: -6030130635019614927
+2017-06-03 21:50:52 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Lobby' - Env: NORMAL - Type: FLAT & seed: -6030130635019614927
+2017-06-03 21:50:52 [INFORMACIÓN] [Multiverse-Core] 1 - World(s) loaded.
+2017-06-03 23:53:08 [INFORMACIÓN] [Multiverse-Core] - Version 2.4-b527 (API v14) Enabled - By Rigby, fernferret, lithium3141 and main--
+2017-06-03 23:53:08 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Lobby' - Env: NORMAL - Type: FLAT & seed: -6030130635019614927
+2017-06-03 23:53:08 [INFORMACIÓN] [Multiverse-Core] 1 - World(s) loaded.
+2017-06-04 00:05:27 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - '1' - Env: NORMAL - Type: null
+2017-06-04 00:06:07 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Lobby' - Env: NORMAL - Type: FLAT & seed: -6030130635019614927
+2017-06-04 00:06:08 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - '1' - Env: NORMAL - Type: FLAT & seed: 0
+2017-06-04 00:06:08 [INFORMACIÓN] [Multiverse-Core] 2 - World(s) loaded.
+2017-06-04 07:54:01 [INFORMACIÓN] [Multiverse-Core] - Version 2.4-b527 (API v14) Enabled - By Rigby, fernferret, lithium3141 and main--
+2017-06-04 07:54:01 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Lobby' - Env: NORMAL - Type: FLAT & seed: -6030130635019614927
+2017-06-04 07:54:01 [ADVERTENCIA] [Multiverse-Core] Spawn location from world.dat file was unsafe. Adjusting...
+2017-06-04 07:54:01 [ADVERTENCIA] [Multiverse-Core] Original Location: X: -44 Y: 47 Z: -18 P: 0 Y: 0 
+2017-06-04 07:54:01 [INFORMACIÓN] [Multiverse-Core] New Spawn for 'Lobby' is Located at: Lobby:-42,50,47,00,-17,50:0,00:0,00
+2017-06-04 07:54:01 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - '1' - Env: NORMAL - Type: FLAT & seed: 0
+2017-06-04 07:54:02 [ADVERTENCIA] [Multiverse-Core] Spawn location from world.dat file was unsafe. Adjusting...
+2017-06-04 07:54:02 [ADVERTENCIA] [Multiverse-Core] Original Location: X: 0 Y: 0 Z: 0 P: 0 Y: 0 
+2017-06-04 07:54:02 [INFORMACIÓN] [Multiverse-Core] New Spawn for '1' is Located at: 1:1,50,4,00,0,50:0,00:0,00
+2017-06-04 07:54:03 [INFORMACIÓN] [Multiverse-Core] 2 - World(s) loaded.
+2017-06-04 08:03:24 [INFORMACIÓN] [Multiverse-Core] - Version 2.4-b527 (API v14) Enabled - By Rigby, fernferret, lithium3141 and main--
+2017-06-04 08:03:24 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Lobby' - Env: NORMAL - Type: FLAT & seed: 0
+2017-06-04 08:03:25 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - '1' - Env: NORMAL - Type: FLAT & seed: 0
+2017-06-04 08:03:25 [INFORMACIÓN] [Multiverse-Core] 2 - World(s) loaded.
+2017-06-04 08:37:40 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Map1' - Env: NORMAL - Type: null
+2017-06-04 08:38:11 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Lobby' - Env: NORMAL - Type: FLAT & seed: 0
+2017-06-04 08:38:11 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - '1' - Env: NORMAL - Type: FLAT & seed: 0
+2017-06-04 08:38:11 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Map1' - Env: NORMAL - Type: FLAT & seed: 0
+2017-06-04 08:38:11 [INFORMACIÓN] [Multiverse-Core] 3 - World(s) loaded.
+2017-06-04 08:47:48 [INFORMACIÓN] [Multiverse-Core] - Version 2.4-b527 (API v14) Enabled - By Rigby, fernferret, lithium3141 and main--
+2017-06-04 08:47:49 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Lobby' - Env: NORMAL - Type: FLAT & seed: 0
+2017-06-04 08:47:49 [INFORMACIÓN] [Multiverse-Core] 1 - World(s) loaded.
+2017-06-04 08:49:39 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Map1' - Env: NORMAL - Type: null
+2017-06-04 08:50:06 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Lobby' - Env: NORMAL - Type: FLAT & seed: 0
+2017-06-04 08:50:06 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Map1' - Env: NORMAL - Type: FLAT & seed: 0
+2017-06-04 08:50:06 [INFORMACIÓN] [Multiverse-Core] 2 - World(s) loaded.
+2017-06-04 09:01:47 [INFORMACIÓN] [Multiverse-Core] - Version 2.4-b527 (API v14) Enabled - By Rigby, fernferret, lithium3141 and main--
+2017-06-04 09:01:47 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Lobby' - Env: NORMAL - Type: FLAT & seed: 0
+2017-06-04 09:01:47 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Map1' - Env: NORMAL - Type: FLAT & seed: 0
+2017-06-04 09:01:47 [INFORMACIÓN] [Multiverse-Core] 2 - World(s) loaded.
+2017-06-04 09:48:03 [INFORMACIÓN] [Multiverse-Core] - Version 2.4-b527 (API v14) Enabled - By Rigby, fernferret, lithium3141 and main--
+2017-06-04 09:48:03 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Lobby' - Env: NORMAL - Type: FLAT & seed: 0
+2017-06-04 09:48:03 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Map1' - Env: NORMAL - Type: FLAT & seed: 0
+2017-06-04 09:48:04 [INFORMACIÓN] [Multiverse-Core] 2 - World(s) loaded.
+2017-06-04 09:53:45 [INFORMACIÓN] [Multiverse-Core] - Version 2.4-b527 (API v14) Enabled - By Rigby, fernferret, lithium3141 and main--
+2017-06-04 09:53:45 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Lobby' - Env: NORMAL - Type: FLAT & seed: 0
+2017-06-04 09:53:45 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Map1' - Env: NORMAL - Type: FLAT & seed: 0
+2017-06-04 09:53:45 [INFORMACIÓN] [Multiverse-Core] 2 - World(s) loaded.
+2017-06-04 10:32:36 [INFORMACIÓN] [Multiverse-Core] - Version 2.4-b527 (API v14) Enabled - By Rigby, fernferret, lithium3141 and main--
+2017-06-04 10:32:36 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Lobby' - Env: NORMAL - Type: FLAT & seed: 0
+2017-06-04 10:32:36 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Map1' - Env: NORMAL - Type: FLAT & seed: 0
+2017-06-04 10:32:36 [INFORMACIÓN] [Multiverse-Core] 2 - World(s) loaded.
+2017-06-04 10:47:19 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Map2' - Env: NORMAL - Type: null
+2017-06-04 10:49:00 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Lobby' - Env: NORMAL - Type: FLAT & seed: 0
+2017-06-04 10:49:00 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Map1' - Env: NORMAL - Type: FLAT & seed: 0
+2017-06-04 10:49:00 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Map2' - Env: NORMAL - Type: FLAT & seed: 0
+2017-06-04 10:49:01 [INFORMACIÓN] [Multiverse-Core] 3 - World(s) loaded.
+2017-06-04 11:42:54 [INFORMACIÓN] [Multiverse-Core] - Version 2.4-b527 (API v14) Enabled - By Rigby, fernferret, lithium3141 and main--
+2017-06-04 11:42:54 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Lobby' - Env: NORMAL - Type: FLAT & seed: 0
+2017-06-04 11:42:54 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Map1' - Env: NORMAL - Type: FLAT & seed: 0
+2017-06-04 11:42:55 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Map2' - Env: NORMAL - Type: FLAT & seed: 0
+2017-06-04 11:42:55 [INFORMACIÓN] [Multiverse-Core] 3 - World(s) loaded.
+2017-06-04 11:44:03 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Map3' - Env: NORMAL - Type: null
+2017-06-04 16:57:06 [INFORMACIÓN] [Multiverse-Core] - Version 2.4-b527 (API v14) Enabled - By Rigby, fernferret, lithium3141 and main--
+2017-06-04 16:57:06 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Lobby' - Env: NORMAL - Type: FLAT & seed: 0
+2017-06-04 16:57:06 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Map1' - Env: NORMAL - Type: FLAT & seed: 0
+2017-06-04 16:57:06 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Map2' - Env: NORMAL - Type: FLAT & seed: 0
+2017-06-04 16:57:07 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Map3' - Env: NORMAL - Type: FLAT & seed: 0
+2017-06-04 16:57:08 [INFORMACIÓN] [Multiverse-Core] 4 - World(s) loaded.
+2018-06-23 18:24:48 [INFORMACIÓN] [Multiverse-Core] - Version 2.4-b527 (API v14) Enabled - By Rigby, fernferret, lithium3141 and main--
+2018-06-23 18:24:48 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Lobby' - Env: NORMAL - Type: FLAT & seed: 0
+2018-06-23 18:24:48 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Map1' - Env: NORMAL - Type: FLAT & seed: 0
+2018-06-23 18:24:48 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Map2' - Env: NORMAL - Type: FLAT & seed: 0
+2018-06-23 18:24:49 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Map3' - Env: NORMAL - Type: FLAT & seed: 0
+2018-06-23 18:24:49 [INFORMACIÓN] [Multiverse-Core] 4 - World(s) loaded.
+2018-06-23 18:27:42 [INFORMACIÓN] [Multiverse-Core] - Version 2.4-b527 (API v14) Enabled - By Rigby, fernferret, lithium3141 and main--
+2018-06-23 18:27:42 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Lobby' - Env: NORMAL - Type: FLAT & seed: 0
+2018-06-23 18:27:42 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Map1' - Env: NORMAL - Type: FLAT & seed: 0
+2018-06-23 18:27:42 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Map2' - Env: NORMAL - Type: FLAT & seed: 0
+2018-06-23 18:27:42 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Map3' - Env: NORMAL - Type: FLAT & seed: 0
+2018-06-23 18:27:43 [INFORMACIÓN] [Multiverse-Core] 4 - World(s) loaded.
+2018-06-23 18:36:56 [INFORMACIÓN] [Multiverse-Core] - Version 2.4-b527 (API v14) Enabled - By Rigby, fernferret, lithium3141 and main--
+2018-06-23 18:36:56 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Lobby' - Env: NORMAL - Type: FLAT & seed: 0
+2018-06-23 18:36:56 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Map1' - Env: NORMAL - Type: FLAT & seed: 0
+2018-06-23 18:36:56 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Map2' - Env: NORMAL - Type: FLAT & seed: 0
+2018-06-23 18:36:56 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Map3' - Env: NORMAL - Type: FLAT & seed: 0
+2018-06-23 18:36:57 [INFORMACIÓN] [Multiverse-Core] 4 - World(s) loaded.
+2018-06-23 18:47:39 [INFORMACIÓN] [Multiverse-Core] - Version 2.4-b527 (API v14) Enabled - By Rigby, fernferret, lithium3141 and main--
+2018-06-23 18:47:39 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Lobby' - Env: NORMAL - Type: FLAT & seed: 0
+2018-06-23 18:47:39 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Map1' - Env: NORMAL - Type: FLAT & seed: 0
+2018-06-23 18:47:39 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Map2' - Env: NORMAL - Type: FLAT & seed: 0
+2018-06-23 18:47:39 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Map3' - Env: NORMAL - Type: FLAT & seed: 0
+2018-06-23 18:47:40 [INFORMACIÓN] [Multiverse-Core] 4 - World(s) loaded.
+2018-06-23 18:55:33 [INFORMACIÓN] [Multiverse-Core] - Version 2.4-b527 (API v14) Enabled - By Rigby, fernferret, lithium3141 and main--
+2018-06-23 18:55:33 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Lobby' - Env: NORMAL - Type: FLAT & seed: 0
+2018-06-23 18:55:33 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Map1' - Env: NORMAL - Type: FLAT & seed: 0
+2018-06-23 18:55:33 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Map2' - Env: NORMAL - Type: FLAT & seed: 0
+2018-06-23 18:55:33 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Map3' - Env: NORMAL - Type: FLAT & seed: 0
+2018-06-23 18:55:33 [INFORMACIÓN] [Multiverse-Core] 4 - World(s) loaded.
+2018-06-23 18:57:30 [INFORMACIÓN] [Multiverse-Core] - Version 2.4-b527 (API v14) Enabled - By Rigby, fernferret, lithium3141 and main--
+2018-06-23 18:57:30 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Lobby' - Env: NORMAL - Type: FLAT & seed: 0
+2018-06-23 18:57:30 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Map1' - Env: NORMAL - Type: FLAT & seed: 0
+2018-06-23 18:57:30 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Map2' - Env: NORMAL - Type: FLAT & seed: 0
+2018-06-23 18:57:30 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Map3' - Env: NORMAL - Type: FLAT & seed: 0
+2018-06-23 18:57:30 [INFORMACIÓN] [Multiverse-Core] 4 - World(s) loaded.
+2018-06-23 19:36:27 [INFORMACIÓN] [Multiverse-Core] - Version 2.4-b527 (API v14) Enabled - By Rigby, fernferret, lithium3141 and main--
+2018-06-23 19:36:27 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Lobby' - Env: NORMAL - Type: FLAT & seed: 0
+2018-06-23 19:36:27 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Map1' - Env: NORMAL - Type: FLAT & seed: 0
+2018-06-23 19:36:27 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Map2' - Env: NORMAL - Type: FLAT & seed: 0
+2018-06-23 19:36:28 [INFORMACIÓN] [Multiverse-Core] Loading World & Settings - 'Map3' - Env: NORMAL - Type: FLAT & seed: 0
+2018-06-23 19:36:28 [INFORMACIÓN] [Multiverse-Core] 4 - World(s) loaded.

@@ -1,0 +1,6 @@
+#
+#Sat Dec 20 17:43:46 CST 2014
+GameType=creative
+LinkedWorlds=
+Time=23000
+ServerName=Mc.drizzard.com

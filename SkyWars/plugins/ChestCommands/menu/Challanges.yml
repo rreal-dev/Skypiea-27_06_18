@@ -1,0 +1,64 @@
+######################
+#+                  +#
+#   MENU SETTINGS    #
+#+                  +#
+######################
+
+menu-settings:
+
+  # name - appears as the title - REQUIRED
+  name: '&aChallenges Menu'
+
+  # rows - the number of rows of the chest - REQUIRED
+  rows: 4
+
+  # command - OPTIONAL (you can remove this or set it to '')
+  command: 'cmenu'
+
+  # open-with-item - OPTIONAL (you can remove this or
+  # set the item-id/data-value to 0)
+  # In this case it will open with a book (right click)
+  open-with-item:
+    item-id: 340
+    left-click: false
+    right-click: true
+#   data-value: 0
+
+######################
+#+                  +#
+#       ITEMS        #
+#+                  +#
+######################
+
+
+Misiones:
+  COMMAND: 'op: misiones'
+  NAME: '&6Achievements'
+  LORE:
+    - '&7Check your achievements in'
+    - '&7games.'
+  ID: 384
+  KEEP-OPEN: true
+  POSITION-X: 3
+  POSITION-Y: 2
+
+Dayles:
+  COMMAND: 'op: msg {player} &6Proximamente...'
+  NAME: '&6Daily Challenges'
+  LORE:
+    - '&7Check your daily challenge'
+    - '&7status. These challenges are'
+    - '&7reset and changed every 24'
+    - 'hours.'
+  ID: diamond
+  KEEP-OPEN: true
+  POSITION-X: 7
+  POSITION-Y: 2
+
+close:
+  NAME: '&9Close Challenges'
+  LORE:
+    - '&5Go back'
+  ID: book
+  POSITION-X: 5
+  POSITION-Y: 4

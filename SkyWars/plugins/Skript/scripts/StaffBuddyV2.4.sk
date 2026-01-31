@@ -1,0 +1,1537 @@
+#-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+#
+#                 StaffBuddy V2
+#         Developed By Ruthless_Slayer
+#
+#-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+#-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+#
+#            CONFIG
+#
+#-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+options:
+#------------StaffMode Options------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+	StaffOn: &eStaffMode &8(&aEnabled&8)	
+	StaffOff: &eStaffMode &8(&cDisabled&8)	
+	
+	StaffmodeOnJoin: false
+	
+	StaffModeTag: true
+	
+#------------Report Options-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+	ReportOption1: &cKill Aura
+	ReportItem1: Diamond Sword
+	
+	ReportOption2: &aFly/Speed
+	ReportItem2: Feather
+	
+	ReportOption3: &aAutoClicker
+	ReportItem3: button
+	
+	ReportOption4: &eAutoSoup
+	ReportItem4: soup
+	
+	ReportOption5: &3AntiKnockBack
+	ReportItem5: Anvil
+	
+	ReportOption6: &bAimbot
+	ReportItem6: player head
+	
+	ReportOption7: &5Chat
+	ReportItem7: name tag
+	
+	ReportOption8: &6Other
+	ReportItem8: paper
+	
+	ReportCloseOption: &cCancel Report
+	ReportCloseItem: red wool
+	
+#-------------Report Messages---------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+	ReportSent: &aYour Report has been Filed and Sent to our Staff!
+	
+	#PlaceHolders: %Player% = Reporter | %arg 1% = Reported Player | %arg 2% = Reason
+	
+	ReportUsage: &8/&ereport &8(&ePlayer&8)
+	
+	#PlaceHolders: <%difference between a minute and {_waited}%> change 'a minute' to whatever you want the cooldown to be!
+	
+	ReportCooldown: &cCooldown &8(&e%difference between a minute and {_waited}%&8)
+	
+#---------------StaffList---------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+	Rows: 1
+	
+	title: &eStafflist
+	
+	StaffNameColor: &e
+	
+	StaffNameLore: &aOnline
+
+#-----------------Freeze------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+	Frozen1: &cYou have been frozen by %{freezer.%player%}%!
+	Frozen2: &cPlease join ts.teamspeak.net
+	Frozen3: &c&lDo NOT logout
+
+#-----------------Chat------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+	StaffChatPrefix: &8[&b!&8]
+	
+#----------------Anti-Xray---------------------------------------------------------------------------------------------------------------------------------------------------------------------
+	
+	AntiXrayNotifications: true
+	#Set to false to disable Notifications
+	
+	Y-Cord: 16
+	#Coordinate below which the plugin will check for xrayers.
+	
+	VeinsPer10Minutes: 4
+	# Diamond veines a player has to mine within 10 MINUTES to gain a Violation Level and notify Staff!
+
+#----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+	
+	xRayNotifyMSG: &7(&b!&7) &b%arg-1% &7may be using &bx-Ray&7! (&bVL&7:&b%{xrayVL.%arg-1%}%&7)
+	
+	DiamondFindMSG: &7(&b!&7) &b%player% &7has just found &bDiamonds! 
+	
+	MonsterspawnerFindMSG: &7(&b!&7) &b%player% &7has just found a &bMonster Spawner!
+	
+#----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	
+	
+	
+	
+	
+#DO NOT MODIFY ANYTHING STARTING HERE
+#----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+	
+	
+	
+	
+	
+
+	
+	
+	
+	
+	
+	
+	
+#   json.sk by RezzedUp
+#   ---
+#   Version: 1.3
+#   Updated by: NitroDK https://forums.skunity.com/users/NitroDK
+#   Requires: Skript 2.2
+#   Optional: SkQuery
+#
+#   General usage:
+#       
+#   ==> json(<recipient>, <text in json.sk format>) :: returns nothing
+#
+#           This function handles everything you could ever need regarding json.
+#           Everything is automatic with it, you just need to provide the proper json.sk notatation and someone to recieve the message!
+#
+#           --> example:
+#               set {_to} to "@a"
+#               set {_msg} to "&6Hello, this is a &ejson message&6!||ttp:&b&oSuper duper cool!||cmd:/msg RezzedUp You rock!!!!"
+#               json({_to}, {_msg})
+#
+#   ==> jsonFormat(<text in json.sk format>) :: returns text
+#
+#           The purpose of this function is to return the formatted peice of json for your own use.
+#           You can set up your own /tellraw with it
+#
+#           --> example:
+#               set {_toBeJson} to "I will return a json!||ttp:It's true!"
+#               set {_jsonText} to jsonFormat({_toBeJson})
+#               execute console command "/tellraw myUserName %{_jsonText}%"
+#
+
+#
+#   JSON.SK NOTATION:
+#   --> How to create json's!
+#
+#   <always start with normal text>||<3 letter tag>:<text>||<regular text, new json cluster>
+#                                  ^
+#                                 "||" separates each segment.
+#
+#   json.sk notation follows these rules:
+#       1. A cluster of json is formed at each regular text segment.
+#       2. There may be only one hoverable and one clickable event per cluster, otherwise things could get messy.
+#       3. Json effects are defined by a 3 letter tag at the very start of a segment, followed directly by a colon.
+#       4. "||" should only ever be used to separate each json segment.
+#
+#   Json Effect Tags:
+#       ttp:
+#        --> Tooltip, hover event
+#       cmd:
+#        --> Run command, click event
+#       sgt:
+#        --> Suggest command, click event
+#       url:
+#        --> Open url, click event
+#
+#   Example json.sk notation:
+#
+#       
+#       "Hello, this is a sample json.||ttp:&bI'm a tooltip for the first cluster.||There's no tag, so I've started a new cluster.||cmd:/ping"
+#        |_______________________________________________________________________|  |_______________________________________________________|
+#                                           |                                                                   |
+#                                   JSON Cluster #1                                                      JSON Cluster #2
+#
+#
+#       The above json.sk notation purely as their segment types:
+#
+#       "<        regular text       >||<ttp:              tooltip               >||<    regular text, starting a new cluster    >||<cmd:/command>"
+
+
+options:
+    #If you don't have SkQuery, set the option below to false.
+    skQueryEnabled: true
+    
+    jsonchar: "\U+00A7" # Don't change unless you know what you're doing...
+    
+    clrchars: "0" or "1" or "2" or "3" or "4" or "5" or "6" or "7" or "8" or "9" or "a" or "b" or "c" or "d" or "e" or "f" or "r" or "k" or "o" or "l" or "m" or "n"
+
+#
+#   FUNCTION: Replace all '&' color codes with '?'
+#   -> Usage:
+#       Used by json functions to convert color codes.
+#       It automatically returns & signs without a color code back to normal.
+#
+ 
+function jsonColor(msg: text) :: text:
+        if {_msg} is set:
+                replace all "&" in {_msg} with {@jsonchar}
+                set {_msg::*} to {_msg} split at ""
+ 
+                set {_msg} to ""
+                set {_cache} to ""
+ 
+                set {_ind} to 0
+ 
+                loop {_msg::*}:
+                        add 1 to {_ind}
+ 
+                        set {_cache} to {_msg::%{_ind}%}
+ 
+                        if {_cache} is {@jsonchar}:
+                                set {_nxt} to {_ind} + 1
+ 
+                                if {_msg::%{_nxt}%} is not {@clrchars}:
+                                        set {_cache} to "&"
+ 
+                        set {_msg} to "%{_msg}%%{_cache}%"
+ 
+                return {_msg}
+        else:
+                return "Error: No message set [jsonColor function]"
+ 
+#
+#    FUNCTION: Replace all json-breaking characters
+#    -> Usage:
+#            Used by json functions to avoid errors.
+#            Allows usage of quotes in your json.
+#
+ 
+function jsonSanitize(msg: text) :: text:
+        if {_msg} is set:
+ 
+                replace all "'" in {_msg} with "\\'"
+                replace all """" in {_msg} with "\\"""
+ 
+                if {@skQueryEnabled} is true:
+                        replace all "%%nl%%" in {_msg} with "%nl%"
+ 
+                return {_msg}
+        else:
+                return "Error: No message set [jsonColor function]"
+ 
+#
+#    FUNCTION: Reformat a json.sk notation string into /tellraw json
+#    -> Usage:
+#            See the top of this skript, listed under general usage.
+#
+ 
+function jsonFormat(msg: text) :: text:
+        set {_msg} to jsonColor({_msg})
+        set {_lines::*} to {_msg} split at "||"
+ 
+        # - -- --- ---- -----> }==========={ <----- ---- --- -- -
+        #                                           Json builder:
+        # - -- --- ---- -----> }==========={ <----- ---- --- -- -
+ 
+        set {_clusters} to 0
+ 
+        loop {_lines::*}:
+                set {_txt} to "%loop-value%"
+ 
+                #
+                #   Assigning where each part of the json should go.
+                #   (Dividing into clusters for easier json management)
+                #
+                #   event||[text]
+                #
+                #   Events: (1 per cluster)
+                #    (Unless you want to modify this skript, please ignore the following comments because it may become confusing.)
+                #    (The grouping is completely automated)
+                #    non - no event, just text
+                #    clk - click event
+                #    hvr - hover event
+                #
+ 
+                set {_jID} to the first 4 characters of {_txt}
+ 
+                if {_jID} is "ttp:" or "cmd:" or "sgt:" or "url:":
+                        if {_jID} is "ttp:":
+                                add "hvr||%{_txt}%" to {_cluster-%{_clusters}%::*}
+                        else:
+                                add "clk||%{_txt}%" to {_cluster-%{_clusters}%::*}
+ 
+                else:
+                        add 1 to {_clusters}
+                        add "non||%{_txt}%" to {_cluster-%{_clusters}%::*}
+ 
+        if {_clusters} < 1:
+                return """JSON ERROR: No text value"""
+                stop
+        else:
+                set {_json} to "[{""text"":""""},||]"
+ 
+                set {_ind} to 1
+                set {_done} to ""
+                while {_ind} is less than or equal to {_clusters}:
+                        if {_cluster-%{_ind}%::*} is set:
+                                loop {_cluster-%{_ind}%::*}:
+                                        set {_txt} to "%loop-value%"
+                                        set {_txt::*} to {_txt} split at "||"
+                                        set {_jType} to {_txt::1}
+                                        set {_txt} to {_txt::2}
+ 
+                                        set {_txt} to jsonSanitize({_txt})
+ 
+                                        if {_jType} is not "non":
+                                                if {_current} is not set:
+                                                        return """JSON ERROR: Attempt to create event before text value @ cluster:%{_ind}%"""
+                                                        stop
+                                                else:
+                                                        set {_jID} to the first 4 characters of {_txt}
+                                                        set {_txt} to subtext of {_txt} from characters 5 to the length of {_txt}
+ 
+                                                        if {_jType} is "hvr":
+                                                                replace "||" in {_current} with ",""hoverEvent"":{""action"": ""show_text"",""value"": ""||~||""}||"
+                                                                set {_curr::*} to {_current} split at "||~||"
+                                                                set {_current} to "%{_curr::1}%%{_txt}%%{_curr::2}%"
+ 
+                                                        else:
+                                                                if {_jID} is "cmd:":
+                                                                        replace "||" in {_current} with ",""clickEvent"":{""action"": ""run_command"",""value"": ""||~||""}||"
+                                                                if {_jID} is "sgt:":
+                                                                        replace "||" in {_current} with ",""clickEvent"":{""action"": ""suggest_command"",""value"": ""||~||""}||"
+                                                                if {_jID} is "url:":
+                                                                        replace "||" in {_current} with ",""clickEvent"":{""action"": ""open_url"", ""value"": ""||~||""}||"
+ 
+                                                                set {_curr::*} to {_current} split at "||~||"
+                                                                set {_current} to "%{_curr::1}%%{_txt}%%{_curr::2}%"
+                                        else:
+                                                set {_current} to "{""text"":""%{_txt}%""||}"
+ 
+                                # Done looping a cluster:
+ 
+                                replace all "||" in {_current} with ""
+ 
+                                if {_ind} is {_clusters}:
+                                        set {_done} to "%{_done}%%{_current}%"
+                                else:
+                                        set {_done} to "%{_done}%%{_current}%,"
+                                        delete {_current}
+ 
+                        else:
+                                set {_ind} to {_clusters} + 1
+ 
+                        add 1 to {_ind}
+ 
+                set {_json::*} to {_json} split at "||"
+                set {_json} to "%{_json::1}%%{_done}%%{_json::2}%"
+                return {_json}
+ 
+#
+#    FUNCTION: Send a json message with json.sk notation
+#    -> Usage:
+#            See the top of this skript, listed under general usage.
+#
+ 
+function json(to: text, msg: text):
+        set {_msg} to jsonFormat({_msg})
+        execute console command "/tellraw %{_to}% %{_msg}%"
+ 
+function jsonAll(msg: text):
+    set {_msg} to jsonFormat({_msg})
+    broadcast "%{_msg}%"
+#
+#    COMMAND: A command to show that these json functions really work!
+#    -> Usage:
+#            /json recipient <text in json.sk notation>
+#            It's just a test command, not in best practice to use this instead of the json function.
+#
+ 
+command /json [<text>] [<text>]:
+        permission: "is.op"
+        trigger:
+                set {_to} to arg 1
+                set {_msg} to arg 2
+ 
+                if arg 1 is not set:
+                        set {_to} to "%player%"
+                if arg 2 is not set:
+                        set {_msg} to "This is a json message! &c&oClick here for no reason!||ttp:&lReally, click your mouse!||cmd:/json @a %{_to}% clicked their mouse on json..."
+ 
+                json({_to}, {_msg})		
+	
+	
+	
+#Listeners
+on join:
+	reveal player to all players
+	loop all players:
+		if {staffon.%loop-player%} is true:
+			hide loop-player from player
+			reveal player to loop-player
+		
+	if {staffon.%player%} is set:
+		if player does not have permission "staffbuddy.staff":
+			clear {staffon.%player%}
+
+	if player has permission "staffbuddy.staff":
+		if {@StaffmodeOnJoin} is true:
+			make player execute command "/sm"
+	if {players::*} does not contain player:
+		add player to {players::*}
+	if {staffon.%player%} is not set:
+		set {staffon.%player%} to false
+	if {on.%player%} is not set:
+		set {on.%player%} to false
+	if {reports.%player%} is not set:
+		set {reports.%player%} to 0
+	loop {all::*}:
+		"%loop-value%" is "%player%"
+		set {_list} to true
+	if {_list} is not set:
+		add "%player%" to {all::*}
+	if {clicktest.%player%} is not set:
+		set {clicktest.%player%} to false
+	if {frozen.%player%} is not set:
+		set {frozen.%player%} to false
+		
+on damage:
+	if {staffon.%attacker%} is true:
+		cancel event
+	if {staffon.%victim%} is true:
+		cancel event
+		
+on break:
+	if {staffon.%player%} is true:
+		cancel event
+		
+on drop:
+	if {staffon.%player%} is true:
+		cancel event
+		
+on pickup:
+	if {staffon.%player%} is true:
+		cancel event
+		
+on craft:
+	if {staffon.%player%} is true:
+		cancel event
+		
+on shoot:
+	if {staffon.%shooter%} is true:
+		cancel event
+		
+On Hunger Meter Change:
+	if {staffon.%shooter%} is true:
+		set the player's food level to 10
+
+		
+on build:
+	if {staffon.%player%} is true:
+		cancel event
+		
+on inventory click:  
+	if {staffon.%player%} is true:
+		cancel event
+
+		
+		
+		
+		
+command /staff:
+	description: &eToggle StaffMode
+	permission: staffbuddy.staff
+	permission message: &8(&9StaffBuddy&8) &cYou do not have permission to use this command!
+	executable by: Players
+	aliases: sm,staffmode
+	trigger:
+		if {staffon.%player%} is not set:
+			execute console command "sendstaffbuddy %player% &cPlease relog to update userdata!"
+		else if {staffon.%player%} is set:
+			if {staffon.%player%} is false:
+				execute console command "sendstaffbuddy %player% {@StaffOn}"
+				set {staffon.%player%} to true
+				
+				loop all players:
+					if {staffon.%loop-player%} is not set:
+						hide player from loop-player
+						reveal loop-player to player
+					if {staffon.%loop-player%} is false:
+						hide player from loop-player
+						reveal loop-player to player
+					if {staffon.%loop-player%} is true:
+						reveal player to loop-player
+						reveal loop-player to player	
+						
+				set player's fly mode to true
+				set {_count} to 0
+				loop 36 times:
+					set {staffinv.%player%.%{_count}%} to slot {_count} of player's inventory
+					add 1 to {_count}
+				set {staffinv.%player%.helmet} to player's helmet
+				set {staffinv.%player%.chest} to player's chestplate
+				set {staffinv.%player%.legs} to player's leggings
+				set {staffinv.%player%.feet} to player's boots
+				set {_count} to 0
+				clear player's inventory
+				set slot 0 of player's inventory to player head named "&aTeleport &8(&7Random&8)" with lore "&7Teleport to a random player on the server."
+				set slot 1 of player's inventory to wither skeleton head named "&cTeleport &8(&7Report&8)" with lore "&7Teleport to the last reported player."
+				set slot 2 of player's inventory to paper named "&3Inspect &8(&7Right Click Player&8)" with lore "&7Right click on a player to inspect them"
+				set slot 3 of player's inventory to book named "&eReports" with lore "&7Open a list of reports"
+				set slot 4 of player's inventory to white stained glass pane named "&bVanish &8(&aon&8)" with lore "&7Toggle vanish mode"
+				set slot 5 of player's inventory to feather named "&9Speed &8(&ax1&8)"
+				set slot 6 of player's inventory to diamond ore named "&bx-Ray Manager"
+				set slot 7 of player's inventory to Clock named "&aClick Test &8(&7Right Click Player&8)"
+				set slot 8 of player's inventory to ice named "&bFreeze/Unfreeze &8(&7Right Click Player&8)"
+				stop
+			if {staffon.%player%} is true:
+				execute console command "sendstaffbuddy %player% {@StaffOff}"
+				set {staffon.%player%} to false	
+				loop all players:
+					if {staffon.%loop-player%} is not set:
+						reveal player to loop-player
+						reveal loop-player to player
+					if {staffon.%loop-player%} is false:
+						reveal player to loop-player
+						reveal loop-player to player
+					if {staffon.%loop-player%} is true:
+						reveal player to loop-player
+						hide loop-player from player
+						
+				set player's fly mode to false
+				
+				set {_count} to 0
+				loop 36 times:
+					set slot {_count} of player's inventory to {staffinv.%player%.%{_count}%} 
+					add 1 to {_count}
+				set player's helmet to {staffinv.%player%.helmet}
+				set player's chestplate to {staffinv.%player%.chest} 
+				set player's leggings to {staffinv.%player%.legs} 
+				set player's boots to {staffinv.%player%.feet}
+				set {_count} to 0
+				
+				stop
+
+				
+#items
+
+#1
+on right click with player head:
+	if {staffon.%player%} is true:
+		set {_random} to a random player out of all players 
+		while {_random} is name of player:
+			set {_random} to a random player out of all players 
+			wait 1 tick
+		if {_random} is not name of player:
+			teleport player 1 behind {_random}
+			execute console command "sendstaff %player% &aTeleporting &8(&e%{_Random}%&8)"
+			stop
+				
+#2
+on right click with wither skeleton head:
+	if {staffon.%player%} is true:
+		teleport player to {lastreport}
+		execute console command "sendstaff %player% &aTeleporting &8(&c%{lastreport}%&8)"
+
+#3
+on right click on player with paper:
+	if {staffon.%player%} is true:
+		set {_target} to "%target entity%" parsed as a player
+		set {_loc} to target entity's location
+		set {_exp} to target entity's level
+		set {_reports} to 0
+		execute console command "sendstaff %player% &eInspecting &8(&c%{_target}%&8)"
+		set {_count} to 0
+		loop 36 times:
+			set {inventory.%{_target}%.%{_count}%} to slot {_count} of target entity's inventory
+			add 1 to {_count}
+		open chest with 6 row named "&8(&c%{_target}%&8)" to player	
+		wait 1 tick
+		set {_count} to 0
+		loop 36 times:
+			format slot {_count} of player with {inventory.%{_target}%.%{_count}%} to be unstealable
+			add 1 to {_count}
+		set {_count} to 36
+		loop 9 times:
+			format slot {_count} of player with blue stained glass pane named " " to be unstealable 
+			add 1 to {_count}
+		if {xrayVL.%{_target}%} is not set:
+			set {xrayVL.%{_target}%} to 0
+		if {diamonds.%{_target}%} is not set:
+			set {diamonds.%{_target}%} to 0
+		if {diamonds10.%{_target}%} is not set:
+			set {diamonds10.%{_target}%} to 0
+		if {diamonds30.%{_target}%} is not set:
+			set {diamonds30.%{_target}%} to 0
+		if {diamonds60.%{_target}%} is not set:
+			set {diamonds60.%{_target}%} to 0
+		if {monsterspawner.%{_target}%} is not set:
+			set {monsterspawner.%{_target}%} to 0
+		if {monsterspawner10.%{_target}%} is not set:
+			set {monsterspawner10.%{_target}%} to 0
+		if {monsterspawner30.%{_target}%} is not set:
+			set {monsterspawner30.%{_target}%} to 0
+		if {monsterspawner60.%{_target}%} is not set:
+			set {monsterspawner60.%{_target}%} to 0
+		if {coal.%{_target}%} is not set:
+			set {coal.%{_target}%} to 0
+		if {iron.%{_target}%} is not set:
+			set {iron.%{_target}%} to 0
+		if {gold.%{_target}%} is not set:
+			set {gold.%{_target}%} to 0
+		if {lapis.%{_target}%} is not set:
+			set {lapis.%{_target}%} to 0
+		if {redstone.%{_target}%} is not set:
+			set {redstone.%{_target}%} to 0
+		if {emerald.%{_target}%} is not set:
+			set {emerald.%{_target}%} to 0
+		Format slot 45 of player with player head named "&e%{_target}% &8(&aClick to Teleport&8)" with lore "&9Location &8» &e%{_loc}%" to close then run [make player execute command "xraytp %player% %{_target}%"]
+		Format slot 46 of player with paper named "&9Violation Lvl &8(&c%{xrayVL.%{_target}%}%&8)" with lore "||&aClick to Reset VL!" to run [make player execute command "resetvl xray %{_target}%"]
+		Format slot 47 of player with Diamond ore named "&bDiamonds Mined" with lore "&910m &8» &e%{diamonds10.%{_target}%}%||&930m &8» &e%{diamonds30.%{_target}%}%||&91h &8» &e%{diamonds60.%{_target}%}%||||&9Total &8» &a%{diamonds.%{_target}%}%" to be unstealable
+		Format slot 48 of player with Monster spawner named "&aMonster Spawners Mined" with lore "&910m &8» &e%{monsterspawner10.%{_target}%}%||&930m &8» &e%{monsterspawner30.%{_target}%}%||&91h &8» &e%{monsterspawner60.%{_target}%}%||||&9Total &8» &a%{monsterspawner.%{_target}%}%" to be unstealable
+		Format slot 49 of player with Diamond Pickaxe named "&3Other Ores Mined" with lore "&9Coal &8» &e%{coal.%{_target}%}%||&9Iron &8» &e%{iron.%{_target}%}%||&9Gold &8» &e%{gold.%{_target}%}%||&9Redstone &8» &e%{redstone.%{_target}%}%||&9Lapis Lazuli &8» &e%{lapis.%{_target}%}%||&9Emerald &8» &e%{emerald.%{_target}%}%||" to be unstealable
+		Format slot 50 of player with bottle o' enchanting named "&eEXP Level &8(&a%{_exp}%&8)" to be unstealable
+		format slot 51 of player with paper named "&cReports &8(&e%{reports.%target entity%}%&8)" to close then run [make player execute command "reports %target entity%"]
+	
+command /inspect <player>:
+	trigger:
+		if {staffon.%player%} is true:
+			set {_target} to "%arg-1%"
+			set {_loc} to arg-1's location
+			set {_exp} to arg-1's level
+			set {_reports} to 0
+			execute console command "sendstaff %player% &eInspecting &8(&c%{_target}%&8)"
+			
+			loop 36 times:
+				set {inventory.%{_target}%.%{_count}%} to slot {_count} of arg-1's inventory
+				add 1 to {_count}
+			open chest with 6 row named "&8(&c%{_target}%&8)" to player	
+			wait 1 tick
+			set {_count} to 0
+			loop 36 times:
+				format slot {_count} of player with {inventory.%{_target}%.%{_count}%} to be unstealable
+				add 1 to {_count}
+			set {_count} to 36
+			loop 9 times:
+				format slot {_count} of player with blue stained glass pane named " " to be unstealable 
+				add 1 to {_count}
+			if {xrayVL.%{_target}%} is not set:
+				set {xrayVL.%{_target}%} to 0
+			if {diamonds.%{_target}%} is not set:
+				set {diamonds.%{_target}%} to 0
+			if {diamonds10.%{_target}%} is not set:
+				set {diamonds10.%{_target}%} to 0
+			if {diamonds30.%{_target}%} is not set:
+				set {diamonds30.%{_target}%} to 0
+			if {diamonds60.%{_target}%} is not set:
+				set {diamonds60.%{_target}%} to 0
+			if {monsterspawner.%{_target}%} is not set:
+				set {monsterspawner.%{_target}%} to 0
+			if {monsterspawner10.%{_target}%} is not set:
+				set {monsterspawner10.%{_target}%} to 0
+			if {monsterspawner30.%{_target}%} is not set:
+				set {monsterspawner30.%{_target}%} to 0
+			if {monsterspawner60.%{_target}%} is not set:
+				set {monsterspawner60.%{_target}%} to 0
+			if {coal.%{_target}%} is not set:
+				set {coal.%{_target}%} to 0
+			if {iron.%{_target}%} is not set:
+				set {iron.%{_target}%} to 0
+			if {gold.%{_target}%} is not set:
+				set {gold.%{_target}%} to 0
+			if {lapis.%{_target}%} is not set:
+				set {lapis.%{_target}%} to 0
+			if {redstone.%{_target}%} is not set:
+				set {redstone.%{_target}%} to 0
+			if {emerald.%{_target}%} is not set:
+				set {emerald.%{_target}%} to 0
+			Format slot 45 of player with player head named "&e%{_target}% &8(&aClick to Teleport&8)" with lore "&9Location &8» &e%{_loc}%" to close then run [make player execute command "xraytp %player% %{_target}%"]
+			Format slot 46 of player with paper named "&9Violation Lvl &8(&c%{xrayVL.%{_target}%}%&8)" with lore "||&aClick to Reset VL!" to run [make player execute command "resetvl xray %{_target}%"]
+			Format slot 47 of player with Diamond ore named "&bDiamonds Mined" with lore "&910m &8» &e%{diamonds10.%{_target}%}%||&930m &8» &e%{diamonds30.%{_target}%}%||&91h &8» &e%{diamonds60.%{_target}%}%||||&9Total &8» &a%{diamonds.%{_target}%}%" to be unstealable
+			Format slot 48 of player with Monster spawner named "&aMonster Spawners Mined" with lore "&910m &8» &e%{monsterspawner10.%{_target}%}%||&930m &8» &e%{monsterspawner30.%{_target}%}%||&91h &8» &e%{monsterspawner60.%{_target}%}%||||&9Total &8» &a%{monsterspawner.%{_target}%}%" to be unstealable
+			Format slot 49 of player with Diamond Pickaxe named "&3Other Ores Mined" with lore "&9Coal &8» &e%{coal.%{_target}%}%||&9Iron &8» &e%{iron.%{_target}%}%||&9Gold &8» &e%{gold.%{_target}%}%||&9Redstone &8» &e%{redstone.%{_target}%}%||&9Lapis Lazuli &8» &e%{lapis.%{_target}%}%||&9Emerald &8» &e%{emerald.%{_target}%}%||" to be unstealable
+			Format slot 50 of player with bottle o' enchanting named "&eEXP Level &8(&a%{_exp}%&8)" to be unstealable
+			format slot 51 of player with paper named "&cReports &8(&e%{reports.%arg-1%}%&8)" to close then run [make player execute command "reports %arg-1%"]
+		
+#4
+on right click with book:
+	if {staffon.%player%} is true:
+		make player execute command "/reports"
+		
+#5
+on right click with white stained glass pane:
+	if {staffon.%player%} is true:
+		wait 0.1 tick
+		set slot 4 of player's inventory to black stained glass pane named "&bVanish &8(&coff&8)" with lore "&7Toggle vanish mode"
+		loop all players:
+			if {staffon.%loop-player%} is not set:
+				reveal player to loop-player
+				reveal loop-player to player
+			if {staffon.%loop-player%} is false:
+				reveal player to loop-player
+				reveal loop-player to player
+			if {staffon.%loop-player%} is true:
+				reveal player to loop-player
+				hide loop-player from player
+		
+		
+on right click with black stained glass pane:
+	if {staffon.%player%} is true:
+		wait 0.1 tick
+		set slot 4 of player's inventory to white stained glass pane named "&bVanish &8(&aon&8)" with lore "&7Toggle vanish mode"
+		loop all players:
+			if {staffon.%loop-player%} is not set:
+				hide player from loop-player
+				reveal loop-player to player
+			if {staffon.%loop-player%} is false:
+				hide player from loop-player
+				reveal loop-player to player
+			if {staffon.%loop-player%} is true:
+				reveal player to loop-player
+				reveal loop-player to player
+				
+#6
+on right click with feather:
+	if {staffon.%player%} is true:
+		if player is holding feather named "&9Speed &8(&ax1&8)":
+			set the player's fly speed to 0.25
+			set slot 5 of player's inventory to feather named "&9Speed &8(&ax2&8)"
+			stop
+		if player is holding feather named "&9Speed &8(&ax2&8)":
+			set the player's fly speed to 0.5
+			set slot 5 of player's inventory to feather named "&9Speed &8(&ax3&8)"
+			stop
+		if player is holding feather named "&9Speed &8(&ax3&8)":
+			reset player's fly speed
+			set slot 5 of player's inventory to feather named "&9Speed &8(&ax1&8)"
+			stop
+	
+#7
+on right click with diamond ore:
+	if {staffon.%player%} is true:
+		open chest with 6 row named "&bx-Ray Manager" to player
+		wait 1 tick
+		set {_count} to 0
+		loop all players:
+			if loop-player's y-coordinate is smaller than {@Y-Cord}:
+				if {xrayVL.%loop-player%} is not set:
+					set {xrayVL.%loop-player%} to 0
+				if {diamonds.%loop-player%} is not set:
+					set {diamonds.%loop-player%} to 0
+				if {diamonds10.%loop-player%} is not set:
+					set {diamonds10.%loop-player%} to 0
+				if {diamonds30.%loop-player%} is not set:
+					set {diamonds30.%loop-player%} to 0
+				if {diamonds60.%loop-player%} is not set:
+					set {diamonds60.%loop-player%} to 0
+				if {monsterspawner.%loop-player%} is not set:
+					set {monsterspawner.%loop-player%} to 0
+				if {monsterspawner10.%loop-player%} is not set:
+					set {monsterspawner10.%loop-player%} to 0
+				if {monsterspawner30.%loop-player%} is not set:
+					set {monsterspawner30.%loop-player%} to 0
+				if {monsterspawner60.%loop-player%} is not set:
+					set {monsterspawner60.%loop-player%} to 0
+				if {coal.%loop-player%} is not set:
+					set {coal.%loop-player%} to 0
+				if {iron.%loop-player%} is not set:
+					set {iron.%loop-player%} to 0
+				if {gold.%loop-player%} is not set:
+					set {gold.%loop-player%} to 0
+				if {lapis.%loop-player%} is not set:
+					set {lapis.%loop-player%} to 0
+				if {redstone.%loop-player%} is not set:
+					set {redstone.%loop-player%} to 0
+				if {emerald.%loop-player%} is not set:
+					set {emerald.%loop-player%} to 0
+				evaluate "Format slot {_count} of player with player head named ""&9%loop-player% &8(&eClick to Teleport&8)"" with lore ""||&9Violation Lvl &8(&c%{xrayVL.%loop-player%}%&8)||||&aDiamonds:||&910m &8» &e%{diamonds10.%loop-player%}%||&930m &8» &e%{diamonds30.%loop-player%}%||&91h &8» &e%{diamonds60.%loop-player%}%||&9Total &8» &a%{diamonds.%loop-player%}%||||&aMonster Spawners:||&910m &8» &e%{monsterspawner10.%loop-player%}%||&930m &8» &e%{monsterspawner30.%loop-player%}%||&91h &8» &e%{monsterspawner60.%loop-player%}%||&9Total &8» &a%{monsterspawner.%loop-player%}%""  to close then run [make player execute command ""/xraytp  %player% %loop-value%""]"
+				#Format slot {_count} of player with player head named "&9%loop-player% &8(&eClick to Teleport&8)" with lore "||&9Violation Lvl &8(&c%{xrayVL.%loop-player%}%&8)||||&aDiamonds:||&910m &8» &e%{diamonds10.%loop-player%}%||&930m &8» &e%{diamonds30.%loop-player%}%||&91h &8» &e%{diamonds60.%loop-player%}%||&9Total &8» &a%{diamonds.%loop-player%}%||||&aMonster Spawners:||&910m &8» &e%{monsterspawner10.%loop-player%}%||&930m &8» &e%{monsterspawner30.%loop-player%}%||&91h &8» &e%{monsterspawner60.%loop-player%}%||&9Total &8» &a%{monsterspawner.%loop-player%}%" to be unstealable
+				add 1 to {_count}
+				
+#8
+on right click on player with clock:
+	if {staffon.%player%} is true:
+		set {clicktest.%target entity%} to true
+		send "&9Click Test Starting on &a%target entity% &8(&e10s&8)" to player
+		loop 10 times:
+			clear {clicks.%target entity%}
+			wait 1 second
+			if {clicks.%target entity%} is not set:
+				set {clicks.%target entity%} to 0
+			if {clicks.%target entity%} > 14:
+				send "&c&l&m---&c(&a%{clicks.%target entity%}%&c)&c&m&l---" to player
+				add {clicks.%target entity%} to {_average}
+			if {clicks.%target entity%} < 15:
+				send "&9&l&m---&9(&a%{clicks.%target entity%}%&9)&9&m&l---" to player
+				add {clicks.%target entity%} to {_average}
+		set {clicktest.%target entity%} to false
+		set {_average} to {_average} / 10
+		send "&a%target entity%'s &9Average Clicks per Second &8(&e%{_average}%&8)" to player
+		json("%player%","&9Restart Click Test &8(&eClick Here&8)||ttp:&aClick Test||cmd:/clicktest %target entity%")
+
+on left click:
+	if {clicktest.%player%} is true:
+		add 1 to {clicks.%player%}
+
+command /clicktest <player>:
+	trigger:
+		if player has permission "staffbuddy.staff":
+			set {clicktest.%arg-1%} to true
+			send "&9Click Test Starting on &a%arg-1% &8(&e10s&8)" to player
+			loop 10 times:
+				clear {clicks.%arg-1%}
+				wait 1 second
+				if {clicks.%arg-1%} is not set:
+					set {clicks.%arg-1%} to 0
+				if {clicks.%arg-1%} > 14:
+					send "&c&l&m---&c(&a%{clicks.%arg-1%}%&c)&c&m&l---" to player
+					add {clicks.%arg-1%} to {_average}
+				if {clicks.%arg-1%} < 15:
+					send "&9&l&m---&9(&a%{clicks.%arg-1%}%&9)&9&m&l---" to player
+					add {clicks.%arg-1%} to {_average}
+			set {clicktest.%arg-1%} to false
+			set {_average} to {_average} / 10
+			send "&a%arg-1%'s &9Average Clicks per Second &8(&e%{_average}%&8)" to player
+			json("%player%","&9Restart Click Test &8(&eClick Here&8)||ttp:&aClick Test||cmd:/clicktest %arg-1%")
+		
+	
+#9
+on right click on player with ice:
+	if {staffon.%player%} is true:
+		set {_target} to "%target entity%" parsed as a player
+		if {frozen.%{_target}%} is true:
+			execute console command "sendstaff %player% &a%{_target}% &8(&eUnfrozen&8)"
+			set {frozen.%{_target}%} to false
+			stop
+		else if {frozen.%{_target}%} is false:
+			execute console command "sendstaff %player% &a%{_target}% &8(&bFrozen&8)"
+			set {frozen.%{_target}%} to true
+			set {freezeloc.%{_target}%} to location of {_target}
+			set {freezer.%{_target}%} to player
+			
+
+
+	
+command /freeze <player>:
+	trigger:
+		if player has permission "staffbuddy.staff":
+			if arg-1 is not player:
+				set {_target} to "%arg-1%"	
+				if {frozen.%{_target}%} is true:
+					set {frozen.%{_target}%} to false
+					execute console command "sendstaff %player% &a%{_target}% &8(&eUnfrozen&8)"
+					stop
+				else:
+					set {frozen.%{_target}%} to true
+					execute console command "sendstaff %player% &a%{_target}% &8(&bFrozen&8)"
+					set {freezeloc.%{_target}%} to location of {_target}
+					set {freezer.%{_target}%} to player
+					stop
+			else:
+				send "&cYou may not freeze yourself!" to player
+				stop
+				
+on quit:
+	if {frozen.%player%} is true:
+		loop all players:
+			if loop-player has permission "staffbuddy.staff":
+				#execute console command "sendstaff %loop-player% &c%player% &eHas logged out while Frozen! &8(&cClick here to Ban&8)"
+				json("%loop-player%","&c%player% &eHas logged out while Frozen! &8(&cClick here to Ban&8)||ttp:&eBan %player%||cmd:/ban %player% Logging out while frozen")
+	if {staffon.%player%} is true:
+		make player execute command "/sm"
+	
+on any movement:
+	if {frozen.%player%} is true:
+		teleport player to {freezeloc.%player%}
+		send "&f████&c█&f████" to player
+		send "&f███&c█&6█&c█&f███" to player
+		send "&f██&c█&6█&0█&6█&c█&f██  {@Frozen1}" to player
+		send "&f██&c█&6█&0█&6█&c█&f██  {@Frozen2}" to player
+		send "&f█&c█&6██&0█&6██&c█&f█  {@Frozen3}" to player
+		send "&f█&c█&6█████&c█&f█" to player
+		send "&c█&6███&0█&6███&c█" to player
+		send "&c█████████" to player
+		
+			
+#Report
+
+#------------------------------------------
+#										  
+#	    	       Reports		      
+#										  
+#------------------------------------------
+
+command /report [<player>] [<text>]:
+	trigger:
+		if player has permission "report.use":
+			if player is online:
+				if arg 1 is set:
+					set {lastreport} to arg 1
+					open chest with 1 row named "&cReport &8(&c%arg 1%&8)" to player
+					format slot 0 of player with {@ReportItem1} named "{@ReportOption1}" to close then run [make player execute command "/reportset %arg 1% {@ReportOption1}"]
+					format slot 1 of player with {@ReportItem2} named "{@ReportOption2}" to close then run [make player execute command "/reportset %arg 1% {@ReportOption2}"]
+					format slot 2 of player with {@ReportItem3} named "{@ReportOption3}" to close then run [make player execute command "/reportset %arg 1% {@ReportOption3}"]
+					format slot 3 of player with {@ReportItem4} named "{@ReportOption4}" to close then run [make player execute command "/reportset %arg 1% {@ReportOption4}"]
+					format slot 4 of player with {@ReportItem5} named "{@ReportOption5}" to close then run [make player execute command "/reportset %arg 1% {@ReportOption5}"]
+					format slot 5 of player with {@ReportItem6} named "{@ReportOption6}" to close then run [make player execute command "/reportset %arg 1% {@ReportOption6}"]
+					format slot 6 of player with {@ReportItem7} named "{@ReportOption7}" to close then run [make player execute command "/reportset %arg 1% {@ReportOption7}"]
+					format slot 7 of player with {@ReportItem8} named "{@ReportOption8}" to close then run [make player execute command "/reportset %arg 1% {@ReportOption8}"]
+					format slot 8 of player with {@ReportCloseItem} named "{@ReportCloseOption}" to close
+					wait 1 second
+				else:
+					execute console command "sendreport %player% {@ReportUsage}"
+		else:
+			execute console command "sendreport %player% &cYou don't have permission to use this command!"
+			
+			
+					
+command /reportset <player> <text>:
+	trigger:
+		if player has permission "report.use":
+			if arg 1 is set:
+				if arg 1 is online:
+					if arg 1 is not name of player: 
+						if arg 2 is set:														
+							set {_waited} to difference between {reportset.%player%.lastused} and now
+							if {_waited} is less than a minute:
+								execute console command "sendreport %player% {@ReportCooldown}"
+								stop
+							else:		
+								set {_report} to "&9Reason &8» &e%arg-2%||&9From &8» &e%player%||&9Time &8» &e%now%||"
+								add "%{_report}%" to {report.%arg 1%::*}
+								set {report.player.%arg 1%} to true
+								add 1 to {reports.%arg-1%}
+								send "{@ReportSent}" to player
+								set {reportset.%player%.lastused} to now
+								loop all players:
+									if loop-player has permission "staffbuddy.staff":
+										send "&8&m----------------------------------------" to loop-player
+										execute console command "sendreporter %loop-player% &e%player%"
+										execute console command "sendreported %loop-player% &e%arg-1%"
+										execute console command "sendreason %loop-player% &e%arg-2%"
+										json("%loop-player%","&9Report  &8» &aTeleport &8(&eClick Here&8)||ttp:&aTeleport||cmd:/reporttp %loop-player% %arg-1%")
+										send "&8&m----------------------------------------" to loop-player
+								stop
+					else:
+						execute console command "sendreport %player% &cYou can't report yourself!"
+						stop
+				else:
+					execute console command "sendreport %player% &cYou can't Report an offline Player."
+					stop						
+		else:
+			execute console command "sendreport %player% &cYou don't have permission to use this command!"
+			stop
+			
+command /reporttp <player> <player>:
+	trigger:
+		if {staffon.%arg-1%} is true:
+			teleport arg-1 to arg-2
+			execute console command "sendreport %arg-1% &aTeleporting &8(&e%arg-2%&8)"
+			stop
+		if {staffon.%arg-1%} is false:
+			make player execute command "/staff"
+			wait 5 tick
+			teleport arg-1 to arg-2
+			execute console command "sendreport %arg-1% &aTeleporting &8(&e%arg-2%&8)"
+			stop
+		
+command /reports [<player>]:
+	trigger:
+		if player has permission "staffbuddy.staff":
+			if arg 1 is set:
+				wait 2 ticks
+				set {_list} to 1
+				if {report.%arg 1%::*} is not set:
+					execute console command "sendreport %player% &c%arg 1% has no reports."
+					stop
+				else:
+					open chest with 6 rows named "&cReports &8(%arg-1%)" to player
+					wait 2 ticks
+					set {_inv} to 0
+					loop {report.%arg 1%::*}:
+						set {_file} to "%loop-value%" parsed as text
+						format slot {_inv} of player with player head named "&c%arg-1%" with lore "%{_file}% ||||&9Click here to clear report" to be unstealable
+						evaluate "format slot {_inv} of player with player head named ""&c%arg-1%"" with lore ""%{_file}% ||||&9Click here to clear report"" to close then run [make player execute command ""/clearreport  %arg-1% %loop-value%""]"
+						format slot 45 of player with light green clay named "&aKick %arg 1%" with lore "&7Click Here to Kick &e%arg 1%&7!" to close then run [make player execute command "/reportkick %arg 1%"]
+						format slot 46 of player with yellow stained clay named "&6Mute %arg 1%" with lore "&7Click Here to Mute &e%arg 1%&7!" to close then run [make player execute command "/reportmute %arg 1%"]
+						format slot 47 of player with orange stained clay named "&cTempban %arg 1%" with lore "&7Click Here to Tempban &e%arg 1%&7!" to close then run [make player execute command "/reporttempban %arg 1%"]
+						format slot 48 of player with pink stained clay named "&4Ban %arg 1%" with lore "&7Click Here to Ban &e%arg 1%&7!" to close then run [make player execute command "/reportban %arg 1%"]
+						format slot 49 of player with red stained clay named "&4IPBan %arg 1%" with lore "&7Click Here to IPBan &e%arg 1%&7!" to close then run [make player execute command "/reportipban %arg 1%"]
+						add 1 to {_inv}
+					stop
+			else:
+				open chest with 6 row named "&cReports &8(&eAll&8)" to player
+				set {_inv} to 0
+				wait 1 tick 
+				loop {all::*}:
+					if {report.player.%loop-value-1%} is set:
+						wait 1 tick
+						set {_p} to loop-value-1
+						#set {_lore} to "%{report.%loop-value%::*}%"
+						set {_count} to 1
+						loop {report.%loop-value-1%::*}:
+							set {_lore.%{_count}%.%loop-value-1%} to loop-value-2	
+						#format slot {_inv} of player with player head named "&6%{_p}%" with lore "%{_lore}%" to be unstealable
+							if {_lore.1.%loop-value-1%} is not set:
+								set {_lore.1.%loop-value-1%} to " "
+							if {_lore.2.%loop-value-1%} is not set:
+								set {_lore.2.%loop-value-1%} to " "
+							if {_lore.3.%loop-value-1%} is not set:
+								set {_lore.3.%loop-value-1%} to " "
+							if {_lore.4.%loop-value-1%} is not set:
+								set {_lore.4.%loop-value-1%} to " "
+							if {_lore.5.%loop-value-1%} is not set:
+								set {_lore.5.%loop-value-1%} to " "
+							#evaluate "format slot {_inv} of player with player head named ""&c%arg-1%"" with lore ""%{_file}% ||||&9Click here to clear report"" to close then run [make player execute command ""/clearreport  %arg-1% %loop-value%""]"
+							evaluate "format slot {_inv} of player with player head named ""&6%{_p}%"" with lore ""%{_lore.1.%loop-value-1%}%||%{_lore.2.%loop-value-1%}%||%{_lore.3.%loop-value-1%}%||%{_lore.4.%loop-value-1%}%||%{_lore.5.%loop-value-1%}%"" to close then run [make player execute command ""/cleantp %{_p}%""]"
+							#format slot {_inv} of player with player head named "&6%{_p}%" with lore "%{_lore.1}%||%{_lore.2}%||%{_lore.3}%||%{_lore.4}%||%{_lore.5}%" to be unstealable
+							add 1 to {_count}
+						format slot 53 of player with fire charge named "&cClean All Reports" with lore "||&7Click Here to Clean All Players Reports!" to close then run [make player execute command "/cleanall"]
+						add 1 to {_inv}
+						wait 1 tick	
+		else:
+			send "&cYou don't have permission."
+			stop
+			
+
+command /clearreport <player> <text>:
+	trigger:
+		set {_file} to "%arg-2%" parsed as text
+		remove {_file} from {report.%arg 1%::*}
+		remove 1 from {reports.%arg-1%}
+		execute console command "sendreport %player% &cReport Cleared!"
+		wait 2 tick
+		open chest with 6 row named "&cReports &8(&e%arg-1%&8)" to player
+		wait 2 ticks
+		set {_inv} to 0
+		loop {report.%arg 1%::*}:
+			set {_file} to "%loop-value%" parsed as text
+			format slot {_inv} of player with player head named "&c%arg-1%" with lore "%{_file}% ||||&9Click here to clear report" to be unstealable
+			evaluate "format slot {_inv} of player with player head named ""&c%arg-1%"" with lore ""%{_file}% ||||&9Click here to clear report"" to close then run [make player execute command ""/clearreport  %arg-1% %loop-value%""]"
+			format slot 45 of player with light green clay named "&aKick %arg 1%" with lore "&7Click Here to Kick &e%arg 1%&7!" to close then run [make player execute command "/reportkick %arg 1%"]
+			format slot 46 of player with yellow stained clay named "&6Mute %arg 1%" with lore "&7Click Here to Mute &e%arg 1%&7!" to close then run [make player execute command "/reportmute %arg 1%"]
+			format slot 47 of player with orange stained clay named "&cTempban %arg 1%" with lore "&7Click Here to Tempban &e%arg 1%&7!" to close then run [make player execute command "/reporttempban %arg 1%"]
+			format slot 48 of player with pink stained clay named "&4Ban %arg 1%" with lore "&7Click Here to Ban &e%arg 1%&7!" to close then run [make player execute command "/reportban %arg 1%"]
+			format slot 49 of player with red stained clay named "&4IPBan %arg 1%" with lore "&7Click Here to IPBan &e%arg 1%&7!" to close then run [make player execute command "/reportipban %arg 1%"]
+			add 1 to {_inv}
+		stop
+			
+command /clean [<offlineplayer>]:
+	trigger:
+		if player has permission "staffbuddy.staff":
+			if arg 1 is set:
+				clear {report.%arg 1%::*}
+				clear {report.player.%arg 1%}
+				set {reports.%arg-1%} to 0
+				execute console command "sendreport %player% &cReports Cleared! &8(&e%arg 1%&8)"
+			else:
+				send "&7Usage:&e/clean &7<&eplayer&7>"
+				
+command /cleantp [<offlineplayer>]:
+	trigger:
+		if player has permission "staffbuddy.staff":
+			if arg 1 is set:
+				clear {report.%arg 1%::*}
+				clear {report.player.%arg 1%}
+				set {reports.%arg-1%} to 0
+				make player execute command "/reporttp %player% %arg-1%	"
+			else:
+				send "&7Usage:&e/clean &7<&eplayer&7>"
+			
+
+command /cleanall:
+	trigger:
+		if player has permission "staffbuddy.staff":
+			loop {all::*}:
+				clear {report.%loop-value%::*}
+				clear {report.player.%loop-value%}
+				clear {reports.%loop-value%}
+			execute console command "sendreport %player% &cReports Cleared! &8(&eAll&8)"
+			stop
+			
+command /reportban [<offlineplayer>]:
+	trigger:
+		set {ban.user.%player%} to arg 1 
+		if player has permission "staffbuddy.staff":
+			if arg 1 is set:
+				set {chat.ban.%player%} to true
+				send "&cEnter a Reason for Ban on &7%{ban.user.%player%}%&c:"
+				send "&cTo Cancel Type <&7cancel&c>."
+			else:
+				send "&7Usage: &e/reportban &7<&ePlayer&7>"
+	
+
+on chat:
+	if {chat.ban.%player%} is true:
+		cancel event
+		if chat message is "cancel":
+			clear {chat.ban.%player%}
+			clear {ban.staff.%player%}
+			send "&cSuccefully Canceled!"
+		else:
+			set {_banreason} to "%message%" parsed as text	
+			make player execute command "ban %{ban.user.%player%}% %{_banreason}%"
+			clear {chat.ban.%player%}
+			clear {ban.staff.%player%}
+			
+			
+command /reporttempban [<player>]:
+	trigger:
+		set {tempban.user.%player%} to arg 1 
+		if player has permission "staffbuddy.staff":
+			if arg 1 is set:
+				set {chat.tempban.%player%} to true
+				send "&cEnter [Reason + Time] for TempBan on &7%{tempban.user.%player%}%&c:"
+				send "&cTo Cancel Type <&7cancel&c>."
+			else:
+				send "&7Usage: &e/reporttempban &7<&ePlayer&7>"
+	
+
+on chat:
+	if {chat.tempban.%player%} is true:
+		cancel event
+		if chat message is "cancel":
+			clear {chat.tempban.%player%}
+			clear {tempban.staff.%player%}
+			send "&cSuccefully Canceled!"
+		else:
+			set {_tempbanreason} to "%message%" parsed as text	
+			make player execute command "tempban %{tempban.user.%player%}% %{_tempbanreason}%"
+			clear {chat.tempban.%player%}
+			clear {tempban.staff.%player%}
+
+			
+command /reportkick [<player>]:
+	trigger:
+		set {kick.user.%player%} to arg 1 
+		if player has permission "staffbuddy.staff":
+			if arg 1 is set:
+				set {chat.kick.%player%} to true
+				send "&cEnter kick Reason for &7%{kick.user.%player%}%&c:"
+				send "&cTo Cancel Type <&7cancel&c>."
+			else:
+				send "&7Usage: &e/reportkick &7<&ePlayer&7>"
+	
+
+on chat:
+	if {chat.kick.%player%} is true:
+		cancel event
+		if chat message is "cancel":
+			clear {chat.kick.%player%}
+			clear {kick.staff.%player%}
+			send "&cSuccefully Canceled!"
+		else:
+			set {_kickreason} to "%message%" parsed as text	
+			make player execute command "kick %{kick.user.%player%}% %{_kickreason}%"
+			clear {chat.kick.%player%}
+			clear {kick.staff.%player%}
+
+command /reportmute [<player>]:
+	trigger:
+		set {mute.user.%player%} to arg 1 
+		if player has permission "staffbuddy.staff":
+			if arg 1 is set:
+				set {chat.mute.%player%} to true
+				send "&cEnter Mute Time for &7%{mute.user.%player%}%&c:"
+				send "&cTo Cancel Type <&7cancel&c>."
+			else:
+				send "&7Usage: &e/reporttempmute &7<&ePlayer&7>"
+	
+
+on chat:
+	if {chat.mute.%player%} is true:
+		cancel event
+		if chat message is "cancel":
+			clear {chat.mute.%player%}
+			clear {mute.staff.%player%}
+			send "&cSuccefully Canceled!"
+		else:
+			set {_mutetime} to "%message%" parsed as text	
+			make player execute command "mute %{mute.user.%player%}% %{_mutetime}%"
+			clear {chat.mute.%player%}
+			clear {mute.staff.%player%}
+			
+command /reportipban [<player>]:
+	trigger:
+		set {ipban.user.%player%} to arg 1 
+		if player has permission "staffbuddy.staff":
+			if arg 1 is set:
+				set {chat.ipban.%player%} to true
+				send "&cEnter IPBan Time for &7%{ipban.user.%player%}%&c:"
+				send "&cTo Cancel Type <&7cancel&c>."
+			else:
+				send "&7Usage: &e/reportipban &7<&ePlayer&7>"
+	
+
+on chat:
+	if {chat.ipban.%player%} is true:
+		cancel event
+		if chat message is "cancel":
+			clear {chat.ipban.%player%}
+			clear {ipban.staff.%player%}
+			send "&cSuccefully Canceled!"
+		else:
+			set {ipbanreason} to "%message%" parsed as text	
+			make player execute command "banip %{ipban.user.%player%}% %{ipbanreason}%"
+			clear {chat.ipban.%player%}
+			clear {ipban.staff.%player%}
+			
+
+		
+#------------------------------------------
+#										  
+#	    	       StaffChat	      
+#										  
+#------------------------------------------
+			
+			
+command /staffchat:
+	aliases: /sc
+	trigger:
+		if player has permission "staffbuddy.staff":
+			if {staffchat.%player%} is not set:
+				set {staffchat.%player%} to true
+				execute console command "sendstaff %player% &eStaffChat &8(&aEnabled&8)"
+				stop
+			if {staffchat.%player%} is true:
+				set {staffchat.%player%} to false
+				execute console command "sendstaff %player% &eStaffChat &8(&cDisabled&8)"
+				stop
+			if {staffchat.%player%} is false:
+				set {staffchat.%player%} to true
+				execute console command "sendstaff %player% &eStaffChat &8(&aEnabled&8)"
+				stop
+		else:
+			send "&cYou do not have permission to use this command!" to player
+			
+on chat:
+	if {staffchat.%player%} is true:
+		cancel event
+		loop all players:
+			loop-player has permission "staffbuddy.staff":
+				send "{@StaffChatPrefix} &7%command sender%&f: &b%message%" to loop-player
+
+			
+#------------------------------------------
+#										  
+#	    	     StaffList	      
+#										  
+#------------------------------------------
+
+
+command /stafflist:
+	trigger:
+		set {_inv} to 0
+		open chest with {@Rows} row named "{@title}" to player
+		wait 1 tick
+		loop all players:
+			if loop-player has permission "Staffbuddy.staff":
+				format slot {_inv} of player with player head named "{@StaffNameColor}%loop-player%" with lore "{@StaffNameLore}" to be unstealable
+				add 1 to {_inv}
+		stop
+		
+		
+#------------------------------------------
+#										  
+#	    	     Anti-xRay	      
+#										  
+#------------------------------------------		
+		
+		
+on break of diamond ore:
+	if player's y-coordinate is smaller than {@Y-Cord}:
+		add 1 to {diamonds.%player%}
+		add 1 to {diamonds10.%player%}
+		add 1 to {diamonds30.%player%}
+		add 1 to {diamonds60.%player%}
+		if {ores.diamond::%event-block%} is not set:	
+			add 1 to {temp.xrayVL.%player%}
+			add 1 to {perm.xrayVL.%player%}
+			loop all players:
+				if loop-player has permission "staffbuddy.staff" or "staffbuddy.admin":
+					if {AntiXrayNotifications} is true:
+						json("%loop-player%", "{@DiamondFindMSG}||ttp:&bClick to Teleport!||cmd:/xraytp %loop-player% %player%")
+			loop all blocks in radius 3 around event-block:
+				if loop-block is diamond ore:
+					if loop-block is not event-block:
+						if {ores.diamond::%loop-block%} is not set:
+							set {ores.diamond::%loop-block%} to loop-block
+					
+on break of monster spawner:
+	if player's y-coordinate is smaller than 64:
+		add 1 to {monsterspawner.%player%}
+		add 1 to {monsterspawner10.%player%}
+		add 1 to {monsterspawner30.%player%}
+		add 1 to {monsterspawner60.%player%}
+		loop all players:
+			if loop-player has permission "staffbuddy.staff" or "staffbuddy.admin":
+				if {AntiXrayNotifications} is true:
+					json("%loop-player%", "{@MonsterspawnerFindMSG}||ttp:&bClick to Teleport!||cmd:/xraytp %loop-player% %player%")
+
+
+on mine of coal ore:
+	add 1 to {coal.%player%}
+on mine of iron ore:
+	add 1 to {iron.%player%}
+on mine of gold ore:
+	add 1 to {gold.%player%}
+on mine of emerald ore:
+	add 1 to {emerald.%player%}
+on mine of redstone ore:
+	add 1 to {redstone.%player%}
+on mine of lapis lazuli ore:
+	add 1 to {lapis.%player%}
+				
+			
+
+
+					
+					
+every 10 minutes:
+	loop all players:
+		if {temp.xrayVL.%loop-player%} >= {@VeinsPer10Minutes}:
+			add 1 to {xrayVL.%loop-player%}
+			set {temp.xrayVL.%loop-player%} to 0
+			if {AntiXrayNotifications} is true:
+				execute console command "notifystaff %loop-player%"
+		else:
+			set {temp.xrayVL.%loop-player%} to 0
+		
+command /notifystaff <player>:
+	trigger:
+		loop all players:
+			if loop-player has permission "staffbuddy.staff" or "staffbuddy.admin":
+				json("%loop-player%","{@xRayNotifyMSG}||ttp:&bClick to Inspect!||cmd:/xray inspect %arg-1%")
+				stop	
+		
+			
+every 10 minutes:
+	loop all players:
+		set {diamonds10.%loop-player%} to 0		
+		set {monsterspawner10.%loop-player%} to 0
+		
+every 30 minutes:
+	loop all players:
+		set {diamonds30.%loop-player%} to 0
+		set {monsterspawner30.%loop-player%} to 0
+		
+every 60 minutes:
+	loop all players:
+		set {diamonds60.%loop-player%} to 0
+		set {monsterspawner60.%loop-player%} to 0
+		
+command /resetvl <text> <player>:
+	trigger:
+		if player has permission "staffbuddy.staff" or "staffbuddy.admin":
+			if arg-1 is "xray":
+				if player argument is a player:
+					set {xrayVL.%arg-2%} to 0
+					execute console command "sendxray %player% &e%arg-2%'s &aViolation Level has been Reset!"
+					wait 2 tick
+					make player execute command "/inspect %arg-2%"
+		
+command /xraydebug <player>:
+	trigger:
+		send "&btemp &8» &7%{temp.xrayVL.%arg-1%}%" to player
+		send "&bperm &8» &7%{perm.xrayVL.%arg-1%}%" to player
+		send "&bVL &8» &7%{xrayVL.%arg-1%}%" to player
+			
+			
+every 24 hours:
+	loop {players::*}:
+		set {xrayVL.%loop-value%} to 0
+		
+
+
+
+					
+command /xray [<text>] [<player>]:
+	trigger:
+		if player has permission "staffbuddy.staff" or "staffbuddy.admin":
+			if arg-1 is not set:
+				send "&f&m&l-------------------------------------------" to player
+				send "&b/xRay inspect <player> &8» &7Inspect Player" to player
+				send "&b/xRay notify  &8» &7Toggle Notifications &8(&3%{AntiXrayNotifications}%&8)" to player
+				send "&f&m&l-------------------------------------------" to player
+			if arg-1 is "notify":
+				if {AntiXrayNotifications} is false:
+					set {AntiXrayNotifications} to true
+					execute console command "sendxray %player% &exRay Notifications &aEnabled!"
+					stop
+				else:
+					set {AntiXrayNotifications} to false
+					execute console command "sendxray %player% &exRay Notifications &cDisabled!"
+					stop
+			if arg-1 is "check":
+				if player argument is a player:
+					if arg-2's horizontal facing is north:
+						set block 10 blocks north east of arg-2 to diamond ore
+						set block 11 blocks north east of arg-2 to diamond ore
+						set {_location1} to block 11 blocks north east of arg-2
+						set {_location2} to block 10 blocks north east of arg-2
+						set block above {_location1} to diamond ore
+						set block above {_location2} to diamond ore				
+						set {_location3} to block right of {_location1}
+						set block at {_location3} to diamond ore
+						set block above {_location3} to diamond ore
+						set {_location4} to block left of {_location2}
+						set block at {_location4} to diamond ore
+						set block above {_location4} to diamond ore
+						send "&7(&b!&7) &7Diamond Ore placed in front and to the right of &b%arg-2%&7!" to player
+					if arg-2's horizontal facing is south:
+						set block 10 blocks south west of arg-2 to diamond ore
+						set block 11 blocks south west of arg-2 to diamond ore
+						set {_location1} to block 11 blocks south west of arg-2
+						set {_location2} to block 10 blocks south west of arg-2
+						set block above {_location1} to diamond ore
+						set block above {_location2} to diamond ore
+						set block above {_location1} to diamond ore
+						set block above {_location2} to diamond ore				
+						set {_location3} to block left of {_location1}
+						set block at {_location3} to diamond ore
+						set block above {_location3} to diamond ore
+						set {_location4} to block right of {_location2}
+						set block at {_location4} to diamond ore
+						set block above {_location4} to diamond ore
+						send "&7(&b!&7) &7Diamond Ore placed in front and to the right of &b%arg-2%&7!" to player
+					if arg-2's horizontal facing is east:
+						set block 10 blocks south east of arg-2 to diamond ore
+						set block 11 blocks south east of arg-2 to diamond ore
+						set {_location1} to block 11 blocks south east of arg-2
+						set {_location2} to block 10 blocks south east of arg-2
+						set block above {_location1} to diamond ore
+						set block above {_location2} to diamond ore
+						set block above {_location1} to diamond ore
+						set block above {_location2} to diamond ore				
+						set {_location3} to block right of {_location1}
+						set block at {_location3} to diamond ore
+						set block above {_location3} to diamond ore
+						set {_location4} to block left of {_location2}
+						set block at {_location4} to diamond ore
+						set block above {_location4} to diamond ore
+						send "&7(&b!&7) &7Diamond Ore placed in front and to the right of &b%arg-2%&7!" to player
+					if arg-2's horizontal facing is west:
+						set block 10 blocks north west of arg-2 to diamond ore
+						set block 11 blocks north west of arg-2 to diamond ore
+						set {_location1} to block 11 blocks north west of arg-2
+						set {_location2} to block 10 blocks north west of arg-2
+						set block above {_location1} to diamond ore
+						set block above {_location2} to diamond ore
+						set block above {_location1} to diamond ore
+						set block above {_location2} to diamond ore				
+						set {_location3} to block left of {_location1}
+						set block at {_location3} to diamond ore
+						set block above {_location3} to diamond ore
+						set {_location4} to block right of {_location2}
+						set block at {_location4} to diamond ore
+						set block above {_location4} to diamond ore
+						send "&7(&b!&7) &7Diamond Ore placed in front and to the right of &b%arg-2%&7!" to player
+					
+
+
+
+	
+command /xraytp <player> <player>:
+	trigger:
+		if {staffon.%arg-1%} is true:
+			teleport arg-1 to arg-2
+			execute console command "sendxray %arg-1% &aTeleporting &8(&e%arg-2%&8)"
+			stop
+		if {staffon.%arg-1%} is false:
+			make player execute command "/staff"
+			wait 5 tick
+			teleport arg-1 to arg-2
+			execute console command "sendxray %arg-1% &aTeleporting &8(&e%arg-2%&8)"
+			stop
+			
+on chat:
+	if {frozen.%player%} is true:
+		cancel event
+		send "&cYou cannot chat whilst frozen!" to player
+		
+on command:
+	if {frozen.%player%} is true:
+		cancel event
+		send "&cYou cannot use commands whilst frozen!" to player
+	
+on break:
+	if {on.%player%} is true:
+		cancel event
+	if {frozen.%player%} is true:
+		cancel event
+
+on place:
+	if {on.%player%} is true:
+		cancel event
+	if {frozen.%player%} is true:
+		cancel event
+			
+on damage:
+	if {on.%attacker%} is true:
+		cancel event
+	if {on.%victim%} is true:
+		cancel event
+	if {frozen::*} contains attacker:
+		cancel event
+	if {frozen::*} contains victim:
+		cancel event
+		send "&cThis Player is Frozen!" to attacker
+
+on drop:
+	if {frozen.%player%} is true:
+		cancel event
+	if {on.%player%} is true:
+		if event-item is a player head:
+			cancel event
+		if event-item is a paper:
+			cancel event
+		if event-item is a diamond ore:
+			cancel event
+		
+
+on pick up:
+	if {on.%player%} is true:
+		cancel event	
+	if {frozen.%player%} is true:
+		cancel event
+		
+command /staffbuddy:
+	trigger:
+		send "&8&m&l------------------------------------" to player
+		send "&9StaffBuddy &8» &eDeveloped by Ruthless_Slayer" to player
+		send "&9StaffBuddy &8» &ePurchase &8(&ahttps://www.spigotmc.org/resources/✦-staffbuddy-✦-staffmode-antixray-reportgui-anticheat-✦-staff-plugin-like-kohi-badlion-✦.21372&8)" to player
+		send "&8&m&l------------------------------------" to player
+		

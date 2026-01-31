@@ -1,0 +1,31 @@
+prefix:
+  normal: '&4&lCombatLog&8: &7'
+  expansion: '&4&lCombatLog&8: &7'
+action bar: '&7Combat {bars_left}{bars_right} &b{time_left} &7seconds'
+boss bar: '&7Combat: &c{time_left} &7seconds'
+reload config: Reloaded 'combat.yml' and 'language.yml'
+command:
+  not player: You are not a Player!
+combat:
+  target:
+    player: '{attacker} attacked you! You are now in combat.'
+    entity: You were attacked by a mob named {attacker}&7! You are now in combat.
+  attack:
+    player: You attacked {target}&7! You are now in combat!
+    entity: You attacked a mob named {target}&7! You are now in combat!
+  expire: You are no longer in combat!
+  enemy death: Your enemy called &a{enemy_name}&7 has died! You are no longer in combat.
+  open inventory: You cannot open storage blocks during combat!
+  blocked command: '&eYou cannot do &c{command}&e during combat!'
+  no entry: You cannot enter a safe-zone while you are in combat!
+  no teleport: You cannot teleport during combat.
+  in: You are still in combat for {time_left}&7 seconds
+  out: You are not in combat!
+  fail: That person is in a No-PvP area!
+  quit: '&b{player}&7 left during combat!'
+scoreboard:
+  title: '&2CombatLogX'
+  list:
+  - 'Time Left: {time_left}'
+  - 'Enemy: {enemy_name}'
+  - 'Enemy Health: {enemy_health}'

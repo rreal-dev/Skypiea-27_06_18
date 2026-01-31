@@ -1,0 +1,10 @@
+version: 1
+world:
+  spawn:
+    x: 2.7364896807849863
+    y: 100.0
+    z: 1.5169440871809097
+    pitch: -1.0501041
+    yaw: 213.44958
+    world: world
+  mode: spawn

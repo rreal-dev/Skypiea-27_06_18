@@ -1,0 +1,67 @@
+# LuckyBlock plugin from MrFiliper
+
+LuckyBlock: sponge
+EnableWorlds:
+- world
+EnableCreative: 'true'
+EnableCrafting: 'true'
+Crafting:
+  luckyBlock:
+    block: sponge
+    count: '1'
+    slot1: glowstone_dust
+    slot2: gold_ingot
+    slot3: glowstone_dust
+    slot4: gold_ingot
+    slot5: gold_ingot
+    slot6: gold_ingot
+    slot7: glowstone_dust
+    slot8: gold_ingot
+    slot9: glowstone_dust
+Chance:
+  enable: 'false'
+  percent: '50'
+Particle: POTION_SWIRL_TRANSPARENT
+Items:
+  item0:
+    block: 276
+    amount: 1
+    name: '&6Legendary sword'
+    lore:
+    - '&eDo you want to touch it?'
+    enchant:
+    - KNOCKBACK;2
+    - FIRE_ASPECT;2
+  item1:
+    block: 5
+    amount: 5
+    name: '&6Wood'
+    lore:
+    - '&eJust Wood'
+  item2:
+    block: 367
+    amount: 5
+    name: '&6Legendary food'
+    lore:
+    - '&eYou want to eat?'
+    - '&cHere is 100% pork!'
+  item3:
+    block: 41
+    amount: 1
+    name: '&6Example LuckyBlock'
+    lore:
+    - '&eLuckyBlock with most parameters!'
+    - '&eThis block get %name% with LuckyBlock!'
+    entity:
+    - PIG
+    - HORSE
+    enchant:
+    - DURABILITY;3
+    extra:
+    - TNT
+    - THE_KILLER_BUNNY
+    potion:
+    - FIRE_RESISTANCE;60;0
+    - REGENERATION;180;1
+    sound:
+    - ORB_PICKUP

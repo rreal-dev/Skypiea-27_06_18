@@ -1,0 +1,48 @@
+# ======================================================
+# 
+# DailyBonus Version: 2.2.1.8 build: 1 Cracked by: T0R
+# 
+# ======================================================
+# 
+# Messages File
+# 
+# This is the messages file where all messages found throughout the plugin will be stored.
+# You can change these while the server is running however you must use the reload command
+# for any and all changes to take effect. Leave a message empty to not have it send anything.
+# 
+# ======================================================
+
+messages:
+  no_permission: '&cYou do not have permission to use this command'
+  exempted_player: '&cYou cannot claim rewards as you have the dailybonus.exempt permission!'
+  invalid_player: '&cThe player you have specified is not in the database'
+  invalid_number: '&cThe number specified must be greater than zero'
+  same_ip: '&cA user from this IP address has already claimed their reward'
+  must_move: '&cYou must move on the server before claiming your bonus'
+  required_time: '&cYou must play on the server for %dailybonus_delay% before you
+    can receive your bonus'
+  days_reset: '&aThe players day count has successfully been reset to zero'
+  days_set: '&aYou have successfully set the players day count to %days%'
+  pending_create: '&aRight-Click the entity you wish to set as a DailyBonus NPC'
+  pending_delete: '&aRight-Click the entity you wish to remove from the DailyBonus
+    NPC list'
+  deleted_npc: '&aThe selected entity has been removed from the DailyBonus NPC list'
+  created_npc: '&aThe selected entity has been set as a DailyBonus NPC'
+  reward_test: '&aYou have tested the reward actions'
+  invalid_npc: '&cThe entity you have selected is not a valid NPC'
+  npc_exists: '&cThe entity you have selected is already a registered NPC'
+  npc_timeout: '&cYou have taken to long to select an entity. The request has been
+    cancelled'
+  npc_list_empty: '&cYou have not created a DailyBonus NPC yet'
+  reward_notification: '&a%player% you can claim your Daily Bonus! &7/dailybonus'
+  help:
+  - '&8&m------------------------------'
+  - '&bDailyBonus Help'
+  - '&a/dailybonus - &7Opens the DailyBonus menu'
+  - '&a/dailybonus test <reward> - &7Tests the reward actions'
+  - '&a/dailybonus reset <playername> - &7Resets the players day count'
+  - '&a/dailybonus set <playername> <amount> - &7Sets the players day count'
+  - '&a/dailybonus npc create - &7Allows for the creation of a new NPC'
+  - '&a/dailybonus npc delete - &7Allows for you to delete an existing NPC'
+  - '&a/dailybonus reload - &7Reloads the plugin files'
+  - '&8&m------------------------------'

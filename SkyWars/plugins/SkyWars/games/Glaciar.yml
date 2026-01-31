@@ -1,0 +1,20 @@
+name: Glaciar
+min_players: 2
+max_players: 8
+spawnpoints:
+- Glaciar,691.5,70.0,-152.5,0,52.215572
+- Glaciar,663.5,71.0,-164.5,0,86.15575
+- Glaciar,635.5,70.0,-152.5,0,78.32342
+- Glaciar,624.5,71.0,-122.5,0,-41.119476
+- Glaciar,635.5,70.0,-96.5,0,64.25104
+- Glaciar,663.5,71.0,-84.5,0,215.67627
+- Glaciar,691.5,70.0,-96.5,0,78.02112
+- Glaciar,703.5,71.0,-124.5,0,322.12756
+spectator_spawn: Glaciar,664.5,77.97892953799155,-126.5,0,45.058167
+countdown:
+  starting: 30
+  starting_message: 90,60,30,10,9,8,7,6,5,4,3,2,1
+  starting_full: 10
+  end: 10
+options:
+  abilities: true

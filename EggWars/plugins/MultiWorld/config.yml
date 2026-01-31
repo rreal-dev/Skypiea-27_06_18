@@ -1,0 +1,134 @@
+# # options.debug: must the debug output be printed?
+# # options.difficulty: what is the server diffeculty?
+# # options.locale: what set of lang files must be used, supported: en_US, nl_NL, de_DE, it_IT
+# # spawnGroup: used to set withs worlds have what spawn, difficult to use. see official site for details
+options:
+  debug: false
+  difficulty: NORMAL
+  usecreativemode: false
+  usecreativemodeinv: true
+  blockEnderChestInCrea: false
+  useEndPortalHandler: false
+  useportalhandler: false
+  useWorldSpawnHandler: false
+worlds:
+  Colores:
+    seed: -5457957409179498154
+    worldgen: Normal
+    options: ''
+    difficulty: NORMAL
+    autoload: true
+  Colores2:
+    seed: -5457957409179498154
+    worldgen: Normal
+    options: ''
+    difficulty: NORMAL
+    autoload: true
+  Double:
+    seed: 7460375410778496333
+    worldgen: Normal
+    options: ''
+    difficulty: NORMAL
+    autoload: true
+  Double2:
+    seed: 7460375410778496333
+    worldgen: Normal
+    options: ''
+    difficulty: NORMAL
+    autoload: true
+  Dragon:
+    seed: 7521046195256466757
+    worldgen: Normal
+    options: ''
+    difficulty: NORMAL
+    autoload: true
+  END:
+    seed: 0
+    worldgen: Normal
+    options: ''
+    difficulty: NORMAL
+    autoload: true
+  Granja:
+    seed: -3850436061207185657
+    worldgen: Normal
+    options: ''
+    difficulty: NORMAL
+    autoload: true
+  Lobby:
+    seed: 0
+    worldgen: Normal
+    options: ''
+    difficulty: EASY
+    autoload: true
+  Oriental:
+    seed: 0
+    worldgen: Normal
+    options: ''
+    difficulty: NORMAL
+    autoload: true
+  Prueba:
+    seed: -7379912616801193037
+    worldgen: Normal
+    options: ''
+    difficulty: NORMAL
+    autoload: true
+  Rome:
+    seed: 0
+    worldgen: Normal
+    options: ''
+    difficulty: NORMAL
+    autoload: true
+  Safari:
+    seed: 0
+    worldgen: Normal
+    options: ''
+    difficulty: NORMAL
+    autoload: true
+  TheCenter:
+    seed: -7734143652347892377
+    worldgen: Normal
+    options: ''
+    difficulty: NORMAL
+    autoload: true
+  TheSky:
+    seed: -2012483068100723212
+    worldgen: Normal
+    options: ''
+    difficulty: NORMAL
+    autoload: true
+  Village2:
+    seed: -6023813626680287185
+    worldgen: Normal
+    options: ''
+    difficulty: NORMAL
+    autoload: true
+  Villager:
+    seed: 0
+    worldgen: Normal
+    options: ''
+    difficulty: NORMAL
+    autoload: true
+  village:
+    seed: -6023813626680287185
+    worldgen: Normal
+    options: ''
+    difficulty: NORMAL
+    autoload: true
+  world:
+    seed: 6804819499442735520
+    worldgen: Normal
+    options: ''
+    difficulty: EASY
+    autoload: true
+  world_nether:
+    seed: 4419590010263481553
+    worldgen: Nether
+    options: ''
+    difficulty: EASY
+    autoload: true
+  world_the_end:
+    seed: 4419590010263481553
+    worldgen: The_End
+    options: ''
+    difficulty: EASY
+    autoload: true

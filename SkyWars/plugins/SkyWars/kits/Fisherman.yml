@@ -1,0 +1,17 @@
+###Kit Price (if price is 0, the kit is free)
+price: 200
+###Icon in menu
+icon:
+  ###Slot in menu (0-53)
+  slot: 4
+  ###Item in menu (ID,DATA)
+  item: 346,0
+###Description of the kit
+contents:
+  - Fishing rod
+  - 5 cooked fish
+###Item in kit
+items:
+  ###ID,AMOUNT,DATA,ECHANTMENT:LEVEL,ECHANTMENT:LEVEL,ECHANTMENT:LEVEL,..,name:&aCUSTOM NAME,lore:&7CUSTOM LORE,lore:&7CUSTOM LORE,lore:&7CUSTOM LORE,leather_color:255-0-0,...
+  - 346,1,0
+  - 350,5,0

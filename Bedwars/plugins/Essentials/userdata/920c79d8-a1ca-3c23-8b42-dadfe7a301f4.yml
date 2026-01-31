@@ -1,0 +1,21 @@
+lastAccountName: lol
+timestamps:
+  login: 1463923419865
+  logout: 1463924553581
+  lastteleport: 1463923429980
+ipAddress: 127.0.0.1
+lastlocation:
+  world: world
+  x: -460.30000001192093
+  y: 108.86791518434393
+  z: 846.6139467546022
+  yaw: 90.14679
+  pitch: 1.0499533
+afk: false
+logoutlocation:
+  world: world
+  x: -460.30000001192093
+  y: 109.15254018434393
+  z: 846.6246967546023
+  yaw: 90.14679
+  pitch: 1.0499533

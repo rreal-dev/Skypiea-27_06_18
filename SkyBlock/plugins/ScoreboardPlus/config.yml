@@ -1,0 +1,25 @@
+Title: '&d&l♣&2&ki&aSkyblock&2&ki&d&l♣'
+Lines:
+- '&a&m-----&d&m-----&a&m-----'
+- '&a&l'
+- '&a&l♦ Jugador:'
+- '&d%player%'
+- '&e'
+- '&a&l♦ Rango:'
+- '&d%vault_prefix%'
+- '&5&3'
+- '&a&lNivel:'
+- '&d%askyblock_level%'
+- '&a&l'
+- '&a&m-----&d&m-----&a&m-----'
+- '&f    &a≫&2mc.tuserver.com&a≪'
+Disabled world 1: survival
+Disabled world 2: nether
+Disabled world 3: end
+Reload Message: '&9[Scoreboardplus] &dThe plugin has been reloaded!'
+Addline Message: '&9[Scoreboardplus] &dLine added! Please wait 10 seconds.'
+No-Permission addline: '&9[Scoreboardplus] &cYou dont have permissions please add:
+  &fscoreboardplus.addline'
+No-Permission reload: '&9[Scoreboardplus] &cYou dont have permissions please add:
+  &fscoreboardplus.reload'
+Error-addline: '&9[Scoreboardplus] &dPlease use: &d/sbaddline [YourTextLine]'

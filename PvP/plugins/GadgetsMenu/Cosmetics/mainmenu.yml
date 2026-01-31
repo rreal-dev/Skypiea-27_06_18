@@ -1,0 +1,60 @@
+MainMenu:
+  Hats:
+    Name: '&eHats'
+    Lore:
+    - '&7Collect all the hats and'
+    - '&7wear them while in a lobby.'
+  Particles:
+    Name: '&eParticles'
+    Lore:
+    - '&7Make particles around you'
+    - '&7while standing in lobbies'
+    - '&7using these cool particle'
+    - '&7effects!'
+  Wardrobe:
+    Name: '&eWardrobe'
+    Lore:
+    - '&7Collect and wear all the'
+    - '&7pieces from wardrobe while'
+    - '&7in a lobby.'
+  Disco Armor:
+    Name: '&eDisco Armor'
+    Lore:
+    - '&7Collect and wear all the'
+    - '&7pieces from a specific disco'
+    - '&7armor while in a lobby'
+    - '&7gain rainbow effects!'
+  Gadgets:
+    Name: '&eGadgets'
+    Lore:
+    - '&7These fun little toys'
+    - '&7can be used while'
+    - '&7in a lobby.'
+  Pets:
+    Name: '&ePets'
+    Lore:
+    - '&7Unlock these pets to have'
+    - '&7them follow you around in'
+    - '&7lobbyies!'
+  Morphs:
+    Name: '&eMorphs'
+    Lore:
+    - '&7The ultimate transformation!'
+    - '&7Using these in lobbies'
+    - '&7will make you transform'
+    - '&7into a monster and unlock'
+    - '&7unique powers for everyone'
+    - '&7else to see!'
+  Banners:
+    Name: '&eBanners'
+    Lore:
+    - '&7Unlock all the Banners and'
+    - '&7wear them as hats while in'
+    - '&7in a lobby!'
+  Emotes:
+    Name: '&eEmotes'
+    Lore:
+    - '&7Express yourself! Show the'
+    - '&7world how you''re feeling'
+    - '&7with these unique animated'
+    - '&7Emotes.'

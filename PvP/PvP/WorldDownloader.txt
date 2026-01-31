@@ -1,0 +1,4 @@
+#Estes opciones son de solo un mundo de un servidor con multiworld.
+#Mon Sep 04 21:00:38 CDT 2017
+WorldName=PvP2
+LastSaved=1504576837996

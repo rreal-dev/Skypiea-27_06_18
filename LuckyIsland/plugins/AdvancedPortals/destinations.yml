@@ -1,0 +1,17 @@
+# 
+#  ExampleDestination:
+#    world: it will be the world name
+#    pos:
+#      X:
+#      Y:
+#      Z:
+
+
+vortex:
+  world: LobbyLI
+  pos:
+    X: -26.475529459809664
+    Y: 72.0
+    Z: -34.09685164340034
+    pitch: 64.27815
+    yaw: -13.542202

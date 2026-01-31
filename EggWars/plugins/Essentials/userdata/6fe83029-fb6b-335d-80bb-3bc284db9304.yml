@@ -1,0 +1,23 @@
+timestamps:
+  lastteleport: 1527893460524
+  login: 1527893460714
+  logout: 1527895996286
+lastlocation:
+  world: Lobby
+  x: 1001.4753251130476
+  y: 29.0
+  z: 19.75733465708742
+  yaw: -191.28284
+  pitch: 13.287671
+lastAccountName: ELTuerkas777
+ipAddress: 192.168.1.40
+logoutlocation:
+  world: Lobby
+  x: 997.4303965091302
+  y: 29.0
+  z: -2.0646791471258052
+  yaw: -139.34985
+  pitch: 17.10001
+money: '150.0'
+godmode: false
+afk: false

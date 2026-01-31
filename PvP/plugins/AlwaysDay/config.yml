@@ -1,0 +1,9 @@
+enabled: true
+worlds:
+  day: []
+  night: []
+  calm: []
+  storm: []
+updates:
+  autoupdate: true
+  remind: true

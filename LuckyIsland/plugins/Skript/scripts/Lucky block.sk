@@ -1,0 +1,277 @@
+command /leave [<text>]:
+	executable by: players
+	trigger:
+		if arg 1 is not set:
+			make player execute command "li leave"
+			
+command /luckyislands [<text>]:
+	executable by: players
+	trigger:
+		if arg 1 is not set:
+			send "&aWelcome to cubecraft gamer"	
+	
+on break of sponge:
+	add 1 to {luckyblocks::%player%}
+	add 1 to {luckyblocks.total}
+	cancel event
+	set event-block to air
+	set {luckyblock.%player%} to a random integer between 1 and 36
+	if {luckyblock.%player%} is 1:
+		drop a stone sword of sharpness 3 at the event-location
+		stop
+	if {luckyblock.%player%} is 2:
+		drop 1 diamond sword at the event-location
+		launch star firework colored white at event-location timed 1
+		launch star firework colored red at event-location timed 1
+		launch star firework colored yellow at event-location timed 1
+		launch star firework colored cyan at event-location timed 1
+		launch creeper firework colored green at event-location timed 1
+		stop
+	if {luckyblock.%player%} is 3:
+		loop 5 times:
+			spawn a villager at the event-location
+			if loop-number is 1:
+				set {_n} to last spawned villager
+			else:
+				make last spawned villager ride {_n}
+				set {_n} to last spawned villager
+				set {_n} to last spawned villager
+		drop 32 emerald at the event-location
+		stop
+	if {luckyblock.%player%} is 4:
+		drop splash potion of poison at the event-location
+		drop splash potion of slowness at the event-location
+		drop splash potion of strength at the event-location
+		drop potion of healing at the event-location
+		stop
+	if {luckyblock.%player%} is 5:
+		spawn a blaze at the event-location
+		stop
+	if {luckyblock.%player%} is 6:
+		drop 22 dirt at the event-location
+		stop
+	if {luckyblock.%player%} is 7:
+		drop 28 sandstone at the event-location
+		stop
+	if {luckyblock.%player%} is 8:
+		spawn 7 chickens at the event-block
+		stop
+	if {luckyblock.%player%} is 9:
+		drop 3 ender pearls at the event-location
+		stop
+	if {luckyblock.%player%} is 10:
+		drop 35 stone at the event-location
+		stop
+	if {luckyblock.%player%} is 11:
+		drop 2 apples at the event-location
+		stop
+	if {luckyblock.%player%} is 12:
+		drop a bow at the event-location
+		drop 12 arrows at the event-location
+		stop
+	if {luckyblock.%player%} is 13:
+		drop a stone pickaxe at the event-location
+		drop a stone axe at the event-location
+		drop a stone shovel at the event-location
+		stop
+	if {luckyblock.%player%} is 14:
+		drop a iron pickaxe at the event-location
+		drop a iron axe at the event-location
+		drop a iron shovel at the event-location
+		stop
+	if {luckyblock.%player%} is 15:
+		drop 5 bread at the event-location
+		stop
+	if {luckyblock.%player%} is 16:
+		drop a diamond pickaxe at the event-location
+		stop
+	if {luckyblock.%player%} is 17:
+		set {_n} to location of player
+		set {_z} to location of block 5 blocks above {_n}
+		loop all blocks in radius 3 of {_z}:
+			chance of 33%:
+				spawn falling block of obsidian at block
+		drop 6 obsidian at the event-location
+	if {luckyblock.%player%} is 18:
+		drop a chainmail chestplate at the event-location
+		drop a chainmail leggings at the event-location
+		drop a chainmail boots at the event-location
+		stop
+	if {luckyblock.%player%} is 19:
+		drop 3 golden apples at the event-location
+		stop
+	if {luckyblock.%player%} is 20:
+		set event-block to a cake
+		stop
+	if {luckyblock.%player%} is 21:
+		set event-block to a lava
+		stop
+	if {luckyblock.%player%} is 22:
+		set event-block to a water
+		stop
+	if {luckyblock.%player%} is 23:
+		paste schematic "Void" at location of player
+		stop
+	if {luckyblock.%player%} is 24:
+		drop a bow of power 1 named "&6Explosive bow" at the event-location
+		drop 4 arrow at the event-location
+		stop
+	if {luckyblock.%player%} is 25:
+		set {zombie.%player%} to a random integer between 1 and 5
+		if {zombie.%player%} is 1:
+			spawn a zombie at the event-location
+			set helmet of last spawned zombie to chainmail helmet
+			set leggings of last spawned zombie to iron leggings
+		if {zombie.%player%} is 2:
+			spawn a zombie at the event-location
+			set helmet of last spawned zombie to chainmail helmet
+		if {zombie.%player%} is 3:
+			spawn a zombie at the event-location
+			set chestplate of last spawned zombie to iron chestplate
+		if {zombie.%player%} is 4:
+			spawn a zombie at the event-location
+			set leggings of last spawned zombie to iron leggings
+			set boots of last spawned zombie to chainmail boots
+		if {zombie.%player%} is 5:
+			spawn a zombie at the event-location
+			set chestplate of last spawned zombie to chainmail chestplate
+			set leggings of last spawned zombie to chainmail leggings
+	if {luckyblock.%player%} is 26:
+		drop a blocks music disc named "&4TNT Wand &7- &6Right click" at the event-location
+		stop
+	if {luckyblock.%player%} is 27:
+		drop a chirp music disc named "&3Slime Wand &7- &6Right click" at the event-location
+		stop
+	if {luckyblock.%player%} is 28:
+		drop a far music disc named "&eLightning Wand &7- &6Right click" at the event-location
+		stop
+	if {luckyblock.%player%} is 29:
+		drop a mall music disc named "&cDragon breath Wand &7- &6Right click" at the event-location
+		stop
+	if {luckyblock.%player%} is 30:
+		drop a mellohi music disc named "&8Invisibility Wand &7- &6Right click" at the event-location
+		stop
+	if {luckyblock.%player%} is 31:
+		drop a stal music disc named "&5Regeneration Wand &7- &6Right click" at the event-location
+		stop
+	if {luckyblock.%player%} is 32:
+		drop a strad music disc named "&9Shield Wand &7- &6Right click" at the event-location
+		stop
+	if {luckyblock.%player%} is 33:
+		spawn a falling iron block 4 meters above the event-block
+		strike lightning at the block 1 blocks above the event-block
+		stop
+	if {luckyblock.%player%} is 34:
+		drop 4 carrots at the event-location
+		stop
+	if {luckyblock.%player%} is 35:
+		set event-block to a chest
+		stop
+	if {luckyblock.%player%} is 36:
+		set event-block to a sponge
+		stop
+		
+		
+#Varita Regeneradora
+
+on rightclick holding a stal music disc:
+	if {wandsregen.%player%} is not set:
+		set {wandsregen.%player%} to true
+		apply potion of regeneration to the player for 10 seconds
+		wait 10 seconds
+	else:
+		send "&cYou cannot use this wand for 10 seconds!"
+		wait 10 seconds
+		delete {wandsregen.%player%}
+
+#Varita Invisibilidad
+
+on rightclick holding a mellohi music disc:
+	if {wandswhite.%player%} is not set:
+		set {wandswhite.%player%} to true
+		apply potion of invisibility to the player for 10 seconds
+		wait 10 seconds
+	else:
+		send "&cYou cannot use this wand for 10 seconds!"
+		wait 10 seconds
+		delete {wandswhite.%player%}
+
+#Varita TNT
+
+on rightclick holding a blocks music disc:
+	if {wandstnt.%player%} is not set:
+		set {wandstnt.%player%} to true
+		shoot a tnt from player at speed 2
+		wait 10 seconds
+	else:
+		send "&cYou cannot use this wand for 10 seconds!"
+		wait 10 seconds
+		delete {wandstnt.%player%}
+
+#Varita Rayos
+
+on rightclick holding a far music disc:
+	if {wandsrayo.%player%} is not set:
+		set {wandsrayo.%player%} to true
+		strike lightning at targeted block
+		wait 10 seconds
+	else:
+		send "&cYou cannot use this wand for 10 seconds!"
+		wait 10 seconds
+		delete {wandsrayo.%player%}
+
+#Varita Slimes
+
+on rightclick holding a chirp music disc:
+	if {wandsslime.%player%} is not set:
+		set {wandsslime.%player%} to true
+		shoot slime from player at speed 1
+		wait 10 seconds
+	else:
+		send "&cYou cannot use this wand for 10 seconds!"
+		wait 10 seconds
+		delete {wandsslime.%player%}
+		
+#Varita Fire
+
+on rightclick holding a mall music disc:
+	if {wandsfire.%player%} is not set:
+		set {wandsfire.%player%} to true
+		shoot a ghast fireball from player at speed 1
+		wait 10 seconds
+	else:
+		send "&cYou cannot use this wand for 10 seconds!"
+		wait 10 seconds
+		delete {wandsfire.%player%}
+		
+#Varita Shield
+
+on rightclick holding a strad music disc:
+	if {wandsshield.%player%} is not set:
+		set {wandsshield.%player%} to true
+		set all blocks in radius 4 around the player to leaves
+		set all blocks in radius 3 around the player to air
+		wait 30 seconds
+	else:
+		send "&cYou cannot use this wand for 30 seconds!"
+		wait 30 seconds
+		delete {wandsshield.%player%}
+
+#TNT Bow		
+				
+on projectile hit:
+	projectile is arrow
+	{tntbow.%shooter%} is true
+	create an explosion of force 1 at projectile
+		
+on shoot:
+	shooter is a player
+	if shooter is holding a bow named "&6Explosive bow":
+		set {tntbow.%shooter%} to true
+	else:
+		delete {tntbow.%shooter%}
+				
+#Cofre Explosivo
+				
+on rightclick on chest:
+    create an explosion of force 2 at the event-location

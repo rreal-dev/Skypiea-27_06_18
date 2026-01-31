@@ -1,0 +1,22 @@
+abilities:
+  TripleArrows:
+    enabled: true
+    percentage: 5.0
+  Bridger:
+    enabled: true
+    percentage: 0.0
+  Juggernaut:
+    enabled: true
+    level: 0
+  ArrowRecovery:
+    enabled: true
+    percentage: 0.0
+  LuckyCharm:
+    enabled: true
+    percentage: 0.0
+  BlazingArrows:
+    enabled: true
+    percentage: 0.0
+  Revenge:
+    enabled: true
+    percentage: 0.0

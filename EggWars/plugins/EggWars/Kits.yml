@@ -1,0 +1,95 @@
+Egg Shel:
+    id: 0
+    free: false
+    OnEveryDeath: true
+    MenuSlot: 0
+    price: 300
+    mainItem: '1:1:3'
+    items:
+    - 0,1:8:3
+    lore:
+    - '&a8 diorite'
+Rabbit:
+    id: 1
+    free: false
+    OnEveryDeath: true
+    MenuSlot: 1
+    price: 300
+    mainItem: '391:1'
+    items:
+    - 0,391:3,0,373:1:16459
+    lore:
+    - '&ax3 carrots'
+    - '&aPotion of leaping ll'
+Money bags:
+    id: 2
+    free: false
+    OnEveryDeath: true
+    MenuSlot: 2
+    price: 350
+    mainItem: '265:1'
+    items:
+    - 0,265:10
+    lore:
+    - '&a10 iron tokens'
+Buffer:
+    id: 3
+    free: false
+    OnEveryDeath: true
+    MenuSlot: 3
+    price: 350
+    mainItem: '373:1:8193'
+    items:
+    - 0,373:1:1:8193
+    lore:
+    - 'Lingering potion of regeneration'
+Debuffer:
+    id: 4
+    free: false
+    OnEveryDeath: true
+    MenuSlot: 4
+    price: 350
+    mainItem: '373:1:16392'
+    items:
+    - 0,373:1.16456,0,373:1:16458	
+    lore:
+    - '&aPotion of weakness'
+    - '&aPotion of slowness'
+Healer:
+    id: 5
+    free: false
+    OnEveryDeath: true
+    MenuSlot: 5
+    price: 400
+    mainItem: '322:1'
+    items:
+    - 0,322:2
+    lore:
+    - '&a-2 golden apples'
+Shell cracker:
+    id: 6
+    free: false
+    OnEveryDeath: true
+    MenuSlot: 6
+    price: 350
+    mainItem: '285:1'
+    items:
+    - 0,285:1:0:32;1
+    lore:
+    - '&a-Gold pickaxe (&8Efficiency l&a)'
+Egg armour:
+    id: 7
+    free: false
+    OnEveryDeath: true
+    MenuSlot: 7
+    price: 300
+    mainItem: '344:1'
+    helmet: '298:1:color:yellow'
+    chestplate: '299:1'
+    leggings: '300:1'
+    boots: '301:1'
+    lore:
+    - '&a-Learger hamlet (&fWhite)'
+    - '&a-Learger chestplate (&eYellow&a)'
+    - '&a-Learger leggings (&fWhite)'
+    - '&a-Learger boots (&fWhite)'

@@ -1,0 +1,80 @@
+# All saved data for Staff+. Only modify this file if you know what you're doing!
+
+5f5bf480-c9fb-39fe-b578-59781418fb6c:
+  name: FireeJhonYT
+  password: ''
+  glass-color: 0
+  reports: []
+  warnings: []
+  notes: []
+  alert-options:
+  - NAME_CHANGE;true
+  - MENTION;true
+  - XRAY;true
+00fd5588-cfe9-32a6-900f-bf2b0cab044e:
+  name: Domaschlong
+  password: ''
+  glass-color: 0
+  reports: []
+  warnings: []
+  notes: []
+  alert-options:
+  - NAME_CHANGE;true
+  - MENTION;true
+  - XRAY;true
+c69cc246-4c33-33ff-a728-430bac7c4f68:
+  name: ElTuerkas_OL
+  password: ''
+  glass-color: 0
+  reports:
+  - pro;ElTuerkas_OL;c69cc246-4c33-33ff-a728-430bac7c4f68
+  warnings: []
+  notes: []
+  alert-options:
+  - NAME_CHANGE;true
+  - MENTION;true
+  - XRAY;true
+402ea347-04e4-39cd-a57c-73dfbdd9c4c1:
+  name: egp254
+  password: ''
+  glass-color: 0
+  reports: []
+  warnings: []
+  notes: []
+  alert-options:
+  - NAME_CHANGE;true
+  - MENTION;true
+  - XRAY;true
+9578bf0b-b25a-3102-84bb-080bab21c0de:
+  name: Paumc26
+  password: ''
+  glass-color: 0
+  reports: []
+  warnings: []
+  notes: []
+  alert-options:
+  - NAME_CHANGE;true
+  - MENTION;true
+  - XRAY;true
+29ac4f81-1b61-39ac-9dbb-e5d0c3ecf4ae:
+  name: Emy2012
+  password: ''
+  glass-color: 0
+  reports: []
+  warnings: []
+  notes: []
+  alert-options:
+  - NAME_CHANGE;true
+  - MENTION;true
+  - XRAY;true
+b42a1449-42f2-4d89-b8c3-a050dd128dd5:
+  name: ElTuerkas_OL
+  password: ''
+  glass-color: 0
+  reports: []
+  warnings: []
+  notes: []
+  alert-options:
+  - NAME_CHANGE;true
+  - MENTION;true
+  - XRAY;true

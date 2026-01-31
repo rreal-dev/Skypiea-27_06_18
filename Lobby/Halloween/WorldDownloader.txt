@@ -1,0 +1,4 @@
+#These settings are used for a single world in a multiworld server.
+#Sun Oct 15 21:14:01 CDT 2017
+WorldName=Halloween
+LastSaved=1508120039340

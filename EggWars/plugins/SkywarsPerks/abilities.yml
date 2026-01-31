@@ -1,0 +1,197 @@
+TripleArrows:
+  enabled: true
+  levels:
+    '1':
+      cost: 100
+      chance: 5.0
+    '2':
+      cost: 200
+      chance: 10.0
+    '3':
+      cost: 300
+      chance: 15.0
+    '4':
+      cost: 400
+      chance: 20.0
+    '5':
+      cost: 500
+      chance: 25.0
+    '6':
+      cost: 600
+      chance: 30.0
+    '7':
+      cost: 700
+      chance: 35.0
+    '8':
+      cost: 800
+      chance: 40.0
+Bridger:
+  enabled: true
+  levels:
+    '1':
+      cost: 50
+      chance: 5.0
+    '2':
+      cost: 100
+      chance: 10.0
+    '3':
+      cost: 150
+      chance: 15.0
+    '4':
+      cost: 200
+      chance: 20.0
+    '5':
+      cost: 250
+      chance: 25.0
+    '6':
+      cost: 300
+      chance: 30.0
+    '7':
+      cost: 350
+      chance: 35.0
+    '8':
+      cost: 400
+      chance: 40.0
+Juggernaut:
+  enabled: true
+  levels:
+    '1':
+      cost: 50
+      duration: 3
+      amplifier: 1
+    '2':
+      cost: 100
+      duration: 6
+      amplifier: 1
+    '3':
+      cost: 150
+      duration: 9
+      amplifier: 1
+    '4':
+      cost: 200
+      duration: 12
+      amplifier: 1
+    '5':
+      cost: 250
+      duration: 15
+      amplifier: 1
+    '6':
+      cost: 300
+      duration: 18
+      amplifier: 1
+    '7':
+      cost: 350
+      duration: 5
+      amplifier: 2
+    '8':
+      cost: 400
+      duration: 6
+      amplifier: 2
+ArrowRecovery:
+  enabled: true
+  levels:
+    '1':
+      cost: 50
+      chance: 5.0
+    '2':
+      cost: 100
+      chance: 10.0
+    '3':
+      cost: 150
+      chance: 15.0
+    '4':
+      cost: 200
+      chance: 20.0
+    '5':
+      cost: 250
+      chance: 25.0
+    '6':
+      cost: 300
+      chance: 30.0
+    '7':
+      cost: 350
+      chance: 35.0
+    '8':
+      cost: 400
+      chance: 40.0
+LuckyCharm:
+  enabled: true
+  levels:
+    '1':
+      cost: 50
+      chance: 5.0
+    '2':
+      cost: 100
+      chance: 10.0
+    '3':
+      cost: 150
+      chance: 15.0
+    '4':
+      cost: 200
+      chance: 20.0
+    '5':
+      cost: 250
+      chance: 25.0
+    '6':
+      cost: 300
+      chance: 30.0
+    '7':
+      cost: 350
+      chance: 35.0
+    '8':
+      cost: 400
+      chance: 40.0
+BlazingArrows:
+  enabled: true
+  levels:
+    '1':
+      cost: 50
+      chance: 5.0
+    '2':
+      cost: 100
+      chance: 10.0
+    '3':
+      cost: 150
+      chance: 15.0
+    '4':
+      cost: 200
+      chance: 20.0
+    '5':
+      cost: 250
+      chance: 25.0
+    '6':
+      cost: 300
+      chance: 30.0
+    '7':
+      cost: 350
+      chance: 35.0
+    '8':
+      cost: 400
+      chance: 40.0
+Revenge:
+  enabled: true
+  levels:
+    '1':
+      cost: 50
+      chance: 5.0
+    '2':
+      cost: 100
+      chance: 10.0
+    '3':
+      cost: 150
+      chance: 15.0
+    '4':
+      cost: 200
+      chance: 20.0
+    '5':
+      cost: 250
+      chance: 25.0
+    '6':
+      cost: 300
+      chance: 30.0
+    '7':
+      cost: 350
+      chance: 35.0
+    '8':
+      cost: 400
+      chance: 40.0

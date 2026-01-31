@@ -1,0 +1,29 @@
+enabled: true
+worlds:
+  day:
+  - world
+  - world_nether
+  - world_the_end
+  - Lobby
+  - Colores
+  - Colores2
+  - Double
+  - Double2
+  - Dragon
+  - END
+  - Granja
+  - Oriental
+  - Prueba
+  - Rome
+  - Safari
+  - TheCenter
+  - TheSky
+  - Village
+  - Village2
+  - Villager
+  night: []
+  calm: []
+  storm: []
+updates:
+  autoupdate: true
+  remind: true

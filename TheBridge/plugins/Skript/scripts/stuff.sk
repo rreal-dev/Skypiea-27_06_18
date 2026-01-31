@@ -1,0 +1,42 @@
+on join:
+	set join message to ""
+	make console execute command "mvtp %player% world"
+	make console execute command "nte player %player% clear"	
+	set slot 0 of player to book named "&8&l» &7ARENAS"
+	set slot 4 of player to paper named "&8&l» &7STATS"	
+	set slot 8 of player to ender_chest named "&8&l» &9GADGETS"	
+	set tab header to "&8● &7&m-------------------------&r &8●" and footer to "&8● &7&m-------------------------&r &8●" for player		
+	
+	
+on inventory click:
+	if name of event-item is "&8&l» &7ARENAS" or "&8&l» &7STATS" or "&8&l» &9GADGETS":
+		cancel event
+on drop:
+	if name of event-item is "&8&l» &7ARENAS" or "&8&l» &7STATS" or "&8&l» &9GADGETS":
+		cancel event	
+	
+on right click with book or paper or ender_chest:
+	if name of event-item is "&8&l» &7ARENAS":
+		make player execute command "bridge list"
+	if name of event-item is "&8&l» &7STATS":	
+		make player execute command "bridge stats"	
+	if name of event-item is "&8&l» &9GADGETS":	
+		make player execute command "uc menu main"
+
+on player world change:
+	wait 0.1 seconds
+	if "%past changed world%" is not "world":
+		set slot 0 of player to book named "&8&l» &7ARENAS"
+		set slot 4 of player to paper named "&8&l» &7STATS"	
+		set slot 8 of player to ender_chest named "&8&l» &9GADGETS"		
+on chat:
+	if player's world is "world":
+		cancel event
+		broadcast "%player's displayname% &8&l» &7%message%" in player's world
+
+on quit:
+	set quit message to ""
+	
+	
+at 18:00:
+    set time to 12:00	

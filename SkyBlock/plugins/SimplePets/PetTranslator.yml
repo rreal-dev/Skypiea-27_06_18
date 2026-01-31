@@ -1,0 +1,862 @@
+Pets:
+  Blaze:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: true
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: BLAZE_ROD
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Blaze
+    AmbientSound: ENTITY_BLAZE_AMBIENT
+    Description:
+    - Dale click para elegir
+    - Mascota blaze.
+    Float-Down: true
+    Up-Speed: 0.5
+    Float-Speed: 0.5
+  Bat:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: true
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: FEATHER
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Bat
+    AmbientSound: ENTITY_BAT_AMBIENT
+    Description:
+    - Dale click para elegir
+    - Mascota murcielago.
+    Float-Down: true
+    Up-Speed: 0.5
+    Float-Speed: 0.5
+  Chicken:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: false
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: COOKED_CHICKEN
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Chicken
+    AmbientSound: ENTITY_CHICKEN_AMBIENT
+    Description:
+    - Dale click para elegir
+    - Mascota gallina.
+  Cow:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: false
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: COOKED_BEEF
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Cow
+    AmbientSound: ENTITY_COW_AMBIENT
+    Description:
+    - Dale click para elegir
+    - Mascota vaca.
+  Creeper:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: false
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: SULPHUR
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Creeper
+    AmbientSound: ENTITY_CREEPER_HURT
+    Description:
+    - Dale click para elegir
+    - Mascota creeper.
+  Enderman:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: false
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: ENDER_PEARL
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Enderman
+    AmbientSound: ENTITY_ENDERMEN_AMBIENT
+    Description:
+    - Dale click para elegir
+    - Mascota enderman.
+  Giant:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: false
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: EMERALD_BLOCK
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Giant
+    AmbientSound: ENTITY_ZOMBIE_AMBIENT
+    Description:
+    - Dale click para elegir
+    - Mascota zombi gigante.
+  Horse:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: false
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: SADDLE
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Horse
+    AmbientSound: ENTITY_HORSE_AMBIENT
+    Description:
+    - Dale click para elegir
+    - Mascota caballo.
+  IronGolem:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: false
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: IRON_BLOCK
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Iron Golem
+    AmbientSound: ENTITY_IRONGOLEM_STEP
+    Description:
+    - Dale click para elegir
+    - Mascota golem de hierro.
+  Mooshroom:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: false
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: RED_MUSHROOM
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Mushroom Cow
+    AmbientSound: ENTITY_MOOSHROOM_SHEAR
+    Description:
+    - Dale click para elegir
+    - Mascota vaca seta.
+  Ocelot:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: false
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: COOKED_FISH
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Ocelot
+    AmbientSound: ENTITY_CAT_AMBIENT
+    Description:
+    - Dale click para elegir
+    - Mascota ocelote.
+  Pig:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: false
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: PORK
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Pig
+    AmbientSound: ENTITY_PIG_AMBIENT
+    Description:
+    - Dale click para elegir
+    - Mascota cerdo.
+  Pigman:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: false
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: GOLD_NUGGET
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Pig Zombie
+    AmbientSound: ENTITY_ZOMBIE_PIG_AMBIENT
+    Description:
+    - Dale click para elegir
+    - Mascota hombre cerdo.
+  Rabbit:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: false
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: RABBIT_FOOT
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Rabbit
+    AmbientSound: ENTITY_RABBIT_AMBIENT
+    Description:
+    - Dale click para elegir
+    - Mascota conejo.
+  Sheep:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: false
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: WOOL
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Sheep
+    AmbientSound: ENTITY_SHEEP_AMBIENT
+    Description:
+    - Dale click para elegir
+    - Mascota oveja.
+  Silverfish:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: false
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: MONSTER_EGG
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Silverfish
+    AmbientSound: ENTITY_SILVERFISH_AMBIENT
+    Description:
+    - Dale click para elegir
+    - Mascota silverfish.
+  Skeleton:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: false
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: SKULL_ITEM
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Skeleton
+    AmbientSound: ENTITY_SKELETON_AMBIENT
+    Description:
+    - Dale click para elegir
+    - Mascota esqueleto.
+  SnowMan:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: false
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: SNOW_BALL
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Snowman
+    AmbientSound: ENTITY_SNOWMAN_AMBIENT
+    Description:
+    - Dale click para elegir
+    - Mascota muñeco de nieve.
+  Spider:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: false
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: SPIDER_EYE
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Spider
+    AmbientSound: ENTITY_SPIDER_AMBIENT
+    Description:
+    - Dale click para elegir
+    - Mascota araña.
+  Villager:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: false
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: EMERALD
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Villager
+    AmbientSound: ENTITY_VILLAGER_AMBIENT
+    Description:
+    - Dale click para elegir
+    - Mascota aldeano.
+  Wolf:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: false
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: BONE
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Wolf
+    AmbientSound: ENTITY_WOLF_AMBIENT
+    Description:
+    - Dale click para elegir
+    - Mascota lobo.
+  Zombie:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: false
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: ROTTEN_FLESH
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Zombie
+    AmbientSound: ENTITY_ZOMBIE_AMBIENT
+    Description:
+    - Dale click para elegir
+    - Mascota zombi.
+  Squid:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: false
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: INK_SACK
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Squid
+    AmbientSound: ENTITY_SQUID_AMBIENT
+    Description:
+    - Dale click para elegir
+    - Mascota calamar.
+  Ghast:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: true
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: GHAST_TEAR
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&l%player% Ghast'
+    DisplayName: '&6&l%name% '
+    NoColorName: Ghast
+    AmbientSound: ENTITY_GHAST_AMBIENT
+    Description:
+    - Dale click para elegir
+    - Mascota ghast.
+    Float-Down: true
+    Up-Speed: 0.5
+    Float-Speed: 0.5
+  Endermite:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: false
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: EYE_OF_ENDER
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Endermite
+    AmbientSound: ENTITY_ENDERMITE_AMBIENT
+    Description:
+    - Dale click para elegir
+    - Mascota endermita.
+  Wither:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: false
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: NETHER_STAR
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Wither
+    AmbientSound: ENTITY_WITHER_AMBIENT
+    Description:
+    - Dale click para elegir
+    - Mascota wither.
+  Witch:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: false
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: POTION
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Witch
+    AmbientSound: ENTITY_WITCH_AMBIENT
+    Description:
+    - Dale click para elegir
+    - Mascota bruja.
+  PolarBear:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: false
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: RAW_FISH
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Polar Bear
+    AmbientSound: ENTITY_POLAR_BEAR_AMBIENT
+    Description:
+    - Dale click para elegir
+    - Mascota oso polar.
+  Guardian:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: false
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: PRISMARINE_CRYSTALS
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Guardian
+    AmbientSound: ENTITY_GUARDIAN_AMBIENT
+    Description:
+    - Dale click para elegir
+    - Mascota guardian.
+  Slime:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: false
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: SLIME_BALL
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Slime
+    AmbientSound: ENTITY_SLIME_SQUISH
+    Description:
+    - Dale click para elegir
+    - Mascota slime.
+  Stray:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: false
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: CHAINMAIL_CHESTPLATE
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Stray
+    AmbientSound: ENTITY_SKELETON_AMBIENT
+    Description:
+    - Dale click para elegir
+    - Mascota esqueleto glacial.
+  Vex:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: true
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: CLAY_BALL
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Vex
+    AmbientSound: ENTITY_VEX_AMBIENT
+    Description:
+    - Dale click para elegir
+    - Mascota alma.
+    Float-Down: true
+    Up-Speed: 0.5
+    Float-Speed: 0.5
+  Llama:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: false
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: CARPET
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Llama
+    AmbientSound: ENTITY_LLAMA_AMBIENT
+    Description:
+    - Dale click para elegir
+    - Mascota llama.
+  Evoker:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: false
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: FIREWORK_CHARGE
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Evoker
+    AmbientSound: ENTITY_EVOCATION_ILLAGER_AMBIENT
+    Description:
+    - Dale click para elegir
+    - Mascota invocador.
+  Vindicator:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: false
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: BEDROCK
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Vindicator
+    AmbientSound: ENTITY_VINDICATION_ILLAGER_AMBIENT
+    Description:
+    - Dale click para elegir
+    - Mascota defensor.
+  Husk:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: false
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: SKULL_ITEM
+      Durability: 2
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Husk
+    AmbientSound: ENTITY_ZOMBIE_AMBIENT
+    Description:
+    - Dale click para elegir
+    - Mascota momia.
+  Mule:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: false
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: SADDLE
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Mule
+    AmbientSound: ENTITY_MULE_AMBIENT
+    Description:
+    - Dale click para elegir
+    - Mascota mula.
+  ZombieHorse:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: false
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: SADDLE
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Zombie Horse
+    AmbientSound: ENTITY_ZOMBIE_HORSE_AMBIENT
+    Description:
+    - Dale click para elegir
+    - Mascota caballo zombi.
+  SkeletonHorse:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: false
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: SADDLE
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Skeleton Horse
+    AmbientSound: ENTITY_SKELETON_HORSE_AMBIENT
+    Description:
+    - Dale click para elegir
+    - Mascota caballo esqueleto.
+  MagmaCube:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: false
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: MAGMA
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Magma Cube
+    AmbientSound: ENTITY_MAGMACUBE_SQUISH
+    Description:
+    - Dale click para elegir
+    - Mascota cubo de magma.
+  WitherSkeleton:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: false
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: SKULL_ITEM
+      Durability: 1
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Wither Skeleton
+    AmbientSound: ENTITY_SKELETON_AMBIENT
+    Description:
+    - Dale click para elegir
+    - Mascota esqueleto wither.
+  ElderGuardian:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: false
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: SEA_LANTERN
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Elder Guardian
+    AmbientSound: ENTITY_ELDER_GUARDIAN_AMBIENT
+    Description:
+    - Dale click para elegir
+    - Mascota elder guardian.
+  CaveSpider:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: false
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: FERMENTED_SPIDER_EYE
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Cave Spider
+    AmbientSound: ENTITY_SPIDER_AMBIENT
+    Description:
+    - Dale click para elegir
+    - araña de cueva.
+  ArmorStand:
+    Enabled: false
+    Hat: true
+    Mount: true
+    Fly: false
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: ARMOR_STAND
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&l%player%''s Ar'
+    DisplayName: '&6&l%name% '
+    NoColorName: Armor Stand
+    AmbientSound: ENTITY_ARMORSTAND_FALL
+    Description:
+    - Dale click para elegir
+    - The Armor Stand pet.
+  Shulker:
+    Enabled: false
+    Hat: true
+    Mount: true
+    Fly: false
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: PURPLE_SHULKER_BOX
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Shulker
+    AmbientSound: ENTITY_SHULKER_AMBIENT
+    Description:
+    - Dale click para elegir
+    - The Shulker pet.
+  Parrot:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: true
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: FEATHER
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Parrot
+    AmbientSound: ENTITY_PARROT_STEP
+    Description:
+    - Dale click para elegir
+    - Mascota loro.
+    Float-Down: true
+    Up-Speed: 0.5
+    Float-Speed: 0.5
+  Illusioner:
+    Enabled: true
+    Hat: true
+    Mount: true
+    Fly: false
+    DisableItemLore: false
+    ItemData:
+      MaterialWrapper: ENDER_PORTAL_FRAME
+      Durability: 0
+    WalkSpeed: 0.6000000238418579
+    RideSpeed: 0.4000000238418579
+    DefaultName: '&e&lMascota de %player%'
+    DisplayName: '&6&l%name% '
+    NoColorName: Illusioner
+    AmbientSound: ENTITY_ILLUSION_ILLAGER_AMBIENT
+    Description:
+    - Dale click para elegir
+    - Mascota ilusionista.

@@ -1,0 +1,215 @@
+ip_forward: true
+forge_support: false
+network_compression_threshold: 256
+stats: a407f914-b7fc-4c50-ab67-263a79f24839
+permissions:
+  default:
+  - bans.player
+  - skinsrestorer.playercmds
+  - myping.ping
+  mod:
+  - maintenance.staff
+  - litebans.unlimited.ban
+  - staffchat.use
+  - litebans.ban
+  - bungeecord.command.announce
+  - bungeecord.command.warn
+  - bungeecord.command.sendtitle
+  - maintenance.bypass
+  - bungeecord.command.sendsubtitle
+  - litebans.tempban
+  - litebans.ipban
+  - litebans.unban
+  - litebans.override
+  - litebans.mute
+  - litebans.tempmute
+  - litebans.unmute
+  - litebans.kick
+  - litebans.warn
+  - litebans.unwarn
+  - myping.pingother
+  - myping.bypasscooldown
+  - bungeecord.command.list
+  - bans.superadmin
+  - bans.player
+  - staffchat.toggle
+  - staffchat.send
+  - staffchat.receive
+  - bat.admin
+  - myping.ping
+  - litebans.notify.broadcast
+  helper:
+  - maintenance.staff
+  - staffchat.use
+  - litebans.mute
+  - litebans.tempmute
+  - litebans.unmute
+  - litebans.kick
+  - maintenance.bypass
+  - bungeecord.command.announce
+  - bungeecord.command.warn
+  - bungeecord.command.sendtitle
+  - bungeecord.command.sendsubtitle
+  - litebans.warn
+  - litebans.unwarn
+  - myping.pingother
+  - myping.bypasscooldown
+  - bungeecord.command.list
+  - staffchat.toggle
+  - staffchat.send
+  - staffchat.receive
+  - bat.admin
+  - myping.ping
+  - litebans.notify.broadcast
+  admin:
+  - maintenance.staff
+  - litebans.*
+  - staffchat.use
+  - bungeecord.command.announce
+  - bungeecord.command.warn
+  - bungeecord.command.sendtitle
+  - bungeecord.command.sendsubtitle
+  - myping.pingother
+  - myping.bypasscooldown
+  - myping.ping
+  - bat.admin
+  - maintenance.bypass
+  - staffchat.toggle
+  - staffchat.send
+  - staffchat.receive
+  - skinsrestorer.cmds
+  - skinsrestorer.playercmds
+  - bungeecord.command.list
+  - bungeecord.command.alert
+  - bans.superadmin
+  - bans.player
+  - litebans.notify.broadcast
+  owner:
+  - gexecute.admin
+  - cdispatch
+  - cdispatch.*
+  - bungeecord.command.announce
+  - bungeecord.command.warn
+  - bungeecord.command.sendtitle
+  - bungeecord.command.sendsubtitle
+  - maintenance.staff
+  - maintenance.admin
+  - maintenance.use
+  - maintenance.reload
+  - maintenance.admin
+  - announcer.admin
+  - staffchat.use
+  - maintenance.bypass
+  - litebans.*
+  - myping.ping
+  - myping.pingother
+  - myping.bypasscooldown
+  - dab.admin
+  - bungeecord.command.server
+  - maintenance.toggle
+  - maintenance.bypass
+  - bat.admin
+  - staffchat.toggle
+  - staffchat.send
+  - staffchat.receive
+  - staffchat.colormessage
+  - bungeecord.command.ip
+  - bungeeannouncer.admin
+  - skinsrestorer.cmds
+  - skinsrestorer.playercmds
+  - bungeecord.command.list
+  - bungeecord.command.alert
+  - bans.superadmin
+  - bans.player
+  - globalperms.admin
+  - bus.use
+  - ml.admin
+  - serverlistplus.admin
+  - servermanager.use
+  - abps.bypass
+  - network.reload
+  - litebans.notify.broadcast
+groups:
+  ELTuerkas_OL:
+  - owner
+servers:
+  lobby:
+    motd: '&7 &7 &7 &7 &7 &7 &7 &4&k::&9&lCubiCraft&4&k::&7&f &e&lCubiCraft &6&lNetwork'
+    address: 192.168.1.40:25566
+    restricted: false
+  skywars:
+    motd: '&1Just another BungeeCord - Forced Host'
+    address: 192.168.1.40:25567
+    restricted: false
+  eggwars:
+    motd: '&1Just another BungeeCord - Forced Host'
+    address: 192.168.1.40:25568
+    restricted: false
+  luckyisland:
+    motd: '&1Just another BungeeCord - Forced Host'
+    address: 192.168.1.40:25569
+    restricted: false
+  TheBridge:
+    motd: '&1Just another BungeeCord - Forced Host'
+    address: 192.168.1.40:25570
+    restricted: false
+  Bedwars:
+    motd: '&1Just another BungeeCord - Forced Host'
+    address: 192.168.1.40:25571
+    restricted: false
+  PVP:
+    motd: '&1Just another BungeeCord - Forced Host'
+    address: 192.168.1.40:25572
+    restricted: false
+  Survival:
+    motd: '&1Just another BungeeCord - Forced Host'
+    address: 192.168.1.40:25573
+    restricted: false
+  FFA:
+    motd: '&1Just another BungeeCord - Forced Host'
+    address: 192.168.1.40:25574
+    restricted: false
+  FreeBuild:
+    motd: '&1Just another BungeeCord - Forced Host'
+    address: 192.168.1.40:25575
+    restricted: false
+  FreeRunner:
+    motd: '&1Just another BungeeCord - Forced Host'
+    address: 192.168.1.40:25576
+    restricted: false
+  SkyBlock:
+    motd: '&1Just another BungeeCord - Forced Host'
+    address: 192.168.1.40:25577
+    restricted: false
+  SkyPvP:
+    motd: '&1Just another BungeeCord - Forced Host'
+    address: 192.168.1.40:25578
+    restricted: false
+  Minerware:
+    motd: '&1Just another BungeeCord - Forced Host'
+    address: 192.168.1.40:25579
+    restricted: false
+timeout: 30000
+listeners:
+- query_port: 25577
+  motd: '&1Another Bungee server'
+  priorities:
+  - lobby
+  bind_local_address: true
+  tab_list: SERVER
+  query_enabled: false
+  host: 0.0.0.0:25565
+  forced_hosts:
+    pvp.md-5.net: pvp
+  max_players: 777
+  tab_size: 60
+  ping_passthrough: false
+  force_default_server: true
+  proxy_protocol: false
+prevent_proxy_connections: false
+player_limit: -1
+online_mode: true
+log_commands: true
+disabled_commands:
+- disabledcommandhere
+connection_throttle: 4000

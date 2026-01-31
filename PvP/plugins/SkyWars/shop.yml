@@ -1,0 +1,139 @@
+# ---------------------------------------------------------------- # 
+# 
+# IMPORTANT: ALL MENU NAMES (SUB MENUS AND MAIN MENU) HAVE TO BE DIFFERENT
+# 
+# ---------------------------------------------------------------- #
+
+# Don't edit this value
+config_version: 1
+
+shopingame: true
+
+item:
+  # false (Shop menu and Item disabled), true (Shop menu and Item enabled)
+  enabled: true
+  # Slot where the item will be placed (Recommended: 0-8)
+  inventorySlot: 2
+  # ID,DATA or NAME,DATA
+  item: 340,0
+  # Item name
+  name: '&e&lShop'
+  # lore: Item lore or description
+  lore:
+  - '&7Click me to open the shop'
+  - '&7to buy lots of cool stuff for Lucky Island'
+
+# All Shop menu size (rows) (MAX VALUE: 6)
+shop_size: 6
+
+main:
+  # main_name: Main Menu Title
+  main_name: '&fLucky Island Shop'
+  items:
+    '51':
+      item: 340,0
+      name: '&9Close menu'
+      lore:
+      - '&7Close the shopping'
+      - '&7menu'
+      action: CLOSE
+
+all:
+  '49':
+    item: 371,0
+    name: '&6Total points: &a%coins%'
+    lore:
+    - Earn point from
+    - playing games
+    action: CLOSE
+
+allsubmenus:
+  '50':
+    item: 340,0
+    name: '&9Back'
+    lore:
+    - '&7Go back to the shopping menu'
+    action: MAIN
+
+submenus:
+  '12':
+    sub_name: '&fSkyWars Offensive Kits'
+    item: 267,0
+    name: '&eOffensive SkyWars Kits'
+    lore:
+    - '&7Purchase offensive'
+    - '&7SkyWars kits'
+    content:
+      '12':
+        item: KIT,Lumberjack
+      '13':
+        item: KIT,Noobly
+  '14':
+    sub_name: '&fSkyWars Defensive Kits'
+    item: 306,0
+    name: '&eDefensive SkyWars Kits'
+    lore:
+    - '&7Purchase defensive'
+    - '&7SkyWars kits'
+    content:
+      '12':
+        item: KIT,Digger
+      '13':
+        item: KIT,Spiderman
+      '14':
+        item: KIT,Olaf
+  '16':
+    sub_name: '&fSkyWars Support Kits'
+    item: 145,0
+    name: '&eSupport SkyWars Kits'
+    lore:
+    - '&7Purchase support'
+    - '&7SkyWars kits'
+    content:
+      '12':
+        item: KIT,Blacksmith
+      '13':
+        item: KIT,Fisherman
+  '30':
+    sub_name: '&fSkyWars Build Kits'
+    item: 145,0
+    name: '&eBuild SkyWars Kits'
+    lore:
+    - '&7Purchase build'
+    - '&7SkyWars kits'
+    content:
+      '12':
+        item: KIT,DJ
+      '13':
+        item: KIT,Builder
+
+submenu:
+  abilities:
+    # Enable or disable Abilities in shop menu
+    enabled: true
+    # Abilities submenu name
+    name: '&fSkyWars Abilities - Page %number%'
+    # Abilities main menu item slot
+    slot: 32
+    item:
+      # Abilities item name
+      name: '&eSkyWars Abilities'
+      # Abilities item
+      item: 299,0
+      # Abilities item description
+      lore:
+      - '&7Purchase SkyWars abilities'
+    next:
+      # Abilities next page item
+      item: 338,0
+      # Abilities next page item name
+      name: '&6Next page'
+      # Abilities next page item slot
+      slot: 54
+    previous:
+      # Abilities previous page item
+      item: 338,0
+      # Abilities previous page item name
+      name: '&6Previous page'
+      # Abilities previous page item slot
+      slot: 46

@@ -1,0 +1,19 @@
+#MessageCoolDown by Royendero
+#
+#Variables: <time> timeleft.
+#Variables: <player> player wrote something
+#
+#message: it is the message
+message:
+  - '&b&m------------------------------------------------'
+  - '&7Espera&c <time> &7segundos para volver a escribir.'
+  - '&7Adquiere rango para evitar esto'
+  - '&etienda.com'
+  - '&b&m------------------------------------------------'
+#  -'You can add more lines!'
+#cooldown, time in seconds to rewrite
+cooldown: 3
+#reload, here do not use variables
+reload: '&aPlugin recargado!'
+#permission, here do not use variables
+permission: '&cNo tienes permiso para hacer esto!'

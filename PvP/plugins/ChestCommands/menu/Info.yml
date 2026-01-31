@@ -1,0 +1,112 @@
+######################
+
+#+                  +#
+
+#   MENU SETTINGS    #
+
+#+                  +#
+
+######################
+
+
+
+menu-settings:
+
+
+
+  # name - appears as the title - REQUIRED
+
+  name: '&4&k::&9&lAyuda&4&k::&8'
+
+
+
+  # rows - the number of rows of the chest - REQUIRED
+
+  rows: 1
+
+
+
+  # command - OPTIONAL (you can remove this or set it to '')
+
+  # Bind multiple commands using ; (command: 'menu; m; me')
+
+  command: 'Informacion'
+
+
+
+  # auto-refresh - OPTIONAL
+
+  # How frequently the menu will be refreshed, in seconds.
+
+  # Useful if you have variables in items' descriptions.
+
+  auto-refresh: 5
+
+
+
+  # This command command will be execute when the menu is opened.
+
+  # Supports all the icon command types.
+
+  open-action: 'sound: note pling'
+
+
+
+  # open-with-item - OPTIONAL
+
+  # The menu will open only right-clicking with orange wool [35:1]
+
+  open-with-item:
+
+    id: 
+
+    left-click: false
+
+    right-click: true
+
+
+
+
+
+######################
+
+#+                  +#
+
+#       ITEMS        #
+
+#+                  +#
+
+######################
+
+
+
+Party1:
+  COMMAND: 'tell: /party invite &6> &7Usa esta comando para enviar una party.'
+  NAME: '&6Party invite'
+  ID: 159
+  POSITION-X: 1
+  POSITION-Y: 1
+Party2:
+  COMMAND: 'tell: /party accept &6> &7Usa esta comando para aceptar una party.'
+  NAME: '&6Party Accept'
+  ID: 159
+  POSITION-X: 2
+  POSITION-Y: 1
+Party3:
+  COMMAND: 'tell: /party leave &6> &7Usa esta comando para salir en una party.'
+  NAME: '&6Party Leave'   
+  ID: 159
+  POSITION-X: 3
+  POSITION-Y: 1
+Party4:
+  COMMAND: 'tell: /party kick &6> &7Usa esta comando para eliminar a un usuario en tu party.'
+  NAME: '&6Party Kick'   
+  ID: 159
+  POSITION-X: 4
+  POSITION-Y: 1
+Party5:
+  COMMAND: 'tell: &6>>>>> &7Los Duels tiene 3 modos de juego 1vs1, 2vs2 y 3vs3 podras luchar con otros enemigos o junto con tu amigo en una party de 2vs2 o 3vs3.'
+  NAME: '&6informacion'   
+  ID: 159
+  POSITION-X: 5
+  POSITION-Y: 1   

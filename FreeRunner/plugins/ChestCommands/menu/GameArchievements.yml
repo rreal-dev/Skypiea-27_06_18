@@ -1,0 +1,133 @@
+######################
+#+                  +#
+#   MENU SETTINGS    #
+#+                  +#
+######################
+
+menu-settings:
+
+  # name - appears as the title - REQUIRED
+  name: '&aGame Achievements'
+
+  # rows - the number of rows of the chest - REQUIRED
+  rows: 6
+
+  # command - OPTIONAL (you can remove this or set it to '')
+  command: 'misiones'
+
+  # open-with-item - OPTIONAL (you can remove this or
+  # set the item-id/data-value to 0)
+  # In this case it will open with a book (right click)
+  open-with-item:
+    item-id: 340
+    left-click: false
+    right-click: true
+#   data-value: 0
+
+######################
+#+                  +#
+#       ITEMS        #
+#+                  +#
+######################
+
+
+Misione:
+  COMMAND: 'op: achieveds'
+  NAME: '&7&k::&3&lSkyWars&7&k::'
+  LORE:
+    - '&7Check your SkyWars achievements'
+  ID: bow
+  KEEP-OPEN: true
+  POSITION-X: 2
+  POSITION-Y: 2
+
+Misione1:
+  COMMAND: 'msg: {player} &6&lProximamente'
+  NAME: '&5&k::&7&lSurvival Games&5&k::'
+  LORE:
+    - '&7Check your Survival Games achievements'
+  ID: bread
+  KEEP-OPEN: true
+  POSITION-X: 4
+  POSITION-Y: 2
+
+Misione2:
+  COMMAND: 'msg: {player} &6&lProximamente'
+  NAME: '&e&k::&6&lUltra Hardcore&e&k::'
+  LORE:
+    - '&7Check your Ultra Hardcore achievements'
+  ID: 322
+  KEEP-OPEN: true
+  POSITION-X: 6
+  POSITION-Y: 2
+
+Misione3:
+  COMMAND: 'msg: {player} &6&lProximamente'
+  NAME: '&c&k::&d&lControl Point&c&k::'
+  LORE:
+    - '&7Check your Control Point achievements'
+  ID: 189
+  KEEP-OPEN: true
+  POSITION-X: 8
+  POSITION-Y: 2
+
+Misione4:
+  COMMAND: 'msg: {player} &6&lProximamente'
+  NAME: '&c&k::&e&lLucky Islands&c&k::'
+  LORE:
+    - '&7Check your Lucky Islands achievements'
+  ID: 19
+  KEEP-OPEN: true
+  POSITION-X: 9
+  POSITION-Y: 4
+
+Misione5:
+  COMMAND: 'msg: {player} &6&lProximamente'
+  NAME: '&4&k::&b&lArcade&4&k::'
+  LORE:
+    - '&7Check your Arcade achievements'
+  ID: wool:14
+  KEEP-OPEN: true
+  POSITION-X: 7
+  POSITION-Y: 4
+
+Misione6:
+  COMMAND: 'msg: {player} &6&lProximamente'
+  NAME: '&3&k::&6&lEggWars&3&k::'
+  LORE:
+    - '&7Check your EggWars achievements'
+  ID: 122
+  KEEP-OPEN: true
+  POSITION-X: 5
+  POSITION-Y: 4
+
+Misione7:
+  COMMAND: 'msg: {player} &6&lProximamente'
+  NAME: '&3&k::&6&lBlockWars&3&k::'
+  LORE:
+    - '&7Check your BlockWars achievements'
+  ID: wool:11
+  KEEP-OPEN: true
+  POSITION-X: 3
+  POSITION-Y: 4
+
+Misione8:
+  COMMAND: 'msg: {player} &6&lProximamente'
+  NAME: '&5&k::&6&lTower Defence&5&k::'
+  LORE:
+    - '&7Check your Tower Defence achievements'
+  ID: 98
+  KEEP-OPEN: true
+  POSITION-X: 1
+  POSITION-Y: 4
+
+close:
+  COMMAND: 'op: cmenu'
+  NAME: '&9Back'
+  LORE:
+    - '&5Go back to the Challenges menu.'
+  ID: book
+  KEEP-OPEN: true
+  POSITION-X: 5
+  POSITION-Y: 6
+

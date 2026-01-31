@@ -1,0 +1,60 @@
+Emotes:
+  Smile:
+    Name: '&eSmile Emote'
+    Cooldown: 10
+    Credits: 10
+    Enabled: true
+    Lore:
+    - '&7Feeling great? Show the'
+    - '&7world how happy you are'
+    - '&7with this animated Smile'
+    - '&7emote!'
+  Cool:
+    Name: '&eCool Emote'
+    Cooldown: 10
+    Credits: 12
+    Enabled: true
+    Lore:
+    - '&7Feel like the coolest cat'
+    - '&7on the server? Strut your'
+    - '&7stuff with this animated'
+    - '&7Cool emote!'
+  Wink:
+    Name: '&eWink Emote'
+    Cooldown: 10
+    Credits: 12
+    Enabled: true
+    Lore:
+    - '&7Having fun? Let someone'
+    - '&7know you''re in on the joke'
+    - '&7with this animated Wink'
+    - '&7emote!'
+  Grin:
+    Name: '&eGrin Emote'
+    Cooldown: 10
+    Credits: 13
+    Enabled: true
+    Lore:
+    - '&7If you are feeling amazing,'
+    - '&7there''s no better way to'
+    - '&7show it than with this'
+    - '&7animated Grin emote!'
+  Surprised:
+    Name: '&eSurprised Emote'
+    Cooldown: 10
+    Credits: 15
+    Enabled: true
+    Lore:
+    - '&7Has something shocked you?'
+    - '&7Let the lobby know with'
+    - '&7this animated Surprised'
+    - '&7emote!'
+  Cry:
+    Name: '&eCry Emote'
+    Cooldown: 10
+    Credits: 25
+    Enabled: true
+    Lore:
+    - '&7You feel sad? Shed tears'
+    - '&7with this animated Crying'
+    - '&7emote!'

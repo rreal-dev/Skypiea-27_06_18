@@ -1,0 +1,36 @@
+b1:
+  location: Cubecraft, 2021.513, 52.122, -37.377
+  lines:
+  - '&aClick to open rewards'
+  - You have 1 reward
+b2:
+  location: Cubecraft, 1979.413, 51.845, -37.580
+  lines:
+  - '&aClick to open rewards'
+  - You have 1 reward
+cube:
+  location: Cubecraft, 1977.563, 52.228, -47.535
+  lines:
+  - '&aClick to open a Cubelet!'
+cube2:
+  location: Cubecraft, 2023.339, 52.175, -47.556
+  lines:
+  - '&aClick to open a Cubelet!'
+b:
+  location: Halloween, 2021.513, 52.122, -37.377
+  lines:
+  - '&aClick to open rewards'
+  - You have 1 reward
+b3:
+  location: Halloween, 1979.413, 51.845, -37.580
+  lines:
+  - '&aClick to open rewards'
+  - You have 1 reward
+cube3:
+  location: Halloween, 1977.563, 52.228, -47.535
+  lines:
+  - '&aClick to open a Cubelet!'
+cube4:
+  location: Halloween, 2023.339, 52.175, -47.556
+  lines:
+  - '&aClick to open a Cubelet!'

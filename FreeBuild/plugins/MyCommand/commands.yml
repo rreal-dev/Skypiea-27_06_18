@@ -1,0 +1,59 @@
+#  http://www.youtube.com/itzfruty \ Configurador de este servidor ☺
+#  BukkitDev Help page : http://dev.bukkit.org/server-mods/mycommand/pages/configuration-and-example    	#
+Survival:
+  command: /survival
+  type: RUN_COMMAND
+  runcmd:
+  - /warp xfrutyx23qsaxsape
+  delaytimer: 1
+  permission-required: false
+Survival:
+  command: /skywars
+  type: RUN_COMMAND
+  runcmd:
+  - /warp xFrutykalj32387x
+  delaytimer: 1
+  permission-required: false
+Creativo:
+  command: /creativo
+  type: RUN_COMMAND
+  runcmd:
+  - /warp x534gv435sx
+  delaytimer: 1
+  permission-required: false
+Lobby:
+  command: /lobby
+  type: RUN_COMMAND
+  runcmd:
+  - /spawn
+  delaytimer: 1
+  permission-required: false
+Reglas:
+  command: /rules
+  type: TEXT
+  text:
+  - '&a&m==================&8[&4Reglas&8]&a&m=================='
+  - '&c1) Prohibido el uso de hacks.'
+  - '&c2) Prohibido insultar.'
+  - '&c3) Prohibido grifear.'
+  - '&c4) Prohibido hacer tpakill.'
+  - '&c5) Prohibido dar Kills (Gratis/Pago).'
+  - '&c6) Prohibido abusar de bugs/fallos.'
+  - '&e                Informar al staff.'
+  - '&a&m==========================================='
+  permission-required: false
+Rules:
+  command: /reglas
+  type: TEXT
+  text:
+  - '&a&m==================&8[&4Reglas&8]&a&m=================='
+  - '&c1) Prohibido el uso de hacks.'
+  - '&c2) Prohibido insultar.'
+  - '&c3) Prohibido grifear.'
+  - '&c4) Prohibido hacer tpakill.'
+  - '&c5) Prohibido dar Kills (Gratis/Pago).'
+  - '&c6) Prohibido abusar de bugs/fallos.'
+  - '&e                Informar al staff.'
+  - '&a&m==========================================='
+  permission-required: false
+

@@ -1,0 +1,15 @@
+signs:
+  LobbyLI,9,13,5:
+    redstone: false
+    owner: ImJelly_
+    text:
+    - /rewards
+    active: true
+    cooldowns: {}
+  LobbyLI,9,13,-9:
+    redstone: false
+    owner: ImJelly_
+    text:
+    - /rewards
+    active: true
+    cooldowns: {}

@@ -1,0 +1,65 @@
+MySQL:
+  Enabled: false
+  Host: localhost
+  Database: aparkour
+  User: root
+  Password: example
+EndOptions:
+  Rewards:
+    Normal:
+      Enabled: true
+      Commands:
+      - sw coins add 10 %player%
+    Vip:
+      Enabled: true
+      Permission: aparkour.vip
+      Commands:
+      - sw coins add 5 %player%
+  Firework:
+    Enabled: true
+  TpToParkourSpawn:
+    Enabled: false
+ReturnOnFly:
+  Enabled: true
+ReturnOnFall:
+  Enabled: true
+  BlocksDistance: 5
+RestartItem:
+  Enabled: true
+  ID: 166
+  Name: '&4&lRestart'
+  Lore: '&7Return to the start of the course to start again!'
+ActionBarTimer:
+  Enabled: true
+Hologram:
+  Enabled: false
+Sounds:
+  ParkourStart:
+    Enabled: true
+    Sound: CLICK
+    Volume: 10
+    Pitch: 2
+  ParkourEnd:
+    Enabled: true
+    Sound: NOTE_PLING
+    Volume: 10
+    Pitch: 1
+  Fly:
+    Enabled: true
+    Sound: BAT_TAKEOFF
+    Volume: 10
+    Pitch: 2
+  Fall:
+    Enabled: true
+    Sound: BAT_TAKEOFF
+    Volume: 10
+    Pitch: 2
+  Return:
+    Enabled: true
+    Sound: BAT_TAKEOFF
+    Volume: 10
+    Pitch: 2
+Plates:
+  Start: Lobby, 978.464327611437, 30.0, 27.547099072613126
+  End: Lobby, 1005.3573123654927, 57.0, 89.36033720895591
+Spawnloc: Lobby, 980.862589924492, 29.0, 26.298997402234324, 59.57426, 11.34733

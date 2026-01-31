@@ -1,0 +1,20 @@
+# Servidor por ELTuerkas.
+useShortHelp: true
+customHelp:
+  - "&8-----------------&4&k::&9&lAyuda&4&k::&8-----------------"
+  - "&9 /tell &6> &7Usa esta comando para enviar un mensaje privado."
+  - "&9 /lobby &6> &7Vuelve al Main Lobby"
+  - "&9 /money &6> &7Observa cuantas coins tienes"
+  - " " 
+  - "&7Visita&6 &9 &7para comprar &a&lEmerald &5&lObsidian &b&lDiamond y &7&lIron &7y tener ventajas"  
+customHelpSpecific:
+  unknow:
+    - ""
+  vips:
+    - ""
+    - ""
+    - ""
+  youtube:
+    - ""
+    - ""
+    - ""

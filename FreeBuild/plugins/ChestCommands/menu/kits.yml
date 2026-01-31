@@ -1,0 +1,74 @@
+######################
+#+                  +#
+#   MENU SETTINGS    #
+#+                  +#
+######################
+
+menu-settings:
+
+  # name - appears as the title - REQUIRED
+  name: '&8Kits.'
+
+  # rows - the number of rows of the chest - REQUIRED
+  rows: 1
+
+  # command - OPTIONAL (you can remove this or set it to '')
+  # Bind multiple commands using ; (command: 'menu; m; me')
+  command: 'kits; kit;'
+
+  # auto-refresh - OPTIONAL
+  # How frequently the menu will be refreshed, in seconds.
+  # Useful if you have variables in items' descriptions.
+  auto-refresh: 0
+
+  # This command command will be execute when the menu is opened.
+  # Supports all the icon command types.
+  open-action: ''
+
+  # open-with-item - OPTIONAL
+  # The menu will open only right-clicking with orange wool [35:1]
+  open-with-item:
+    id: 7
+    left-click: false
+    right-click: true
+
+
+######################
+#+                  +#
+#       ITEMS        #
+#+                  +#
+######################
+
+
+
+Usuario:
+  COMMAND: 'kit Usuario'
+  NAME: '&7[&8Kit Usuario&7]'
+  LORE:
+    - '&aObtener kit Usuario.'
+  ID: 272
+  ENCHANTMENT: 'sharpness, 5'
+  POSITION-X: 1
+  POSITION-Y: 1
+
+
+VIP:
+  COMMAND: 'kit VIP'
+  NAME: '&7[&eKit VIP&7]'
+  LORE:
+    - '&aObtener kit VIP.'
+  ID: 267
+  ENCHANTMENT: 'sharpness, 5'
+  POSITION-X: 2
+  POSITION-Y: 1
+
+
+MVP:
+  COMMAND: 'kit MVP'
+  NAME: '&7[&bKit MVP&7]'
+  LORE:
+    - '&aObtener kit MVP.'
+  ID: 276
+  ENCHANTMENT: 'sharpness, 5'
+  POSITION-X: 3
+  POSITION-Y: 1

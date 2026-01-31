@@ -1,0 +1,705 @@
+[19:37:08] [Server thread/INFO]: Loading properties
+[19:37:08] [Server thread/INFO]: Default game type: SURVIVAL
+[19:37:08] [Server thread/INFO]: This server is running CraftBukkit version git-Spigot-596221b-9a1fc1e (MC: 1.12) (Implementing API version 1.12-R0.1-SNAPSHOT)
+[19:37:08] [Server thread/INFO]: Debug logging is disabled
+[19:37:08] [Server thread/INFO]: Using 4 threads for Netty based IO
+[19:37:08] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[19:37:08] [Server thread/INFO]: Generating keypair
+[19:37:09] [Server thread/INFO]: Starting Minecraft server on 192.168.1.40:25577
+[19:37:09] [Server thread/INFO]: Using default channel type
+[19:37:11] [Server thread/ERROR]: Ambiguous plugin name `Vault' for files `plugins\Vault.jar' and `plugins\Vault(1).jar' in `plugins'
+[19:37:11] [Server thread/INFO]: Set PluginClassLoader as parallel capable
+[19:37:12] [Server thread/INFO]: [ViaVersion] Hooking into ProtocolSupport, to prevent issues!
+[19:37:13] [Server thread/INFO]: [AnimationLib] Loading AnimationLib v1.6.4
+[19:37:13] [Server thread/INFO]: [WorldEdit] Loading WorldEdit v6.1.8-SNAPSHOT;cd4729f
+[19:37:13] [Server thread/INFO]: [TitleMotd] Loading TitleMotd v1.5.0
+[19:37:13] [Server thread/INFO]: [Essentials] Loading Essentials vTeamCity
+[19:37:13] [Server thread/INFO]: [PlaceholderAPI] Loading PlaceholderAPI v2.8.2
+[19:37:13] [Server thread/INFO]: [PacketListenerApi] Loading PacketListenerApi v3.6.0-SNAPSHOT
+[19:37:13] [Server thread/INFO]: [ReflectionHelper] Version is v1_12_R1 (11201)
+[19:37:13] [Server thread/INFO]: [PacketListenerAPI] Using INChannel
+[19:37:13] [Server thread/WARN]: java.lang.NoSuchFieldException: list
+[19:37:13] [Server thread/WARN]: 	at java.lang.Class.getDeclaredField(Unknown Source)
+[19:37:13] [Server thread/WARN]: 	at org.inventivetalent.packetlistener.channel.ChannelAbstract.addServerChannel(ChannelAbstract.java:69)
+[19:37:13] [Server thread/WARN]: 	at org.inventivetalent.packetlistener.ChannelInjector.addServerChannel(ChannelInjector.java:55)
+[19:37:13] [Server thread/WARN]: 	at org.inventivetalent.packetlistener.PacketListenerAPI.load(PacketListenerAPI.java:32)
+[19:37:13] [Server thread/WARN]: 	at org.inventivetalent.apihelper.APIManager.registerAPI(APIManager.java:46)
+[19:37:13] [Server thread/WARN]: 	at org.inventivetalent.apihelper.APIManager.registerAPI(APIManager.java:65)
+[19:37:13] [Server thread/WARN]: 	at org.inventivetalent.packetlistener.PacketListenerPlugin.onLoad(PacketListenerPlugin.java:17)
+[19:37:13] [Server thread/WARN]: 	at org.bukkit.craftbukkit.v1_12_R1.CraftServer.loadPlugins(CraftServer.java:303)
+[19:37:13] [Server thread/WARN]: 	at net.minecraft.server.v1_12_R1.DedicatedServer.init(DedicatedServer.java:205)
+[19:37:13] [Server thread/WARN]: 	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:544)
+[19:37:13] [Server thread/WARN]: 	at java.lang.Thread.run(Unknown Source)
+[19:37:13] [Server thread/INFO]: Injected custom channel handlers.
+[19:37:13] [Server thread/INFO]: [ClearLag] Loading ClearLag v2.9.7
+[19:37:13] [Server thread/INFO]: [MessageAnnouncer] Loading MessageAnnouncer v1.8.0
+[19:37:13] [Server thread/INFO]: [MapManager] Loading MapManager v1.4.0-SNAPSHOT
+[19:37:13] [Server thread/INFO]: [ActionHealth] Loading ActionHealth v3.2.0
+[19:37:13] [Server thread/INFO]: [WorldGuard] Loading WorldGuard v6.2.2-SNAPSHOT;1708-3a8e3e8
+[19:37:13] [Server thread/INFO]: [OldCombatMechanics] Loading OldCombatMechanics v1.6.3
+[19:37:13] [Server thread/INFO]: [EssentialsProtect] Loading EssentialsProtect vTeamCity
+[19:37:13] [Server thread/INFO]: [EssentialsChat] Loading EssentialsChat vTeamCity
+[19:37:13] [Server thread/INFO]: [EssentialsGeoIP] Loading EssentialsGeoIP vTeamCity
+[19:37:13] [Server thread/INFO]: [EssentialsAntiBuild] Loading EssentialsAntiBuild vTeamCity
+[19:37:13] [Server thread/INFO]: [PermissionsEx] Loading PermissionsEx v1.23.4
+[19:37:13] [Server thread/WARN]: [PermissionsEx] This server is in offline mode. Unless this server is configured to integrate with a supported proxy (see http://dft.ba/-8ous), UUIDs *may not be stable*!
+[19:37:13] [Server thread/INFO]: [SimpleAPI] Loading SimpleAPI v3.6
+[19:37:13] [Server thread/INFO]: [Vault] Loading Vault v1.6.1
+[19:37:13] [Server thread/INFO]: [EssentialsSpawn] Loading EssentialsSpawn vTeamCity
+[19:37:13] [Server thread/INFO]: [MassiveCore] Loading MassiveCore v2.13.1
+[19:37:13] [Server thread/INFO]: [ScoreboardPlus] Loading ScoreboardPlus v8.6
+[19:37:13] [Server thread/INFO]: [AnimatedMenu] Loading AnimatedMenu v3.2.2
+[19:37:13] [Server thread/INFO]: [CrazyCrates] Loading CrazyCrates v1.7.3.3
+[19:37:13] [Server thread/INFO]: [AnimatedFrames] Loading AnimatedFrames v4.5.0-SNAPSHOT
+[19:37:13] [Server thread/INFO]: [Jobs] Loading Jobs v4.0.1
+[19:37:13] [Server thread/INFO]: [CreativeGates] Loading CreativeGates v2.13.1
+[19:37:13] [Server thread/INFO]: [SimplePets] Loading SimplePets v3.6.5
+[19:37:13] [Server thread/INFO]: [Citizens] Loading Citizens v2.0.22-SNAPSHOT (build 1487)
+[19:37:13] [Server thread/INFO]: [ASkyBlock] Loading ASkyBlock v3.0.7
+[19:37:13] [Server thread/INFO]: [ShopChest] Loading ShopChest v1.12.3
+[19:37:13] [Server thread/INFO]: [ShopChest] Using locale "en_US"
+[19:37:13] [Server thread/INFO]: [CommandNPC] Loading CommandNPC v1.7.2
+[19:37:13] [Server thread/INFO]: [ProtocolSupport] Loading ProtocolSupport v4.26
+[19:37:13] [Server thread/INFO]: [ProtocolSupport] Detected Spigot server implementation type
+[19:37:13] [Server thread/INFO]: [ProtocolSupport] Allocator: PooledByteBufAllocator(directByDefault: true), direct: true
+[19:37:14] [Server thread/INFO]: [ProtocolSupport] Compression level: 3
+[19:37:14] [Server thread/INFO]: [ProtocolSupport] Assume 1.5.2 ping delay: 100
+[19:37:14] [Server thread/INFO]: [ProtocolSupport] Assume legacy ping delay: 200
+[19:37:14] [Server thread/INFO]: [ProtocolSupport] Login threads keep alive time: 60
+[19:37:17] [Server thread/INFO]: [Multiverse-Core] Loading Multiverse-Core v2.5.0-b727
+[19:37:17] [Server thread/INFO]: [SkinsRestorer] Loading SkinsRestorer v13.3
+[19:37:17] [Server thread/INFO]: [ViaVersion] Loading ViaVersion v1.3.0
+[19:37:17] [Server thread/INFO]: [ViaVersion] ViaVersion 1.3.0 is now loaded, injecting!
+[19:37:18] [Server thread/INFO]: [ProtocolLib] Loading ProtocolLib v4.3.0
+[19:37:18] [Server thread/INFO]: [NoPluginPlus] Loading NoPluginPlus v1.2.0
+[19:37:18] [Server thread/INFO]: [ProtocolSupportLegacySupport] Loading ProtocolSupportLegacySupport v1.0
+[19:37:18] [Server thread/INFO]: [TAB] Loading TAB v1.5.1
+[19:37:18] [Server thread/INFO]: [ProtocolSupportStuff] Loading ProtocolSupportStuff v1.0.2
+[19:37:18] [Server thread/INFO]: [HolographicDisplays] Loading HolographicDisplays v2.2.6
+[19:37:18] [Server thread/INFO]: [AnimationLib] Enabling AnimationLib v1.6.4
+[19:37:18] [Server thread/INFO]: [SimpleAPI] Enabling SimpleAPI v3.6
+[19:37:18] [Server thread/INFO]: [SimpleAPI] Checking for updates...
+[19:37:19] [Server thread/INFO]: [SimpleAPI] loading BStats...
+[19:37:19] [Server thread/INFO]: [SimpleAPI] BStats Location: https://bstats.org/plugin/bukkit/SimpleAPI
+[19:37:19] [Server thread/INFO]: [Vault] Enabling Vault v1.6.1
+[19:37:19] [Server thread/INFO]: [Vault] [Economy] Essentials Economy found: Waiting
+[19:37:19] [Server thread/INFO]: [Vault] [Permission] PermissionsEx found: Waiting
+[19:37:19] [Server thread/INFO]: [Vault] [Permission] SuperPermissions loaded as backup permission system.
+[19:37:19] [Server thread/INFO]: [Vault] [Chat] PermissionsEx found: Waiting
+[19:37:19] [Server thread/INFO]: [Vault] Plugin enabled (101ms)
+[19:37:19] [Server thread/INFO]: [MassiveCore] Enabling MassiveCore v2.13.1
+[19:37:19] [Server thread/INFO]: [0;36;22m[[0;36;1mMassiveCore 2.13.1[0;36;22m] [0;33;1m=== ENABLE START ===[m
+[19:37:19] [Server thread/INFO]: [0;36;22m[[0;36;1mMassiveCore 2.13.1[0;36;22m] [0;33;1m[0;33;1mLoading Cachefile datas...[m
+[19:37:19] [Server thread/INFO]: [0;36;22m[[0;36;1mMassiveCore 2.13.1[0;36;22m] [0;33;1m[0;33;1mLoading Onlineplayer datas...[m
+[19:37:19] [Server thread/INFO]: [0;36;22m[[0;36;1mMassiveCore 2.13.1[0;36;22m] [0;33;1m[0;33;1mLoading Registry datas...[m
+[19:37:19] [Server thread/INFO]: [0;36;22m[[0;36;1mMassiveCore 2.13.1[0;36;22m] [0;33;1m[0;33;1mSaving Cachefile...[m
+[19:37:19] [Server thread/INFO]: [0;36;22m[[0;36;1mMassiveCore 2.13.1[0;36;22m] [0;33;1m[0;33;1mSetup of IdUtil took [0;35;1m28[0;33;1mms.[m
+[19:37:23] [Server thread/INFO]: [0;36;22m[[0;36;1mMassiveCore 2.13.1[0;36;22m] [0;33;1m[0;33;1mMixin [0;35;1mNmsBasics[0;33;1m set to [0;35;1mMinecraft 1.7.10+ [1_7_R4+][m
+[19:37:23] [Server thread/INFO]: [0;36;22m[[0;36;1mMassiveCore 2.13.1[0;36;22m] [0;33;1m[0;33;1mMixin [0;35;1mNmsBoard[0;33;1m set to [0;35;1mMinecraft 1.9.0+ [1_9_R1+][m
+[19:37:23] [Server thread/INFO]: [0;36;22m[[0;36;1mMassiveCore 2.13.1[0;36;22m] [0;33;1m[0;33;1mMixin [0;35;1mNmsChat[0;33;1m set to [0;35;1mMinecraft 1.12.0+ [1_12_R1+][m
+[19:37:23] [Server thread/INFO]: [0;36;22m[[0;36;1mMassiveCore 2.13.1[0;36;22m] [0;33;1m[0;33;1mMixin [0;35;1mNmsEntityDamageEvent[0;33;1m set to [0;35;1mMinecraft 1.7.10+ [1_7_R4+][m
+[19:37:23] [Server thread/INFO]: [0;36;22m[[0;36;1mMassiveCore 2.13.1[0;36;22m] [0;33;1m[0;33;1mMixin [0;35;1mNmsEntityGet[0;33;1m set to [0;35;1mMinecraft 1.8.0+ [1_8_R1+][m
+[19:37:23] [Server thread/INFO]: [0;36;22m[[0;36;1mMassiveCore 2.13.1[0;36;22m] [0;33;1m[0;33;1mMixin [0;35;1mNmsItemStackCreate[0;33;1m set to [0;35;1mMinecraft 1.7.10+ [1_7_R4+][m
+[19:37:23] [Server thread/INFO]: [0;36;22m[[0;36;1mMassiveCore 2.13.1[0;36;22m] [0;33;1m[0;33;1mMixin [0;35;1mNmsItemStackTooltip[0;33;1m set to [0;35;1mMinecraft 1.8.0+ [1_8_R1+][m
+[19:37:23] [Server thread/INFO]: [0;36;22m[[0;36;1mMassiveCore 2.13.1[0;36;22m] [0;33;1m[0;33;1mMixin [0;35;1mNmsPermissions[0;33;1m set to [0;35;1mMinecraft 1.7.10+ [1_7_R4+][m
+[19:37:23] [Server thread/INFO]: [0;36;22m[[0;36;1mMassiveCore 2.13.1[0;36;22m] [0;33;1m[0;33;1mMixin [0;35;1mNmsPlayerInventoryCreate[0;33;1m set to [0;35;1mMinecraft 1.7.10+ [1_7_R4+][m
+[19:37:23] [Server thread/INFO]: [0;36;22m[[0;36;1mMassiveCore 2.13.1[0;36;22m] [0;33;1m[0;33;1mMixin [0;35;1mNmsSkullMeta[0;33;1m set to [0;35;1mMinecraft 1.8.0+ [1_8_R1+][m
+[19:37:23] [Server thread/INFO]: [0;36;22m[[0;36;1mMassiveCore 2.13.1[0;36;22m] [0;33;1m[0;32;1mIntegration Activated [0;35;1mIntegrationLiabilityAreaEffectCloud[m
+[19:37:23] [Server thread/INFO]: [0;36;22m[[0;36;1mMassiveCore 2.13.1[0;36;22m] [0;33;1m[0;32;1mIntegration Activated [0;35;1mIntegrationVault[m
+[19:37:23] [Server thread/INFO]: [0;36;22m[[0;36;1mMassiveCore 2.13.1[0;36;22m] [0;33;1m[0;33;1mMixin [0;35;1mMixinEvent[0;33;1m set to [0;35;1mDefault[m
+[19:37:23] [Server thread/INFO]: [0;36;22m[[0;36;1mMassiveCore 2.13.1[0;36;22m] [0;33;1m[0;33;1mMixin [0;35;1mMixinActionbar[0;33;1m set to [0;35;1mDefault[m
+[19:37:23] [Server thread/INFO]: [0;36;22m[[0;36;1mMassiveCore 2.13.1[0;36;22m] [0;33;1m[0;33;1mMixin [0;35;1mMixinActual[0;33;1m set to [0;35;1mDefault[m
+[19:37:23] [Server thread/INFO]: [0;36;22m[[0;36;1mMassiveCore 2.13.1[0;36;22m] [0;33;1m[0;33;1mMixin [0;35;1mMixinCommand[0;33;1m set to [0;35;1mDefault[m
+[19:37:23] [Server thread/INFO]: [0;36;22m[[0;36;1mMassiveCore 2.13.1[0;36;22m] [0;33;1m[0;33;1mMixin [0;35;1mMixinDisplayName[0;33;1m set to [0;35;1mDefault[m
+[19:37:23] [Server thread/INFO]: [0;36;22m[[0;36;1mMassiveCore 2.13.1[0;36;22m] [0;33;1m[0;33;1mMixin [0;35;1mMixinGamemode[0;33;1m set to [0;35;1mDefault[m
+[19:37:23] [Server thread/INFO]: [0;36;22m[[0;36;1mMassiveCore 2.13.1[0;36;22m] [0;33;1m[0;33;1mMixin [0;35;1mMixinInventory[0;33;1m set to [0;35;1mDefault[m
+[19:37:23] [Server thread/INFO]: [0;36;22m[[0;36;1mMassiveCore 2.13.1[0;36;22m] [0;33;1m[0;33;1mMixin [0;35;1mMixinKick[0;33;1m set to [0;35;1mDefault[m
+[19:37:23] [Server thread/INFO]: [0;36;22m[[0;36;1mMassiveCore 2.13.1[0;36;22m] [0;33;1m[0;33;1mMixin [0;35;1mMixinLog[0;33;1m set to [0;35;1mDefault[m
+[19:37:23] [Server thread/INFO]: [0;36;22m[[0;36;1mMassiveCore 2.13.1[0;36;22m] [0;33;1m[0;33;1mMixin [0;35;1mMixinMassiveCraftPremium[0;33;1m set to [0;35;1mDefault[m
+[19:37:23] [Server thread/INFO]: [0;36;22m[[0;36;1mMassiveCore 2.13.1[0;36;22m] [0;33;1m[0;33;1mMixin [0;35;1mMixinMessage[0;33;1m set to [0;35;1mDefault[m
+[19:37:23] [Server thread/INFO]: [0;36;22m[[0;36;1mMassiveCore 2.13.1[0;36;22m] [0;33;1m[0;33;1mMixin [0;35;1mMixinModification[0;33;1m set to [0;35;1mDefault[m
+[19:37:23] [Server thread/INFO]: [0;36;22m[[0;36;1mMassiveCore 2.13.1[0;36;22m] [0;33;1m[0;33;1mMixin [0;35;1mMixinPlayed[0;33;1m set to [0;35;1mDefault[m
+[19:37:23] [Server thread/INFO]: [0;36;22m[[0;36;1mMassiveCore 2.13.1[0;36;22m] [0;33;1m[0;33;1mMixin [0;35;1mMixinSenderPs[0;33;1m set to [0;35;1mDefault[m
+[19:37:23] [Server thread/INFO]: [0;36;22m[[0;36;1mMassiveCore 2.13.1[0;36;22m] [0;33;1m[0;33;1mMixin [0;35;1mMixinTeleport[0;33;1m set to [0;35;1mDefault[m
+[19:37:23] [Server thread/INFO]: [0;36;22m[[0;36;1mMassiveCore 2.13.1[0;36;22m] [0;33;1m[0;33;1mMixin [0;35;1mMixinTitle[0;33;1m set to [0;35;1mDefault[m
+[19:37:23] [Server thread/INFO]: [0;36;22m[[0;36;1mMassiveCore 2.13.1[0;36;22m] [0;33;1m[0;33;1mMixin [0;35;1mMixinVisibility[0;33;1m set to [0;35;1mDefault[m
+[19:37:23] [Server thread/INFO]: [0;36;22m[[0;36;1mMassiveCore 2.13.1[0;36;22m] [0;33;1m[0;33;1mMixin [0;35;1mMixinWorld[0;33;1m set to [0;35;1mDefault[m
+[19:37:24] [Server thread/INFO]: [0;36;22m[[0;36;1mMassiveCore 2.13.1[0;36;22m] [0;33;1m=== ENABLE [0;32;1mCOMPLETE [0;33;1m(Took [0;35;1m4182ms[0;33;1m) ===[m
+[19:37:24] [Server thread/INFO]: [ASkyBlock] Enabling ASkyBlock v3.0.7
+[19:37:24] [Server thread/INFO]: [ASkyBlock] HOPPER will be limited to 30
+[19:37:24] [Server thread/WARN]: [ASkyBlock] ***********************************************************
+[19:37:24] [Server thread/WARN]: [ASkyBlock] Config file is out of date. See config.new.yml for updates!
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml version is '3.0.5'
+[19:37:24] [Server thread/WARN]: [ASkyBlock] Latest config version is '3.0.7'
+[19:37:24] [Server thread/WARN]: [ASkyBlock] ***********************************************************
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.ACID_DAMAGE is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.ANVIL is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.ARMOR_STAND is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.BEACON is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.BED is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.BREAK_BLOCKS is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.BREEDING is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.BREWING is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.BUCKET is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.COLLECT_LAVA is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.COLLECT_WATER is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.CHEST is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.CHORUS_FRUIT is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.CRAFTING is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.CREEPER_PAIN is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.CROP_TRAMPLE is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.DOOR is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.EGGS is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.ENCHANTING is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.ENDER_PEARL is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.ENTER_EXIT_MESSAGES is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.FIRE is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.FIRE_EXTINGUISH is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.FIRE_SPREAD is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.FURNACE is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.GATE is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.HORSE_INVENTORY is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.HORSE_RIDING is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.HURT_MOBS is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.HURT_MONSTERS is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.LEASH is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.LEVER_BUTTON is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.MILKING is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.MOB_SPAWN is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.MONSTER_SPAWN is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.MUSIC is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.NETHER_PVP is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.PLACE_BLOCKS is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.PORTAL is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.PRESSURE_PLATE is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.PVP is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.REDSTONE is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.SPAWN_EGGS is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.SHEARING is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.VILLAGER_TRADING is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.VISITOR_ITEM_DROP is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/WARN]: [ASkyBlock] config.yml:protection.world.VISITOR_ITEM_PICKUP is missing. You should add it to the config file. Setting to false by default
+[19:37:24] [Server thread/INFO]: [ASkyBlock] Loaded default island schematic.
+[19:37:24] [Server thread/INFO]: [ASkyBlock] Loaded default nether schematic.
+[19:37:24] [Server thread/INFO]: [ASkyBlock] Loading schematic §f§kii§a§lOriginal§f§kii (island.schematic) for all players, order 6
+[19:37:24] [Server thread/INFO]: [ASkyBlock] Loading schematic §f§kii§b§lSkyblock§f§kii (isla1.schematic) for all players, order 1
+[19:37:24] [Server thread/INFO]: [ASkyBlock] Loading schematic §a§kii§3§lAcuatica§a§kii (acuatica.schematic) for all players, order 2
+[19:37:24] [Server thread/INFO]: [ASkyBlock] Loading schematic §c§kii§4§lDificil§c§kii (dificil.schematic) for all players, order 3
+[19:37:24] [Server thread/INFO]: [ASkyBlock] Loading schematic §7§kii§f§lHelada§7§kii (helada.schematic) for all players, order 4
+[19:37:24] [Server thread/INFO]: [ASkyBlock] Loading schematic §d§kii§5End§d§kii (end.schematic) for all players, order 5
+[19:37:24] [Server thread/INFO]: [ASkyBlock] Loading schematic §8§kii§a§lPantano§8§kii (pantano.schematic) for player with skyblock.vip permission, order 7
+[19:37:24] [Server thread/INFO]: [ASkyBlock] Loading schematic §c§kii§6§lCayon§c§kii (cayon.schematic) for player with skyblock.elite permission, order 8
+[19:37:24] [Server thread/ERROR]: Could not parse item [TOTEM_OF_UNDYING] in schematic - skipping!
+[19:37:24] [Server thread/WARN]: java.lang.IllegalArgumentException: No enum constant org.bukkit.Material.TOTEM_OF_UNDYING
+[19:37:24] [Server thread/WARN]: 	at java.lang.Enum.valueOf(Unknown Source)
+[19:37:24] [Server thread/WARN]: 	at org.bukkit.Material.valueOf(Material.java:1)
+[19:37:24] [Server thread/WARN]: 	at com.wasteofplastic.askyblock.schematics.IslandBlock.setChest(IslandBlock.java:499)
+[19:37:24] [Server thread/WARN]: 	at com.wasteofplastic.askyblock.schematics.Schematic.prePasteSchematic(Schematic.java:1207)
+[19:37:24] [Server thread/WARN]: 	at com.wasteofplastic.askyblock.schematics.Schematic.<init>(Schematic.java:649)
+[19:37:24] [Server thread/WARN]: 	at com.wasteofplastic.askyblock.commands.IslandCmd.loadSchematics(IslandCmd.java:255)
+[19:37:24] [Server thread/WARN]: 	at com.wasteofplastic.askyblock.commands.IslandCmd.<init>(IslandCmd.java:129)
+[19:37:24] [Server thread/WARN]: 	at com.wasteofplastic.askyblock.ASkyBlock.onEnable(ASkyBlock.java:333)
+[19:37:24] [Server thread/WARN]: 	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:264)
+[19:37:24] [Server thread/WARN]: 	at org.bukkit.plugin.java.JavaPluginLoader.enablePlugin(JavaPluginLoader.java:337)
+[19:37:24] [Server thread/WARN]: 	at org.bukkit.plugin.SimplePluginManager.enablePlugin(SimplePluginManager.java:402)
+[19:37:24] [Server thread/WARN]: 	at org.bukkit.craftbukkit.v1_12_R1.CraftServer.enablePlugin(CraftServer.java:374)
+[19:37:24] [Server thread/WARN]: 	at org.bukkit.craftbukkit.v1_12_R1.CraftServer.enablePlugins(CraftServer.java:323)
+[19:37:24] [Server thread/WARN]: 	at net.minecraft.server.v1_12_R1.DedicatedServer.init(DedicatedServer.java:206)
+[19:37:24] [Server thread/WARN]: 	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:544)
+[19:37:24] [Server thread/WARN]: 	at java.lang.Thread.run(Unknown Source)
+[19:37:24] [Server thread/INFO]: [ASkyBlock] Loading schematic §7§kii§c§lChampiIsla§7§kii (Hongos.schematic) for player with skyblock.ultimate permission, order 9
+[19:37:24] [Server thread/INFO]: [ASkyBlock] Loading offline messages...
+[19:37:24] [Server thread/INFO]: [ProtocolSupport] Enabling ProtocolSupport v4.26
+[19:37:24] [Server thread/INFO]: [ProtocolLib] Enabling ProtocolLib v4.3.0
+[19:37:24] [Server thread/INFO]: [ProtocolLib] Started structure compiler thread.
+[19:37:25] [Server thread/INFO]: [ProtocolSupportLegacySupport] Enabling ProtocolSupportLegacySupport v1.0
+[19:37:25] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[19:37:25] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[19:37:25] [Server thread/WARN]: Whilst this makes it possible to use BungeeCord, unless access to your server is properly restricted, it also opens up the ability for hackers to connect with any username they choose.
+[19:37:25] [Server thread/WARN]: Please see http://www.spigotmc.org/wiki/firewall-guide/ for further information.
+[19:37:25] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[19:37:25] [Server thread/INFO]: **** Beginning UUID conversion, this may take A LONG time ****
+[19:37:25] [Server thread/INFO]: Preparing level "Lobby"
+[19:37:25] [Server thread/INFO]: -------- World Settings For [Lobby] --------
+[19:37:25] [Server thread/INFO]: Item Merge Radius: 3.5
+[19:37:25] [Server thread/INFO]: Item Despawn Rate: 6000
+[19:37:25] [Server thread/INFO]: Structure Info Saving: true
+[19:37:25] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[19:37:25] [Server thread/INFO]: Cactus Growth Modifier: 600%
+[19:37:25] [Server thread/INFO]: Cane Growth Modifier: 600%
+[19:37:25] [Server thread/INFO]: Melon Growth Modifier: 600%
+[19:37:25] [Server thread/INFO]: Mushroom Growth Modifier: 600%
+[19:37:25] [Server thread/INFO]: Pumpkin Growth Modifier: 600%
+[19:37:25] [Server thread/INFO]: Sapling Growth Modifier: 600%
+[19:37:25] [Server thread/INFO]: Wheat Growth Modifier: 600%
+[19:37:25] [Server thread/INFO]: NetherWart Growth Modifier: 600%
+[19:37:25] [Server thread/INFO]: Vine Growth Modifier: 600%
+[19:37:25] [Server thread/INFO]: Cocoa Growth Modifier: 600%
+[19:37:25] [Server thread/INFO]: Entity Activation Range: An 6 / Mo 10 / Mi 2
+[19:37:25] [Server thread/INFO]: Hopper Transfer: 24 Hopper Check: 24 Hopper Amount: 3
+[19:37:25] [Server thread/INFO]: Random Lighting Updates: false
+[19:37:25] [Server thread/INFO]: Max TNT Explosions: 100
+[19:37:25] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[19:37:25] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[19:37:25] [Server thread/INFO]: View Distance: 5
+[19:37:25] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[19:37:25] [Server thread/INFO]: Experience Merge Radius: 6.0
+[19:37:25] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[19:37:25] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[19:37:25] [Server thread/INFO]: Mob Spawn Range: 3
+[19:37:25] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[19:37:25] [Server thread/INFO]: Preparing start region for level 0 (Seed: 1240304352816147484)
+[19:37:27] [Server thread/INFO]: Preparing spawn area: 20%
+[19:37:27] [Server thread/INFO]: [WorldEdit] Enabling WorldEdit v6.1.8-SNAPSHOT;cd4729f
+[19:37:28] [Server thread/INFO]: WEPIF: Using the Bukkit Permissions API.
+[19:37:28] [Server thread/INFO]: [WorldEdit] Using com.sk89q.worldedit.bukkit.adapter.impl.Spigot_v1_12_R1 as the Bukkit adapter
+[19:37:28] [Server thread/INFO]: [TitleMotd] Enabling TitleMotd v1.5.0
+[19:37:28] [Server thread/INFO]: [TitleMotd] -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+[19:37:28] [Server thread/INFO]: [TitleMotd] Plugin: TitleMotd v1.5.0
+[19:37:28] [Server thread/INFO]: [TitleMotd] Author: Maximvdw
+[19:37:28] [Server thread/INFO]: [TitleMotd] Site: http://www.mvdw-software.be/
+[19:37:28] [Server thread/INFO]: [TitleMotd] -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+[19:37:28] [Server thread/INFO]: [TitleMotd] Loading configuration ...
+[19:37:28] [Server thread/INFO]: [Essentials] Enabling Essentials vTeamCity
+[19:37:28] [Server thread/INFO]: Bukkit version format changed. Version not checked.
+[19:37:28] [Server thread/INFO]: git-Spigot-596221b-9a1fc1e (MC: 1.12)
+[19:37:28] [Server thread/INFO]: 1.12-R0.1-SNAPSHOT
+[19:37:28] [Server thread/INFO]: Using locale es
+[19:37:29] [Server thread/INFO]: Using locale es
+[19:37:29] [Server thread/INFO]: [Vault][Economy] Essentials Economy hooked.
+[19:37:29] [Server thread/INFO]: Essentials: Using config file enhanced permissions.
+[19:37:29] [Server thread/INFO]: Permissions listed in as player-commands will be given to all users.
+[19:37:29] [Server thread/INFO]: [PlaceholderAPI] Enabling PlaceholderAPI v2.8.2
+[19:37:29] [Server thread/INFO]: [PlaceholderAPI] Placeholder expansion registration initializing...
+[19:37:30] [Server thread/INFO]: [PlaceholderAPI] Successfully registered expansion: askyblock
+[19:37:30] [Server thread/INFO]: [PlaceholderAPI] Successfully registered expansion: essentials
+[19:37:30] [Server thread/INFO]: [PlaceholderAPI] NMS placeholders such as %player_ping% have been enabled!
+[19:37:30] [Server thread/INFO]: [PlaceholderAPI] Successfully registered expansion: player
+[19:37:30] [Server thread/INFO]: [PlaceholderAPI] Successfully registered expansion: server
+[19:37:30] [Server thread/INFO]: [PlaceholderAPI] Successfully registered expansion: vault
+[19:37:30] [Server thread/INFO]: [PlaceholderAPI] Successfully registered expansion: worldguard
+[19:37:30] [Server thread/INFO]: [PlaceholderAPI] Fetching available expansion list from extendedclip.com...
+[19:37:30] [Server thread/INFO]: [PacketListenerApi] Enabling PacketListenerApi v3.6.0-SNAPSHOT
+[19:37:30] [Server thread/INFO]: Adding channels for online players...
+[19:37:30] [Server thread/INFO]: [ClearLag] Enabling ClearLag v2.9.7
+[19:37:30] [Server thread/INFO]: [ClearLag] Loading modules...
+[19:37:31] [Server thread/INFO]: [ClearLag] Modules enabed, loading config values
+[19:37:31] [Server thread/INFO]: [ClearLag] Modules have been loaded!
+[19:37:31] [Server thread/INFO]: [ClearLag] Clearlag is now enabled!
+[19:37:31] [Server thread/INFO]: [MessageAnnouncer] Enabling MessageAnnouncer v1.8.0
+[19:37:31] [Thread-20/INFO]: [ClearLag] Checking for updates compatible with your bukkit version [1.12]...
+[19:37:31] [Server thread/INFO]: [MessageAnnouncer] PlaceholderAPI integration was successful!
+[19:37:31] [Server thread/INFO]: [MapManager] Enabling MapManager v1.4.0-SNAPSHOT
+[19:37:31] [Server thread/INFO]: [ReflectionHelper] Version is v1_12_R1 (11201)
+[19:37:31] [Server thread/INFO]: [MapManager] Vanilla Maps are allowed. Trying to discover occupied Map IDs...
+[19:37:32] [Server thread/INFO]: [MapManager] Found 2 occupied IDs.
+[19:37:32] [Server thread/INFO]: [ActionHealth] Enabling ActionHealth v3.2.0
+[19:37:32] [Server thread/INFO]: [WorldGuard] Enabling WorldGuard v6.2.2-SNAPSHOT;1708-3a8e3e8
+[19:37:33] [Thread-20/INFO]: [ClearLag] No updates found!
+[19:37:33] [Server thread/INFO]: [WorldGuard] (Lobby) TNT ignition is blocked.
+[19:37:33] [Server thread/INFO]: [WorldGuard] (Lobby) Lighters are blocked.
+[19:37:33] [Server thread/INFO]: [WorldGuard] (Lobby) Lava fire is blocked.
+[19:37:33] [Server thread/INFO]: [WorldGuard] (Lobby) Fire spread is UNRESTRICTED.
+[19:37:33] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'Lobby'
+[19:37:33] [Server thread/INFO]: [WorldGuard] Loading region data...
+[19:37:33] [Server thread/INFO]: [OldCombatMechanics] Enabling OldCombatMechanics v1.6.3
+[19:37:34] [Server thread/INFO]: [OldCombatMechanics] OldCombatMechanics v1.6.3 has been enabled
+[19:37:34] [Server thread/INFO]: [EssentialsProtect] Enabling EssentialsProtect vTeamCity
+[19:37:34] [Server thread/INFO]: [EssentialsChat] Enabling EssentialsChat vTeamCity
+[19:37:34] [Server thread/INFO]: [EssentialsGeoIP] Enabling EssentialsGeoIP vTeamCity
+[19:37:34] [Server thread/INFO]: [EssentialsGeoIP] This product includes GeoLite data created by MaxMind, available from http://www.maxmind.com/.
+[19:37:34] [Server thread/INFO]: [EssentialsAntiBuild] Enabling EssentialsAntiBuild vTeamCity
+[19:37:34] [Server thread/INFO]: [PermissionsEx] Enabling PermissionsEx v1.23.4
+[19:37:34] [Server thread/INFO]: [PermissionsEx] Initializing file backend
+[19:37:34] [Server thread/INFO]: [PermissionsEx] Permissions file successfully reloaded
+[19:37:34] [Server thread/INFO]: WEPIF: PermissionsEx detected! Using PermissionsEx for permissions.
+[19:37:34] [Server thread/INFO]: [Vault][Permission] PermissionsEx hooked.
+[19:37:34] [Server thread/INFO]: [Vault][Chat] PermissionsEx_Chat hooked.
+[19:37:34] [Server thread/INFO]: Essentials: Using PermissionsEx based permissions.
+[19:37:34] [Server thread/INFO]: [EssentialsSpawn] Enabling EssentialsSpawn vTeamCity
+[19:37:34] [Server thread/INFO]: [ScoreboardPlus] Enabling ScoreboardPlus v8.6
+[19:37:34] [Server thread/INFO]: [AnimatedMenu] Enabling AnimatedMenu v3.2.2
+[19:37:35] [Server thread/INFO]: [CrazyCrates] Enabling CrazyCrates v1.7.3.3
+[19:37:35] [Server thread/INFO]: [Crazy Crates]>> Loading all crate information...
+[19:37:35] [Server thread/INFO]: [Crazy Crates]>> Loading Basic.yml information....
+[19:37:35] [Server thread/INFO]: [Crazy Crates]>> Basic.yml has been loaded.
+[19:37:35] [Server thread/INFO]: [Crazy Crates]>> All crate information has been loaded.
+[19:37:35] [Server thread/INFO]: [AnimatedFrames] Enabling AnimatedFrames v4.5.0-SNAPSHOT
+[19:37:35] [Server thread/INFO]: [Jobs] Enabling Jobs v4.0.1
+[19:37:36] [Server thread/INFO]: [0;33;1m[Jobs] Loaded 8 titles![m
+[19:37:36] [Server thread/INFO]: [0;33;1m[Jobs] Loaded 0 restricted areas![m
+[19:37:36] [Server thread/INFO]: [0;33;1m[Jobs] Loaded 49 protected blocks timers![m
+[19:37:37] [Server thread/INFO]: [0;33;1m[Jobs] Loaded 641 custom item names![m
+[19:37:37] [Server thread/INFO]: [0;33;1m[Jobs] Loaded 41 custom entity names![m
+[19:37:37] [Server thread/INFO]: [0;33;1m[Jobs] Loaded 27 custom enchant names![m
+[19:37:37] [Server thread/INFO]: [0;33;1m[Jobs] Loaded 16 custom color names![m
+[19:37:37] [Server thread/INFO]: [0;33;1m[Jobs] 4 shop items loaded![m
+[19:37:37] [Server thread/INFO]: [0;33;1m[Jobs] Loaded 12 jobs![m
+[19:37:37] [Server thread/INFO]: [0;33;1m[Jobs] Explorer job manager registered![m
+[19:37:37] [Server thread/INFO]: [0;33;1m[Jobs] Loaded 0 schedulers![m
+[19:37:37] [Server thread/INFO]: [0;33;1m[Jobs] Preloaded 3 players data in 0.0[m
+[19:37:37] [Server thread/INFO]: [0;33;1m[Jobs] WorldGuard detected.[m
+[19:37:37] [Server thread/INFO]: [0;33;1m[Jobs] Loading explorer data[m
+[19:37:37] [Server thread/INFO]: [0;33;1m[Jobs] Loaded explorer data[m
+[19:37:37] [Server thread/INFO]: [0;33;1m[Jobs] Plugin has been enabled succesfully.[m
+[19:37:38] [Server thread/INFO]: [CreativeGates] Enabling CreativeGates v2.13.1
+[19:37:38] [Server thread/INFO]: [0;36;22m[[0;36;1mCreativeGates 2.13.1[0;36;22m] [0;33;1m=== ENABLE START ===[m
+[19:37:38] [Jobs-BufferedPaymentThread/INFO]: [0;33;1m[Jobs] Started buffered payment thread.[m
+[19:37:38] [Jobs-DatabaseSaveTask/INFO]: [0;33;1m[Jobs] Started database save task.[m
+[19:37:39] [Server thread/INFO]: [0;36;22m[[0;36;1mCreativeGates 2.13.1[0;36;22m] [0;33;1m=== ENABLE [0;32;1mCOMPLETE [0;33;1m(Took [0;35;1m1487ms[0;33;1m) ===[m
+[19:37:39] [Server thread/INFO]: [SimplePets] Enabling SimplePets v3.6.5
+[19:37:39] [Server thread/INFO]: [SimplePets] Checking for updates...
+[19:37:39] [Server thread/INFO]: [SimplePets] loading BStats...
+[19:37:39] [Server thread/INFO]: [SimplePets] BStats Location: https://bstats.org/plugin/bukkit/SimplePets
+[19:38:38] [Server thread/INFO]: [Citizens] Enabling Citizens v2.0.22-SNAPSHOT (build 1487)
+[19:38:39] [Server thread/INFO]: [ShopChest] Enabling ShopChest v1.12.3
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.concrete.white.name" in selected language file. Using default translation (White Concrete)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.concrete.orange.name" in selected language file. Using default translation (Orange Concrete)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.concrete.magenta.name" in selected language file. Using default translation (Magenta Concrete)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.concrete.lightBlue.name" in selected language file. Using default translation (Light Blue Concrete)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.concrete.yellow.name" in selected language file. Using default translation (Yellow Concrete)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.concrete.lime.name" in selected language file. Using default translation (Lime Concrete)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.concrete.pink.name" in selected language file. Using default translation (Pink Concrete)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.concrete.gray.name" in selected language file. Using default translation (Gray Concrete)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.concrete.silver.name" in selected language file. Using default translation (Light Gray Concrete)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.concrete.cyan.name" in selected language file. Using default translation (Cyan Concrete)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.concrete.purple.name" in selected language file. Using default translation (Purple Concrete)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.concrete.blue.name" in selected language file. Using default translation (Blue Concrete)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.concrete.brown.name" in selected language file. Using default translation (Brown Concrete)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.concrete.green.name" in selected language file. Using default translation (Green Concrete)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.concrete.red.name" in selected language file. Using default translation (Red Concrete)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.concrete.black.name" in selected language file. Using default translation (Black Concrete)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.concretePowder.white.name" in selected language file. Using default translation (White Concrete Powder)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.concretePowder.orange.name" in selected language file. Using default translation (Orange Concrete Powder)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.concretePowder.magenta.name" in selected language file. Using default translation (Magenta Concrete Powder)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.concretePowder.lightBlue.name" in selected language file. Using default translation (Light Blue Concrete Powder)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.concretePowder.yellow.name" in selected language file. Using default translation (Yellow Concrete Powder)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.concretePowder.lime.name" in selected language file. Using default translation (Lime Concrete Powder)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.concretePowder.pink.name" in selected language file. Using default translation (Pink Concrete Powder)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.concretePowder.gray.name" in selected language file. Using default translation (Gray Concrete Powder)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.concretePowder.silver.name" in selected language file. Using default translation (Light Gray Concrete Powder)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.concretePowder.cyan.name" in selected language file. Using default translation (Cyan Concrete Powder)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.concretePowder.purple.name" in selected language file. Using default translation (Purple Concrete Powder)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.concretePowder.blue.name" in selected language file. Using default translation (Blue Concrete Powder)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.concretePowder.brown.name" in selected language file. Using default translation (Brown Concrete Powder)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.concretePowder.green.name" in selected language file. Using default translation (Green Concrete Powder)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.concretePowder.red.name" in selected language file. Using default translation (Red Concrete Powder)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.concretePowder.black.name" in selected language file. Using default translation (Black Concrete Powder)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.glazedTerracottaWhite.name" in selected language file. Using default translation (White Terracotta)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.glazedTerracottaOrange.name" in selected language file. Using default translation (Orange Glazed Terracotta)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.glazedTerracottaMagenta.name" in selected language file. Using default translation (Magenta Glazed Terracotta)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.glazedTerracottaLightBlue.name" in selected language file. Using default translation (Light Blue Glazed Terracotta)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.glazedTerracottaYellow.name" in selected language file. Using default translation (Yellow Glazed Terracotta)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.glazedTerracottaLime.name" in selected language file. Using default translation (Lime Glazed Terracotta)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.glazedTerracottaPink.name" in selected language file. Using default translation (Pink Glazed Terracotta)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.glazedTerracottaGray.name" in selected language file. Using default translation (Gray Glazed Terracotta)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.glazedTerracottaSilver.name" in selected language file. Using default translation (Light Gray Glazed Terracotta)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.glazedTerracottaCyan.name" in selected language file. Using default translation (Cyan Glazed Terracotta)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.glazedTerracottaPurple.name" in selected language file. Using default translation (Purple Glazed Terracotta)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.glazedTerracottaBlue.name" in selected language file. Using default translation (Blue Glazed Terracotta)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.glazedTerracottaBrown.name" in selected language file. Using default translation (Brown Glazed Terracotta)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.glazedTerracottaGreen.name" in selected language file. Using default translation (Green Glazed Terracotta)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.glazedTerracottaRed.name" in selected language file. Using default translation (Red Glazed Terracotta)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "tile.glazedTerracottaBlack.name" in selected language file. Using default translation (Black Glazed Terracotta)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "item.ironNugget.name" in selected language file. Using default translation (Iron Nugget)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "item.knowledgeBook.name" in selected language file. Using default translation (Knowledge Book)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "item.bed.white.name" in selected language file. Using default translation (White Bed)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "item.bed.orange.name" in selected language file. Using default translation (Orange Bed)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "item.bed.magenta.name" in selected language file. Using default translation (Magenta Bed)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "item.bed.lightBlue.name" in selected language file. Using default translation (Light Blue Bed)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "item.bed.yellow.name" in selected language file. Using default translation (Yellow Bed)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "item.bed.lime.name" in selected language file. Using default translation (Lime Bed)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "item.bed.pink.name" in selected language file. Using default translation (Pink Bed)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "item.bed.gray.name" in selected language file. Using default translation (Gray Bed)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "item.bed.silver.name" in selected language file. Using default translation (Light Gray Bed)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "item.bed.cyan.name" in selected language file. Using default translation (Cyan Bed)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "item.bed.purple.name" in selected language file. Using default translation (Purple Bed)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "item.bed.blue.name" in selected language file. Using default translation (Blue Bed)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "item.bed.brown.name" in selected language file. Using default translation (Brown Bed)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "item.bed.green.name" in selected language file. Using default translation (Green Bed)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "item.bed.red.name" in selected language file. Using default translation (Red Bed)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "item.bed.black.name" in selected language file. Using default translation (Black Bed)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "enchantment.sweeping" in selected language file. Using default translation (Sweeping Edge)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "entity.Parrot.name" in selected language file. Using default translation (Parrot)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "entity.IllusionIllager.name" in selected language file. Using default translation (Illusioner)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "book.generation.0" in selected language file. Using default translation (Original)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "book.generation.1" in selected language file. Using default translation (Copy of original)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "book.generation.2" in selected language file. Using default translation (Copy of a copy)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "book.generation.3" in selected language file. Using default translation (Tattered)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "message.admin-shop-created" in selected language file. Using default translation (&6You were withdrawn &c%CREATION-PRICE% &6to create this admin shop.)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "message.all-shops-removed" in selected language file. Using default translation (&6Removed all (&c%AMOUNT%&6) shop/s of &c%VENDOR%&6.)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "message.shopInfo.book-generation" in selected language file. Using default translation (&6Generation: &e%GENERATION%)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "message.revenue-while-offline" in selected language file. Using default translation (&6While you were offline, your shops have made a revenue of &c%REVENUE%&6.)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "message.vendor-out-of-stock" in selected language file. Using default translation (&cYour shop that sells &6%AMOUNT% x %ITEMNAME% &cis out of stock.)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "message.click-chest-to-open-shop" in selected language file. Using default translation (&aClick a shop within 15 seconds to open it.)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "message.buy-price-too-high" in selected language file. Using default translation (&cThe buy price must be lower than %MAX-PRICE%.)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "message.sell-price-too-high" in selected language file. Using default translation (&cThe sell price must be lower than %MAX-PRICE%.)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "message.use-in-creative" in selected language file. Using default translation (&cYou cannot use a shop in creative mode.)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "message.noPermission.buy-here" in selected language file. Using default translation (&cYou don't have permission to buy something here.)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "message.noPermission.sell-here" in selected language file. Using default translation (&cYou don't have permission to sell something here.)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "message.noPermission.remove-admin" in selected language file. Using default translation (&cYou don't have permission to remove an admin shop.)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "message.commandDescription.header" in selected language file. Using default translation (&6==== &c/%COMMAND% &6Help)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "message.commandDescription.footer" in selected language file. Using default translation (&6==== End)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "message.commandDescription.create-admin" in selected language file. Using default translation (&a/%COMMAND% create <amount> <buy-price> <sell-price> [normal|admin] - Create a shop.)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "message.commandDescription.removeall" in selected language file. Using default translation (&a/%COMMAND% removeall - Remove all shops of a player.)
+[19:38:39] [Server thread/INFO]: [ShopChest] Could not find translation for "message.commandDescription.open" in selected language file. Using default translation (&a/%COMMAND% open - Open a shop.)
+[19:38:39] [Server thread/INFO]: [ShopChest] Using SQLite
+[19:38:39] [Server thread/INFO]: [CommandNPC] Enabling CommandNPC v1.7.2
+[19:38:39] [Server thread/INFO]: Injecting command information into Citizens.[m
+[19:38:39] [Server thread/INFO]: [Multiverse-Core] Enabling Multiverse-Core v2.5.0-b727
+[19:38:39] [Server thread/INFO]: -------- World Settings For [Lobby_the_end] --------
+[19:38:39] [Server thread/INFO]: Item Merge Radius: 3.5
+[19:38:39] [Server thread/INFO]: Item Despawn Rate: 6000
+[19:38:39] [Server thread/INFO]: Structure Info Saving: true
+[19:38:39] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[19:38:39] [Server thread/INFO]: Cactus Growth Modifier: 600%
+[19:38:39] [Server thread/INFO]: Cane Growth Modifier: 600%
+[19:38:39] [Server thread/INFO]: Melon Growth Modifier: 600%
+[19:38:39] [Server thread/INFO]: Mushroom Growth Modifier: 600%
+[19:38:39] [Server thread/INFO]: Pumpkin Growth Modifier: 600%
+[19:38:39] [Server thread/INFO]: Sapling Growth Modifier: 600%
+[19:38:39] [Server thread/INFO]: Wheat Growth Modifier: 600%
+[19:38:39] [Server thread/INFO]: NetherWart Growth Modifier: 600%
+[19:38:39] [Server thread/INFO]: Vine Growth Modifier: 600%
+[19:38:39] [Server thread/INFO]: Cocoa Growth Modifier: 600%
+[19:38:39] [Server thread/INFO]: Entity Activation Range: An 6 / Mo 10 / Mi 2
+[19:38:39] [Server thread/INFO]: Hopper Transfer: 24 Hopper Check: 24 Hopper Amount: 3
+[19:38:39] [Server thread/INFO]: Random Lighting Updates: false
+[19:38:39] [Server thread/INFO]: Max TNT Explosions: 100
+[19:38:39] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[19:38:39] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[19:38:39] [Server thread/INFO]: View Distance: 5
+[19:38:39] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[19:38:39] [Server thread/INFO]: Experience Merge Radius: 6.0
+[19:38:39] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[19:38:39] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[19:38:39] [Server thread/INFO]: Mob Spawn Range: 3
+[19:38:39] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[19:38:40] [Server thread/INFO]: Preparing start region for level 1 (Seed: 4455260721787780559)
+[19:38:40] [Server thread/INFO]: [WorldGuard] (Lobby_the_end) TNT ignition is blocked.
+[19:38:40] [Server thread/INFO]: [WorldGuard] (Lobby_the_end) Lighters are blocked.
+[19:38:40] [Server thread/INFO]: [WorldGuard] (Lobby_the_end) Lava fire is blocked.
+[19:38:40] [Server thread/INFO]: [WorldGuard] (Lobby_the_end) Fire spread is UNRESTRICTED.
+[19:38:40] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'Lobby_the_end'
+[19:38:45] [Server thread/INFO]: -------- World Settings For [islas_nether] --------
+[19:38:45] [Server thread/INFO]: Item Merge Radius: 3.5
+[19:38:45] [Server thread/INFO]: Item Despawn Rate: 6000
+[19:38:45] [Server thread/INFO]: Structure Info Saving: true
+[19:38:45] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[19:38:45] [Server thread/INFO]: Cactus Growth Modifier: 600%
+[19:38:45] [Server thread/INFO]: Cane Growth Modifier: 600%
+[19:38:45] [Server thread/INFO]: Melon Growth Modifier: 600%
+[19:38:45] [Server thread/INFO]: Mushroom Growth Modifier: 600%
+[19:38:45] [Server thread/INFO]: Pumpkin Growth Modifier: 600%
+[19:38:45] [Server thread/INFO]: Sapling Growth Modifier: 600%
+[19:38:45] [Server thread/INFO]: Wheat Growth Modifier: 600%
+[19:38:45] [Server thread/INFO]: NetherWart Growth Modifier: 600%
+[19:38:45] [Server thread/INFO]: Vine Growth Modifier: 600%
+[19:38:45] [Server thread/INFO]: Cocoa Growth Modifier: 600%
+[19:38:45] [Server thread/INFO]: Entity Activation Range: An 6 / Mo 10 / Mi 2
+[19:38:45] [Server thread/INFO]: Hopper Transfer: 24 Hopper Check: 24 Hopper Amount: 3
+[19:38:45] [Server thread/INFO]: Random Lighting Updates: false
+[19:38:45] [Server thread/INFO]: Max TNT Explosions: 100
+[19:38:45] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[19:38:45] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[19:38:45] [Server thread/INFO]: View Distance: 5
+[19:38:45] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[19:38:45] [Server thread/INFO]: Experience Merge Radius: 6.0
+[19:38:45] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[19:38:45] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[19:38:45] [Server thread/INFO]: Mob Spawn Range: 3
+[19:38:45] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[19:38:45] [Server thread/INFO]: Preparing start region for level 2 (Seed: 6508141473642347837)
+[19:38:45] [Server thread/INFO]: [WorldGuard] (islas_nether) TNT ignition is blocked.
+[19:38:45] [Server thread/INFO]: [WorldGuard] (islas_nether) Lighters are blocked.
+[19:38:45] [Server thread/INFO]: [WorldGuard] (islas_nether) Lava fire is blocked.
+[19:38:45] [Server thread/INFO]: [WorldGuard] (islas_nether) Fire spread is UNRESTRICTED.
+[19:38:45] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'islas_nether'
+[19:38:46] [Server thread/INFO]: -------- World Settings For [islas] --------
+[19:38:46] [Server thread/INFO]: Item Merge Radius: 3.5
+[19:38:46] [Server thread/INFO]: Item Despawn Rate: 6000
+[19:38:46] [Server thread/INFO]: Structure Info Saving: true
+[19:38:46] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[19:38:46] [Server thread/INFO]: Cactus Growth Modifier: 600%
+[19:38:46] [Server thread/INFO]: Cane Growth Modifier: 600%
+[19:38:46] [Server thread/INFO]: Melon Growth Modifier: 600%
+[19:38:46] [Server thread/INFO]: Mushroom Growth Modifier: 600%
+[19:38:46] [Server thread/INFO]: Pumpkin Growth Modifier: 600%
+[19:38:46] [Server thread/INFO]: Sapling Growth Modifier: 600%
+[19:38:46] [Server thread/INFO]: Wheat Growth Modifier: 600%
+[19:38:46] [Server thread/INFO]: NetherWart Growth Modifier: 600%
+[19:38:46] [Server thread/INFO]: Vine Growth Modifier: 600%
+[19:38:46] [Server thread/INFO]: Cocoa Growth Modifier: 600%
+[19:38:46] [Server thread/INFO]: Entity Activation Range: An 6 / Mo 10 / Mi 2
+[19:38:46] [Server thread/INFO]: Hopper Transfer: 24 Hopper Check: 24 Hopper Amount: 3
+[19:38:46] [Server thread/INFO]: Random Lighting Updates: false
+[19:38:46] [Server thread/INFO]: Max TNT Explosions: 100
+[19:38:46] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[19:38:46] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[19:38:46] [Server thread/INFO]: View Distance: 5
+[19:38:46] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[19:38:46] [Server thread/INFO]: Experience Merge Radius: 6.0
+[19:38:46] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[19:38:46] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[19:38:46] [Server thread/INFO]: Mob Spawn Range: 3
+[19:38:46] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[19:38:46] [Server thread/INFO]: Preparing start region for level 3 (Seed: -6551009899754325346)
+[19:38:46] [Server thread/INFO]: [WorldGuard] (islas) TNT ignition is blocked.
+[19:38:46] [Server thread/INFO]: [WorldGuard] (islas) Lighters are blocked.
+[19:38:46] [Server thread/INFO]: [WorldGuard] (islas) Lava fire is blocked.
+[19:38:46] [Server thread/INFO]: [WorldGuard] (islas) Fire spread is UNRESTRICTED.
+[19:38:46] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'islas'
+[19:38:46] [Server thread/INFO]: -------- World Settings For [pvp] --------
+[19:38:46] [Server thread/INFO]: Item Merge Radius: 3.5
+[19:38:46] [Server thread/INFO]: Item Despawn Rate: 6000
+[19:38:46] [Server thread/INFO]: Structure Info Saving: true
+[19:38:46] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[19:38:46] [Server thread/INFO]: Cactus Growth Modifier: 600%
+[19:38:46] [Server thread/INFO]: Cane Growth Modifier: 600%
+[19:38:46] [Server thread/INFO]: Melon Growth Modifier: 600%
+[19:38:46] [Server thread/INFO]: Mushroom Growth Modifier: 600%
+[19:38:46] [Server thread/INFO]: Pumpkin Growth Modifier: 600%
+[19:38:46] [Server thread/INFO]: Sapling Growth Modifier: 600%
+[19:38:46] [Server thread/INFO]: Wheat Growth Modifier: 600%
+[19:38:46] [Server thread/INFO]: NetherWart Growth Modifier: 600%
+[19:38:46] [Server thread/INFO]: Vine Growth Modifier: 600%
+[19:38:46] [Server thread/INFO]: Cocoa Growth Modifier: 600%
+[19:38:46] [Server thread/INFO]: Entity Activation Range: An 6 / Mo 10 / Mi 2
+[19:38:46] [Server thread/INFO]: Hopper Transfer: 24 Hopper Check: 24 Hopper Amount: 3
+[19:38:46] [Server thread/INFO]: Random Lighting Updates: false
+[19:38:46] [Server thread/INFO]: Max TNT Explosions: 100
+[19:38:46] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[19:38:46] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[19:38:46] [Server thread/INFO]: View Distance: 5
+[19:38:46] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[19:38:46] [Server thread/INFO]: Experience Merge Radius: 6.0
+[19:38:46] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[19:38:46] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[19:38:46] [Server thread/INFO]: Mob Spawn Range: 3
+[19:38:46] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[19:38:46] [Server thread/INFO]: Preparing start region for level 4 (Seed: 1502399346377315869)
+[19:38:47] [Server thread/INFO]: [WorldGuard] (pvp) TNT ignition is blocked.
+[19:38:47] [Server thread/INFO]: [WorldGuard] (pvp) Lighters are blocked.
+[19:38:47] [Server thread/INFO]: [WorldGuard] (pvp) Lava fire is blocked.
+[19:38:47] [Server thread/INFO]: [WorldGuard] (pvp) Fire spread is UNRESTRICTED.
+[19:38:47] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'pvp'
+[19:38:47] [Server thread/INFO]: [Multiverse-Core] 5 - World(s) loaded.
+[19:38:47] [Server thread/INFO]: [Multiverse-Core] Version 2.5.0-b727 (API v20) Enabled - By Rigby, fernferret, lithium3141, main-- and dumptruckman
+[19:38:47] [Server thread/INFO]: [SkinsRestorer] Enabling SkinsRestorer v13.3
+[19:38:47] [Server thread/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [0;32;1mDetected Minecraft [0;33;1mv1_12_R1[0;32;1m, using [0;33;1mUniversalSkinFactory[0;32;1m.[m
+[19:38:47] [Server thread/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [0;32;1mDetected [0;33;1mMultiverse-Core[0;32;1m! Using it for dimensions.[m
+[19:38:47] [Server thread/INFO]: [ViaVersion] Enabling ViaVersion v1.3.0
+[19:38:47] [Server thread/INFO]: [NoPluginPlus] Enabling NoPluginPlus v1.2.0
+[19:38:47] [Server thread/INFO]: =========[NoPluginPlus]=========
+[19:38:47] [Server thread/INFO]:  > Status: Enabled
+[19:38:47] [Server thread/INFO]:  > Version: 1.2.0
+[19:38:47] [Server thread/INFO]:  > Author: [ChikenGamer]
+[19:38:47] [Server thread/INFO]:  > Name: NoPluginPlus
+[19:38:47] [Server thread/INFO]: =======================
+[19:38:47] [Server thread/INFO]: [TAB] Enabling TAB v1.5.1
+[19:38:47] [Server thread/INFO]: [TAB] Enabled in 18ms
+[19:38:47] [Server thread/INFO]: [ProtocolSupportStuff] Enabling ProtocolSupportStuff v1.0.2
+[19:38:50] [Server thread/INFO]: [HolographicDisplays] Enabling HolographicDisplays v2.2.6
+[19:38:50] [Server thread/INFO]: [HolographicDisplays] Found ProtocolLib, using new version.
+[19:38:50] [Server thread/INFO]: [HolographicDisplays] Enabled player relative placeholders with ProtocolLib.
+[19:38:50] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[19:38:50] [Server thread/INFO]: Done (85,516s)! For help, type "help" or "?"
+[19:38:50] [Craft Scheduler Thread - 0/WARN]: [AnimationLib] Plugin AnimationLib v1.6.4 generated an exception while executing task 2
+java.lang.NullPointerException: null
+	at me.megamichiel.animationlib.AnimLib.getVersion(AnimLib.java:35) ~[?:?]
+	at me.megamichiel.animationlib.bukkit.AnimLibPlugin.lambda$onEnable$4(AnimLibPlugin.java:59) ~[?:?]
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftTask.run(CraftTask.java:71) ~[spigot.jar:git-Spigot-596221b-9a1fc1e]
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:52) [spigot.jar:git-Spigot-596221b-9a1fc1e]
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source) [?:1.8.0_171]
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source) [?:1.8.0_171]
+	at java.lang.Thread.run(Unknown Source) [?:1.8.0_171]
+[19:38:51] [Server thread/INFO]: Trying to register generator with Multiverse 
+[19:38:51] [Server thread/INFO]: [0;32;1mMultiverse[0;37;1m already knows about '[0;36;1mislas[0;37;1m'![m
+[19:38:51] [Server thread/INFO]: [0;32;1mSuccess![0;37;1m Property [0;36;1mgenerator[0;37;1m was set to [0;32;1mASkyBlock[m
+[19:38:51] [Server thread/INFO]: [0;32;1mMultiverse[0;37;1m already knows about '[0;36;1mislas_nether[0;37;1m'![m
+[19:38:51] [Server thread/INFO]: [0;32;1mSuccess![0;37;1m Property [0;36;1mgenerator[0;37;1m was set to [0;32;1mASkyBlock[m
+[19:38:51] [Server thread/INFO]: [ASkyBlock] Silencing command feedback for Ops...
+[19:38:51] [Server thread/INFO]: Game rule sendCommandFeedback has been updated to false
+[19:38:51] [Server thread/INFO]: [ASkyBlock] If you do not want this, do /gamerule sendCommandFeedback true
+[19:38:51] [Server thread/INFO]: [AnimatedMenu] Loading menus...
+[19:38:51] [Craft Scheduler Thread - 6/INFO]: [PlaceholderAPI] Failed to check for a update on spigot.
+[19:38:51] [Craft Scheduler Thread - 0/INFO]: [Vault] You are running the latest version
+[19:38:51] [Server thread/INFO]: [AnimatedMenu] 7 menus loaded
+[19:38:51] [Server thread/INFO]: [0;33;1m[Jobs] Successfully linked with Vault.[m
+[19:38:51] [Craft Scheduler Thread - 0/WARN]: [AnimatedMenu] Plugin AnimatedMenu v3.2.2 generated an exception while executing task 48
+java.lang.NullPointerException: null
+	at me.megamichiel.animationlib.AnimLib.getVersion(AnimLib.java:35) ~[?:?]
+	at me.megamichiel.animatedmenu.AnimatedMenuPlugin.lambda$onEnable$1(AnimatedMenuPlugin.java:131) ~[?:?]
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftTask.run(CraftTask.java:71) ~[spigot.jar:git-Spigot-596221b-9a1fc1e]
+	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:52) [spigot.jar:git-Spigot-596221b-9a1fc1e]
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source) [?:1.8.0_171]
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source) [?:1.8.0_171]
+	at java.lang.Thread.run(Unknown Source) [?:1.8.0_171]
+[19:38:51] [Server thread/INFO]: [ViaVersion] ViaVersion detected server version: 1.12(335)
+[19:38:51] [Craft Scheduler Thread - 10/INFO]: [MapManager] A new version is available: https://r.spiget.org/19198
+[19:38:51] [Craft Scheduler Thread - 8/INFO]: [PacketListenerApi] Plugin is up-to-date
+[19:38:51] [Craft Scheduler Thread - 25/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [0;32;1m----------------------------------------------[m
+[19:38:51] [Craft Scheduler Thread - 25/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [0;32;1m    +===============+[m
+[19:38:51] [Craft Scheduler Thread - 25/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [0;32;1m    | SkinsRestorer |[m
+[19:38:51] [Craft Scheduler Thread - 25/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [0;32;1m    |---------------|[m
+[19:38:51] [Craft Scheduler Thread - 25/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [0;32;1m    |  [0;33;1mBungee Mode[0;32;1m  |[m
+[19:38:51] [Craft Scheduler Thread - 25/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [0;32;1m    +===============+[m
+[19:38:51] [Craft Scheduler Thread - 25/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [0;32;1m----------------------------------------------[m
+[19:38:51] [Craft Scheduler Thread - 25/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [0;36;1m    Current version: [0;32;1m13.3[m
+[19:38:51] [Craft Scheduler Thread - 25/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [0;32;1m    This is the latest version![m
+[19:38:51] [Craft Scheduler Thread - 25/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [0;32;1m----------------------------------------------[m
+[19:38:51] [Craft Scheduler Thread - 6/WARN]: [SpigetUpdate] Invalid SemVer versions specified [450-SNAPSHOT] [450-SNAPSHOT]
+[19:38:51] [Craft Scheduler Thread - 6/INFO]: [AnimatedFrames] The plugin is up-to-date.
+[19:38:51] [Craft Scheduler Thread - 12/INFO]: [ShopChest] [0;33;22m[21mViendo actualizaciones...[m
+[19:38:51] [Craft Scheduler Thread - 12/INFO]: [ShopChest] [0;33;22m[21mNo hay actualizaciones disponibles.[m
+[19:38:52] [Craft Scheduler Thread - 7/INFO]: [PlaceholderAPI] 118 placeholder expansions are available on the cloud.
+[19:38:52] [Craft Scheduler Thread - 7/INFO]: [PlaceholderAPI] 5 expansions you use have updates.
+[19:38:52] [Server thread/INFO]: [Citizens] Cargando a 28 NPCs.
+[19:38:52] [Server thread/INFO]: [ASkyBlock] Loading island grid...
+[19:38:52] [Server thread/INFO]: [ASkyBlock] Loading islands.yml
+[19:38:52] [Server thread/INFO]: [ASkyBlock] Loading warps...
+[19:38:52] [Server thread/INFO]: [ASkyBlock] All files loaded. Ready to play...
+[19:38:52] [Server thread/INFO]: [ASkyBlock] Metrics loaded.
+[19:38:59] [Server thread/INFO]: [ShopChest] Reloaded 69 shops because a new world 'Lobby_the_end' was loaded
+[19:38:59] [Server thread/INFO]: [ShopChest] Reloaded 69 shops because a new world 'islas_nether' was loaded
+[19:38:59] [Server thread/INFO]: [ShopChest] Reloaded 69 shops because a new world 'pvp' was loaded
+[19:39:00] [Server thread/INFO]: [ShopChest] Reloaded 69 shops because a new world 'islas' was loaded
+[19:39:00] [Server thread/INFO]: [ShopChest] Initialized 69 Shops
+[19:39:00] [Server thread/INFO]: [Crazy Crates]>> Loading all crate preview inventories...
+[19:39:00] [Server thread/INFO]: [Crazy Crates]>> Loading Basic preview....
+[19:39:00] [Server thread/INFO]: [Crazy Crates]>> Basic loaded.
+[19:39:00] [Server thread/INFO]: [Crazy Crates]>> All crate previews have been loaded.
+[19:39:01] [Craft Scheduler Thread - 123/INFO]: [AnimatedFrames] Loading data...
+[19:39:01] [pool-21-thread-1/INFO]: [AnimatedFrames] Loaded 6 frames.
+[19:39:01] [pool-21-thread-6/INFO]: [AnimatedFrames] Animation length for 'lobby2' is zero. Creating non-animated image.
+[19:39:01] [pool-21-thread-5/INFO]: [AnimatedFrames] Animation length for 'Lobby4' is zero. Creating non-animated image.
+[19:39:01] [pool-21-thread-4/INFO]: [AnimatedFrames] Animation length for 'lobby1' is zero. Creating non-animated image.
+[19:39:01] [pool-21-thread-2/INFO]: [AnimatedFrames] Animation length for 'Skyblock1' is zero. Creating non-animated image.
+[19:39:01] [pool-21-thread-3/INFO]: [AnimatedFrames] Animation length for 'Lobby3' is zero. Creating non-animated image.
+[19:39:01] [pool-21-thread-7/INFO]: [AnimatedFrames] Animation length for 'lobby5' is zero. Creating non-animated image.
+[19:39:02] [pool-21-thread-3/INFO]: [AnimatedFrames] Started 'Lobby3' (1/6)
+[19:39:02] [pool-21-thread-2/INFO]: [AnimatedFrames] Started 'Skyblock1' (2/6)
+[19:39:02] [pool-21-thread-4/INFO]: [AnimatedFrames] Started 'lobby1' (3/6)
+[19:39:02] [pool-21-thread-7/INFO]: [AnimatedFrames] Started 'lobby5' (4/6)
+[19:39:02] [pool-21-thread-6/INFO]: [AnimatedFrames] Started 'lobby2' (5/6)
+[19:39:02] [pool-21-thread-5/INFO]: [AnimatedFrames] Started 'Lobby4' (6/6)
+[19:45:40] [LoginProcessingThread/INFO]: UUID of player ElTuerkas_OL is b42a1449-42f2-4d89-b8c3-a050dd128dd5
+[19:45:41] [Server thread/INFO]: ElTuerkas_OL[/127.0.0.1:51054] logged in with entity id 2239 at ([Lobby]118.42116177262918, 136.0, 11.766596619071095)
+[19:45:42] [Craft Scheduler Thread - 834/INFO]: [0;31;1mFailed to check for Jobs update on spigot web page.[m
+[19:45:42] [Craft Scheduler Thread - 12/WARN]: [SpigetUpdate] Invalid SemVer versions specified [450-SNAPSHOT] [450-SNAPSHOT]
+[19:45:42] [Server thread/INFO]: [0;32;1m[21m⚠ [0;33;1mElTuerkas_OL [0;32;1mEntro a Skyblock[m
+[19:45:45] [Server thread/INFO]: [0;33;22m[[0;32;1mClearLag[0;33;22m] [0;32;1m[0;36;22m4 [0;36;1mMobs have been removed![m
+[19:45:45] [Server thread/INFO]: [0;33;22m[[0;32;1mClearLag[0;33;22m] [0;32;1m[0;36;1mYou just removed [0;36;22m0[0;36;1m entities![m
+[19:45:45] [Server thread/INFO]: [0;33;22m[[0;32;1mClearLag[0;33;22m] [0;32;1m[0;36;1mServer activity has been [0;31;1mhalted[0;36;1m![m
+[19:45:46] [Server thread/INFO]: [0;33;22m[[0;32;1mClearLag[0;33;22m] [0;32;1m[0;36;22m256 [0;36;1mchunks have been unloaded![m
+[19:45:49] [Server thread/INFO]: [0;32;1m[9m-----------------------------------------------------[0;30;1m∎[0;32;1m∎[0;30;1m∎ [0;30;1m[5mii[m [0;32;1mEl camion de la basura [0;30;1m[5mii[m [0;30;1m∎[0;32;1m∎[0;30;1m∎ [0;37;22mCuidado el camion de la basura se llevara los items del piso en [0;32;1m[21m60 [0;37;22msegundos![0;32;1m[9m-----------------------------------------------------[m
+[19:46:00] [Server thread/INFO]: [0;33;22m[[0;32;1mClearLag[0;33;22m] [0;32;1m[0;32;1mServer activity is no longer halted![m
+[19:46:00] [Server thread/INFO]: [0;32;1mRecargando Citizens...[m
+[19:46:00] [Server thread/INFO]: [0;32;1mCitizens recargado.[m
+[19:46:05] [Server thread/INFO]: ElTuerkas_OL issued server command: /pets
+[19:46:18] [Server thread/INFO]: ElTuerkas_OL lost connection: Disconnected
+[19:46:18] [Server thread/INFO]: ⚡ ElTuerkas_OL salio de Skyblock
+[19:46:30] [Server thread/INFO]: [0;32;1m[9m-----------------------------------------------------[0;30;1m∎[0;32;1m∎[0;30;1m∎ [0;30;1m[5mii[m [0;32;1mEl camion de la basura [0;30;1m[5mii[m [0;30;1m∎[0;32;1m∎[0;30;1m∎ [0;37;22mCuidado el camion de la basura se llevara los items del piso en [0;32;1m[21m20 [0;37;22msegundos![0;32;1m[9m-----------------------------------------------------[m
+[19:46:50] [Server thread/INFO]: [0;35;1m[9m-----------------------------------------------------[0;30;1m∎[0;35;1m∎[0;30;1m∎ [0;30;1m[5mii[m [0;35;1mEl camion de la basura [0;30;1m[5mii[m [0;30;1m∎[0;35;1m∎[0;30;1m∎ [0;36;1mSe llevo [0;35;1m0 [0;36;1mbolsas de basura![0;35;1m[9m-----------------------------------------------------[m
+[19:53:35] [Server thread/INFO]: [0;32;1m[9m-----------------------------------------------------[0;30;1m∎[0;32;1m∎[0;30;1m∎ [0;30;1m[5mii[m [0;32;1mEl camion de la basura [0;30;1m[5mii[m [0;30;1m∎[0;32;1m∎[0;30;1m∎ [0;37;22mCuidado el camion de la basura se llevara los items del piso en [0;32;1m[21m60 [0;37;22msegundos![0;32;1m[9m-----------------------------------------------------[m
+[19:54:16] [Server thread/INFO]: [0;32;1m[9m-----------------------------------------------------[0;30;1m∎[0;32;1m∎[0;30;1m∎ [0;30;1m[5mii[m [0;32;1mEl camion de la basura [0;30;1m[5mii[m [0;30;1m∎[0;32;1m∎[0;30;1m∎ [0;37;22mCuidado el camion de la basura se llevara los items del piso en [0;32;1m[21m20 [0;37;22msegundos![0;32;1m[9m-----------------------------------------------------[m

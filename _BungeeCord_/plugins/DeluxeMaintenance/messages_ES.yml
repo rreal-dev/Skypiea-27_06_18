@@ -1,0 +1,20 @@
+in-maintenance: '&cEl &cservidor &c<server> &cesta &cen &cmantenimiento. &cRazón:
+  &c<reason>'
+in-maintenance-global: "&f                &f&lSHOUTCRAT &8&L⚡ &e&LNETWORK \n    &6www.shoutcraft.net\
+  \ &8&l- &cMantenimiento General."
+in-maintenance-ping-players: "&cEstaremos &cde &cregreso \n&ctan &cpronto &ccomo &csea\
+  \ &cposible"
+in-maintenance-ping-protocol: '&cMantenimiento'
+no-permission: '&7No &7tienes &7permiso &7para &7usar &7este &7comando..'
+no-player: '&7Jugador &7no &7válido.'
+command-error: '&7Argumento &7no &7válido. &7Utilizar &b/maintenance &bon | &boff'
+on-command-error: '&7Argumento &7no &7válido. &7Utilizar &b/maintenance &bon &b<server>
+  &7<reason>'
+off-command-error: '&7Argumento &7no &7válido. &7Utilizar &b/maintenance &boff &b<server>'
+no-server: '&7Servidor &7no &7encontrado'
+maintenance-enabled: '&7Mantenimiento &7para &7el &7servidor &7<server> &7activado.
+  &7Razón: &7<reason>'
+maintenance-disabled: '&7Mantenimiento &7para &7el &7servidor &7<server> &7desactivado'
+no-reason: '&7Por &7favor &7especifica &7la &7razón &7del &7mantenimiento.'
+no-server-command-error: '&7Debe &7especificar &7un &7servidor &7o &7''global'' &7para
+  &7la &7network'

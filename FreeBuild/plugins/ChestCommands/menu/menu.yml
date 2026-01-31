@@ -1,0 +1,109 @@
+######################
+#+                  +#
+#   MENU SETTINGS    #
+#+                  +#
+######################
+
+menu-settings:
+
+  # name - appears as the title - REQUIRED
+  name: '&8Teletransportes'
+
+  # rows - the number of rows of the chest - REQUIRED
+  rows: 5
+
+  # command - OPTIONAL (you can remove this or set it to '')
+  # Bind multiple commands using ; (command: 'menu; m; me')
+  command: 'x534ads3'
+
+  # auto-refresh - OPTIONAL
+  # How frequently the menu will be refreshed, in seconds.
+  # Useful if you have variables in items' descriptions.
+  auto-refresh: 0
+
+  # This command command will be execute when the menu is opened.
+  # Supports all the icon command types.
+  open-action: 'sound: note pling'
+
+  # open-with-item - OPTIONAL
+  # The menu will open only right-clicking with orange wool [35:1]
+  open-with-item:
+    id: 7
+    left-click: false
+    right-click: true
+
+
+######################
+#+                  +#
+#       ITEMS        #
+#+                  +#
+######################
+
+
+
+Survival:
+  COMMAND: "tell: &a\xbb Enviandote a Survival!;warp xFrutyx23qsaxsape"
+  NAME: '&8[&a&lSURVIVAL&8]'
+  LORE:
+    - ''
+    - '&7Supervivencia!'
+    - ''
+    - "\xbb &eEstado&7: &aActivo"
+    - "\xbb &eVersion&7: &a1.8.X"
+    - '&7&m----------------------'
+    - '&aDemuestra tus habilidades'
+    - '&asubsistiendo.'
+    - "&7\xbb &5Clic para ir a Survival!"
+  ID: 278
+  ENCHANTMENT: 'sharpness, 5'
+  POSITION-X: 3
+  POSITION-Y: 2
+
+
+Creativo:
+  COMMAND: "tell: &a\xbb Enviandote a Creativo!;warp x534gv435sx"
+  NAME: '&8[&6&lCREATIVO&8]'
+  LORE:
+    - ''
+    - '&7Arcade!'
+    - ''
+    - "\xbb &eEstado&7: &aActivo"
+    - "\xbb &eVersion&7: &a1.8.X"
+    - '&7&m----------------------'
+    - '&aDemuestra tu creatividad.'
+    - "&7\xbb &5Clic para ir a Creativo!"
+  ID: 58
+  ENCHANTMENT: 'sharpness, 5'
+  POSITION-X: 7
+  POSITION-Y: 2
+
+Spawn:
+  COMMAND: ''
+  NAME: '&8[&e&lSpawn&8]'
+  LORE:
+    - "&7\xbb &cYa estas en el Spawn!"
+  ID: bed
+  ENCHANTMENT: 'sharpness, 5'
+  POSITION-X: 6
+  POSITION-Y: 5
+
+
+Info:
+  COMMAND: ''
+  NAME: '&8[&a&lINFORMACION&8]'
+  LORE:
+    - '&7Diviertete y juega con tus amigos&3!'
+  ID: skull:3
+  POSITION-X: 5
+  POSITION-Y: 5
+  
+  
+Lobby:
+  COMMAND: 'server: Lobby'
+  NAME: '&8[&b&lLobby&8]'
+  LORE:
+    - 'Ir al Lobby'
+  ID: 138
+  ENCHANTMENT: 'sharpness, 5'
+  POSITION-X: 4
+  POSITION-Y: 5

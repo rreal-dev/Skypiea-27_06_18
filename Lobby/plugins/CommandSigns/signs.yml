@@ -1,0 +1,15 @@
+signs:
+  Cubecraft,1979,50,-38:
+    redstone: false
+    owner: ItsJelly_
+    text:
+    - /rewards
+    active: true
+    cooldowns: {}
+  Cubecraft,2021,50,-38:
+    redstone: false
+    owner: ItsJelly_
+    text:
+    - /Rewards
+    active: true
+    cooldowns: {}

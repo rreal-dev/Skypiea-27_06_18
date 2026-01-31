@@ -1,0 +1,190 @@
+Name: TheCenter
+MaxPlayersPerTeam: 5
+Teams: 4
+MinPlayers: 2
+Countdown: 60
+Generators: 39
+Lobby: -24.621183397101962;110.0;-297.37867044344796;90.0;8.444672;TheCenter
+Center: 0.5152019748804163;109.0;0.4438814608213596;89.24999;-269.8168;TheCenter
+Time: 0
+GameCountdown: 10
+FullCountdown: 10
+OldMode: false
+Team:
+  '1':
+    Spawn: 0.5321284436800674;120.60609942830914;-62.4600889008875;43.499992;179.74338;TheCenter
+    Villager: 4.522464688380228;102.0;-63.55125390742195;1.3500227;88.993355;TheCenter
+    Egg: 0.4838480098076916;104.0;-70.68066716363504;1.9499494;0.4933777;TheCenter
+    Respawn: 0.5321284436800674;102.0;-62.4600889008875;-0.750015;179.44333;TheCenter
+  '2':
+    Spawn: -62.623924808198026;120.22377782846904;0.609779543086651;51.000008;91.317375;TheCenter
+    Villager: -63.51190108624121;102.0;-3.5348970079930155;5.100005;0.32558784;TheCenter
+    Egg: -70.58448900501668;104.0;0.6545544263006488;10.613041;-89.58268;TheCenter
+    Respawn: -62.623924808198026;102.0;0.609779543086651;-3.7869837;90.11736;TheCenter
+  '3':
+    Spawn: -0.38509430631884667;120.64825330077107;63.50009519250554;21.486767;-3.0105152;TheCenter
+    Villager: -4.5299645485412565;102.0;64.53988067619369;5.249985;-90.76052;TheCenter
+    Egg: -0.6111168529218421;104.0;71.61600286876211;4.386746;-180.6105;TheCenter
+    Respawn: -0.38509430631884667;102.0;63.50009519250554;-4.4632263;0.28948557;TheCenter
+  '4':
+    Spawn: 63.390947828011676;120.63420661691197;0.4338436594626164;81.30005;-88.68756;TheCenter
+    Villager: 64.52186921485783;102.0;4.686198618222141;3.1499689;-179.88727;TheCenter
+    Egg: 71.400841916486;104.0;0.5729063318866103;-0.9274435;-270.33777;TheCenter
+    Respawn: 63.390947828011676;102.0;0.4338436594626164;-3.0000181;-91.087585;TheCenter
+Generator:
+  '1':
+    Type: diamond
+    Loc: -75.0;106.0;0.0;0.0;0.0;TheCenter
+    DefLevel: 0
+  '2':
+    Type: diamond
+    Loc: 75.0;106.0;0.0;0.0;0.0;TheCenter
+    DefLevel: 0
+  '3':
+    Type: diamond
+    Loc: 1.0;102.0;-11.0;0.0;0.0;TheCenter
+    DefLevel: 2
+  '4':
+    Type: diamond
+    Loc: -2.0;102.0;10.0;0.0;0.0;TheCenter
+    DefLevel: 2
+  '5':
+    Type: iron
+    Loc: 6.0;103.0;70.0;0.0;0.0;TheCenter
+    DefLevel: 0
+  '6':
+    Type: iron
+    Loc: -7.0;103.0;-70.0;0.0;0.0;TheCenter
+    DefLevel: 1
+  '7':
+    Type: diamond
+    Loc: 0.0;106.0;-75.0;0.0;0.0;TheCenter
+    DefLevel: 0
+  '8':
+    Type: gold
+    Loc: -8.0;102.0;3.0;0.0;0.0;TheCenter
+    DefLevel: 2
+  '9':
+    Type: iron
+    Loc: -8.0;103.0;69.0;0.0;0.0;TheCenter
+    DefLevel: 1
+  '10':
+    Type: diamond
+    Loc: 0.0;92.0;8.0;0.0;0.0;TheCenter
+    DefLevel: 2
+  '11':
+    Type: gold
+    Loc: 0.0;92.0;-8.0;0.0;0.0;TheCenter
+    DefLevel: 2
+  '12':
+    Type: iron
+    Loc: 8.0;92.0;0.0;0.0;0.0;TheCenter
+    DefLevel: 3
+  '13':
+    Type: diamond
+    Loc: 9.0;102.0;1.0;0.0;0.0;TheCenter
+    DefLevel: 2
+  '14':
+    Type: diamond
+    Loc: -9.0;102.0;-1.0;0.0;0.0;TheCenter
+    DefLevel: 2
+  '15':
+    Type: iron
+    Loc: -2.0;102.0;-9.0;0.0;0.0;TheCenter
+    DefLevel: 3
+  '16':
+    Type: gold
+    Loc: 1.0;102.0;0.0;0.0;0.0;TheCenter
+    DefLevel: 2
+  '17':
+    Type: gold
+    Loc: -1.0;102.0;0.0;0.0;0.0;TheCenter
+    DefLevel: 2
+  '18':
+    Type: diamond
+    Loc: 0.0;102.0;-1.0;0.0;0.0;TheCenter
+    DefLevel: 2
+  '19':
+    Type: diamond
+    Loc: 0.0;102.0;1.0;0.0;0.0;TheCenter
+    DefLevel: 2
+  '20':
+    Type: gold
+    Loc: -69.0;103.0;6.0;0.0;0.0;TheCenter
+    DefLevel: 1
+  '21':
+    Type: gold
+    Loc: 69.0;103.0;-6.0;0.0;0.0;TheCenter
+    DefLevel: 1
+  '22':
+    Type: iron
+    Loc: 0.0;103.0;-68.0;0.0;0.0;TheCenter
+    DefLevel: 0
+  '23':
+    Type: diamond
+    Loc: -1.0;106.0;75.0;0.0;0.0;TheCenter
+    DefLevel: 0
+  '24':
+    Type: gold
+    Loc: 5.0;103.0;69.0;0.0;0.0;TheCenter
+    DefLevel: 1
+  '25':
+    Type: iron
+    Loc: -70.0;103.0;7.0;0.0;0.0;TheCenter
+    DefLevel: 1
+  '26':
+    Type: iron
+    Loc: 70.0;103.0;-7.0;0.0;0.0;TheCenter
+    DefLevel: 0
+  '27':
+    Type: iron
+    Loc: -7.0;102.0;-7.0;0.0;0.0;TheCenter
+    DefLevel: 3
+  '28':
+    Type: diamond
+    Loc: -1.0;5.0;0.0;0.0;0.0;TheCenter
+    DefLevel: 3
+  '29':
+    Type: diamond
+    Loc: 0.0;5.0;-1.0;0.0;0.0;TheCenter
+    DefLevel: 3
+  '30':
+    Type: iron
+    Loc: -68.0;103.0;0.0;0.0;0.0;TheCenter
+    DefLevel: 0
+  '31':
+    Type: iron
+    Loc: 68.0;103.0;0.0;0.0;0.0;TheCenter
+    DefLevel: 0
+  '32':
+    Type: iron
+    Loc: 6.0;102.0;7.0;0.0;0.0;TheCenter
+    DefLevel: 3
+  '33':
+    Type: iron
+    Loc: -69.0;103.0;-7.0;0.0;0.0;TheCenter
+    DefLevel: 1
+  '34':
+    Type: iron
+    Loc: 69.0;103.0;7.0;0.0;0.0;TheCenter
+    DefLevel: 1
+  '35':
+    Type: iron
+    Loc: 7.0;103.0;-69.0;0.0;0.0;TheCenter
+    DefLevel: 1
+  '36':
+    Type: gold
+    Loc: 6.0;102.0;-3.0;0.0;0.0;TheCenter
+    DefLevel: 2
+  '37':
+    Type: iron
+    Loc: 3.0;102.0;-6.0;0.0;0.0;TheCenter
+    DefLevel: 4
+  '38':
+    Type: gold
+    Loc: -6.0;103.0;-69.0;0.0;0.0;TheCenter
+    DefLevel: 1
+  '39':
+    Type: iron
+    Loc: -1.0;103.0;68.0;0.0;0.0;TheCenter
+    DefLevel: 0

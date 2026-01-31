@@ -1,0 +1,4 @@
+#These settings are used for a single world in a multiworld server.
+#Thu Jul 28 14:08:22 CEST 2016
+WorldName=CubeCraft EggWars Village Map
+LastSaved=1469707702198

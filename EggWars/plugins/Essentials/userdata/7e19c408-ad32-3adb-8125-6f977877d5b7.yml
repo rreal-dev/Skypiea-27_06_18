@@ -1,0 +1,29 @@
+timestamps:
+  lastteleport: 1528931487950
+  login: 1528931488003
+  logout: 1528931479917
+lastlocation:
+  world: Lobby
+  x: 989.280120036539
+  y: 33.207623110526995
+  z: 20.519084288245885
+  yaw: 238.7625
+  pitch: 16.114424
+lastAccountName: Woozl
+ipAddress: 190.247.140.110
+logoutlocation:
+  world: Lobby
+  x: 989.280120036539
+  y: 33.207623110526995
+  z: 20.519084288245885
+  yaw: 238.7625
+  pitch: 16.114424
+homes:
+  home:
+    world: Colores
+    x: 8.608594757477317
+    y: 113.0
+    z: -0.36434018090944675
+    yaw: 62.717896
+    pitch: 17.646273
+godmode: false

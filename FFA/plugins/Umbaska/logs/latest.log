@@ -1,0 +1,140 @@
+[19:38:29] The config C:\Users\raulr\Desktop\SERVIDORES BUENOS\? Skypiea ? 18_05_18\? FFA ?\plugins\Umbaska\config.yml is up to date (version 6)
+[19:38:29] odule Manager] Checking C:\Users\raulr\Desktop\SERVIDORES BUENOS\? Skypiea ? 18_05_18\? FFA ?\plugins\Umbaska\modules\Core.jar
+[19:38:29] odule Manager] Loading module Core v0.1.0 (1)
+[19:38:29] odule Manager] Enabling module Core v0.1.0 (1)
+[19:38:29] Found 51 elements to register out of 87 classes in package uk.co.umbaska.modules.misc
+[19:38:29] Checking uk.co.umbaska.modules.misc.betatesting.CopyOfEffLateRegister
+[19:38:29] [Fail] Couldn't register this effect because the Syntaxes annotation is null
+[19:38:29] Checking uk.co.umbaska.modules.misc.betatesting.EffLateRegister
+[19:38:29] Registering a(n) effect with syntax: perform a late register
+[19:38:29] Checking uk.co.umbaska.modules.misc.conditions.CondAlwaysFalse
+[19:38:29] Registering a(n) condition with syntax: always false
+[19:38:29] And: never true
+[19:38:29] And: (skript|umbaska) is not great
+[19:38:29] Checking uk.co.umbaska.modules.misc.conditions.CondAlwaysTrue
+[19:38:29] Registering a(n) condition with syntax: always true
+[19:38:29] And: never false
+[19:38:29] And: (skript|umbaska) is great
+[19:38:29] Checking uk.co.umbaska.modules.misc.effects.EffDisableAllPlugins
+[19:38:29] Registering a(n) effect with syntax: disable all plugins
+[19:38:29] And: disable every plugin
+[19:38:29] Checking uk.co.umbaska.modules.misc.effects.EffEvaluateSkriptCode
+[19:38:29] [uk.co.umbaska.modules.misc.effects.EffEvaluateSkriptCode] Detected annotation DontRegister. Aborting.
+[19:38:29] Checking uk.co.umbaska.modules.misc.effects.EffThrowRuntimeException
+[19:38:29] Registering a(n) effect with syntax: throw [a] runtime[ ]exception
+[19:38:29] Checking uk.co.umbaska.modules.misc.effects.ExecuteSkriptCodeFromText
+[19:38:29] Registering a(n) effect with syntax: execute [(skript|script)] code [from (text|lines)] %strings%
+[19:38:29] Checking uk.co.umbaska.modules.misc.effects.LoadScriptFromText
+[19:38:29] Registering a(n) effect with syntax: load [a] (script|skript) from (text|lines) %strings%
+[19:38:29] Checking uk.co.umbaska.modules.misc.expressions.ExprClassNameOfObject
+[19:38:29] Registering a(n) expression with syntax: [the] class[[ ]name] of [the] [object] %object%
+[19:38:29] And: [the] name of [the] class of [the] [object] %object%
+[19:38:29] Checking uk.co.umbaska.modules.misc.expressions.ExprFullTime
+[19:38:29] Registering a(n) expression with syntax: (full|total)[ ]time of %world%
+[19:38:29] And: %world%'s (full|total)[ ]time
+[19:38:29] Checking uk.co.umbaska.modules.misc.expressions.ExprJsonArray
+[19:38:29] Registering a(n) expression with syntax: json (string|text) %string% from [json] %string%
+[19:38:29] Checking uk.co.umbaska.modules.misc.expressions.ExprJsonString
+[19:38:29] Registering a(n) expression with syntax: json (string|text) %string% from [json] %string%
+[19:38:29] Checking uk.co.umbaska.modules.misc.expressions.ExprModuleVersion
+[19:38:29] Registering a(n) expression with syntax: [the] version [string] of [the] [umbaska] module [(named|with name)] %string%
+[19:38:29] Checking uk.co.umbaska.modules.misc.expressions.ExprNewChunk
+[19:38:29] Registering a(n) expression with syntax: new chunk
+[19:38:29] Checking uk.co.umbaska.modules.misc.expressions.ExprNewLine
+[19:38:29] Registering a(n) expression with syntax: new[ ]line
+[19:38:29] And: nl
+[19:38:29] And: system line
+[19:38:29] Checking uk.co.umbaska.modules.misc.expressions.ExprObjectAtPosition
+[19:38:29] Registering a(n) expression with syntax: %*classinfo% at [the] pos[ition] %number% (of|in) [the] [(list|array)] %objects%
+[19:38:29] Checking uk.co.umbaska.modules.misc.expressions.ExprOldChunk
+[19:38:29] Registering a(n) expression with syntax: old chunk
+[19:38:29] Checking uk.co.umbaska.modules.misc.expressions.ExprPastebin
+[19:38:29] [uk.co.umbaska.modules.misc.expressions.ExprPastebin] Detected annotation DontRegister. Aborting.
+[19:38:29] Checking uk.co.umbaska.modules.misc.expressions.ExprPlayersFlying
+[19:38:29] Registering a(n) expression with syntax: %players% flying
+[19:38:29] And: flying %players%
+[19:38:29] Checking uk.co.umbaska.modules.misc.expressions.ExprPlayersInsideVehicle
+[19:38:29] Registering a(n) expression with syntax: %players% [(driving|riding)] (in[side]|on) [a] vehicle[s]
+[19:38:29] Checking uk.co.umbaska.modules.misc.expressions.ExprPlayersInWorld
+[19:38:29] Registering a(n) expression with syntax: %players% in world %world%
+[19:38:29] Checking uk.co.umbaska.modules.misc.expressions.ExprPlayersSleeping
+[19:38:29] Registering a(n) expression with syntax: %players% sleeping
+[19:38:29] And: sleeping %players%
+[19:38:29] Checking uk.co.umbaska.modules.misc.expressions.ExprPlayersSneaking
+[19:38:29] Registering a(n) expression with syntax: %players% sneaking
+[19:38:29] And: sneaking %players%
+[19:38:29] Checking uk.co.umbaska.modules.misc.expressions.ExprPlayersWithPermission
+[19:38:29] Registering a(n) expression with syntax: %players% with perm[ission[[ ]node]] %string%
+[19:38:29] Checking uk.co.umbaska.modules.misc.expressions.ExprTab
+[19:38:29] Registering a(n) expression with syntax: new[ ]line
+[19:38:29] And: tab [char[acter]]
+[19:38:29] Checking uk.co.umbaska.modules.misc.expressions.ExprTimeSpanToUnits
+[19:38:29] Registering a(n) expression with syntax: %timespan% converted to milliseconds
+[19:38:29] And: %timespan% converted to seconds
+[19:38:29] And: %timespan% converted to minutes
+[19:38:29] And: %timespan% converted to hours
+[19:38:29] And: %timespan% converted to days
+[19:38:29] And: %timespan% converted to ticks
+[19:38:29] And: %timespan% converted to (minecraft|mc) minutes
+[19:38:29] And: %timespan% converted to (minecraft|mc) hours
+[19:38:29] And: %timespan% converted to (minecraft|mc) days
+[19:38:29] Checking uk.co.umbaska.modules.misc.expressions.ExprUnitsFromTimeSpanDate
+[19:38:29] Registering a(n) expression with syntax: millisecond[s] (of|from) %date/timespan%
+[19:38:29] And: second[s] (of|from) %date/timespan%
+[19:38:29] And: minute[s] (of|from) %date/timespan%
+[19:38:29] And: hour[s] [of day] (of|from) %date/timespan%
+[19:38:29] And: day[s] of week (of|from) %date/timespan%
+[19:38:29] And: day[s] of month (of|from) %date/timespan%
+[19:38:29] And: day[s] of year (of|from) %date/timespan%
+[19:38:29] And: week[s] of month (of|from) %date/timespan%
+[19:38:29] And: week[s] of year (of|from) %date/timespan%
+[19:38:29] And: month[s] (of|from) %date/timespan%
+[19:38:29] And: year[s] (of|from) %date/timespan%
+[19:38:29] Checking uk.co.umbaska.modules.misc.expressions.ExprUrlDecodedText
+[19:38:29] Registering a(n) expression with syntax: url decoded %string%
+[19:38:29] Checking uk.co.umbaska.modules.misc.expressions.ExprUrlEncodedText
+[19:38:29] Registering a(n) expression with syntax: url encoded %string%
+[19:38:29] Checking uk.co.umbaska.modules.misc.factions.EffClaimLand
+[19:38:29] The dependency Factions cannot be resolved, so I'm not going to register this effect
+[19:38:29] Checking uk.co.umbaska.modules.misc.factions.EffCreateFaction
+[19:38:29] The dependency Factions cannot be resolved, so I'm not going to register this effect
+[19:38:29] Checking uk.co.umbaska.modules.misc.factions.EffInvitePlayer
+[19:38:29] The dependency Factions cannot be resolved, so I'm not going to register this effect
+[19:38:29] Checking uk.co.umbaska.modules.misc.factions.EffKickPlayer
+[19:38:29] The dependency Factions cannot be resolved, so I'm not going to register this effect
+[19:38:29] Checking uk.co.umbaska.modules.misc.factions.EffUnClaimLand
+[19:38:29] The dependency Factions cannot be resolved, so I'm not going to register this effect
+[19:38:29] Checking uk.co.umbaska.modules.misc.factions.ExprAllFactions
+[19:38:29] The dependency Factions cannot be resolved, so I'm not going to register this expression
+[19:38:29] Checking uk.co.umbaska.modules.misc.factions.ExprAlliesOfFaction
+[19:38:29] The dependency Factions cannot be resolved, so I'm not going to register this expression
+[19:38:29] Checking uk.co.umbaska.modules.misc.factions.ExprDescriptionOfFaction
+[19:38:29] The dependency Factions cannot be resolved, so I'm not going to register this simple property expression
+[19:38:29] Checking uk.co.umbaska.modules.misc.factions.ExprEnemiesOfFaction
+[19:38:29] The dependency Factions cannot be resolved, so I'm not going to register this expression
+[19:38:29] Checking uk.co.umbaska.modules.misc.factions.ExprFactionAtLocation
+[19:38:29] The dependency Factions cannot be resolved, so I'm not going to register this expression
+[19:38:29] Checking uk.co.umbaska.modules.misc.factions.ExprFactionOfPlayer
+[19:38:29] The dependency Factions cannot be resolved, so I'm not going to register this simple property expression
+[19:38:29] Checking uk.co.umbaska.modules.misc.factions.ExprHomeOfFaction
+[19:38:29] The dependency Factions cannot be resolved, so I'm not going to register this simple property expression
+[19:38:29] Checking uk.co.umbaska.modules.misc.factions.ExprMOTDOfFaction
+[19:38:29] The dependency Factions cannot be resolved, so I'm not going to register this simple property expression
+[19:38:29] Checking uk.co.umbaska.modules.misc.factions.ExprNameOfFaction
+[19:38:29] The dependency Factions cannot be resolved, so I'm not going to register this simple property expression
+[19:38:29] Checking uk.co.umbaska.modules.misc.factions.ExprPlayersOfFaction
+[19:38:29] The dependency Factions cannot be resolved, so I'm not going to register this expression
+[19:38:29] Checking uk.co.umbaska.modules.misc.factions.TypeFactionsRelation
+[19:38:29] [uk.co.umbaska.modules.misc.factions.TypeFactionsRelation] The dependency Factions cannot be resolved, so I'm not going to register this type
+[19:38:29] Checking uk.co.umbaska.modules.misc.umbaccess.EffInvokeMethod
+[19:38:29] Registering a(n) effect with syntax: invoke [[u]method] %umethod% [with param[eter][s] %-objects%]
+[19:38:29] Checking uk.co.umbaska.modules.misc.umbaccess.ExprMethod
+[19:38:29] Registering a(n) expression with syntax: method %string% with param[eter] type[s] %strings% (of|from) [[u]class] %uclazz%
+[19:38:29] And: method %string% (of|from) [[u]clazz] %uclazz% with param[eter] type[s] %strings%
+[19:38:29] Checking uk.co.umbaska.modules.misc.umbaccess.TypeUClass
+[19:38:29] Registering type with code name uclazz
+[19:38:29] Checking uk.co.umbaska.modules.misc.umbaccess.TypeUMethod
+[19:38:29] Registering type with code name umethod
+[19:38:29] Checking uk.co.umbaska.modules.misc.yaml.ExprGetValue
+[19:38:29] Registering a(n) expression with syntax: [yaml] value [from] [path] %string% in [file] %string%
+[19:38:29] odule Manager] All modules have been enabled and hooked into Skript!

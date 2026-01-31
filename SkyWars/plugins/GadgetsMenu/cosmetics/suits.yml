@@ -1,0 +1,162 @@
+Suits:
+  Frog:
+    Name: '&6Frog Suit'
+    Enabled: true
+    Lore:
+    - ''
+    - '&7One of the rarest suits around.'
+    - '&7Browse dank memes from far above'
+    - '&7when you equip this Frog Suit.'
+    - ''
+    - '&7Full Set Ability: Super high'
+    - '&7jump.'
+    Equipments:
+      Frog Helmet:
+        Name: '&6Frog Suit Helmet'
+        Mystery Dust: 80
+        Rarity: Legendary
+        CanBeFound: true
+        Purchasable: true
+        Lore: ''
+      Frog Chestplate:
+        Name: '&5Frog Suit Chestplate'
+        Mystery Dust: 32
+        Rarity: Epic
+        CanBeFound: true
+        Purchasable: true
+        Lore: ''
+      Frog Leggings:
+        Name: '&9Frog Suit Leggings'
+        Mystery Dust: 18
+        Rarity: Rare
+        CanBeFound: true
+        Purchasable: true
+        Lore: ''
+      Frog Boots:
+        Name: '&aFrog Suit Boots'
+        Mystery Dust: 7
+        Rarity: Common
+        CanBeFound: true
+        Purchasable: true
+        Lore: ''
+  Speedster:
+    Name: '&6Speedster Suit'
+    Enabled: true
+    Lore:
+    - ''
+    - '&7Nothing move faster than the'
+    - '&7speed of light... except you'
+    - '&7when you''re wearing this'
+    - '&7Speedster Suit!'
+    - ''
+    - '&7Full Set Ability: Sprint to run'
+    - '&7extremely fast.'
+    Equipments:
+      Speedster Helmet:
+        Name: '&6Speedster Suit Helmet'
+        Mystery Dust: 80
+        Rarity: Legendary
+        CanBeFound: true
+        Purchasable: true
+        Lore: ''
+      Speedster Chestplate:
+        Name: '&5Speedster Suit Chestplate'
+        Mystery Dust: 25
+        Rarity: Epic
+        CanBeFound: true
+        Purchasable: true
+        Lore: ''
+      Speedster Leggings:
+        Name: '&9Speedster Suit Leggings'
+        Mystery Dust: 13
+        Rarity: Rare
+        CanBeFound: true
+        Purchasable: true
+        Lore: ''
+      Speedster Boots:
+        Name: '&aSpeedster Suit Boots'
+        Mystery Dust: 5
+        Rarity: Common
+        CanBeFound: true
+        Purchasable: true
+        Lore: ''
+  Ghostly:
+    Name: '&6Ghostly Skeleton Suit'
+    Enabled: true
+    Lore:
+    - ''
+    - '&7Are you feeling spooky? Then'
+    - '&7equip this spooky scary Ghostly'
+    - '&7Skeleton Suit!'
+    - ''
+    - '&7Full Set Ability: Makes the'
+    - '&7wearer invisible under the suid!'
+    Equipments:
+      Ghostly Helmet:
+        Name: '&6Ghostly Skeleton Suit Helmet'
+        Mystery Dust: 80
+        Rarity: Legendary
+        CanBeFound: true
+        Purchasable: true
+        Lore: ''
+      Ghostly Chestplate:
+        Name: '&5Ghostly Skeleton Suit Chestplate'
+        Mystery Dust: 25
+        Rarity: Epic
+        CanBeFound: true
+        Purchasable: true
+        Lore: ''
+      Ghostly Leggings:
+        Name: '&9Ghostly Skeleton Suit Leggings'
+        Mystery Dust: 13
+        Rarity: Rare
+        CanBeFound: true
+        Purchasable: true
+        Lore: ''
+      Ghostly Boots:
+        Name: '&aGhostly Skeleton Suit Boots'
+        Mystery Dust: 5
+        Rarity: Common
+        CanBeFound: true
+        Purchasable: true
+        Lore: ''
+  Disco:
+    Name: '&6Disco Suit'
+    Enabled: true
+    Lore:
+    - ''
+    - '&7It was your Dad''s favourite'
+    - '&7dance movement - bring back'
+    - '&7boogle with this Disco Suit!'
+    - ''
+    - '&7Full Set Ability: Changes colors'
+    - '&7when equipped!'
+    Equipments:
+      Disco Helmet:
+        Name: '&6Disco Suit Helmet'
+        Mystery Dust: 80
+        Rarity: Legendary
+        CanBeFound: true
+        Purchasable: true
+        Lore: ''
+      Disco Chestplate:
+        Name: '&5Disco Suit Chestplate'
+        Mystery Dust: 25
+        Rarity: Epic
+        CanBeFound: true
+        Purchasable: true
+        Lore: ''
+      Disco Leggings:
+        Name: '&9Disco Suit Leggings'
+        Mystery Dust: 13
+        Rarity: Rare
+        CanBeFound: true
+        Purchasable: true
+        Lore: ''
+      Disco Boots:
+        Name: '&aDisco Suit Boots'
+        Mystery Dust: 5
+        Rarity: Common
+        CanBeFound: true
+        Purchasable: true
+        Lore: ''

@@ -1,0 +1,305 @@
+######################
+#+                  +#
+#   MENU SETTINGS    #
+#+                  +#
+######################
+
+menu-settings:
+
+  # name - appears as the title - REQUIRED
+  name: 'Menu'
+
+  # rows - the number of rows of the chest - REQUIRED
+  rows: 6
+
+  # command - OPTIONAL (you can remove this or set it to '')
+  command: 'menu'
+
+  # open-with-item - OPTIONAL (you can remove this or
+  # set the item-id/data-value to 0)
+  # In this case it will open with a book (right click)
+  open-with-item:
+    item-id: 340
+    left-click: false
+    right-click: true
+#   data-value: 0
+
+######################
+#+                  +#
+#       ITEMS        #
+#+                  +#
+######################
+
+Emotes:
+  COMMAND: 'tell: &7[&cERROR404&7] &cProximamente'
+  NAME: '&6Emotes'
+  LORE:
+    - '&7Escoje una Emocion'
+  ID: 25
+  KEEP-OPEN: true
+  POSITION-X: 3
+  POSITION-Y: 2
+
+hats:
+  COMMAND: 'tell: &7[&cERROR404&7] &cProximamente'
+  NAME: '&dHats'
+  LORE:
+    - '&7Escoje una Cabeza'
+  ID: 86
+  KEEP-OPEN: true
+  POSITION-X: 5
+  POSITION-Y: 2
+
+llaves:
+  COMMAND: 'keys'
+  NAME: '&bLLaves'
+  LORE:
+    - '&7Compra llaves'
+  ID: 123
+  KEEP-OPEN: true
+  POSITION-X: 7
+  POSITION-Y: 2
+
+votetime:
+  COMMAND: 'clima'
+  NAME: '&cClima'
+  LORE:
+    - '&7Cambiar Clima'
+  ID: 347
+  KEEP-OPEN: true
+  POSITION-X: 3
+  POSITION-Y: 4
+
+trails:
+  COMMAND: 'trail'
+  NAME: '&3Particulas'
+  LORE:
+    - '&7Escoje una particula'
+  ID: 116
+  KEEP-OPEN: true
+  POSITION-X: 5
+  POSITION-Y: 4
+
+banner:
+  COMMAND: 'bannerss'
+  NAME: '&6Banners'
+  LORE:
+    - '&7Escoje un banner'
+  ID: 425
+  KEEP-OPEN: true
+  POSITION-X: 7
+  POSITION-Y: 4
+
+perfil:
+  COMMAND: 'op: perfil'
+  NAME: '&ePerfil'
+  LORE:
+    - '&7Ver &aperfil&7 estadisticas y mas'
+  ID: skull:3
+  SKULL-OWNER: commandblock
+  KEEP-OPEN: true
+  POSITION-X: 4
+  POSITION-Y: 6
+
+page:
+  NAME: '&eTienda'
+  LORE:
+    - '&7Click para entrar a la tienda'
+  ID: skull:3
+  SKULL-OWNER: chest
+  KEEP-OPEN: true
+  POSITION-X: 6
+  POSITION-Y: 6
+
+close:
+  NAME: '&cClose'
+  LORE:
+  ID: 345
+  POSITION-X: 5
+  POSITION-Y: 6
+
+2:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 2
+  POSITION-Y: 6
+3:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 3
+  POSITION-Y: 6
+
+6:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 7
+  POSITION-Y: 6
+7:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 8
+  POSITION-Y: 6
+10:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 1
+  POSITION-Y: 1
+12:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 2
+  POSITION-Y: 1
+13:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 3
+  POSITION-Y: 1
+14:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 4
+  POSITION-Y: 1
+15:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 5
+  POSITION-Y: 1
+16:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 6
+  POSITION-Y: 1
+17:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 7
+  POSITION-Y: 1
+18:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 8
+  POSITION-Y: 1
+19:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 9
+  POSITION-Y: 1
+a:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 1
+  POSITION-Y: 2
+b:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 1
+  POSITION-Y: 3
+c:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 1
+  POSITION-Y: 4
+d:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 9
+  POSITION-Y: 2
+e:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 9
+  POSITION-Y: 3
+f:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 9
+  POSITION-Y: 4
+as:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 1
+  POSITION-Y: 5
+cf:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 9
+  POSITION-Y: 5
+c2f:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 9
+  POSITION-Y: 6
+cassssdf:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 1
+  POSITION-Y: 6

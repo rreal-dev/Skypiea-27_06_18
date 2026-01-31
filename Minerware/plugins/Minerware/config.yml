@@ -1,0 +1,72 @@
+RequireLocations:
+  CraftItem: 12
+  EatCake: 8
+  BuildSnowman: 12
+  AvoidTNT: 4
+  RideCow: 3
+  MilkCow: 6
+MinigameDisplay:
+  KnockbackEveryone: '&aEmpuja a todos'
+  StaySneak: "&aMant\xe9ngase a escondidas"
+  AvoidHotPotato: '&aEvite las papas calientes'
+  BuildCraftingTable: '&aConstruir mesa de crafteo'
+  JumpInVoid: "&aSaltar al vac\xedo"
+  PVP: '&aPvP'
+  HatchEggs: '&aHuevos de escotilla'
+  KeepMoving: '&aSigue moviendote'
+  MilkCow: '&aVaca lechera'
+  RideCow: '&aMontar una vaca'
+  AvoidTnt: '&aEvite TNT'
+  BuildSnowman: "&aConstruir un mu\xf1eco de nieve"
+  GetOnAPlatform: '&aSube a una plataforma'
+  EatCake: '&aComer pastel'
+  CraftItem: '&aCraftear un item'
+  InBetween: '&aEntre'
+BungeeCord:
+  Enabled: false
+  LobbyServer: Hub
+  RestartCmd: restart
+Scoreboard:
+  InLobby-Enabled: true
+  InLobby-Title: '&a&lMINERWARE'
+  InGame-Enabled: true
+  InGame-Title: '&6&lMINERWARE'
+  End-Enabled: true
+  End-Title: '&c&lMINERWARE'
+  InLobby:
+    Lines:
+    - ' '
+    - "&b&l\xbb Partida.."
+    - '&rMapa:'
+    - '  &d<mapName>'
+    - ' '
+    - '&rJugadores: &6(<in>)'
+    - ' '
+    - "&b&l\xbb Server"
+    - '&rID: &aM-001'
+    - '&rC. Fecha: &904/06/2017'
+    - ' '
+    - '&b * mc.google.com *'
+  InGame:
+    Lines:
+    - ' '
+    - "&b&l\xbb Informaci\xf3n.."
+    - "&rTu puntuaci\xf3n: &d<myScore>"
+    - '&rRonda: &3(<round>)'
+    - ' '
+    - '&r Juego:'
+    - '  &e<minigames>'
+    - ' '
+    - "&b&l\xbb Server"
+    - '&rID: &aM-001'
+    - '&rC. Fecha: &904/06/2017'
+    - ' '
+    - '&b * mc.google.com *'
+  End:
+    Lines:
+    - ' '
+    - "&b&l\xbb Finalizando.."
+    - ' '
+    - "&3\xa1El juego ha terminado!"
+    - ' '
+    - '&b * mc.google.com *'

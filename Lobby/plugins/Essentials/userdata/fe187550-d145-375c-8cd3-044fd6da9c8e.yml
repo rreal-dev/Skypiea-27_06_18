@@ -1,0 +1,23 @@
+timestamps:
+  lastteleport: 1503074583073
+  login: 1503074554902
+  logout: 1503074670893
+lastlocation:
+  world: Lobby9
+  x: -18.5
+  y: 10.0
+  z: -14.5
+  yaw: -245.65683
+  pitch: 3.605994
+lastAccountName: DrawdeZiur
+ipAddress: 144.217.73.209
+logoutlocation:
+  world: Lobby10
+  x: 990.4694766307118
+  y: 29.803592104456172
+  z: 17.480430810874605
+  yaw: -165.45015
+  pitch: 14.490011
+nickname: DrawdeZiur
+socialspy: true
+homes: {}

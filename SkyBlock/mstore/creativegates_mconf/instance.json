@@ -1,0 +1,27 @@
+{
+  "aliasesCg": [
+    "cg",
+    "creativegates",
+    "creativegate"
+  ],
+  "aliasesCgWorld": [
+    "world"
+  ],
+  "aliasesCgWorldList": [
+    "list"
+  ],
+  "aliasesCgWorldDelete": [
+    "delete"
+  ],
+  "aliasesCgConfig": [
+    "config"
+  ],
+  "aliasesCgVersion": [
+    "v",
+    "version"
+  ],
+  "teleportationSoundActive": false,
+  "teleportationMessageActive": false,
+  "permissionDefaultCreate": "TRUE",
+  "permissionDefaultUse": "FALSE"
+}

@@ -1,0 +1,49 @@
+GadgetsMenu DiscoArmor:
+  Disco Helmet:
+    Name: '&eDisco Helmet'
+    Lore:
+    - '&7Right-Click to select Disco Helmet.'
+    Distance: 10
+  Disco Chestplate:
+    Name: '&eDisco Chestplate'
+    Lore:
+    - '&7Right-Click to select Disco Chestplate.'
+    Distance: 10
+  Disco Leggings:
+    Name: '&eDisco Leggings'
+    Lore:
+    - '&7Right-Click to select Disco Leggings.'
+    Distance: 10
+  Disco Boots:
+    Name: '&eDisco Boots'
+    Lore:
+    - '&7Right-Click to select Disco Boots.'
+    Distance: 10
+  Reset Disco Helmet:
+    Name: '&3Reset Disco Helmet'
+    Material: '95:14'
+    Lore: ''
+    Play Sound:
+      Enabled: true
+      Sound: ENTITY_EXPERIENCE_ORB_PICKUP
+  Reset Disco Chestplate:
+    Name: '&3Reset Disco Chestplate'
+    Material: '95:14'
+    Lore: ''
+    Play Sound:
+      Enabled: true
+      Sound: ENTITY_EXPERIENCE_ORB_PICKUP
+  Reset Disco Leggings:
+    Name: '&3Reset Disco Leggings'
+    Material: '95:14'
+    Lore: ''
+    Play Sound:
+      Enabled: true
+      Sound: ENTITY_EXPERIENCE_ORB_PICKUP
+  Reset Disco Boots:
+    Name: '&3Reset Disco Boots'
+    Material: '95:14'
+    Lore: ''
+    Play Sound:
+      Enabled: true
+      Sound: ENTITY_EXPERIENCE_ORB_PICKUP

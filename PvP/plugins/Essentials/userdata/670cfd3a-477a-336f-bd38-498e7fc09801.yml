@@ -1,0 +1,21 @@
+lastAccountName: ImJelly_
+timestamps:
+  login: 1504393887843
+  logout: 1504329712650
+  lastteleport: 1504395020434
+ipAddress: 187.225.122.133
+lastlocation:
+  world: CrossRoads
+  x: 8994.537468145107
+  y: 50.08506880603956
+  z: -8.139604334705105
+  yaw: -299.25372
+  pitch: 38.95273
+logoutlocation:
+  world: LobbyLI
+  x: -2.0498078774530506
+  y: 12.0
+  z: -3.886240161492583
+  yaw: -135.5668
+  pitch: 3.9932904
+afk: true

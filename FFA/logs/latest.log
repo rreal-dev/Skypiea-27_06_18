@@ -1,0 +1,473 @@
+[19:38:00] [Server thread/INFO]: Starting minecraft server version 1.8.8
+[19:38:01] [Server thread/INFO]: Loading properties
+[19:38:01] [Server thread/INFO]: Default game type: SURVIVAL
+[19:38:01] [Server thread/INFO]: This server is running CraftBukkit version git-Spigot-db6de12-18fbb24 (MC: 1.8.8) (Implementing API version 1.8.8-R0.1-SNAPSHOT)
+[19:38:02] [Server thread/INFO]: Debug logging is disabled
+[19:38:02] [Server thread/INFO]: Using 4 threads for Netty based IO
+[19:38:02] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[19:38:02] [Server thread/INFO]: Generating keypair
+[19:38:03] [Server thread/INFO]: Starting Minecraft server on 192.168.1.40:25574
+[19:38:03] [Server thread/INFO]: Using default channel type
+[19:38:05] [Server thread/INFO]: Set PluginClassLoader as parallel capable
+[19:38:08] [Server thread/INFO]: [SkinsRestorer] Loading SkinsRestorer v13.1.3
+[19:38:08] [Server thread/INFO]: [WorldEdit] Loading WorldEdit v6.0;3342-78f975b9
+[19:38:08] [Server thread/INFO]: [AutoRespawnPlus] Loading AutoRespawnPlus v3.2
+[19:38:08] [Server thread/INFO]: [Skript] Loading Skript v2.2-SNAPSHOT
+[19:38:08] [Server thread/INFO]: [NoRain] Loading NoRain v1.3
+[19:38:08] [Server thread/INFO]: [Essentials] Loading Essentials vTeamCity
+[19:38:08] [Server thread/INFO]: [NoFall] Loading NoFall v1.1
+[19:38:08] [Server thread/INFO]: [ArrowRemover] Loading ArrowRemover v1.0
+[19:38:08] [Server thread/INFO]: [PermissionsEx] Loading PermissionsEx v1.23.4
+[19:38:08] [Server thread/WARN]: [PermissionsEx] This server is in offline mode. Unless this server is configured to integrate with a supported proxy (see http://dft.ba/-8ous), UUIDs *may not be stable*!
+[19:38:08] [Server thread/INFO]: [PlugMan] Loading PlugMan v2.1.4
+[19:38:08] [Server thread/INFO]: [AnimatedFrames] Loading AnimatedFrames v4.5.0-SNAPSHOT
+[19:38:08] [Server thread/INFO]: [SkQuery] Loading SkQuery v3.21.4
+[19:38:08] [Server thread/INFO]: [ViaVersion] Loading ViaVersion v1.3.0
+[19:38:08] [Server thread/INFO]: [ViaVersion] ViaVersion 1.3.0 is now loaded, injecting!
+[19:38:08] [Server thread/INFO]: [NametagEdit] Loading NametagEdit v4.1.5
+[19:38:08] [Server thread/INFO]: [RandomSK] Loading RandomSK v2.7.1
+[19:38:08] [Server thread/INFO]: [StaffPlus] Loading StaffPlus v3.2.2
+[19:38:08] [Server thread/INFO]: [ProtocolLib] Loading ProtocolLib v3.6.5-SNAPSHOT-b214
+[19:38:09] [Server thread/INFO]: [WorldGuard] Loading WorldGuard v6.1
+[19:38:09] [Server thread/INFO]: [Skellett] Loading Skellett v1.9.6a
+[19:38:09] [Server thread/INFO]: [UEAntiTab] Loading UEAntiTab v1.5.5
+[19:38:09] [Server thread/INFO]: [Umbaska] Loading Umbaska v3.3
+[19:38:09] [Server thread/INFO]: [HolographicDisplays] Loading HolographicDisplays v2.2.3
+[19:38:09] [Server thread/INFO]: [LiteBans] Loading LiteBans v2.2.4
+[19:38:09] [Server thread/INFO]: [skRayFall] Loading skRayFall v1.9.5
+[19:38:09] [Server thread/INFO]: [ProtocolLib] Enabling ProtocolLib v3.6.5-SNAPSHOT-b214
+[19:38:09] [Server thread/INFO]: [ProtocolLib] Started structure compiler thread.
+[19:38:09] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[19:38:09] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[19:38:09] [Server thread/WARN]: Whilst this makes it possible to use BungeeCord, unless access to your server is properly restricted, it also opens up the ability for hackers to connect with any username they choose.
+[19:38:09] [Server thread/WARN]: Please see http://www.spigotmc.org/wiki/firewall-guide/ for further information.
+[19:38:09] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[19:38:09] [Server thread/INFO]: **** Beginning UUID conversion, this may take A LONG time ****
+[19:38:09] [Server thread/INFO]: Preparing level "Lobby"
+[19:38:10] [Server thread/INFO]: -------- World Settings For [Lobby] --------
+[19:38:10] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[19:38:10] [Server thread/INFO]: Item Despawn Rate: 6000
+[19:38:10] [Server thread/INFO]: Item Merge Radius: 2.5
+[19:38:10] [Server thread/INFO]: View Distance: 10
+[19:38:10] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[19:38:10] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[19:38:10] [Server thread/INFO]: Clear tick list: false
+[19:38:10] [Server thread/INFO]: Experience Merge Radius: 3.0
+[19:38:10] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[19:38:10] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[19:38:10] [Server thread/INFO]: Sending up to 10 chunks per packet
+[19:38:10] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[19:38:10] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[19:38:10] [Server thread/INFO]: Structure Info Saving: true
+[19:38:10] [Server thread/INFO]: Anti X-Ray: true
+[19:38:10] [Server thread/INFO]: 	Engine Mode: 1
+[19:38:10] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[19:38:10] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[19:38:10] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[19:38:10] [Server thread/INFO]: Cane Growth Modifier: 100%
+[19:38:10] [Server thread/INFO]: Melon Growth Modifier: 100%
+[19:38:10] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[19:38:10] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[19:38:10] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[19:38:10] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[19:38:10] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[19:38:10] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[19:38:10] [Server thread/INFO]: Max TNT Explosions: 100
+[19:38:10] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[19:38:10] [Server thread/INFO]: Mob Spawn Range: 4
+[19:38:10] [Server thread/INFO]: Random Lighting Updates: false
+[19:38:10] [Server thread/INFO]: Max Entity Collisions: 8
+[19:38:10] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[19:38:11] [Server thread/INFO]: Preparing start region for level 0 (Seed: 0)
+[19:38:11] [Server thread/INFO]: [SkinsRestorer] Enabling SkinsRestorer v13.1.3
+[19:38:12] [Server thread/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [m[0;32;1mDetected Minecraft [0;33;1mv1_8_R3[0;32;1m, using [0;33;1mUniversalSkinFactory[m
+[19:38:12] [Server thread/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [m[0;32;1m----------------------------------------------[m
+[19:38:12] [Server thread/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [m[0;32;1m    +===============+[m
+[19:38:12] [Server thread/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [m[0;32;1m    | SkinsRestorer |[m
+[19:38:12] [Server thread/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [m[0;32;1m    |---------------|[m
+[19:38:12] [Server thread/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [m[0;32;1m    |  Bungee Mode  |[m
+[19:38:12] [Server thread/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [m[0;32;1m    +===============+[m
+[19:38:12] [Server thread/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [m[0;32;1m----------------------------------------------[m
+[19:38:12] [Server thread/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [m[0;36;1m    Current version: [0;31;1m13.1.3[m
+[19:38:12] [Server thread/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [m[0;31;1m    A new version is available! Download it at:[m
+[19:38:12] [Server thread/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [m[0;33;1m    https://www.spigotmc.org/resources/skinsrestorer.2124/[m
+[19:38:12] [Server thread/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [m[0;32;1m----------------------------------------------[m
+[19:38:12] [Server thread/INFO]: [WorldEdit] Enabling WorldEdit v6.0;3342-78f975b9
+[19:38:12] [Server thread/INFO]: WEPIF: Using the Bukkit Permissions API.
+[19:38:12] [Server thread/WARN]: [WorldEdit] 
+**********************************************
+** This WorldEdit version does not fully support your version of Bukkit.
+**
+** When working with blocks or undoing, chests will be empty, signs
+** will be blank, and so on. There will be no support for entity
+** and biome-related functions.
+**
+** Please see http://wiki.sk89q.com/wiki/WorldEdit/Bukkit_adapters
+**********************************************
+
+[19:38:12] [Server thread/INFO]: [AutoRespawnPlus] Enabling AutoRespawnPlus v3.2
+[19:38:13] [Server thread/INFO]: [Skript] Enabling Skript v2.2-SNAPSHOT
+[19:38:14] [Server thread/ERROR]: [Skript] 'locked chest' is not an item type (aliases-english.sk, line 118: fuel¦s = lava bucket, blaze rod, any coal, planks, log, huge mushroom, workbench, fence, wooden stairs, trapdoor, sapling, stick, chest, locked chest, jukebox, note block')
+[19:38:14] [Server thread/INFO]: [Skript] Loaded a total of 11616 english aliases
+[19:38:14] [Server thread/WARN]: [Skript] There are no aliases defined for the following ids: 165, 166, 167, 168, 169, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 409, 410, 411, 412, 413, 414, 415, 416, 423, 424, 425, 427, 428, 429, 430, 431
+[19:38:14] [Server thread/INFO]: [Skript]  ~ created by & © Peter Güttinger aka Njol ~
+[19:38:14] [Server thread/INFO]: [NoRain] Enabling NoRain v1.3
+[19:38:14] [Server thread/INFO]: [Essentials] Enabling Essentials vTeamCity
+[19:38:14] [Server thread/INFO]: Bukkit version format changed. Version not checked.
+[19:38:14] [Server thread/INFO]: git-Spigot-db6de12-18fbb24 (MC: 1.8.8)
+[19:38:14] [Server thread/INFO]: 1.8.8-R0.1-SNAPSHOT
+[19:38:14] [Server thread/INFO]: Using locale es_ES
+[19:38:14] [Server thread/INFO]: Using locale es_ES
+[19:38:14] [Server thread/INFO]: Essentials: Using config file enhanced permissions.
+[19:38:14] [Server thread/INFO]: Permissions listed in as player-commands will be given to all users.
+[19:38:14] [Server thread/INFO]: [NoFall] Enabling NoFall v1.1
+[19:38:14] [Server thread/INFO]: [ArrowRemover] Enabling ArrowRemover v1.0
+[19:38:14] [Server thread/INFO]: [PermissionsEx] Enabling PermissionsEx v1.23.4
+[19:38:14] [Server thread/INFO]: [PermissionsEx] Initializing file backend
+[19:38:14] [Server thread/INFO]: [PermissionsEx] Permissions file successfully reloaded
+[19:38:15] [Server thread/INFO]: WEPIF: PermissionsEx detected! Using PermissionsEx for permissions.
+[19:38:15] [Server thread/INFO]: Essentials: Using PermissionsEx based permissions.
+[19:38:15] [Server thread/INFO]: [PlugMan] Enabling PlugMan v2.1.4
+[19:38:15] [Server thread/INFO]: [AnimatedFrames] Enabling AnimatedFrames v4.5.0-SNAPSHOT
+[19:38:15] [Server thread/WARN]: [AnimatedFrames] **************************************************
+[19:38:15] [Server thread/WARN]: [AnimatedFrames]   
+[19:38:15] [Server thread/WARN]: [AnimatedFrames]          This plugin depends on MapManager        
+[19:38:15] [Server thread/WARN]: [AnimatedFrames]              https://r.spiget.org/19198            
+[19:38:15] [Server thread/WARN]: [AnimatedFrames]   
+[19:38:15] [Server thread/WARN]: [AnimatedFrames] **************************************************
+[19:38:15] [Server thread/INFO]: [AnimatedFrames] Disabling AnimatedFrames v4.5.0-SNAPSHOT
+[19:38:15] [Server thread/INFO]: [SkQuery] Enabling SkQuery v3.21.4
+[19:38:15] [Server thread/INFO]: [skQuery] Snooping enabled from com.w00tmast3r.skquery.SkQuery
+[19:38:15] [Server thread/INFO]: [skQuery] Locating classes from SkQuery...
+[19:38:15] [Server thread/INFO]: [skQuery] Finished snooping of SkQuery with 163 classes.
+[19:38:15] [Server thread/INFO]: [skQuery] Beginning to process a total of 163 from SkQuery
+[19:38:15] [Server thread/INFO]: [skQuery] Out of 163 classes, 160 classes were loaded from SkQuery
+[19:38:15] [Server thread/INFO]: [ViaVersion] Enabling ViaVersion v1.3.0
+[19:38:15] [Server thread/INFO]: [NametagEdit] Enabling NametagEdit v4.1.5
+[19:38:15] [Server thread/INFO]: [NametagEdit] Found PermissionsEx! Hooking in.
+[19:38:15] [Server thread/INFO]: [RandomSK] Enabling RandomSK v2.7.1
+[19:38:15] [Server thread/ERROR]: Error occurred while enabling RandomSK v2.7.1 (Is it up to date?)
+java.lang.NoSuchMethodError: org.bukkit.Server._INVALID_getOnlinePlayers()[Lorg/bukkit/entity/Player;
+	at com.mirre.random.utils.comphenix.TinyProtocol.registerPlayers(TinyProtocol.java:235) ~[?:?]
+	at com.mirre.random.utils.comphenix.TinyProtocol.<init>(TinyProtocol.java:101) ~[?:?]
+	at com.mirre.random.RandomSK$1.<init>(RandomSK.java:116) ~[?:?]
+	at com.mirre.random.RandomSK.onEnable(RandomSK.java:116) ~[?:?]
+	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:321) ~[Spigot.jar:git-Spigot-db6de12-18fbb24]
+	at org.bukkit.plugin.java.JavaPluginLoader.enablePlugin(JavaPluginLoader.java:340) [Spigot.jar:git-Spigot-db6de12-18fbb24]
+	at org.bukkit.plugin.SimplePluginManager.enablePlugin(SimplePluginManager.java:405) [Spigot.jar:git-Spigot-db6de12-18fbb24]
+	at org.bukkit.craftbukkit.v1_8_R3.CraftServer.loadPlugin(CraftServer.java:357) [Spigot.jar:git-Spigot-db6de12-18fbb24]
+	at org.bukkit.craftbukkit.v1_8_R3.CraftServer.enablePlugins(CraftServer.java:317) [Spigot.jar:git-Spigot-db6de12-18fbb24]
+	at net.minecraft.server.v1_8_R3.MinecraftServer.s(MinecraftServer.java:414) [Spigot.jar:git-Spigot-db6de12-18fbb24]
+	at net.minecraft.server.v1_8_R3.MinecraftServer.k(MinecraftServer.java:378) [Spigot.jar:git-Spigot-db6de12-18fbb24]
+	at net.minecraft.server.v1_8_R3.MinecraftServer.a(MinecraftServer.java:333) [Spigot.jar:git-Spigot-db6de12-18fbb24]
+	at net.minecraft.server.v1_8_R3.DedicatedServer.init(DedicatedServer.java:263) [Spigot.jar:git-Spigot-db6de12-18fbb24]
+	at net.minecraft.server.v1_8_R3.MinecraftServer.run(MinecraftServer.java:525) [Spigot.jar:git-Spigot-db6de12-18fbb24]
+	at java.lang.Thread.run(Unknown Source) [?:1.8.0_171]
+[19:38:15] [Server thread/INFO]: [StaffPlus] Enabling StaffPlus v3.2.2
+[19:38:15] [Server thread/WARN]: [StaffPlus] Default system encoding may have misread config.yml from plugin jar
+[19:38:16] [Server thread/INFO]: API class 'org.inventivetalent.packetlistener.PacketListenerAPI' is not yet initialized. Creating new instance.
+[19:38:16] [Server thread/INFO]: [ReflectionHelper] Version is v1_8_R3 (10803)
+[19:38:16] [Server thread/INFO]: [PacketListenerAPI] Using INChannel
+[19:38:16] [Server thread/INFO]: Injected custom channel handlers.
+[19:38:16] [Server thread/INFO]: Adding channels for online players...
+[19:38:16] [Server thread/INFO]: [0;32;22m[Staff+] [0;32;1mVersion protocol set to 'v1_8_R3'.[m
+[19:38:16] [Server thread/INFO]: [0;32;22m[Staff+] [0;32;1mStaff+ has been enabled! Initialization took 326ms.[m
+[19:38:16] [Server thread/INFO]: [0;32;22m[Staff+] [0;32;1mPlugin created by Shortninja.[m
+[19:38:16] [Server thread/INFO]: [WorldGuard] Enabling WorldGuard v6.1
+[19:38:16] [Server thread/INFO]: [WorldGuard] (Lobby) TNT ignition is PERMITTED.
+[19:38:16] [Server thread/INFO]: [WorldGuard] (Lobby) Lighters are PERMITTED.
+[19:38:16] [Server thread/INFO]: [WorldGuard] (Lobby) Lava fire is blocked.
+[19:38:16] [Server thread/INFO]: [WorldGuard] (Lobby) Fire spread is UNRESTRICTED.
+[19:38:16] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'Lobby'
+[19:38:16] [Server thread/INFO]: [WorldGuard] Loading region data...
+[19:38:17] [Server thread/INFO]: [Skellett] Enabling Skellett v1.9.6a
+[19:38:17] [Server thread/INFO]: [0;30;1m[[0;32;1mSkellett[0;30;1m] [0;33;1mThe item merge event is only for 1.9+ versions![m
+[19:38:17] [Server thread/INFO]: [0;30;1m[[0;32;1mSkellett[0;30;1m] [0;33;1mThe offhand switch event is only for 1.9+ versions![m
+[19:38:17] [Server thread/INFO]: [0;30;1m[[0;32;1mSkellett[0;30;1m] [0;33;1mThe breeding event is only for 1.10+ versions![m
+[19:38:18] [Server thread/INFO]: [0;30;1m[[0;32;1mSkellett[0;30;1m] [0;33;1mGlideState syntax is for 1.10+ spigot versions![m
+[19:38:19] [Server thread/INFO]: [0;30;1m[[0;32;1mSkellett[0;30;1m] [0;33;1mMain.Maps syntax is for 1.11+ spigot versions![m
+[19:38:19] [Server thread/INFO]: [0;30;1m[[0;32;1mSkellett[0;30;1m] [0;33;1mMain.PrepareEnchant syntax is for 1.11.2+ spigot versions![m
+[19:38:19] [Server thread/INFO]: [0;30;1m[[0;32;1mSkellett[0;30;1m] [0;33;1mSyntax.Events.AnvilPrepare syntax is for 1.11.2+ spigot versions![m
+[19:38:19] [Server thread/INFO]: [0;30;1m[[0;32;1mSkellett[0;30;1m] [0;33;1mMain.Books syntax is for 1.9R1+ spigot versions![m
+[19:38:19] [Server thread/INFO]: [0;30;1m[[0;32;1mSkellett[0;30;1m] [0;33;1mMain.PrepareEnchant syntax is for 1.11.2+ spigot versions![m
+[19:38:19] [Server thread/INFO]: [0;30;1m[[0;32;1mSkellett[0;30;1m] [0;33;1mUnbreakable syntax is for 1.11.2+ spigot versions![m
+[19:38:21] [Server thread/INFO]: [0;30;1m[[0;32;1mSkellett[0;30;1m] [0;33;1mMain.PrepareEnchant syntax is for 1.11.2+ spigot versions![m
+[19:38:22] [Server thread/INFO]: [0;30;1m[[0;32;1mSkellett[0;30;1m] [0;33;1mItemCooldown syntax is for 1.11.2+ spigot versions![m
+[19:38:22] [Server thread/INFO]: [0;30;1m[[0;32;1mSkellett[0;30;1m] [0;33;1mSpectralArrow syntax is for 1.10+ spigot versions![m
+[19:38:23] [Server thread/INFO]: [0;30;1m[[0;32;1mSkellett[0;30;1m] [0;33;1mSyntax.Events.AnvilPrepare syntax is for 1.11.2+ spigot versions![m
+[19:38:24] [Server thread/INFO]: [0;30;1m[[0;32;1mSkellett[0;30;1m] [0;33;1mTitleAndSubtitle syntax is for 1.11.2+ spigot versions![m
+[19:38:24] [Server thread/INFO]: [0;30;1m[[0;32;1mSkellett[0;30;1m] [0;33;1mMain.PrepareEnchant syntax is for 1.11.2+ spigot versions![m
+[19:38:25] [Server thread/INFO]: [0;30;1m[[0;32;1mSkellett[0;30;1m] [0;33;1mLlamaInventory syntax is for 1.11+ spigot versions![m
+[19:38:25] [Server thread/INFO]: [0;30;1m[[0;32;1mSkellett[0;30;1m] [0;33;1mSilentState syntax is for 1.10+ spigot versions![m
+[19:38:25] [Server thread/INFO]: [0;30;1m[[0;32;1mSkellett[0;30;1m] [0;33;1mEntityScoreboardTag syntax is for 1.11+ spigot versions![m
+[19:38:26] [Server thread/INFO]: [0;30;1m[[0;32;1mSkellett[0;30;1m] [0;33;1mSyntax.Expressions.Unbreakable syntax is for 1.11.2+ spigot versions![m
+[19:38:26] [Server thread/INFO]: [0;30;1m[[0;32;1mSkellett[0;30;1m] [0;33;1mInvulnerableState syntax is for 1.9R1+ spigot versions![m
+[19:38:27] [Server thread/INFO]: [0;30;1m[[0;32;1mSkellett[0;30;1m] [0;33;1mSyntax.Events.BrewingFuel syntax is for 1.11.2+ spigot versions![m
+[19:38:27] [Server thread/INFO]: [0;30;1m[[0;32;1mSkellett[0;30;1m] [0;33;1mLlamaInventoryDecor syntax is for 1.11+ spigot versions![m
+[19:38:27] [Server thread/INFO]: [0;30;1m[[0;32;1mSkellett[0;30;1m] [0;33;1mLlamaColour syntax is for 1.11+ spigot versions![m
+[19:38:28] [Server thread/INFO]: [0;30;1m[[0;32;1mSkellett[0;30;1m] [0;33;1mMain.Books syntax is for 1.9R1+ spigot versions![m
+[19:38:28] [Server thread/INFO]: [0;30;1m[[0;32;1mSkellett[0;30;1m] [0;33;1mMain.Bossbars syntax is for 1.9R1+ spigot versions![m
+[19:38:28] [Server thread/INFO]: [0;30;1m[[0;32;1mSkellett[0;30;1m] [0;33;1mSyntax.Events.BrewingFuel syntax is for 1.11.2+ spigot versions![m
+[19:38:28] [Server thread/INFO]: [0;30;1m[[0;32;1mSkellett[0;30;1m] [0;33;1mUnbreakable syntax is for 1.11.2+ spigot versions![m
+[19:38:29] [Server thread/INFO]: [0;30;1m[[0;32;1mSkellett[0;30;1m] [0;33;1mGravityState syntax is for 1.10+ spigot versions![m
+[19:38:29] [Server thread/INFO]: [0;30;1m[[0;32;1mSkellett[0;30;1m] [0;33;1mRegistered [0;32;1m59 [0;33;1mEffects, [0;32;1m22[0;33;1m Conditions, [0;32;1m155[0;33;1m Expressions and [0;32;1m20[0;33;1m Events[m
+[19:38:29] [Server thread/INFO]: [0;30;1m[[0;32;1mSkellett[0;30;1m] [0;33;1m[0;31;1mFailed to check for an update on spigot[m
+[19:38:29] [Server thread/INFO]: [0;30;1m[[0;32;1mSkellett[0;30;1m] [0;33;1m[0;32;1mHas been enabled![m
+[19:38:29] [Server thread/INFO]: [UEAntiTab] Enabling UEAntiTab v1.5.5
+[19:38:29] [Server thread/INFO]: [Umbaska] Enabling Umbaska v3.3
+[19:38:29] [Server thread/INFO]: [Umbaska] The config C:\Users\raulr\Desktop\SERVIDORES BUENOS\? Skypiea ? 18_05_18\? FFA ?\plugins\Umbaska\config.yml is up to date (version 6)
+[19:38:29] [Server thread/INFO]: [Umbaska Module Manager] Checking C:\Users\raulr\Desktop\SERVIDORES BUENOS\? Skypiea ? 18_05_18\? FFA ?\plugins\Umbaska\modules\Core.jar
+[19:38:29] [Server thread/INFO]: [Umbaska Module Manager] Loading module Core v0.1.0 (1)
+[19:38:29] [Server thread/INFO]: [Umbaska Module Manager] Enabling module Core v0.1.0 (1)
+[19:38:29] [Server thread/INFO]: [Umbaska] Found 51 elements to register out of 87 classes in package uk.co.umbaska.modules.misc
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.betatesting.CopyOfEffLateRegister
+[19:38:29] [Server thread/WARN]: [Umbaska] [Fail] Couldn't register this effect because the Syntaxes annotation is null
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.betatesting.EffLateRegister
+[19:38:29] [Server thread/INFO]: [Umbaska] Registering a(n) effect with syntax: perform a late register
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.conditions.CondAlwaysFalse
+[19:38:29] [Server thread/INFO]: [Umbaska] Registering a(n) condition with syntax: always false
+[19:38:29] [Server thread/INFO]: [Umbaska] And: never true
+[19:38:29] [Server thread/INFO]: [Umbaska] And: (skript|umbaska) is not great
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.conditions.CondAlwaysTrue
+[19:38:29] [Server thread/INFO]: [Umbaska] Registering a(n) condition with syntax: always true
+[19:38:29] [Server thread/INFO]: [Umbaska] And: never false
+[19:38:29] [Server thread/INFO]: [Umbaska] And: (skript|umbaska) is great
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.effects.EffDisableAllPlugins
+[19:38:29] [Server thread/INFO]: [Umbaska] Registering a(n) effect with syntax: disable all plugins
+[19:38:29] [Server thread/INFO]: [Umbaska] And: disable every plugin
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.effects.EffEvaluateSkriptCode
+[19:38:29] [Server thread/INFO]: [Umbaska] [uk.co.umbaska.modules.misc.effects.EffEvaluateSkriptCode] Detected annotation DontRegister. Aborting.
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.effects.EffThrowRuntimeException
+[19:38:29] [Server thread/INFO]: [Umbaska] Registering a(n) effect with syntax: throw [a] runtime[ ]exception
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.effects.ExecuteSkriptCodeFromText
+[19:38:29] [Server thread/INFO]: [Umbaska] Registering a(n) effect with syntax: execute [(skript|script)] code [from (text|lines)] %strings%
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.effects.LoadScriptFromText
+[19:38:29] [Server thread/INFO]: [Umbaska] Registering a(n) effect with syntax: load [a] (script|skript) from (text|lines) %strings%
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.expressions.ExprClassNameOfObject
+[19:38:29] [Server thread/INFO]: [Umbaska] Registering a(n) expression with syntax: [the] class[[ ]name] of [the] [object] %object%
+[19:38:29] [Server thread/INFO]: [Umbaska] And: [the] name of [the] class of [the] [object] %object%
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.expressions.ExprFullTime
+[19:38:29] [Server thread/INFO]: [Umbaska] Registering a(n) expression with syntax: (full|total)[ ]time of %world%
+[19:38:29] [Server thread/INFO]: [Umbaska] And: %world%'s (full|total)[ ]time
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.expressions.ExprJsonArray
+[19:38:29] [Server thread/INFO]: [Umbaska] Registering a(n) expression with syntax: json (string|text) %string% from [json] %string%
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.expressions.ExprJsonString
+[19:38:29] [Server thread/INFO]: [Umbaska] Registering a(n) expression with syntax: json (string|text) %string% from [json] %string%
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.expressions.ExprModuleVersion
+[19:38:29] [Server thread/INFO]: [Umbaska] Registering a(n) expression with syntax: [the] version [string] of [the] [umbaska] module [(named|with name)] %string%
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.expressions.ExprNewChunk
+[19:38:29] [Server thread/INFO]: [Umbaska] Registering a(n) expression with syntax: new chunk
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.expressions.ExprNewLine
+[19:38:29] [Server thread/INFO]: [Umbaska] Registering a(n) expression with syntax: new[ ]line
+[19:38:29] [Server thread/INFO]: [Umbaska] And: nl
+[19:38:29] [Server thread/INFO]: [Umbaska] And: system line
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.expressions.ExprObjectAtPosition
+[19:38:29] [Server thread/INFO]: [Umbaska] Registering a(n) expression with syntax: %*classinfo% at [the] pos[ition] %number% (of|in) [the] [(list|array)] %objects%
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.expressions.ExprOldChunk
+[19:38:29] [Server thread/INFO]: [Umbaska] Registering a(n) expression with syntax: old chunk
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.expressions.ExprPastebin
+[19:38:29] [Server thread/INFO]: [Umbaska] [uk.co.umbaska.modules.misc.expressions.ExprPastebin] Detected annotation DontRegister. Aborting.
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.expressions.ExprPlayersFlying
+[19:38:29] [Server thread/INFO]: [Umbaska] Registering a(n) expression with syntax: %players% flying
+[19:38:29] [Server thread/INFO]: [Umbaska] And: flying %players%
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.expressions.ExprPlayersInsideVehicle
+[19:38:29] [Server thread/INFO]: [Umbaska] Registering a(n) expression with syntax: %players% [(driving|riding)] (in[side]|on) [a] vehicle[s]
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.expressions.ExprPlayersInWorld
+[19:38:29] [Server thread/INFO]: [Umbaska] Registering a(n) expression with syntax: %players% in world %world%
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.expressions.ExprPlayersSleeping
+[19:38:29] [Server thread/INFO]: [Umbaska] Registering a(n) expression with syntax: %players% sleeping
+[19:38:29] [Server thread/INFO]: [Umbaska] And: sleeping %players%
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.expressions.ExprPlayersSneaking
+[19:38:29] [Server thread/INFO]: [Umbaska] Registering a(n) expression with syntax: %players% sneaking
+[19:38:29] [Server thread/INFO]: [Umbaska] And: sneaking %players%
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.expressions.ExprPlayersWithPermission
+[19:38:29] [Server thread/INFO]: [Umbaska] Registering a(n) expression with syntax: %players% with perm[ission[[ ]node]] %string%
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.expressions.ExprTab
+[19:38:29] [Server thread/INFO]: [Umbaska] Registering a(n) expression with syntax: new[ ]line
+[19:38:29] [Server thread/INFO]: [Umbaska] And: tab [char[acter]]
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.expressions.ExprTimeSpanToUnits
+[19:38:29] [Server thread/INFO]: [Umbaska] Registering a(n) expression with syntax: %timespan% converted to milliseconds
+[19:38:29] [Server thread/INFO]: [Umbaska] And: %timespan% converted to seconds
+[19:38:29] [Server thread/INFO]: [Umbaska] And: %timespan% converted to minutes
+[19:38:29] [Server thread/INFO]: [Umbaska] And: %timespan% converted to hours
+[19:38:29] [Server thread/INFO]: [Umbaska] And: %timespan% converted to days
+[19:38:29] [Server thread/INFO]: [Umbaska] And: %timespan% converted to ticks
+[19:38:29] [Server thread/INFO]: [Umbaska] And: %timespan% converted to (minecraft|mc) minutes
+[19:38:29] [Server thread/INFO]: [Umbaska] And: %timespan% converted to (minecraft|mc) hours
+[19:38:29] [Server thread/INFO]: [Umbaska] And: %timespan% converted to (minecraft|mc) days
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.expressions.ExprUnitsFromTimeSpanDate
+[19:38:29] [Server thread/INFO]: [Umbaska] Registering a(n) expression with syntax: millisecond[s] (of|from) %date/timespan%
+[19:38:29] [Server thread/INFO]: [Umbaska] And: second[s] (of|from) %date/timespan%
+[19:38:29] [Server thread/INFO]: [Umbaska] And: minute[s] (of|from) %date/timespan%
+[19:38:29] [Server thread/INFO]: [Umbaska] And: hour[s] [of day] (of|from) %date/timespan%
+[19:38:29] [Server thread/INFO]: [Umbaska] And: day[s] of week (of|from) %date/timespan%
+[19:38:29] [Server thread/INFO]: [Umbaska] And: day[s] of month (of|from) %date/timespan%
+[19:38:29] [Server thread/INFO]: [Umbaska] And: day[s] of year (of|from) %date/timespan%
+[19:38:29] [Server thread/INFO]: [Umbaska] And: week[s] of month (of|from) %date/timespan%
+[19:38:29] [Server thread/INFO]: [Umbaska] And: week[s] of year (of|from) %date/timespan%
+[19:38:29] [Server thread/INFO]: [Umbaska] And: month[s] (of|from) %date/timespan%
+[19:38:29] [Server thread/INFO]: [Umbaska] And: year[s] (of|from) %date/timespan%
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.expressions.ExprUrlDecodedText
+[19:38:29] [Server thread/INFO]: [Umbaska] Registering a(n) expression with syntax: url decoded %string%
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.expressions.ExprUrlEncodedText
+[19:38:29] [Server thread/INFO]: [Umbaska] Registering a(n) expression with syntax: url encoded %string%
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.factions.EffClaimLand
+[19:38:29] [Server thread/INFO]: [Umbaska] The dependency Factions cannot be resolved, so I'm not going to register this effect
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.factions.EffCreateFaction
+[19:38:29] [Server thread/INFO]: [Umbaska] The dependency Factions cannot be resolved, so I'm not going to register this effect
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.factions.EffInvitePlayer
+[19:38:29] [Server thread/INFO]: [Umbaska] The dependency Factions cannot be resolved, so I'm not going to register this effect
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.factions.EffKickPlayer
+[19:38:29] [Server thread/INFO]: [Umbaska] The dependency Factions cannot be resolved, so I'm not going to register this effect
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.factions.EffUnClaimLand
+[19:38:29] [Server thread/INFO]: [Umbaska] The dependency Factions cannot be resolved, so I'm not going to register this effect
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.factions.ExprAllFactions
+[19:38:29] [Server thread/INFO]: [Umbaska] The dependency Factions cannot be resolved, so I'm not going to register this expression
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.factions.ExprAlliesOfFaction
+[19:38:29] [Server thread/INFO]: [Umbaska] The dependency Factions cannot be resolved, so I'm not going to register this expression
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.factions.ExprDescriptionOfFaction
+[19:38:29] [Server thread/INFO]: [Umbaska] The dependency Factions cannot be resolved, so I'm not going to register this simple property expression
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.factions.ExprEnemiesOfFaction
+[19:38:29] [Server thread/INFO]: [Umbaska] The dependency Factions cannot be resolved, so I'm not going to register this expression
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.factions.ExprFactionAtLocation
+[19:38:29] [Server thread/INFO]: [Umbaska] The dependency Factions cannot be resolved, so I'm not going to register this expression
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.factions.ExprFactionOfPlayer
+[19:38:29] [Server thread/INFO]: [Umbaska] The dependency Factions cannot be resolved, so I'm not going to register this simple property expression
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.factions.ExprHomeOfFaction
+[19:38:29] [Server thread/INFO]: [Umbaska] The dependency Factions cannot be resolved, so I'm not going to register this simple property expression
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.factions.ExprMOTDOfFaction
+[19:38:29] [Server thread/INFO]: [Umbaska] The dependency Factions cannot be resolved, so I'm not going to register this simple property expression
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.factions.ExprNameOfFaction
+[19:38:29] [Server thread/INFO]: [Umbaska] The dependency Factions cannot be resolved, so I'm not going to register this simple property expression
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.factions.ExprPlayersOfFaction
+[19:38:29] [Server thread/INFO]: [Umbaska] The dependency Factions cannot be resolved, so I'm not going to register this expression
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.factions.TypeFactionsRelation
+[19:38:29] [Server thread/INFO]: [Umbaska] [uk.co.umbaska.modules.misc.factions.TypeFactionsRelation] The dependency Factions cannot be resolved, so I'm not going to register this type
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.umbaccess.EffInvokeMethod
+[19:38:29] [Server thread/INFO]: [Umbaska] Registering a(n) effect with syntax: invoke [[u]method] %umethod% [with param[eter][s] %-objects%]
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.umbaccess.ExprMethod
+[19:38:29] [Server thread/INFO]: [Umbaska] Registering a(n) expression with syntax: method %string% with param[eter] type[s] %strings% (of|from) [[u]class] %uclazz%
+[19:38:29] [Server thread/INFO]: [Umbaska] And: method %string% (of|from) [[u]clazz] %uclazz% with param[eter] type[s] %strings%
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.umbaccess.TypeUClass
+[19:38:29] [Server thread/INFO]: [Umbaska] Registering type with code name uclazz
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.umbaccess.TypeUMethod
+[19:38:29] [Server thread/INFO]: [Umbaska] Registering type with code name umethod
+[19:38:29] [Server thread/INFO]: [Umbaska] Checking uk.co.umbaska.modules.misc.yaml.ExprGetValue
+[19:38:29] [Server thread/INFO]: [Umbaska] Registering a(n) expression with syntax: [yaml] value [from] [path] %string% in [file] %string%
+[19:38:29] [Server thread/INFO]: [Umbaska Module Manager] All modules have been enabled and hooked into Skript!
+[19:38:29] [Server thread/INFO]: [HolographicDisplays] Enabling HolographicDisplays v2.2.3
+[19:38:29] [Server thread/INFO]: [HolographicDisplays] Found ProtocolLib, using old version.
+[19:38:29] [Server thread/INFO]: [HolographicDisplays] Enabled player relative placeholders with ProtocolLib.
+[19:38:29] [Server thread/INFO]: [LiteBans] Enabling LiteBans v2.2.4
+[19:38:29] [Server thread/INFO]: [0;31;1m[LiteBans] Cracked by Coolman | DirectLeaks.com[m
+[19:38:29] [Server thread/INFO]: [LiteBans] Using default database drivers.
+[19:38:30] [Server thread/INFO]: [LiteBans] Loading SQL driver: h2 (org.h2.Driver)
+[19:38:30] [Server thread/INFO]: [LiteBans] Connecting to database...
+[19:38:30] [Server thread/INFO]: [LiteBans] Connected to [jdbc:h2://C:\Users\raulr\Desktop\SERVIDORES BUENOS\? Skypiea ? 18_05_18\? FFA ?\plugins\LiteBans\litebans] (656,5 ms).
+[19:38:30] [Server thread/INFO]: [LiteBans] Database connection fully initialized (700,8 ms).
+[19:38:30] [Server thread/INFO]: [LiteBans] v2.2.4 enabled. Startup took 1268 ms.
+[19:38:30] [Server thread/INFO]: [skRayFall] Enabling skRayFall v1.9.5
+[19:38:30] [Server thread/INFO]: [skRayFall] Yay! You are running skRayFall 1.9.5!
+[19:38:30] [Server thread/INFO]: [skRayFall] Nathan and Lewis <3 you.
+[19:38:30] [Server thread/INFO]: [skRayFall] Cooking Bacon...
+[19:38:30] [Server thread/INFO]: [skRayFall] Citizens not found! Sorry you cant make friends, but don't worry we will still be your friend <3
+[19:38:30] [Server thread/INFO]: [skRayFall] Got bacon for the EffectLib partical ninjas!
+[19:38:31] [Server thread/INFO]: [skRayFall] No Votifier Found! *Checks oven for finished bacon*
+[19:38:31] [Server thread/INFO]: [skRayFall] Bacon holograms found
+[19:38:31] [Server thread/INFO]: [skRayFall] Client Side bacon holograms enabled
+[19:38:31] [Server thread/INFO]: [skRayFall] Enabling general 1.8/1.9/1.10 bacon!
+[19:38:31] [Server thread/INFO]: [skRayFall] Getting the extra special 1.8.4 - 1.8.8 bacon!
+[19:38:31] [Server thread/INFO]: [[0;36;22mskRayFall[m] [0;31;1mAn update for skRayFall is available![m
+[19:38:31] [Server thread/INFO]: [skRayFall] Bacon is ready!
+[19:38:31] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[19:38:31] [Server thread/INFO]: Done (21,610s)! For help, type "help" or "?"
+[19:38:31] [Server thread/INFO]: [Skript] Loading variables...
+[19:38:31] [Server thread/INFO]: [Skript] Loaded 98 variables in 0.0 seconds
+[19:38:31] [Server thread/INFO]: [0;34;1m----------------- [0;33;22m[21mFFA [0;34;1m-----------------[m
+[19:38:31] [Server thread/INFO]:  [m
+[19:38:31] [Server thread/INFO]:    [0;33;22m[21mFFA [0;32;1mPlugin made by [0;32;1m[21mFireeJhonYT[m
+[19:38:31] [Server thread/INFO]:                  [0;32;1m[21mENABLED[m
+[19:38:31] [Server thread/INFO]:  [m
+[19:38:31] [Server thread/INFO]: [0;34;1m----------------- [0;33;22m[21mFFA [0;34;1m-----------------[m
+[19:38:33] [Server thread/INFO]: [Skript] All scripts loaded without errors.
+[19:38:33] [Server thread/INFO]: [Skript] Loaded 1 script with a total of 38 triggers and 6 commands in 2.34 seconds
+[19:38:33] [Server thread/INFO]: [Skript] Finished loading.
+[19:38:33] [Server thread/INFO]: [HolographicDisplays] Found a new version available: v2.2.6
+[19:38:33] [Server thread/INFO]: [HolographicDisplays] Download it on Bukkit Dev:
+[19:38:33] [Server thread/INFO]: [HolographicDisplays] dev.bukkit.org/bukkit-plugins/holographic-displays
+[19:38:33] [Server thread/INFO]: [ViaVersion] ViaVersion detected server version: 1.8.x(47)
+[19:38:35] [Craft Scheduler Thread - 7/INFO]: [0;37;22m[[0;33;22mSkript[0;37;22m][m Checking for the latest version of Skript...[m
+[19:38:35] [Thread-16/INFO]: Error Cannot update ProtocolLib. (java.lang.NullPointerException) occured in com.comphenix.protocol.updater.SpigotUpdater@1f17f6c2.[m
+[19:38:35] [Thread-16/ERROR]:   [ProtocolLib] INTERNAL ERROR: Cannot update ProtocolLib.
+  If this problem hasn't already been reported, please open a ticket
+  at https://github.com/dmulloy2/ProtocolLib/issues with the following data:
+  Stack Trace:
+  java.lang.NullPointerException
+  	at com.comphenix.protocol.updater.SpigotUpdater.getSpigotVersion(SpigotUpdater.java:97)
+  	at com.comphenix.protocol.updater.SpigotUpdater.access$100(SpigotUpdater.java:37)
+  	at com.comphenix.protocol.updater.SpigotUpdater$SpigotUpdateRunnable.run(SpigotUpdater.java:64)
+  	at java.lang.Thread.run(Unknown Source)
+  Dump:
+  Parameters: 
+    com.comphenix.protocol.updater.SpigotUpdater$SpigotUpdateRunnable@7af52a2c[
+    ]
+    manager:
+      com.comphenix.protocol.injector.PacketFilterManager@62f44ae3[
+        unhookTask=com.comphenix.protocol.injector.DelayedSingleTask@25797792
+        packetListeners=[PacketAdapter[plugin=HolographicDisplays, sending=ListeningWhitelist{priority=NORMAL, packets=[PacketPlayOutEntityMetadata[28, legacy: 40], PacketPlayOutSpawnEntityLiving[15, legacy: 24], PacketPlayOutSpawnEntity[14, legacy: 23]], gamephase=PLAYING, options=[]}, receiving=EMPTY_WHITELIST], PacketAdapter[plugin=UEAntiTab, sending=EMPTY_WHITELIST, receiving=ListeningWhitelist{priority=NORMAL, packets=[PacketPlayInTabComplete[20, legacy: 203]], gamephase=PLAYING, options=[]}], PacketAdapter[plugin=SkQuery, sending=ListeningWhitelist{priority=HIGH, packets=[PacketPlayOutSetSlot[47, legacy: 103], PacketPlayOutWindowItems[48, legacy: 104]], gamephase=PLAYING, options=[]}, receiving=EMPTY_WHITELIST], PacketAdapter[plugin=LiteBans, sending=EMPTY_WHITELIST, receiving=ListeningWhitelist{priority=NORMAL, packets=[PacketPlayInChat[1, legacy: 3]], gamephase=PLAYING, options=[]}]]
+        packetInjector=com.comphenix.protocol.compat.netty.independent.NettyProtocolInjector$5@6f2ca88f
+        playerInjection=com.comphenix.protocol.compat.netty.independent.NettyProtocolInjector$4@3e009745
+        interceptWritePacket=com.comphenix.protocol.injector.packet.InterceptWritePacket@30defe1a
+        inputBufferedPackets=[]
+        recievedListeners=com.comphenix.protocol.injector.SortedPacketListenerList@98c476d
+        sendingListeners=com.comphenix.protocol.injector.SortedPacketListenerList@36eee03
+        hasClosed=false
+        classLoader=org.bukkit.plugin.java.PluginClassLoader@421b241e
+        reporter=com.comphenix.protocol.ProtocolLibrary$1@39eeeb94
+        server=CraftServer{serverName=CraftBukkit,serverVersion=git-Spigot-db6de12-18fbb24,minecraftVersion=1.8.8}
+        library=ProtocolLib v3.6.5-SNAPSHOT-b214
+        asyncFilterManager=com.comphenix.protocol.async.AsyncFilterManager@155b6b1f
+        knowsServerPackets=true
+        knowsClientPackets=true
+        phaseLoginCount=0
+        phasePlayingCount=4
+        packetCreation=false
+        spigotInjector=<null>
+        nettyInjector=com.comphenix.protocol.compat.netty.independent.NettyProtocolInjector@20a29b99
+        pluginVerifier=com.comphenix.protocol.injector.PluginVerifier@4d742d45
+        hasRecycleDistance=true
+        minecraftVersion=(MC: 1.8.8)
+        loginPackets=com.comphenix.protocol.injector.LoginPackets@958e8e7
+        debug=false
+      ]
+  Sender:
+    com.comphenix.protocol.updater.SpigotUpdater@1f17f6c2[
+      remoteVersion=<null>
+      plugin=ProtocolLib v3.6.5-SNAPSHOT-b214
+      versionName=<null>
+      versionLink=<null>
+      versionType=<null>
+      versionGameVersion=<null>
+      versionFileName=<null>
+      type=NO_DOWNLOAD
+      announce=true
+      thread=Thread[Thread-16,5,main]
+      result=The updater found an update, and has readied it to be loaded the next time the server restarts/reloads.
+      listeners=[com.comphenix.protocol.CommandProtocol$1@297f4718]
+    ]
+  Version:
+    ProtocolLib v3.6.5-SNAPSHOT-b214
+  Java Version:
+    1.8.0_171
+  Server:
+    git-Spigot-db6de12-18fbb24 (MC: 1.8.8)
+
+[19:38:35] [Server thread/INFO]: [0;33;1m[ProtocolLib] The updater found an update, and has readied it to be loaded the next time the server restarts/reloads.[m
+[19:38:36] [Craft Scheduler Thread - 6/INFO]: [PlugMan] No update was found.
+[19:38:36] [Skript update thread/INFO]: [0;37;22m[[0;33;22mSkript[0;37;22m][m You're currently running a [3mbeta[m version of Skript, and no new [3mstable[m version is available. Please note that you have to update to newer beta versions manually![m
+[19:52:28] [Thread-27/INFO]: UUID of player ElTuerkas_OL is b42a1449-42f2-4d89-b8c3-a050dd128dd5
+[19:52:28] [Server thread/INFO]: [0;37;1mUser groups set![m
+[19:52:28] [Server thread/INFO]: [0;32;1mThe rank for [0;33;1mElTuerkas_OL [0;32;1mhas upgraded to [0;37;1m[21mOWNER[m
+[19:52:28] [Server thread/INFO]: ElTuerkas_OL[/127.0.0.1:52356] logged in with entity id 0 at ([Lobby]-68.48429160318867, 62.0, -91.4289494546089)
+[19:52:33] [Server thread/INFO]: ElTuerkas_OL issued server command: /hu
+[19:52:35] [Server thread/INFO]: ElTuerkas_OL lost connection: Disconnected

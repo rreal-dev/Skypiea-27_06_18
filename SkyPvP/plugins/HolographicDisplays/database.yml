@@ -1,0 +1,8 @@
+'1':
+  location: world, -13.380, 118.257, -187.577
+  lines:
+  - '&e&lNORMAL CRATE'
+'2':
+  location: world, -13.383, 118.257, -189.862
+  lines:
+  - '&e&lVOTE CRATE'

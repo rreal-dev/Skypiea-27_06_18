@@ -1,0 +1,15 @@
+survival:
+  location: world, -459.506, 7.200, 218.456
+  lines:
+  - '&8&l> &a&lSURVIVAL &8&l<'
+  - '&eJugadores: &b{world: Survival}'
+creativo:
+  location: world, -448.495, 7.200, 207.501
+  lines:
+  - '&8&l> &5&lCREATIVO &8&l<'
+  - '&eJugadores: &b{world: plotworld}'
+skywars:
+  location: world, -448.521, 7.200, 229.531
+  lines:
+  - '&8&l> &b&lSKYWARS &8&l<'
+  - '&eJugadores: &b{world: Skywars}'

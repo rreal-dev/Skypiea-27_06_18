@@ -1,0 +1,27 @@
+name: Pociones
+min_players: 2
+max_players: 16
+spawnpoints:
+- Pociones,-22.5,81.0,44.5,0,234.08644
+- Pociones,0.5,81.0,50.5,0,289.99683
+- Pociones,23.5,81.0,44.5,0,226.71356
+- Pociones,36.5,81.0,35.5,0,241.45918
+- Pociones,44.5,81.0,23.5,0,180.63356
+- Pociones,50.5,81.0,0.5,0,187.392
+- Pociones,44.5,81.0,-23.5,0,159.1296
+- Pociones,35.5,81.0,-35.5,0,134.55359
+- Pociones,23.5,81.0,-43.5,0,94.003174
+- Pociones,0.5,81.0,-49.5,0,87.85917
+- Pociones,-22.5,81.0,-43.5,0,56.524754
+- Pociones,-35.5,81.0,-34.5,0,42.39357
+- Pociones,-43.5,81.0,-22.5,0,17.817562
+- Pociones,-49.5,81.0,0.5,0,17.817562
+- Pociones,-43.5,81.0,23.5,0,-4.915242
+- Pociones,-34.5,81.0,36.5,0,-47.308838
+countdown:
+  starting: 30
+  starting_message: 90,60,30,10,9,8,7,6,5,4,3,2,1
+  starting_full: 10
+  end: 10
+options:
+  abilities: true

@@ -1,0 +1,172 @@
+Name: Oriental
+MaxPlayersPerTeam: 4
+Teams: 6
+MinPlayers: 16
+Countdown: 120
+Generators: 32
+Lobby: 2952.1663279231498;179.0;23.205270675533377;90.0;315.44968;Oriental
+Center: 2952.1663279231498;179.0;23.205270675533377;90.0;315.44968;Oriental
+Time: 0
+GameCountdown: 6
+FullCountdown: 10
+OldMode: false
+Team:
+  '1':
+    Spawn: 3002.5;80.0;100.5;89.549995;-168.75044;Oriental
+    Villager: 3003.247168162081;50.0;101.22092222893001;90.0;-177.75037;Oriental
+    Egg: 3002.406751437475;51.0;78.55471172754748;79.80006;-144.15036;Oriental
+    Respawn: 2999.833400598088;50.0;100.37455472619887;90.0;-121.050255;Oriental
+  '2':
+    Spawn: 3086.389621234682;80.0;44.0373855180295;90.0;-257.85025;Oriental
+    Villager: 3088.0670251178954;50.0;39.74545981203913;89.549995;65.69984;Oriental
+    Egg: 3064.304900071661;51.0;43.54353664103801;87.9;-90.60012;Oriental
+    Respawn: 3084.5860157743537;50.0;43.69810925992008;88.34999;118.349815;Oriental
+  '3':
+    Spawn: 3089.5;80.0;-35.5;90.0;92.69994;Oriental
+    Villager: 3088.989887855861;50.0;-37.69948167313432;1.6499991;51.899906;Oriental
+    Egg: 3065.339492512527;51.0;-33.47003722752759;90.0;95.54989;Oriental
+    Respawn: 3087.0558648593737;50.0;-33.332955591711205;90.0;110.39992;Oriental
+  '4':
+    Spawn: 3000.5;80.0;-94.5;90.0;2.1000013;Oriental
+    Villager: 2998.514304785763;50.0;-93.28806580330897;6.900014;-26.699966;Oriental
+    Egg: 3000.5308804206484;51.0;-70.81990479650285;90.0;11.700037;Oriental
+    Respawn: 3002.6346382202223;50.0;-92.32954044374846;89.24999;27.150002;Oriental
+  '5':
+    Spawn: 2916.5;80.0;-38.5;90.0;-87.599976;Oriental
+    Villager: 2914.203421081098;50.0;-34.71149267106694;9.150003;-128.69989;Oriental
+    Egg: 2938.4360251687212;51.0;-38.75646446244038;90.0;-93.7499;Oriental
+    Respawn: 2916.9676071943136;50.0;-39.031749068629075;90.0;-32.54992;Oriental
+  '6':
+    Spawn: 2915.5;80.0;43.5;90.0;-90.89957;Oriental
+    Villager: 2913.872228466018;50.0;46.25566995106751;11.850003;-115.19958;Oriental
+    Egg: 2937.5709733380745;51.0;44.18319590227645;89.09999;-76.94957;Oriental
+    Respawn: 2917.3579372549166;50.0;42.48069107776319;90.0;-9.599583;Oriental
+Generator:
+  '1':
+    Type: iron
+    Loc: 2923.0;51.0;-36.0;0.0;0.0;Oriental
+    DefLevel: 1
+  '2':
+    Type: iron
+    Loc: 2923.0;51.0;-41.0;0.0;0.0;Oriental
+    DefLevel: 1
+  '3':
+    Type: iron
+    Loc: 2923.0;51.0;41.0;0.0;0.0;Oriental
+    DefLevel: 1
+  '4':
+    Type: iron
+    Loc: 3079.0;51.0;45.0;0.0;0.0;Oriental
+    DefLevel: 1
+  '5':
+    Type: iron
+    Loc: 2998.0;51.0;-86.0;0.0;0.0;Oriental
+    DefLevel: 1
+  '6':
+    Type: iron
+    Loc: 2994.0;52.0;6.0;0.0;0.0;Oriental
+    DefLevel: 1
+  '7':
+    Type: iron
+    Loc: 3080.0;51.0;-33.0;0.0;0.0;Oriental
+    DefLevel: 1
+  '8':
+    Type: iron
+    Loc: 2923.0;51.0;46.0;0.0;0.0;Oriental
+    DefLevel: 1
+  '9':
+    Type: diamond
+    Loc: 3001.0;53.0;15.0;0.0;0.0;Oriental
+    DefLevel: 1
+  '10':
+    Type: gold
+    Loc: 2938.0;52.0;-33.0;0.0;0.0;Oriental
+    DefLevel: 1
+  '11':
+    Type: iron
+    Loc: 2994.0;52.0;0.0;0.0;0.0;Oriental
+    DefLevel: 1
+  '12':
+    Type: gold
+    Loc: 3004.0;52.0;13.0;0.0;0.0;Oriental
+    DefLevel: 1
+  '13':
+    Type: diamond
+    Loc: 2937.0;52.0;50.0;0.0;0.0;Oriental
+    DefLevel: 0
+  '14':
+    Type: gold
+    Loc: 3004.0;52.0;-7.0;0.0;0.0;Oriental
+    DefLevel: 1
+  '15':
+    Type: diamond
+    Loc: 3006.0;52.0;-71.0;0.0;0.0;Oriental
+    DefLevel: 0
+  '16':
+    Type: gold
+    Loc: 3065.0;52.0;-40.0;0.0;0.0;Oriental
+    DefLevel: 1
+  '17':
+    Type: iron
+    Loc: 3008.0;52.0;6.0;0.0;0.0;Oriental
+    DefLevel: 1
+  '18':
+    Type: gold
+    Loc: 2994.0;52.0;-71.0;0.0;0.0;Oriental
+    DefLevel: 1
+  '19':
+    Type: iron
+    Loc: 2999.0;51.0;93.0;0.0;0.0;Oriental
+    DefLevel: 1
+  '20':
+    Type: gold
+    Loc: 2937.0;52.0;38.0;0.0;0.0;Oriental
+    DefLevel: 1
+  '21':
+    Type: iron
+    Loc: 3079.0;51.0;40.0;0.0;0.0;Oriental
+    DefLevel: 1
+  '22':
+    Type: iron
+    Loc: 3008.0;52.0;0.0;0.0;0.0;Oriental
+    DefLevel: 1
+  '23':
+    Type: diamond
+    Loc: 3001.0;53.0;-9.0;0.0;0.0;Oriental
+    DefLevel: 1
+  '24':
+    Type: diamond
+    Loc: 2996.0;52.0;78.0;0.0;0.0;Oriental
+    DefLevel: 0
+  '25':
+    Type: diamond
+    Loc: 2938.0;52.0;-45.0;0.0;0.0;Oriental
+    DefLevel: 0
+  '26':
+    Type: iron
+    Loc: 3003.0;51.0;-86.0;0.0;0.0;Oriental
+    DefLevel: 1
+  '27':
+    Type: diamond
+    Loc: 3065.0;52.0;-28.0;0.0;0.0;Oriental
+    DefLevel: 0
+  '28':
+    Type: iron
+    Loc: 3080.0;51.0;-38.0;0.0;0.0;Oriental
+    DefLevel: 1
+  '29':
+    Type: diamond
+    Loc: 3001.0;52.0;3.0;0.0;0.0;Oriental
+    DefLevel: 1
+  '30':
+    Type: gold
+    Loc: 3064.0;52.0;49.0;0.0;0.0;Oriental
+    DefLevel: 1
+  '31':
+    Type: iron
+    Loc: 3004.0;51.0;93.0;0.0;0.0;Oriental
+    DefLevel: 1
+  '32':
+    Type: diamond
+    Loc: 3064.0;52.0;37.0;0.0;0.0;Oriental
+    DefLevel: 0

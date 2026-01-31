@@ -1,0 +1,27 @@
+######################
+#+                  +#
+#   MENU SETTINGS    #
+#+                  +#
+######################
+
+menu-settings:
+
+  name: '&b&k::&9&lChallenges&b&k::'
+  rows: 3
+  command: 'challenge'
+1:
+  COMMAND: 'tell: &aProximamente'
+  NAME: '&4&k::&9&lVanity&4&k::'
+  LORE:
+    - '&7Click to open a vanity challenges!'
+  ID: 384		
+  POSITION-X: 3
+  POSITION-Y: 2
+2:
+  COMMAND: 'tell: &aProximamente'
+  NAME: '&4&k::&9&lCubelets&4&k::'
+  LORE:
+    - '&7Click to open a cubelets challenges!'
+  ID: 384	
+  POSITION-X: 7
+  POSITION-Y: 2

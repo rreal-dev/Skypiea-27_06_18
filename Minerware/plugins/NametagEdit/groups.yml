@@ -1,0 +1,49 @@
+Groups:
+  User:
+    Permission: nte.user
+    Prefix: '&8'
+    Suffix: '&r'
+  VIP:
+    Permission: nte.vip
+    Prefix: '&a[VIP] '
+    Suffix: '&r'
+  VIPs:
+    Permission: nte.vips
+    Prefix: '&a[VIP&6+&a] '
+    Suffix: '&r'
+  MVIP:
+    Permission: nte.mvip
+    Prefix: '&b[MVIP] '
+    Suffix: '&r'
+  MVIPs:
+    Permission: nte.mvips
+    Prefix: '&b[MVIP&c+&b] '
+    Suffix: '&r'
+  YT:
+    Permission: nte.youtubers
+    Prefix: '&6[YT] '
+    Suffix: '&r'
+  HELPER:
+    Permission: nte.helper
+    Prefix: '&6[HELPER] '
+    Suffix: '&r'
+  MOD:
+    Permission: nte.mod
+    Prefix: '&2[MOD] '
+    Suffix: '&r'
+  ADMIN:
+    Permission: nte.admin
+    Prefix: '&c[ADMIN] '
+    Suffix: ' &r'
+  OWNER:
+    Permission: nte.owner
+    Prefix: '&c[OWNER] '
+    Suffix: '&f'
+  srmod:
+    Permission: nte.srmod
+    Prefix: '&9&lSRMOD &e'
+    Suffix: '&f'
+  admin:
+    Permission: nte.admin
+    Prefix: '&c&lADMIN &e'
+    Suffix: '&f'

@@ -1,0 +1,344 @@
+groups:
+  User:
+    permissions:
+    - dofriends.gui
+    - nte.user
+    - deliveryman.diara
+    - deliveryman.caboby
+    - deliveryman.cabobyestafador
+    - deliveryman.mcserversorg
+    - deliveryman.40servidoresmc.es
+    - deliveryman.minecraftmp
+    - void2spawn.tp
+    options:
+      prefix: '&e'
+      default: true
+  VIP:
+    permissions:
+    - dofriends.gui
+    - dofriends.creeper
+    - dofriends.skeleton
+    - dofriends.zombie
+    - dofriends.mario
+    - dofriends.luigi
+    - dofriends.satan
+    - dofriends.muffin
+    - dofriends.trollface
+    - dofriends.yoshi
+    - dofriends.spiderman
+    - dofriends.minime
+    - dofriends.batman
+    - dofriends.deadpool
+    - dofriends.pirate
+    - christmaspresents.top
+    - lowflight.vips
+    - lowflight.autofly.bypass
+    - skinsrestorer.playercmds
+    - skinsrestorer.playercmds.menu
+    - nte.vip
+    - void2spawn.tp
+    - deliveryman.vip
+    - deliveryman.diara
+    - deliveryman.caboby
+    - deliveryman.cabobyestafador
+    - deliveryman.mcserversorg
+    - deliveryman.40servidoresmc.es
+    - deliveryman.minecraftmp
+    options:
+      prefix: '&a[VIP] '
+      default: false
+  VIPs:
+    permissions:
+    - dofriends.gui
+    - dofriends.creeper
+    - dofriends.skeleton
+    - dofriends.zombie
+    - dofriends.mario
+    - dofriends.luigi
+    - dofriends.satan
+    - dofriends.muffin
+    - dofriends.trollface
+    - dofriends.yoshi
+    - dofriends.spiderman
+    - dofriends.minime
+    - dofriends.batman
+    - dofriends.deadpool
+    - dofriends.pirate
+    - christmaspresents.top
+    - lowflight.vips
+    - lowflight.autofly.bypass
+    - bs.joinfull
+    - skinsrestorer.playercmds
+    - skinsrestorer.playercmds.menu
+    - nte.vips
+    - void2spawn.tp
+    - deliveryman.elite
+    - deliveryman.diara
+    - deliveryman.caboby
+    - deliveryman.cabobyestafador
+    - deliveryman.mcserversorg
+    - deliveryman.40servidoresmc.es
+    - deliveryman.minecraftmp
+    options:
+      prefix: '&a[VIP&6+&a] '
+      default: false
+  MVIP:
+    permissions:
+    - dofriends.gui
+    - dofriends.creeper
+    - dofriends.skeleton
+    - dofriends.zombie
+    - dofriends.mario
+    - dofriends.luigi
+    - dofriends.satan
+    - dofriends.muffin
+    - dofriends.trollface
+    - dofriends.yoshi
+    - dofriends.spiderman
+    - dofriends.minime
+    - dofriends.batman
+    - dofriends.deadpool
+    - dofriends.pirate
+    - christmaspresents.top
+    - lowflight.vips
+    - lowflight.autofly.bypass
+    - bs.moderator
+    - skinsrestorer.playercmds
+    - skinsrestorer.playercmds.menu
+    - nte.mvip
+    - void2spawn.tp
+    - deliveryman.ultra
+    - deliveryman.diara
+    - deliveryman.caboby
+    - deliveryman.cabobyestafador
+    - deliveryman.mcserversorg
+    - deliveryman.40servidoresmc.es
+    - deliveryman.minecraftmp
+    options:
+      prefix: '&b[MVIP] '
+      default: false
+  MVIPs:
+    permissions:
+    - dofriends.gui
+    - dofriends.creeper
+    - dofriends.skeleton
+    - dofriends.zombie
+    - dofriends.mario
+    - dofriends.luigi
+    - dofriends.satan
+    - dofriends.muffin
+    - dofriends.trollface
+    - dofriends.yoshi
+    - dofriends.spiderman
+    - dofriends.minime
+    - dofriends.batman
+    - dofriends.deadpool
+    - dofriends.pirate
+    - christmaspresents.top
+    - lowflight.vips
+    - lowflight.autofly.bypass
+    - skinsrestorer.playercmds
+    - skinsrestorer.playercmds.menu
+    - nte.mvips
+    - void2spawn.tp
+    - deliveryman.legend
+    - deliveryman.diara
+    - deliveryman.caboby
+    - deliveryman.cabobyestafador
+    - deliveryman.mcserversorg
+    - deliveryman.40servidoresmc.es
+    - deliveryman.minecraftmp
+    options:
+      prefix: '&b[MVIP&c+&b] '
+      default: false
+  YT:
+    permissions:
+    - dofriends.gui
+    - dofriends.creeper
+    - dofriends.skeleton
+    - dofriends.zombie
+    - dofriends.mario
+    - dofriends.luigi
+    - dofriends.satan
+    - dofriends.muffin
+    - dofriends.trollface
+    - dofriends.yoshi
+    - dofriends.spiderman
+    - dofriends.minime
+    - dofriends.batman
+    - dofriends.deadpool
+    - dofriends.pirate
+    - christmaspresents.top
+    - lowflight.vips
+    - lowflight.autofly.bypass
+    - skinsrestorer.playercmds
+    - skinsrestorer.playercmds.menu
+    - nte.youtubers
+    - void2spawn.tp
+    - deliveryman.epic
+    - deliveryman.diara
+    - deliveryman.caboby
+    - deliveryman.cabobyestafador
+    - deliveryman.mcserversorg
+    - deliveryman.40servidoresmc.es
+    - deliveryman.minecraftmp
+    options:
+      prefix: '&6[YT] '
+      default: false
+  HELPER:
+    permissions:
+    - dofriends.gui
+    - dofriends.creeper
+    - dofriends.skeleton
+    - dofriends.zombie
+    - dofriends.mario
+    - dofriends.luigi
+    - dofriends.satan
+    - dofriends.muffin
+    - dofriends.trollface
+    - dofriends.yoshi
+    - dofriends.spiderman
+    - dofriends.minime
+    - dofriends.batman
+    - dofriends.deadpool
+    - dofriends.pirate
+    - christmaspresents.top
+    - lowflight.vips
+    - lowflight.autofly.bypass
+    - deliveryman.vip
+    - deliveryman.elite
+    - deliveryman.ultra
+    - deliveryman.legend
+    - deliveryman.epic
+    - deliveryman.diara
+    - deliveryman.caboby
+    - deliveryman.cabobyestafador
+    - deliveryman.mcserversorg
+    - deliveryman.40servidoresmc.es
+    - deliveryman.minecraftmp
+    - skinsrestorer.playercmds
+    - skinsrestorer.playercmds.menu
+    - nte.helper
+    - void2spawn.tp
+    - minerware.admin
+    options:
+      prefix: '&6[HELPER] '
+      default: false
+  MOD:
+    permissions:
+    - dofriends.gui
+    - dofriends.creeper
+    - dofriends.skeleton
+    - dofriends.zombie
+    - dofriends.mario
+    - dofriends.luigi
+    - dofriends.satan
+    - dofriends.muffin
+    - dofriends.trollface
+    - dofriends.yoshi
+    - dofriends.spiderman
+    - dofriends.minime
+    - dofriends.batman
+    - dofriends.deadpool
+    - dofriends.pirate
+    - christmaspresents.top
+    - lowflight.vips
+    - lowflight.autofly.bypass
+    - deliveryman.vip
+    - deliveryman.elite
+    - deliveryman.ultra
+    - deliveryman.legend
+    - deliveryman.epic
+    - deliveryman.diara
+    - deliveryman.caboby
+    - deliveryman.cabobyestafador
+    - deliveryman.mcserversorg
+    - deliveryman.40servidoresmc.es
+    - deliveryman.minecraftmp
+    - skinsrestorer.playercmds
+    - skinsrestorer.playercmds.menu
+    - nte.mod
+    - void2spawn.tp
+    options:
+      prefix: '&2[MOD] '
+      default: false
+  ADMIN:
+    permissions:
+    - dofriends.gui
+    - dofriends.creeper
+    - dofriends.skeleton
+    - dofriends.zombie
+    - dofriends.mario
+    - dofriends.luigi
+    - dofriends.satan
+    - dofriends.muffin
+    - dofriends.trollface
+    - dofriends.yoshi
+    - dofriends.spiderman
+    - dofriends.minime
+    - dofriends.batman
+    - dofriends.deadpool
+    - dofriends.pirate
+    - christmaspresents.top
+    - lowflight.vips
+    - lowflight.autofly.bypass
+    - deliveryman.vip
+    - deliveryman.elite
+    - deliveryman.ultra
+    - deliveryman.legend
+    - deliveryman.epic
+    - deliveryman.diara
+    - deliveryman.caboby
+    - deliveryman.cabobyestafador
+    - deliveryman.mcserversorg
+    - deliveryman.40servidoresmc.es
+    - deliveryman.minecraftmp
+    - skinsrestorer.playercmds
+    - skinsrestorer.playercmds.menu
+    - nte.admin
+    - void2spawn.tp
+    - minerware.admin
+    options:
+      prefix: '&c[ADMIN] '
+      default: false
+  OWNER:
+    permissions:
+    - dofriends.gui
+    - dofriends.creeper
+    - dofriends.skeleton
+    - dofriends.zombie
+    - dofriends.mario
+    - dofriends.luigi
+    - dofriends.satan
+    - dofriends.muffin
+    - dofriends.trollface
+    - dofriends.yoshi
+    - dofriends.spiderman
+    - dofriends.minime
+    - dofriends.batman
+    - dofriends.deadpool
+    - dofriends.pirate
+    - christmaspresents.top
+    - lowflight.vips
+    - lowflight.autofly.bypass
+    - deliveryman.vip
+    - deliveryman.elite
+    - deliveryman.ultra
+    - deliveryman.legend
+    - deliveryman.epic
+    - deliveryman.diara
+    - deliveryman.caboby
+    - deliveryman.cabobyestafador
+    - deliveryman.mcserversorg
+    - deliveryman.40servidoresmc.es
+    - deliveryman.minecraftmp
+    - skinsrestorer.playercmds
+    - minerware.admin
+    - skinsrestorer.playercmds.menu
+    - nte.owner
+    - void2spawn.tp
+    options:
+      prefix: '&c[OWNER] '
+      default: false
+schema-version: 1
+users:

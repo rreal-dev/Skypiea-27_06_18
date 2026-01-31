@@ -1,0 +1,6 @@
+#
+#Sat May 23 18:55:05 CST 2015
+GameType=creative
+LinkedWorlds=
+Time=23000
+ServerName=mc.camelotcraft.net

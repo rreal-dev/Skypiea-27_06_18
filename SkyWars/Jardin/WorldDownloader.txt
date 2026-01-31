@@ -1,0 +1,5 @@
+#
+#Thu Jul 16 11:48:26 CST 2015
+GameType=creative
+LinkedWorlds=
+ServerName=olimpo.me

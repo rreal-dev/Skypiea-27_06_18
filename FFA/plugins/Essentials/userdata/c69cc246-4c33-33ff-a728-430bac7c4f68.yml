@@ -1,0 +1,22 @@
+timestamps:
+  lastteleport: 1529316539816
+  login: 1529316539877
+  logout: 1529316547313
+lastlocation:
+  world: Halloween
+  x: 2000.7886668321755
+  y: 46.0625
+  z: 12.793726265385077
+  yaw: 108.74133
+  pitch: -4.167599
+lastAccountName: ElTuerkas_OL
+ipAddress: 192.168.1.40
+logoutlocation:
+  world: Halloween
+  x: 2000.5
+  y: 46.0
+  z: -3.5
+  yaw: 130.79092
+  pitch: 30.782398
+afk: false
+money: '160000.0'

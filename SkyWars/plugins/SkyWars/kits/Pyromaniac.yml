@@ -1,0 +1,19 @@
+###Kit Price (if price is 0, the kit is free)
+price: 650
+###Icon in menu
+icon:
+  ###Slot in menu (0-53)
+  slot: 7
+  ###Item in menu (ID,DATA)
+  item: 259,0
+###Description of the kit
+contents:
+  - 1 Mechero
+  - 1 Cubo De Lava
+  - 1 Peto Coto De Malla &7(Proteccion Al Fuego V)
+###Item in kit
+items:
+  ###ID,AMOUNT,DATA,ECHANTMENT:LEVEL,ECHANTMENT:LEVEL,ECHANTMENT:LEVEL,..,name:&aCUSTOM NAME,lore:&7CUSTOM LORE,lore:&7CUSTOM LORE,lore:&7CUSTOM LORE,leather_color:255-0-0,...
+  - 259,1,0
+  - 327,1,0
+  - 303,1,0,PROTECTION_FIRE:1 

@@ -1,0 +1,106 @@
+#===================================#
+#      Wardrobe por EztimpyPvP      #
+#=        (Like Cubecraft)         =#
+#===================================# 
+
+Wardrobe-GUI:
+ Page1: '&8Armario - Pagina 1'
+ Page2: '&8Armario - Pagina 2'
+ Leave: '&9Cerrar'
+ NextPage: '&dNexPage ->'
+ PreviusPage: '&d&l<- Atras'
+
+#===================================#
+#=            Página 1             =#
+#===================================# 
+Page1:
+ Armor:
+  Red:
+   Helement: '&aCasco Rojo'
+   Chestplate: '&aPeto Rojo'
+   Leggings: '&aPantalon Rojo'
+   Boots: '&aBotas Rojas'
+  Blue:
+   Helement: '&aCasco Azul'
+   Chestplate: '&aPeto Azul'
+   Leggings: '&aPantalon Azul'
+   Boots: '&aBotas Azules'
+  Green:
+   Helement: '&aCasco Verde'
+   Chestplate: '&aPeto Verde'
+   Leggings: '&aPantalon Verde'
+   Boots: '&aBotas Verdes'
+  Yellow:
+   Helement: '&aCasco Amarillo'
+   Chestplate: '&aPeto Amarillo'
+   Leggings: '&aPantalon Amarillo'
+   Boots: '&eBotas Amarillas'
+  Purple:
+   Helement: '&aCasco Purpura'
+   Chestplate: '&aPeto Purpura'
+   Leggings: '&aPantalon Purpura'
+   Boots: '&aBotas Purpuras'
+  Gray:
+   Helement: '&aCasco Gris'
+   Chestplate: '&aPeto Gris'
+   Leggings: '&aPantalon Gris'
+   Boots: '&7Botas Grises'
+  Black:
+   Helement: '&aCasco Negro'
+   Chestplate: '&aPeto Negro'
+   Leggings: '&aPantalon Negro'
+   Boots: '&aBotas Negras'
+  Orange:
+   Helement: '&aCasco Naranja'
+   Chestplate: '&aPeto Naranja'
+   Leggings: '&aPantalon Naranja'
+   Boots: '&aBotas Naranja'
+  White:
+   Helement: '&aCasco Blanco'
+   Chestplate: '&aPeto Blanco'
+   Leggings: '&aPantalon Blanco'
+   Boots: '&aBotas Blancas'
+ 
+#===================================#
+#=            Página 2             =#
+#===================================# 
+Page2:
+ Armor:
+  Chainmal:
+   Helement: '&aCasco de Malla'
+   Chestplate: '&aPeto de Malla'
+   Leggings: '&aPantalon de Malla'
+   Boots: '&7Botas de Malla'
+  Iron:
+   Helement: '&aCasco de Hierro'
+   Chestplate: '&aPeto de Hierro'
+   Leggings: '&aPantalon de Hierro'
+   Boots: '&aBotas de Hierro'
+  Gold:
+   Helement: '&aCasco de Oro'
+   Chestplate: '&aPeto de Oro'
+   Leggings: '&aPantalon de Oro'
+   Boots: '&aBotas de Oro'
+  Diamond:
+   Helement: '&aCasco de Diamante'
+   Chestplate: '&aPeto de Diamante'
+   Leggings: '&aPantalon de Diamante'
+   Boots: '&aBotas de Diamante'
+  Remove:
+   Helement: '&cRemover Casco'
+   Chestplate: '&cRemover Peto'
+   Leggings: '&cRemover Pantalon'
+   Boots: '&cRemover Botas'
+ 
+#===================================#
+#=             Mensajes            =#
+#===================================# 
+
+Messages:
+ NoPermissions: '&cNo tienes permisos!'
+ NoPermissions-Armor: '&cNo tienes permisos para estar armadura!'
+ Remove:
+   Helement: '&cCasco removido'
+   Chestplate: '&cPeto removido'
+   Leggings: '&cPantalon removido'
+   Boots: '&cBotas removidas'

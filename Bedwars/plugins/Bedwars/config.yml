@@ -1,0 +1,1201 @@
+# Prefix for every chat message
+prefix: Bedwars
+shop: villager
+game-length-minutes: 60
+debug: false
+villager-shop: true
+team-chat: true
+extra-death-stats: true
+bungeecord: false
+motd: '&a&lBedwars %name% &6%teams%&rx&6%teamsize% %state%&r'
+bc-cmd: /stop
+fallback: HUB
+reward:
+  win: 200
+  bedbreak: 50
+  achievement: 100
+sql:
+  enable: false
+  host: localhost
+  user: username
+  pass: password
+  database: server_DB
+  port: 3306
+games:
+  bw1:
+    region:
+      loc1:
+        x: -77
+        y: 155
+        z: -29
+        w: bw1
+      loc2:
+        x: 69
+        y: 57
+        z: 133
+        w: bw1
+    ppt: 4
+    teams:
+      '5': true
+      '11': true
+      '14': true
+      '4': true
+    Green:
+      world: bw1
+      x: -4.488531938106575
+      y: 111.0
+      z: 121.69999998807907
+      yaw: -178.2522
+      pitch: 6.899972
+      bed:
+        world: bw1
+        x: -10
+        y: 111
+        z: 118
+        d: NORTH
+    Blue:
+      world: bw1
+      x: -4.652921171823529
+      y: 111.0
+      z: -6.654573878838538
+      yaw: -0.65179443
+      pitch: -4.200071
+      bed:
+        world: bw1
+        x: 0
+        y: 111
+        z: -4
+        d: NORTH
+    Red:
+      bed:
+        world: bw1
+        x: 56
+        y: 111
+        z: 62
+        d: NORTH
+      world: bw1
+      x: 59.69916849245783
+      y: 111.0
+      z: 57.350552274364006
+      yaw: -270.65155
+      pitch: 3.0000057
+    Yellow:
+      bed:
+        world: bw1
+        x: -65
+        y: 111
+        z: 53
+        d: NORTH
+      world: bw1
+      x: -68.69999998807907
+      y: 111.0
+      z: 57.512324215904975
+      yaw: -89.45239
+      pitch: 1.4999776
+    lobby:
+      world: bw1
+      x: -3.511742034999302
+      y: 156.0
+      z: 57.67860460952303
+      yaw: -359.30396
+      pitch: 3.2999787
+    holo:
+      world: bw1
+      x: -3.448762158506681
+      y: 157.0
+      z: 57.42121731499632
+    spawner:
+      '1':
+        world: bw1
+        x: 57
+        y: 110
+        z: 53
+        m: IRON_INGOT
+      '2':
+        world: bw1
+        x: 48
+        y: 111
+        z: 54
+        m: CLAY_BRICK
+      '3':
+        world: bw1
+        x: -2
+        y: 111
+        z: 110
+        m: CLAY_BRICK
+      '4':
+        world: bw1
+        x: -1
+        y: 110
+        z: 119
+        m: IRON_INGOT
+      '5':
+        world: bw1
+        x: -58
+        y: 111
+        z: 60
+        m: CLAY_BRICK
+      '6':
+        world: bw1
+        x: -67
+        y: 110
+        z: 61
+        m: IRON_INGOT
+      '7':
+        world: bw1
+        x: -8
+        y: 111
+        z: 4
+        m: CLAY_BRICK
+      '8':
+        world: bw1
+        x: -9
+        y: 110
+        z: -5
+        m: IRON_INGOT
+      '9':
+        world: bw1
+        x: -1
+        y: 111
+        z: 53
+        m: GOLD_INGOT
+      '10':
+        world: bw1
+        x: -1
+        y: 111
+        z: 61
+        m: GOLD_INGOT
+      '11':
+        world: bw1
+        x: -10
+        y: 111
+        z: 61
+        m: GOLD_INGOT
+      '12':
+        world: bw1
+        x: -10
+        y: 111
+        z: 53
+        m: GOLD_INGOT
+      '13':
+        world: bw1
+        x: -5
+        y: 113
+        z: 57
+        m: GOLD_INGOT
+    sign:
+      w: world
+      x: -433
+      y: 182
+      z: 558
+    start: 4
+  bw2:
+    region:
+      loc1:
+        x: -148
+        y: 249
+        z: -245
+        w: bw2
+      loc2:
+        x: 157
+        y: 134
+        z: 24
+        w: bw2
+    lobby:
+      world: bw2
+      x: 5.532114519111088
+      y: 247.0
+      z: -102.55043562897262
+      yaw: -89.54913
+      pitch: 5.5499835
+    holo:
+      world: bw2
+      x: 5.532114519111088
+      y: 248.0
+      z: -102.55043562897262
+    start: 4
+    teams:
+      '4': true
+      '14': true
+      '5': true
+      '11': true
+    Yellow:
+      world: bw2
+      x: 115.47965747563754
+      y: 218.0
+      z: -100.4780003118894
+      yaw: -269.09985
+      pitch: 3.159642E-5
+      bed:
+        world: bw2
+        x: 115
+        y: 223
+        z: -101
+        d: WEST
+    spawner:
+      '1':
+        world: bw2
+        x: 117
+        y: 218
+        z: -99
+        m: CLAY_BRICK
+      '2':
+        world: bw2
+        x: 107
+        y: 212
+        z: -93
+        m: IRON_INGOT
+      '3':
+        world: bw2
+        x: 1
+        y: 218
+        z: 9
+        m: CLAY_BRICK
+      '4':
+        world: bw2
+        x: -5
+        y: 212
+        z: -1
+        m: IRON_INGOT
+      '5':
+        world: bw2
+        x: -107
+        y: 218
+        z: -107
+        m: CLAY_BRICK
+      '6':
+        world: bw2
+        x: -97
+        y: 212
+        z: -113
+        m: IRON_INGOT
+      '7':
+        world: bw2
+        x: 9
+        y: 218
+        z: -215
+        m: CLAY_BRICK
+      '8':
+        world: bw2
+        x: 15
+        y: 212
+        z: -205
+        m: IRON_INGOT
+      '9':
+        world: bw2
+        x: 7
+        y: 218
+        z: -105
+        m: GOLD_INGOT
+      '10':
+        world: bw2
+        x: 7
+        y: 218
+        z: -101
+        m: GOLD_INGOT
+      '11':
+        world: bw2
+        x: 3
+        y: 218
+        z: -101
+        m: GOLD_INGOT
+      '12':
+        world: bw2
+        x: 3
+        y: 218
+        z: -105
+        m: GOLD_INGOT
+    Red:
+      world: bw2
+      x: 3.509645650899868
+      y: 218.0
+      z: 7.539986135688748
+      yaw: -180.59888
+      pitch: -0.30000517
+      bed:
+        world: bw2
+        x: 3
+        y: 223
+        z: 7
+        d: NORTH
+    Green:
+      world: bw2
+      x: -104.50910551382538
+      y: 218.0
+      z: -104.56622339691071
+      yaw: -89.549805
+      pitch: -0.6000319
+      bed:
+        world: bw2
+        x: -105
+        y: 223
+        z: -105
+        d: EAST
+    Blue:
+      world: bw2
+      x: 7.532031223124614
+      y: 218.0
+      z: -212.58454779038152
+      yaw: -359.5498
+      pitch: -0.7499893
+      bed:
+        world: bw2
+        x: 7
+        y: 223
+        z: -213
+        d: SOUTH
+    sign:
+      w: world
+      x: -435
+      y: 182
+      z: 558
+  bw3:
+    region:
+      loc1:
+        x: 109
+        y: 106
+        z: 120
+        w: bw3
+      loc2:
+        x: -113
+        y: 39
+        z: -113
+        w: bw3
+    lobby:
+      world: bw3
+      x: 0.3925217137104087
+      y: 105.0
+      z: 1.5159963126638345
+      yaw: -270.59924
+      pitch: 5.850094
+    holo:
+      world: bw3
+      x: 0.39252171371040867
+      y: 106.0
+      z: 1.5159963126638345
+    teams:
+      '14': true
+      '11': true
+      '4': true
+      '5': true
+    Red:
+      world: bw3
+      x: 90.50632809898622
+      y: 64.0
+      z: -1.4566018298844778
+      yaw: 89.25
+      pitch: 3.8319828E-5
+      bed:
+        world: bw3
+        x: 96
+        y: 64
+        z: -2
+        d: EAST
+    spawner:
+      '1':
+        world: bw3
+        x: 87
+        y: 64
+        z: -3
+        m: CLAY_BRICK
+      '2':
+        world: bw3
+        x: 50
+        y: 64
+        z: 0
+        m: IRON_INGOT
+      '3':
+        world: bw3
+        x: -3
+        y: 64
+        z: -87
+        m: CLAY_BRICK
+      '4':
+        world: bw3
+        x: 0
+        y: 64
+        z: -50
+        m: IRON_INGOT
+      '5':
+        world: bw3
+        x: 3
+        y: 64
+        z: 87
+        m: CLAY_BRICK
+      '6':
+        world: bw3
+        x: 0
+        y: 64
+        z: 50
+        m: IRON_INGOT
+      '7':
+        world: bw3
+        x: -87
+        y: 64
+        z: 3
+        m: CLAY_BRICK
+      '8':
+        world: bw3
+        x: -50
+        y: 64
+        z: 0
+        m: IRON_INGOT
+      '9':
+        world: bw3
+        x: -6
+        y: 66
+        z: 0
+        m: GOLD_INGOT
+      '10':
+        world: bw3
+        x: 0
+        y: 66
+        z: -6
+        m: GOLD_INGOT
+      '11':
+        world: bw3
+        x: 6
+        y: 66
+        z: 0
+        m: GOLD_INGOT
+      '12':
+        world: bw3
+        x: 0
+        y: 66
+        z: 6
+        m: GOLD_INGOT
+    Blue:
+      world: bw3
+      x: -1.5606688770729082
+      y: 64.0
+      z: -89.49252011795542
+      yaw: -0.3000572
+      pitch: 0.4499928
+      bed:
+        world: bw3
+        x: -2
+        y: 64
+        z: -96
+        d: NORTH
+    Yellow:
+      world: bw3
+      x: 2.5236391031496117
+      y: 64.0
+      z: 90.486905431939
+      yaw: 179.39998
+      pitch: 0.6000672
+      bed:
+        world: bw3
+        x: 2
+        y: 64
+        z: 96
+        d: SOUTH
+    Green:
+      world: bw3
+      x: -89.54668502212158
+      y: 64.0
+      z: 2.511916804793665
+      yaw: 269.10016
+      pitch: -1.1999131
+      bed:
+        world: bw3
+        x: -96
+        y: 64
+        z: 2
+        d: WEST
+    sign:
+      w: world
+      x: -439
+      y: 182
+      z: 554
+    start: 4
+  bw4:
+    region:
+      loc1:
+        x: 29
+        y: 120
+        z: -112
+        w: bw4
+      loc2:
+        x: -178
+        y: 62
+        z: 100
+        w: bw4
+    teams:
+      '14': true
+      '4': true
+      '5': true
+      '11': true
+    Red:
+      world: bw4
+      x: -74.53573118259234
+      y: 81.0
+      z: -91.52222341054735
+      yaw: -359.4054
+      pitch: 3.5999827
+      bed:
+        world: bw4
+        x: -70
+        y: 81
+        z: -85
+        d: EAST
+    spawner:
+      '1':
+        world: bw4
+        x: -75
+        y: 81
+        z: -85
+        m: CLAY_BRICK
+      '2':
+        world: bw4
+        x: -78
+        y: 77
+        z: -34
+        m: IRON_INGOT
+      '3':
+        world: bw4
+        x: -161
+        y: 81
+        z: -4
+        m: CLAY_BRICK
+      '4':
+        world: bw4
+        x: -111
+        y: 77
+        z: -1
+        m: IRON_INGOT
+      '5':
+        world: bw4
+        x: 4
+        y: 82
+        z: 3
+        m: CLAY_BRICK
+      '6':
+        world: bw4
+        x: -46
+        y: 77
+        z: 0
+        m: IRON_INGOT
+      '7':
+        world: bw4
+        x: -75
+        y: 81
+        z: -85
+        m: CLAY_BRICK
+      '8':
+        world: bw4
+        x: -78
+        y: 77
+        z: -34
+        m: IRON_INGOT
+      '9':
+        world: bw4
+        x: -77
+        y: 77
+        z: -2
+        m: GOLD_INGOT
+      '10':
+        world: bw4
+        x: -77
+        y: 77
+        z: 1
+        m: GOLD_INGOT
+      '11':
+        world: bw4
+        x: -80
+        y: 77
+        z: 1
+        m: GOLD_INGOT
+      '12':
+        world: bw4
+        x: -80
+        y: 77
+        z: -2
+        m: GOLD_INGOT
+    Yellow:
+      world: bw4
+      x: -167.35666803423663
+      y: 81.0
+      z: -3.5759914357413876
+      yaw: -89.85596
+      pitch: 0.29999807
+      bed:
+        world: bw4
+        x: -161
+        y: 81
+        z: -9
+        d: NORTH
+    Green:
+      world: bw4
+      x: 11.633335509978423
+      y: 82.0
+      z: 3.639126966252118
+      yaw: -269.25757
+      pitch: 3.5999272
+      bed:
+        world: bw4
+        x: 4
+        y: 82
+        z: 8
+        d: SOUTH
+    Blue:
+      world: bw4
+      x: -74.46155918395212
+      y: 81.0
+      z: -91.52241321949761
+      yaw: -358.80872
+      pitch: 1.7999964
+      bed:
+        world: bw4
+        x: -70
+        y: 81
+        z: -85
+        d: EAST
+    lobby:
+      world: bw4
+      x: -77.5407203368868
+      y: 128.0
+      z: -0.45272497374330156
+      yaw: -269.99994
+      pitch: 5.8500085
+    holo:
+      world: bw4
+      x: -77.5407203368868
+      y: 129.0
+      z: -0.45272497374330156
+    sign:
+      w: world
+      x: -439
+      y: 182
+      z: 552
+  bw5:
+    region:
+      loc1:
+        x: -446
+        y: 85
+        z: 310
+        w: bw5
+      loc2:
+        x: -242
+        y: 6
+        z: 51
+        w: bw5
+    teams:
+      '11': true
+      '4': true
+      '14': true
+      '5': true
+    Blue:
+      world: bw5
+      x: -344.47004278856633
+      y: 34.0
+      z: 264.3638071436123
+      yaw: -181.04929
+      pitch: 0.30000937
+      bed:
+        world: bw5
+        x: -330
+        y: 38
+        z: 255
+        d: NORTH
+    spawner:
+      '1':
+        world: bw5
+        x: -345
+        y: 34
+        z: 260
+        m: CLAY_BRICK
+      '2':
+        world: bw5
+        x: -346
+        y: 34
+        z: 214
+        m: IRON_INGOT
+      '3':
+        world: bw5
+        x: -432
+        y: 34
+        z: 175
+        m: CLAY_BRICK
+      '4':
+        world: bw5
+        x: -386
+        y: 34
+        z: 174
+        m: IRON_INGOT
+      '5':
+        world: bw5
+        x: -347
+        y: 34
+        z: 88
+        m: CLAY_BRICK
+      '6':
+        world: bw5
+        x: -346
+        y: 34
+        z: 134
+        m: IRON_INGOT
+      '7':
+        world: bw5
+        x: -260
+        y: 34
+        z: 173
+        m: CLAY_BRICK
+      '8':
+        world: bw5
+        x: -306
+        y: 34
+        z: 174
+        m: IRON_INGOT
+      '9':
+        world: bw5
+        x: -352
+        y: 34
+        z: 174
+        m: GOLD_INGOT
+      '10':
+        world: bw5
+        x: -346
+        y: 34
+        z: 168
+        m: GOLD_INGOT
+      '11':
+        world: bw5
+        x: -340
+        y: 34
+        z: 174
+        m: GOLD_INGOT
+      '12':
+        world: bw5
+        x: -346
+        y: 34
+        z: 180
+        m: GOLD_INGOT
+    Yellow:
+      world: bw5
+      x: -434.37465953333805
+      y: 34.0
+      z: 175.4456362884145
+      yaw: -91.49951
+      pitch: -0.15002936
+      bed:
+        world: bw5
+        x: -427
+        y: 38
+        z: 190
+        d: EAST
+    Red:
+      world: bw5
+      x: -346.45325474508184
+      y: 34.0
+      z: 85.42239504530531
+      yaw: -1.0505371
+      pitch: 6.198883E-7
+      bed:
+        world: bw5
+        x: -362
+        y: 38
+        z: 93
+        d: SOUTH
+    Green:
+      world: bw5
+      x: -256.5416282011043
+      y: 34.0
+      z: 173.44900781893324
+      yaw: -271.20245
+      pitch: -5.686283E-6
+      bed:
+        world: bw5
+        x: -265
+        y: 38
+        z: 158
+        d: WEST
+    lobby:
+      world: bw5
+      x: -345.45583642438817
+      y: 72.0
+      z: 174.4635649683298
+      yaw: 270.30072
+      pitch: 2.4000063
+    holo:
+      world: bw5
+      x: -345.45583642438817
+      y: 73.0
+      z: 174.4635649683298
+    sign:
+      w: world
+      x: -435
+      y: 182
+      z: 548
+    start: 4
+  bw6:
+    region:
+      loc1:
+        x: 338
+        y: 129
+        z: 546
+        w: bw6
+      loc2:
+        x: 145
+        y: 36
+        z: 755
+        w: bw6
+    teams:
+      '14': true
+      '4': true
+      '11': true
+      '5': true
+    Red:
+      world: bw6
+      x: 256.5498889125804
+      y: 106.0
+      z: 582.4706335411747
+      yaw: -358.951
+      pitch: 0.74999857
+      bed:
+        world: bw6
+        x: 245
+        y: 105
+        z: 575
+        d: SOUTH
+    spawner:
+      '1':
+        world: bw6
+        x: 254
+        y: 105
+        z: 588
+        m: CLAY_BRICK
+      '2':
+        world: bw6
+        x: 241
+        y: 105
+        z: 584
+        m: IRON_INGOT
+      '3':
+        world: bw6
+        x: 180
+        y: 105
+        z: 649
+        m: CLAY_BRICK
+      '4':
+        world: bw6
+        x: 176
+        y: 105
+        z: 662
+        m: IRON_INGOT
+      '5':
+        world: bw6
+        x: 241
+        y: 105
+        z: 723
+        m: CLAY_BRICK
+      '6':
+        world: bw6
+        x: 254
+        y: 105
+        z: 727
+        m: IRON_INGOT
+      '7':
+        world: bw6
+        x: 315
+        y: 105
+        z: 662
+        m: CLAY_BRICK
+      '8':
+        world: bw6
+        x: 319
+        y: 105
+        z: 649
+        m: IRON_INGOT
+      '9':
+        world: bw6
+        x: 249
+        y: 104
+        z: 657
+        m: GOLD_INGOT
+      '10':
+        world: bw6
+        x: 246
+        y: 104
+        z: 657
+        m: GOLD_INGOT
+      '11':
+        world: bw6
+        x: 246
+        y: 104
+        z: 654
+        m: GOLD_INGOT
+      '12':
+        world: bw6
+        x: 249
+        y: 104
+        z: 654
+        m: GOLD_INGOT
+    Yellow:
+      world: bw6
+      x: 174.43555957972188
+      y: 106.0
+      z: 647.4782053855387
+      yaw: -88.05078
+      pitch: 0.45004395
+      bed:
+        world: bw6
+        x: 167
+        y: 105
+        z: 658
+        d: EAST
+    Blue:
+      world: bw6
+      x: 239.58574953970216
+      y: 106.0
+      z: 729.5423869945722
+      yaw: -178.65192
+      pitch: 0.59995955
+      bed:
+        world: bw6
+        x: 250
+        y: 105
+        z: 736
+        d: NORTH
+    Green:
+      world: bw6
+      x: 321.70037703425794
+      y: 106.0
+      z: 664.545759648989
+      yaw: -268.50177
+      pitch: 1.049981
+      bed:
+        world: bw6
+        x: 328
+        y: 105
+        z: 653
+        d: WEST
+    lobby:
+      world: bw6
+      x: 248.46006428801667
+      y: 143.0
+      z: 655.5338177626966
+      yaw: 0.89997643
+      pitch: 2.1000028
+    holo:
+      world: bw6
+      x: 248.46006428801667
+      y: 144.0
+      z: 655.5338177626966
+    sign:
+      w: world
+      x: -433
+      y: 182
+      z: 548
+  bw7:
+    region:
+      loc1:
+        x: -847
+        y: 147
+        z: 134
+        w: bw7
+      loc2:
+        x: -1054
+        y: 7
+        z: 340
+        w: bw7
+    teams:
+      '5': true
+      '14': true
+      '4': true
+      '11': true
+    Green:
+      world: bw7
+      x: -877.4018794717396
+      y: 119.0
+      z: 237.5172573684208
+      yaw: -270.30026
+      pitch: 0.299973
+      bed:
+        world: bw7
+        x: -862
+        y: 121
+        z: 237
+        d: EAST
+    spawner:
+      '1':
+        world: bw7
+        x: -878
+        y: 119
+        z: 239
+        m: CLAY_BRICK
+      '2':
+        world: bw7
+        x: -899
+        y: 119
+        z: 237
+        m: IRON_INGOT
+      '3':
+        world: bw7
+        x: -948
+        y: 119
+        z: 165
+        m: CLAY_BRICK
+      '4':
+        world: bw7
+        x: -950
+        y: 119
+        z: 186
+        m: IRON_INGOT
+      '5':
+        world: bw7
+        x: -952
+        y: 119
+        z: 309
+        m: CLAY_BRICK
+      '6':
+        world: bw7
+        x: -950
+        y: 119
+        z: 288
+        m: IRON_INGOT
+      '7':
+        world: bw7
+        x: -1022
+        y: 119
+        z: 235
+        m: CLAY_BRICK
+      '8':
+        world: bw7
+        x: -1001
+        y: 119
+        z: 237
+        m: IRON_INGOT
+      '9':
+        world: bw7
+        x: -951
+        y: 109
+        z: 238
+        m: GOLD_INGOT
+      '10':
+        world: bw7
+        x: -950
+        y: 109
+        z: 236
+        m: GOLD_INGOT
+      '11':
+        world: bw7
+        x: -948
+        y: 109
+        z: 237
+        m: GOLD_INGOT
+      '12':
+        world: bw7
+        x: -949
+        y: 109
+        z: 239
+        m: GOLD_INGOT
+    Red:
+      world: bw7
+      x: -949.5248701205743
+      y: 119.0
+      z: 165.52098853527355
+      yaw: -7.046402E-4
+      pitch: 1.6500677
+      bed:
+        world: bw7
+        x: -950
+        y: 121
+        z: 149
+        d: NORTH
+    Yellow:
+      world: bw7
+      x: -949.4437700655483
+      y: 119.0
+      z: 309.4883168982838
+      yaw: -180.15073
+      pitch: -0.15001273
+      bed:
+        world: bw7
+        x: -950
+        y: 121
+        z: 325
+        d: SOUTH
+    Blue:
+      world: bw7
+      x: -1021.5070341478124
+      y: 119.0
+      z: 237.46294689404715
+      yaw: -90.45111
+      pitch: 0.14999387
+      bed:
+        world: bw7
+        x: -1038
+        y: 121
+        z: 237
+        d: WEST
+    lobby:
+      world: bw7
+      x: -949.537376719861
+      y: 151.0
+      z: 236.5234396235724
+      yaw: -180.60016
+      pitch: 2.7000363
+    holo:
+      world: bw7
+      x: -949.537376719861
+      y: 152.0
+      z: 236.5234396235724
+    sign:
+      w: world
+      x: -429
+      y: 182
+      z: 552
+stats:
+  8a35835f-b389-30a9-818c-891dd8a662e9:
+    beds: 4
+    kills: 10
+    deaths: 7
+    games: 6
+    wins: 4
+  eafdca0f-97b1-365f-9cf4-e4b3695edb28:
+    beds: 3
+    kills: 12
+    deaths: 9
+    games: 6
+    wins: 2
+  964b0c4a-4049-3116-a00a-5258b025184c:
+    beds: 0
+    kills: 1
+    deaths: 10
+    games: 3
+    wins: 0
+  2406caec-d8b3-30ef-a58a-6f4e23310e88:
+    beds: 0
+    kills: 0
+    deaths: 0
+    games: 1
+    wins: 1
+  c69cc246-4c33-33ff-a728-430bac7c4f68:
+    beds: 0
+    kills: 0
+    deaths: 0
+    games: 0
+    wins: 0
+  8d77f1fa-7ce7-3e3e-a037-6a0e7b2a7903:
+    beds: 0
+    kills: 0
+    deaths: 0
+    games: 0
+    wins: 0
+8a35835f-b389-30a9-818c-891dd8a662e9:
+  '1': true
+  '6': true
+  '8': true
+  '11': true
+  '3': true
+eafdca0f-97b1-365f-9cf4-e4b3695edb28:
+  '1': true
+  '15': true
+  '8': true
+  '11': true
+  '3': true
+2406caec-d8b3-30ef-a58a-6f4e23310e88:
+  '3': true
+  '8': true
+  '11': true

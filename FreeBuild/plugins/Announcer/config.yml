@@ -1,0 +1,10 @@
+announcement:
+  enabled: true
+  random: false
+  prefix: '&e&lAnuncio&8&l> '
+  interval: 100
+  check-for-updates: true
+  auto-update: false
+  messages:
+  - '&aPara volver al lobby usa &b/spawn'
+  - '&aDescarga plugins premiums en &bwww.infernspigot.com '

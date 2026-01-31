@@ -1,0 +1,81 @@
+menu_rows: 2
+default: Normal
+boxes:
+    light_gray:
+        name: '&7Gris claro'
+        desc: '&7Seleccionar el color gris claro'
+        item: 95
+        data: 8
+        slot: 2
+    Normal:
+        name: '&7Normal'
+        desc: '&7Seleccionar el cristal Normal'
+        item: 20
+        data: 
+        slot: 1
+    blue:
+        name: '&9Azul'
+        desc: '&7Seleccionar el color azul'
+        item: 95
+        data: 11
+        slot: 3
+    yellow:
+        name: '&eAmarrilo'
+        desc: '&7Seleccionar el color amarillo'
+        item: 95
+        data: 4
+        slot: 4
+    light_blue:
+        name: '&bCeleste'
+        desc: '&7Seleccionar el color celeste'
+        item: 95
+        data: 3
+        slot: 5
+    light_green:
+        name: '&aLima'
+        desc: '&7Seleccionar el color lima'
+        item: 95
+        data: 5
+        slot: 6
+    magenta:
+        name: '&5Magenta'
+        desc: '&7Seleccionar el color magenta'
+        item: 95
+        data: 2
+        slot: 7
+    rojo:
+        name: '&cRojo'
+        desc: '&7Seleccionar el color rojo'
+        item: 95
+        data: 14
+        slot: 8
+    cyan:
+        name: '&9Cyan'
+        desc: '&7Seleccionar el color cyan'
+        item: 95
+        data: 9
+        slot: 9
+    naranja:
+        name: '&6Naranja'
+        desc: '&7Seleccionar el color Naranja'
+        item: 95
+        data: 1
+        slot: 10
+    Morado:
+        name: '&6Morado'
+        desc: '&7Seleccionar el color Morado'
+        item: 95
+        data: 10
+        slot: 11
+    gris:
+        name: '&7gris'
+        desc: '&7Seleccionar el color gris'
+        item: 95
+        data: 7
+        slot: 12
+    Epica:
+        name: '&aCaja Epica'
+        desc: '&7Seleccionar caja Epica'
+        item: 18
+        data: 0
+        slot: 13

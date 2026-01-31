@@ -1,0 +1,21 @@
+###Kit Price (if price is 0, the kit is free)
+price: 400
+###Icon in menu
+icon:
+  ###Slot in menu (0-53)
+  slot: 13
+  ###Item in menu (ID,DATA)
+  item: 86,0
+###Description of the kit
+contents:
+  - 10 snowballs
+  - 2 snowblocks
+  - 1 pumpkin
+  - Wooden shovel &7(Unbreaking I)
+###Item in kit
+items:
+  ###ID,AMOUNT,DATA,ECHANTMENT:LEVEL,ECHANTMENT:LEVEL,ECHANTMENT:LEVEL,..,name:&aCUSTOM NAME,lore:&7CUSTOM LORE,lore:&7CUSTOM LORE,lore:&7CUSTOM LORE,leather_color:255-0-0,...
+  - 332,10,0
+  - 80,2,0
+  - 86,1,0
+  - 269,1,0,DURABILITY:1

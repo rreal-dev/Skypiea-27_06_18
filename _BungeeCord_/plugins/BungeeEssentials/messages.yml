@@ -1,0 +1,88 @@
+format:
+  alert: '&6======= &e&k::&f &c&lANNOUNCEMENT &e&k::&f &6=======                                  &4{{ MESSAGE }}'
+  join: ''
+  quit: ''
+  kick: ''
+  chat: ''
+  find: ''
+  send: ''
+message:
+  format:
+    send: ''
+    receive: ''
+  enabled: ''
+  disabled: ''
+msggroup:
+  format: ''
+  create: ''
+  join: ''
+  leave: ''
+  rename: ''
+  invite:
+    send: ''
+    receive: ''
+  kick:
+    send: ''
+    receive: ''
+  disband: ''
+  error:
+    invalidname: ''
+    nametaken: ''
+    notinvited: ''
+    notingroup: ''
+    notexist: ''
+    alreadyingroup: ''
+bannedwords:
+  replace: '&4&k::&9&lCubiCraft Games&4&k::&f &8&lEs el mejor :v'
+  list:
+  - anal
+  - anus
+  - aroused
+  - verga
+  - asshole
+  - bastard
+  - bitch
+  - boob
+  - bugger
+  - cock
+  - cum
+  - cunt
+  - dafuq
+  - dick
+  - ffs
+  - fuck
+  - puto
+  - puta
+  - gay
+  - hentai
+  - homo
+  - homosexual
+  - horny
+  - intercourse
+  - jerk
+  - lesbian
+  - milf
+  - nigga
+  - nigger
+  - pedo
+  - penis
+  - piss
+  - prostitute
+  - pussy
+  - rape
+  - rapist
+  - retard
+  - sex
+  - shit
+  - slag
+  - slut
+  - sperm
+  - spunk
+  - testicle
+  - titt
+  - tosser
+  - twat
+  - vagina
+  - wanker
+  - whore
+  - wtf

@@ -1,0 +1,22 @@
+#  -----=============== SETTINGS ==================----- #
+#  request-timeout = Request will timeout in xxx seconds #
+#  teleport-delay = Teleport Delay in xxx Seconds #
+#  teleport-particle = Enable / Disable Particle Teleport #
+#  request-json = Request Teleport Text use JSON Format #
+#  Particle Model = Change the particle model
+#  ---------===================================--------- #
+#  -----=====[ Basic Teleport ]=====----- #
+request-timeout: 0
+teleport-delay: 0
+teleport-particle: false
+request-json: false
+disable-warp: true
+disable-title: true
+
+#  -----=====[ Particle Teleport ]=====----- #
+#  Triple Circle / Halo
+Model: Triple Circle
+Custom Color: false
+Color-RGB1: 255
+Color-RGB2: 215
+Color-RGB3: 0

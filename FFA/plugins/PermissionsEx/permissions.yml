@@ -1,0 +1,73 @@
+groups:
+  Owner:
+    permissions:
+    - ffa.owner
+    - '*'
+  Admin:
+    permissions:
+    - ffa.admin
+    - color.use
+    - instantrespawn.respawn
+    - nofall.use
+  Helper:
+    permissions:
+    - ffa.helper
+    - color.use
+    - instantrespawn.respawn
+    - nofall.use
+  Mod:
+    permissions:
+    - ffa.mod
+    - color.use
+    - instantrespawn.respawn
+    - nofall.use
+  SrMod:
+    permissions:
+    - ffa.srmod
+    - color.use
+    - instantrespawn.respawn
+    - nofall.use
+  Silver:
+    permissions:
+    - ffa.silver
+    - color.use
+    - instantrespawn.respawn
+    - nofall.use
+  Fire:
+    permissions:
+    - ffa.fire
+    - color.use
+    - instantrespawn.respawn
+    - nofall.use
+  Aqua:
+    permissions:
+    - ffa.aqua
+    - color.use
+    - instantrespawn.respawn
+    - nofall.use
+  Default:
+    permissions:
+    - ffa.default
+    - instantrespawn.respawn
+    - nofall.use
+    options:
+      default: true
+schema-version: 1
+users:
+  5f5bf480-c9fb-39fe-b578-59781418fb6c:
+    group:
+    - Owner
+    options:
+      name: FireeJhonYT
+  c69cc246-4c33-33ff-a728-430bac7c4f68:
+    group:
+    - Owner
+    options:
+      name: ElTuerkas_OL
+  b42a1449-42f2-4d89-b8c3-a050dd128dd5:
+    options:
+      name: ElTuerkas_OL
+    permissions:
+    - Owner
+    group:
+    - Owner

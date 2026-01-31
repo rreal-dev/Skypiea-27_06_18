@@ -1,0 +1,49 @@
+# This is the BannerBoard configuration
+# Make sure to always make a backup of this file before making any changes!
+# Made by BigTeddy98
+# 
+# Every BannerBoard has some internal settings stored in this file.
+# Please do not make any changes to whatever is in the internal section.
+
+lastUsedId: 3
+idrange:
+  startid: 25000
+  amount: 5000
+skinserver: http://www.skinrender.com:2798/
+skinrender_key: INSERT_SKINRENDER_KEY_HERE
+bannerboards:
+  '3':
+    internal:
+      frames:
+      - Skywars_1002.0_68.0_21.0_0.0_0.0
+      - Skywars_1002.0_67.0_21.0_0.0_0.0
+      - Skywars_1002.0_66.0_21.0_0.0_0.0
+      - Skywars_1001.0_68.0_21.0_0.0_0.0
+      - Skywars_1001.0_67.0_21.0_0.0_0.0
+      - Skywars_1001.0_66.0_21.0_0.0_0.0
+      - Skywars_1000.0_68.0_21.0_0.0_0.0
+      - Skywars_1000.0_67.0_21.0_0.0_0.0
+      - Skywars_1000.0_66.0_21.0_0.0_0.0
+      - Skywars_999.0_68.0_21.0_0.0_0.0
+      - Skywars_999.0_67.0_21.0_0.0_0.0
+      - Skywars_999.0_66.0_21.0_0.0_0.0
+      - Skywars_998.0_68.0_21.0_0.0_0.0
+      - Skywars_998.0_67.0_21.0_0.0_0.0
+      - Skywars_998.0_66.0_21.0_0.0_0.0
+      - Skywars_997.0_68.0_21.0_0.0_0.0
+      - Skywars_997.0_67.0_21.0_0.0_0.0
+      - Skywars_997.0_66.0_21.0_0.0_0.0
+      - Skywars_996.0_68.0_21.0_0.0_0.0
+      - Skywars_996.0_67.0_21.0_0.0_0.0
+      - Skywars_996.0_66.0_21.0_0.0_0.0
+      - Skywars_995.0_68.0_21.0_0.0_0.0
+      - Skywars_995.0_67.0_21.0_0.0_0.0
+      - Skywars_995.0_66.0_21.0_0.0_0.0
+      - Skywars_994.0_68.0_21.0_0.0_0.0
+      - Skywars_994.0_67.0_21.0_0.0_0.0
+      - Skywars_994.0_66.0_21.0_0.0_0.0
+      facing: SOUTH
+    configurable:
+      renderers:
+      - IMAGE -src CubeCraft.png -width 1150 -height 400
+      - TEXT -text By JostynCrafter -size 105 -font Segoe Script -style BOLD -color 255,255,255 -strokeColor 0,0,0 -strokeThickness 5 -yOffset 95

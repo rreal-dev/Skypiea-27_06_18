@@ -1,0 +1,113 @@
+#IS REQUIERED!
+# *-*-* REMEMBER TO CONFIGURE REWARDS.YML AFTER START THE SERVER AND CREATING THE SQL TABLE *-*-*
+MySQL:
+  # if it is true, plugin will use mysql db, if it is false, plugin will use sqlite local db
+  enable: false
+  ip: localhost
+  port: 3306
+  database: deliveryman
+  user: root
+  pass: 1234
+
+# Use votifier ?
+Votifier:
+  enable: true
+  # recive the vote only if the player is online
+  only_online: true
+  # more possible configuration on Rewards.yml
+
+# Npc configuration
+Npc:
+  # es.eltrueno.deliveryman.npc name
+  name: '&e&lCLICK AQUÍ!'
+  # es.eltrueno.deliveryman.npc skin name
+  skin: Zealock
+  holograms_heigh: 1.4
+  # This will be displayed in the hologram ussing the variable <animation>
+  # Per second update
+  # <player> = player's name
+  # <rewards> = number of rewards to claim
+  rewards_animation:
+    frame1:
+      none: '&r¡No tienes ninguna recompensa!'
+      singular: '&r¡Tienes <rewards> recompensa!'
+      plural: '&r¡Tienes <rewards> recompensa!'
+    frame2:
+      none: '&c¡No tienes ninguna recompensa!'
+      singular: '&c¡Tienes <rewards> recompensa!'
+      plural: '&c¡Tienes <rewards> recompensa!'
+  # Holograms up the name
+  # <player> = player's name
+  # <rewards> = number of rewards to claim
+  holograms:
+  - '<animation>'
+  - '&b<player> ven por tus dinerros!'
+  - '&a&lSr Caboby'
+
+# Message on join
+JoinMessage:
+  enable: true
+  # delay betwen join and send the message (in seconds)
+  message_delay: 1
+  # Placeholders:
+  # <rewards> = number of rewards to claim
+  # <player> = player's name
+  #
+  # when player have 0 rewards to claim
+  none_message:
+  - ''
+  - '&a&lCaboby &8&l| &bOh! Lo siento &e<player>&b, No tengo ninguna recompensa para ti ahora mismo.'
+  - ''
+  # when player have 1 es.eltrueno.deliveryman.reward to claim
+  singular_message:
+  - ''
+  - '&a&lCaboby &8&l| &b¡Oye &e<player> &bAcercate, tengo &c1 &brecompensas para ti!'
+  - ''
+  # when player have more than 1 rewards to claim
+  plural_message:
+  - ''
+  - '&a&lCaboby &8&l| &b¡Oye &e<player> &bAcercate, tengo &c<rewards> &brecompensas para ti!'
+  - ''
+
+RewardMenu:
+  # menu title
+  title: '&7&lSr Caboby'
+  # 1-6
+  rows: 6
+  # close menu when click a item to get a vote link
+  vote_close: true
+  # Close menu on click
+  auto_close: false
+
+#WARNING! Only for advanzed users, the bad modification of this can cause severe lag problems or bugs.
+#I am not responsible of any problems after modify this.
+Advanzed_settings:
+  # possible methods: ram / cpu
+  #
+  # RAM: use more ram (recommended if your server has a bad cpu or have tps problems)
+  # How it works? When a player join, it creates on ram a inventory only for this player and when
+  # player left, it remove it. So each second, if player has inventory opened, this inventory will
+  # be updated.
+  #
+  # CPU: use more cpu (recommended if your server ram is ussed by other plugins or things)
+  # How it works? Each time a player click to open the menu, it creates a task for this player. This task
+  # will update the inventory every second. The task will be canceled when the player close the menu
+  #
+  update_method: ram 
+  
+  #How often will be updated the animation hologram.
+  #(Only animation es.eltrueno.deliveryman.hologram. Reward variable inside of it won't be updated here)
+  #(ticks)
+  animation_update: 20
+  
+  #How often will be updated the reward menu.
+  #Menu only update for the players that has the menu opened. (no innecasery lag)
+  #(ticks)
+  menu_update: 20
+  
+  #How often will be updated the holograms.
+  #This update all the, incluiding animation hologram, and incluiding reward variable of it.
+  #(ticks)
+  hologram_update: 160
+
+

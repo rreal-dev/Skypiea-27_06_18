@@ -1,0 +1,35 @@
+NEXT_PAGE:
+  name: "\xa7aNext"
+PREVIOUS_PAGE:
+  name: "\xa7aPrevious"
+PLAYER_HEAD:
+  name: "\xa7a%name%"
+PROFILE:
+  name: "\xa7a%name%"
+  lore:
+  - "\xa77\xa78--------------------------------"
+  - "\xa77Bounties you claimed: \xa7f%claimed-bounties%"
+  - "\xa77Successful bounties: \xa7f%successful-bounties%"
+  - "\xa77Level: \xa7f%level%"
+  - "\xa77Current Title: \xa7f%current-title%"
+  - "\xa77"
+  - "\xa77Type /bounties titles to manage your title."
+  - "\xa77Type /bounties quotes to manage your quote."
+  - "\xa77\xa78--------------------------------"
+LVL_ADVANCEMENT:
+  name: "\xa7a[%level%] %name%"
+  lore:
+  - "\xa77\xa78--------------------------------"
+  - "\xa77Level: \xa7f%level%"
+  - "\xa77Level Advancement: %lvl-advancement%"
+  - "\xa77\xa78--------------------------------"
+SET_BOUNTY:
+  name: "\xa7aHow to create a bounty?"
+  lore:
+  - "\xa77Use /addbounty <player> <reward>"
+  - "\xa77to create a bounty on a player."
+BOUNTY_COMPASS:
+  name: "\xa7aBounty Compass"
+  lore:
+  - "\xa77It allows you to see at which"
+  - "\xa77distance your target is."

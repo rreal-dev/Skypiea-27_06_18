@@ -1,0 +1,19 @@
+name: Volcan
+min_players: 2
+max_players: 8
+spawnpoints:
+- Volcan,1.5,85.0,47.5,0,104.52551
+- Volcan,38.5,85.0,38.5,0,96.57703
+- Volcan,47.5,85.0,-0.5,0,186.89441
+- Volcan,38.5,85.0,-37.5,0,143.88745
+- Volcan,-0.5,85.0,-46.5,0,102.108765
+- Volcan,-37.5,85.0,-37.5,0,3.8057861
+- Volcan,-46.5,85.0,1.5,0,336.1576
+- Volcan,-37.5,85.0,38.5,0,329.39978
+countdown:
+  starting: 30
+  starting_message: 90,60,30,10,9,8,7,6,5,4,3,2,1
+  starting_full: 10
+  end: 10
+options:
+  abilities: true

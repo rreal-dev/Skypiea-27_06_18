@@ -1,0 +1,24 @@
+name: UnderWater
+min_players: 2
+max_players: 12
+spawnpoints:
+- UnderWater,18006.5,53.0,-20.5,0,0.99831766
+- UnderWater,17989.5,53.0,-3.5,0,-13.643749
+- UnderWater,17969.5,53.0,16.5,0,-32.611877
+- UnderWater,17952.5,53.0,33.5,0,-86.52124
+- UnderWater,17969.5,53.0,50.5,0,-113.80866
+- UnderWater,17989.5,53.0,70.5,0,-136.77013
+- UnderWater,18006.5,53.0,87.5,0,-180.36345
+- UnderWater,18023.5,53.0,70.5,0,-199.99724
+- UnderWater,18043.5,53.0,50.5,0,-234.23361
+- UnderWater,18060.5,53.0,33.5,0,-270.50604
+- UnderWater,18043.5,53.0,16.5,0,-294.7986
+- UnderWater,18023.5,53.0,-3.5,0,-334.73132
+spectator_spawn: UnderWater,18007.5,83.23000936661785,33.5,0,-279.1583
+countdown:
+  starting: 90
+  starting_message: 90,60,30,10,9,8,7,6,5,4,3,2,1
+  starting_full: 10
+  end: 10
+options:
+  abilities: true

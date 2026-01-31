@@ -1,0 +1,12 @@
+Arenas:
+- Space
+Space:
+  MaxPlayers: 60
+  Status: Lobby
+  Spawn:
+    X: 5041
+    Y: 118
+    Z: 104
+    Yaw: 181.292
+    Pitch: 21.388094
+    World: Space

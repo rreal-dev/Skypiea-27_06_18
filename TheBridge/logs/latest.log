@@ -1,0 +1,978 @@
+[19:36:42] [Server thread/INFO]: Starting minecraft server version 1.8.8
+[19:36:42] [Server thread/INFO]: Loading properties
+[19:36:42] [Server thread/INFO]: Default game type: SURVIVAL
+[19:36:42] [Server thread/INFO]: This server is running CraftBukkit version git-Spigot-db6de12-18fbb24 (MC: 1.8.8) (Implementing API version 1.8.8-R0.1-SNAPSHOT)
+[19:36:42] [Server thread/INFO]: Debug logging is disabled
+[19:36:42] [Server thread/INFO]: Using 4 threads for Netty based IO
+[19:36:42] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[19:36:42] [Server thread/INFO]: Generating keypair
+[19:36:42] [Server thread/INFO]: Starting Minecraft server on 192.168.1.40:25570
+[19:36:43] [Server thread/INFO]: Set PluginClassLoader as parallel capable
+[19:36:43] [Server thread/INFO]: [WorldEdit] Loading WorldEdit v6.1.7-SNAPSHOT;3682-41de204
+[19:36:43] [Server thread/INFO]: [Skript] Loading Skript v2.2-dev27
+[19:36:43] [Server thread/INFO]: [PermissionsEx] Loading PermissionsEx v1.23.4
+[19:36:43] [Server thread/WARN]: [PermissionsEx] This server is in offline mode. Unless this server is configured to integrate with a supported proxy (see http://dft.ba/-8ous), UUIDs *may not be stable*!
+[19:36:43] [Server thread/INFO]: [AnimatedFrames] Loading AnimatedFrames v4.5.0-SNAPSHOT
+[19:36:43] [Server thread/INFO]: [SkQuery] Loading SkQuery v3.6.0-Lime
+[19:36:43] [Server thread/INFO]: [ViaVersion] Loading ViaVersion v1.3.0
+[19:36:43] [Server thread/INFO]: [ViaVersion] ViaVersion 1.3.0 is now loaded, waiting for boot. (late-bind)
+[19:36:43] [Server thread/INFO]: [NametagEdit] Loading NametagEdit v4.2.0
+[19:36:43] [Server thread/INFO]: [Vault] Loading Vault v1.5.6-b49
+[19:36:43] [Server thread/INFO]: [Multiverse-Core] Loading Multiverse-Core v2.5.0-b727
+[19:36:43] [Server thread/INFO]: [ProtocolLib] Loading ProtocolLib v4.3.0
+[19:36:43] [Server thread/INFO]: [VoidSpawn] Loading VoidSpawn v1.16.1
+[19:36:43] [Server thread/INFO]: [WorldGuard] Loading WorldGuard v6.2.1-SNAPSHOT;1703-85693b9
+[19:36:43] [Server thread/INFO]: [Citizens] Loading Citizens v2.0.16-SNAPSHOT (build 1267)
+[19:36:43] [Server thread/INFO]: [SkinsRestorer] Loading SkinsRestorer v13.3
+[19:36:43] [Server thread/INFO]: [skRayFall] Loading skRayFall v1.9.12
+[19:36:43] [Server thread/INFO]: [Essentials] Loading Essentials v2.0.1-b612
+[19:36:43] [Server thread/INFO]: [UltraCosmetics] Loading UltraCosmetics v2.4.9
+[19:36:43] [Server thread/INFO]: [EssentialsChat] Loading EssentialsChat v2.0.1-b612
+[19:36:43] [Server thread/INFO]: [HideAndCustomPlugins] Loading HideAndCustomPlugins v1.8
+[19:36:43] [Server thread/INFO]: [Skellett] Loading Skellett v1.9.6
+[19:36:43] [Server thread/INFO]: [TuSKe] Loading TuSKe v1.8.1
+[19:36:43] [Server thread/INFO]: [Vault] Enabling Vault v1.5.6-b49
+[19:36:43] [Server thread/INFO]: [Vault] [Economy] Essentials Economy found: Waiting
+[19:36:43] [Server thread/INFO]: [Vault] [Permission] PermissionsEx found: Waiting
+[19:36:43] [Server thread/INFO]: [Vault] [Permission] SuperPermissions loaded as backup permission system.
+[19:36:43] [Server thread/INFO]: [Vault] [Chat] PermissionsEx found: Waiting
+[19:36:43] [Server thread/INFO]: [Vault] Enabled Version 1.5.6-b49
+[19:36:43] [Server thread/INFO]: [ProtocolLib] Enabling ProtocolLib v4.3.0
+[19:36:43] [Server thread/INFO]: [ProtocolLib] Started structure compiler thread.
+[19:36:43] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[19:36:43] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[19:36:43] [Server thread/WARN]: Whilst this makes it possible to use BungeeCord, unless access to your server is properly restricted, it also opens up the ability for hackers to connect with any username they choose.
+[19:36:43] [Server thread/WARN]: Please see http://www.spigotmc.org/wiki/firewall-guide/ for further information.
+[19:36:43] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[19:36:43] [Server thread/INFO]: **** Beginning UUID conversion, this may take A LONG time ****
+[19:36:43] [Server thread/INFO]: Preparing level "world"
+[19:36:43] [Server thread/INFO]: -------- World Settings For [world] --------
+[19:36:43] [Server thread/INFO]: Item Merge Radius: 5.5
+[19:36:43] [Server thread/INFO]: Item Despawn Rate: 1200
+[19:36:43] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[19:36:43] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[19:36:43] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[19:36:43] [Server thread/INFO]: View Distance: 4
+[19:36:43] [Server thread/INFO]: Experience Merge Radius: 7.0
+[19:36:43] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[19:36:43] [Server thread/INFO]: Clear tick list: false
+[19:36:43] [Server thread/INFO]: Mob Spawn Range: 4
+[19:36:43] [Server thread/INFO]: Anti X-Ray: true
+[19:36:43] [Server thread/INFO]: 	Engine Mode: 1
+[19:36:43] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[19:36:43] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[19:36:43] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[19:36:43] [Server thread/INFO]: Cane Growth Modifier: 100%
+[19:36:43] [Server thread/INFO]: Melon Growth Modifier: 100%
+[19:36:43] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[19:36:43] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[19:36:43] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[19:36:43] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[19:36:43] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[19:36:43] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[19:36:43] [Server thread/INFO]: Sending up to 10 chunks per packet
+[19:36:43] [Server thread/INFO]: Max TNT Explosions: 100
+[19:36:43] [Server thread/INFO]: Entity Activation Range: An 6 / Mo 8 / Mi 2
+[19:36:43] [Server thread/INFO]: Random Lighting Updates: false
+[19:36:43] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[19:36:43] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[19:36:43] [Server thread/INFO]: Structure Info Saving: true
+[19:36:43] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[19:36:43] [Server thread/INFO]: Max Entity Collisions: 1
+[19:36:43] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[19:36:44] [Server thread/INFO]: Preparing start region for level 0 (Seed: -86527638172337044)
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:skull
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:skull
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:skull
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:skull
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:skull
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:skull
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:skull
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/WARN]: Skipping BlockEntity with id minecraft:noteblock
+[19:36:44] [Server thread/INFO]: [WorldEdit] Enabling WorldEdit v6.1.7-SNAPSHOT;3682-41de204
+[19:36:44] [Server thread/INFO]: WEPIF: Using the Bukkit Permissions API.
+[19:36:45] [Server thread/INFO]: [WorldEdit] Using com.sk89q.worldedit.bukkit.adapter.impl.Spigot_v1_8_R3 as the Bukkit adapter
+[19:36:45] [Server thread/INFO]: [Skript] Enabling Skript v2.2-dev27
+[19:36:46] [Server thread/INFO]: [Skript] Loaded a total of 20209 english aliases
+[19:36:46] [Server thread/INFO]: [Skript]  ~ created by & © Peter Güttinger aka Njol ~
+[19:36:46] [Server thread/INFO]: [PermissionsEx] Enabling PermissionsEx v1.23.4
+[19:36:46] [Server thread/INFO]: [PermissionsEx] Initializing file backend
+[19:36:46] [Server thread/INFO]: [PermissionsEx] Permissions file successfully reloaded
+[19:36:46] [Server thread/INFO]: WEPIF: PermissionsEx detected! Using PermissionsEx for permissions.
+[19:36:46] [Server thread/INFO]: [Vault][Permission] PermissionsEx hooked.
+[19:36:46] [Server thread/INFO]: [Vault][Chat] PermissionsEx_Chat hooked.
+[19:36:46] [Server thread/INFO]: [AnimatedFrames] Enabling AnimatedFrames v4.5.0-SNAPSHOT
+[19:36:46] [Server thread/WARN]: [AnimatedFrames] **************************************************
+[19:36:46] [Server thread/WARN]: [AnimatedFrames]   
+[19:36:46] [Server thread/WARN]: [AnimatedFrames]          This plugin depends on MapManager        
+[19:36:46] [Server thread/WARN]: [AnimatedFrames]              https://r.spiget.org/19198            
+[19:36:46] [Server thread/WARN]: [AnimatedFrames]   
+[19:36:46] [Server thread/WARN]: [AnimatedFrames] **************************************************
+[19:36:46] [Server thread/INFO]: [AnimatedFrames] Disabling AnimatedFrames v4.5.0-SNAPSHOT
+[19:36:46] [Server thread/INFO]: [SkQuery] Enabling SkQuery v3.6.0-Lime
+[19:36:46] [Server thread/INFO]: [skQuery] Snooping enabled from com.w00tmast3r.skquery.SkQuery
+[19:36:46] [Server thread/INFO]: [skQuery] Locating classes from SkQuery...
+[19:36:46] [Server thread/INFO]: [skQuery] Finished snooping of SkQuery with 148 classes.
+[19:36:46] [Server thread/INFO]: [skQuery] Beginning to process a total of 148 from SkQuery
+[19:36:46] [Server thread/INFO]: [skQuery] Out of 148 classes, 144 classes were loaded from SkQuery
+[19:36:46] [Server thread/INFO]: [ViaVersion] Enabling ViaVersion v1.3.0
+[19:36:46] [Server thread/INFO]: [NametagEdit] Enabling NametagEdit v4.2.0
+[19:36:46] [Server thread/INFO]: [NametagEdit] Found PermissionsEx! Hooking in.
+[19:36:47] [Server thread/INFO]: [Multiverse-Core] Enabling Multiverse-Core v2.5.0-b727
+[19:36:47] [Server thread/INFO]: -------- World Settings For [1] --------
+[19:36:47] [Server thread/INFO]: Item Merge Radius: 5.5
+[19:36:47] [Server thread/INFO]: Item Despawn Rate: 1200
+[19:36:47] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[19:36:47] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[19:36:47] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[19:36:47] [Server thread/INFO]: View Distance: 4
+[19:36:47] [Server thread/INFO]: Experience Merge Radius: 7.0
+[19:36:47] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[19:36:47] [Server thread/INFO]: Clear tick list: false
+[19:36:47] [Server thread/INFO]: Mob Spawn Range: 4
+[19:36:47] [Server thread/INFO]: Anti X-Ray: true
+[19:36:47] [Server thread/INFO]: 	Engine Mode: 1
+[19:36:47] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[19:36:47] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[19:36:47] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[19:36:47] [Server thread/INFO]: Cane Growth Modifier: 100%
+[19:36:47] [Server thread/INFO]: Melon Growth Modifier: 100%
+[19:36:47] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[19:36:47] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[19:36:47] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[19:36:47] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[19:36:47] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[19:36:47] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[19:36:47] [Server thread/INFO]: Sending up to 10 chunks per packet
+[19:36:47] [Server thread/INFO]: Max TNT Explosions: 100
+[19:36:47] [Server thread/INFO]: Entity Activation Range: An 6 / Mo 8 / Mi 2
+[19:36:47] [Server thread/INFO]: Random Lighting Updates: false
+[19:36:47] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[19:36:47] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[19:36:47] [Server thread/INFO]: Structure Info Saving: true
+[19:36:47] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[19:36:47] [Server thread/INFO]: Max Entity Collisions: 1
+[19:36:47] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[19:36:47] [Server thread/INFO]: Preparing start region for level 1 (Seed: 0)
+[19:36:47] [Server thread/INFO]: -------- World Settings For [2] --------
+[19:36:47] [Server thread/INFO]: Item Merge Radius: 5.5
+[19:36:47] [Server thread/INFO]: Item Despawn Rate: 1200
+[19:36:47] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[19:36:47] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[19:36:47] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[19:36:47] [Server thread/INFO]: View Distance: 4
+[19:36:47] [Server thread/INFO]: Experience Merge Radius: 7.0
+[19:36:47] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[19:36:47] [Server thread/INFO]: Clear tick list: false
+[19:36:47] [Server thread/INFO]: Mob Spawn Range: 4
+[19:36:47] [Server thread/INFO]: Anti X-Ray: true
+[19:36:47] [Server thread/INFO]: 	Engine Mode: 1
+[19:36:47] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[19:36:47] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[19:36:47] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[19:36:47] [Server thread/INFO]: Cane Growth Modifier: 100%
+[19:36:47] [Server thread/INFO]: Melon Growth Modifier: 100%
+[19:36:47] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[19:36:47] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[19:36:47] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[19:36:47] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[19:36:47] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[19:36:47] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[19:36:47] [Server thread/INFO]: Sending up to 10 chunks per packet
+[19:36:47] [Server thread/INFO]: Max TNT Explosions: 100
+[19:36:47] [Server thread/INFO]: Entity Activation Range: An 6 / Mo 8 / Mi 2
+[19:36:47] [Server thread/INFO]: Random Lighting Updates: false
+[19:36:47] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[19:36:47] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[19:36:47] [Server thread/INFO]: Structure Info Saving: true
+[19:36:47] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[19:36:47] [Server thread/INFO]: Max Entity Collisions: 1
+[19:36:47] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[19:36:47] [Server thread/INFO]: Preparing start region for level 2 (Seed: 0)
+[19:36:47] [Server thread/INFO]: -------- World Settings For [3] --------
+[19:36:47] [Server thread/INFO]: Item Merge Radius: 5.5
+[19:36:47] [Server thread/INFO]: Item Despawn Rate: 1200
+[19:36:47] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[19:36:47] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[19:36:47] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[19:36:47] [Server thread/INFO]: View Distance: 4
+[19:36:47] [Server thread/INFO]: Experience Merge Radius: 7.0
+[19:36:47] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[19:36:47] [Server thread/INFO]: Clear tick list: false
+[19:36:47] [Server thread/INFO]: Mob Spawn Range: 4
+[19:36:47] [Server thread/INFO]: Anti X-Ray: true
+[19:36:47] [Server thread/INFO]: 	Engine Mode: 1
+[19:36:47] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[19:36:47] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[19:36:47] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[19:36:47] [Server thread/INFO]: Cane Growth Modifier: 100%
+[19:36:47] [Server thread/INFO]: Melon Growth Modifier: 100%
+[19:36:47] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[19:36:47] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[19:36:47] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[19:36:47] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[19:36:47] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[19:36:47] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[19:36:47] [Server thread/INFO]: Sending up to 10 chunks per packet
+[19:36:47] [Server thread/INFO]: Max TNT Explosions: 100
+[19:36:47] [Server thread/INFO]: Entity Activation Range: An 6 / Mo 8 / Mi 2
+[19:36:47] [Server thread/INFO]: Random Lighting Updates: false
+[19:36:47] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[19:36:47] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[19:36:47] [Server thread/INFO]: Structure Info Saving: true
+[19:36:47] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[19:36:47] [Server thread/INFO]: Max Entity Collisions: 1
+[19:36:47] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[19:36:47] [Server thread/INFO]: Preparing start region for level 3 (Seed: 0)
+[19:36:47] [Server thread/INFO]: -------- World Settings For [4] --------
+[19:36:47] [Server thread/INFO]: Item Merge Radius: 5.5
+[19:36:47] [Server thread/INFO]: Item Despawn Rate: 1200
+[19:36:47] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[19:36:47] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[19:36:47] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[19:36:47] [Server thread/INFO]: View Distance: 4
+[19:36:47] [Server thread/INFO]: Experience Merge Radius: 7.0
+[19:36:47] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[19:36:47] [Server thread/INFO]: Clear tick list: false
+[19:36:47] [Server thread/INFO]: Mob Spawn Range: 4
+[19:36:47] [Server thread/INFO]: Anti X-Ray: true
+[19:36:47] [Server thread/INFO]: 	Engine Mode: 1
+[19:36:47] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[19:36:47] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[19:36:47] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[19:36:47] [Server thread/INFO]: Cane Growth Modifier: 100%
+[19:36:47] [Server thread/INFO]: Melon Growth Modifier: 100%
+[19:36:47] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[19:36:47] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[19:36:47] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[19:36:47] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[19:36:47] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[19:36:47] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[19:36:47] [Server thread/INFO]: Sending up to 10 chunks per packet
+[19:36:47] [Server thread/INFO]: Max TNT Explosions: 100
+[19:36:47] [Server thread/INFO]: Entity Activation Range: An 6 / Mo 8 / Mi 2
+[19:36:47] [Server thread/INFO]: Random Lighting Updates: false
+[19:36:47] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[19:36:47] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[19:36:47] [Server thread/INFO]: Structure Info Saving: true
+[19:36:47] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[19:36:47] [Server thread/INFO]: Max Entity Collisions: 1
+[19:36:47] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[19:36:47] [Server thread/INFO]: Preparing start region for level 4 (Seed: 0)
+[19:36:47] [Server thread/INFO]: -------- World Settings For [5] --------
+[19:36:47] [Server thread/INFO]: Item Merge Radius: 5.5
+[19:36:47] [Server thread/INFO]: Item Despawn Rate: 1200
+[19:36:47] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[19:36:47] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[19:36:47] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[19:36:47] [Server thread/INFO]: View Distance: 4
+[19:36:47] [Server thread/INFO]: Experience Merge Radius: 7.0
+[19:36:47] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[19:36:47] [Server thread/INFO]: Clear tick list: false
+[19:36:47] [Server thread/INFO]: Mob Spawn Range: 4
+[19:36:47] [Server thread/INFO]: Anti X-Ray: true
+[19:36:47] [Server thread/INFO]: 	Engine Mode: 1
+[19:36:47] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[19:36:47] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[19:36:47] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[19:36:47] [Server thread/INFO]: Cane Growth Modifier: 100%
+[19:36:47] [Server thread/INFO]: Melon Growth Modifier: 100%
+[19:36:47] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[19:36:47] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[19:36:47] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[19:36:47] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[19:36:47] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[19:36:47] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[19:36:47] [Server thread/INFO]: Sending up to 10 chunks per packet
+[19:36:47] [Server thread/INFO]: Max TNT Explosions: 100
+[19:36:47] [Server thread/INFO]: Entity Activation Range: An 6 / Mo 8 / Mi 2
+[19:36:47] [Server thread/INFO]: Random Lighting Updates: false
+[19:36:47] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[19:36:47] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[19:36:47] [Server thread/INFO]: Structure Info Saving: true
+[19:36:47] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[19:36:47] [Server thread/INFO]: Max Entity Collisions: 1
+[19:36:47] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[19:36:47] [Server thread/INFO]: Preparing start region for level 5 (Seed: 0)
+[19:36:48] [Server thread/INFO]: -------- World Settings For [6] --------
+[19:36:48] [Server thread/INFO]: Item Merge Radius: 5.5
+[19:36:48] [Server thread/INFO]: Item Despawn Rate: 1200
+[19:36:48] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[19:36:48] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[19:36:48] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[19:36:48] [Server thread/INFO]: View Distance: 4
+[19:36:48] [Server thread/INFO]: Experience Merge Radius: 7.0
+[19:36:48] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[19:36:48] [Server thread/INFO]: Clear tick list: false
+[19:36:48] [Server thread/INFO]: Mob Spawn Range: 4
+[19:36:48] [Server thread/INFO]: Anti X-Ray: true
+[19:36:48] [Server thread/INFO]: 	Engine Mode: 1
+[19:36:48] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[19:36:48] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[19:36:48] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[19:36:48] [Server thread/INFO]: Cane Growth Modifier: 100%
+[19:36:48] [Server thread/INFO]: Melon Growth Modifier: 100%
+[19:36:48] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[19:36:48] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[19:36:48] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[19:36:48] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[19:36:48] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[19:36:48] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[19:36:48] [Server thread/INFO]: Sending up to 10 chunks per packet
+[19:36:48] [Server thread/INFO]: Max TNT Explosions: 100
+[19:36:48] [Server thread/INFO]: Entity Activation Range: An 6 / Mo 8 / Mi 2
+[19:36:48] [Server thread/INFO]: Random Lighting Updates: false
+[19:36:48] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[19:36:48] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[19:36:48] [Server thread/INFO]: Structure Info Saving: true
+[19:36:48] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[19:36:48] [Server thread/INFO]: Max Entity Collisions: 1
+[19:36:48] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[19:36:48] [Server thread/INFO]: Preparing start region for level 6 (Seed: 0)
+[19:36:48] [Server thread/INFO]: -------- World Settings For [7] --------
+[19:36:48] [Server thread/INFO]: Item Merge Radius: 5.5
+[19:36:48] [Server thread/INFO]: Item Despawn Rate: 1200
+[19:36:48] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[19:36:48] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[19:36:48] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[19:36:48] [Server thread/INFO]: View Distance: 4
+[19:36:48] [Server thread/INFO]: Experience Merge Radius: 7.0
+[19:36:48] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[19:36:48] [Server thread/INFO]: Clear tick list: false
+[19:36:48] [Server thread/INFO]: Mob Spawn Range: 4
+[19:36:48] [Server thread/INFO]: Anti X-Ray: true
+[19:36:48] [Server thread/INFO]: 	Engine Mode: 1
+[19:36:48] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[19:36:48] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[19:36:48] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[19:36:48] [Server thread/INFO]: Cane Growth Modifier: 100%
+[19:36:48] [Server thread/INFO]: Melon Growth Modifier: 100%
+[19:36:48] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[19:36:48] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[19:36:48] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[19:36:48] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[19:36:48] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[19:36:48] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[19:36:48] [Server thread/INFO]: Sending up to 10 chunks per packet
+[19:36:48] [Server thread/INFO]: Max TNT Explosions: 100
+[19:36:48] [Server thread/INFO]: Entity Activation Range: An 6 / Mo 8 / Mi 2
+[19:36:48] [Server thread/INFO]: Random Lighting Updates: false
+[19:36:48] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[19:36:48] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[19:36:48] [Server thread/INFO]: Structure Info Saving: true
+[19:36:48] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[19:36:48] [Server thread/INFO]: Max Entity Collisions: 1
+[19:36:48] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[19:36:48] [Server thread/INFO]: Preparing start region for level 7 (Seed: 0)
+[19:36:48] [Server thread/INFO]: -------- World Settings For [8] --------
+[19:36:48] [Server thread/INFO]: Item Merge Radius: 5.5
+[19:36:48] [Server thread/INFO]: Item Despawn Rate: 1200
+[19:36:48] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[19:36:48] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[19:36:48] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[19:36:48] [Server thread/INFO]: View Distance: 4
+[19:36:48] [Server thread/INFO]: Experience Merge Radius: 7.0
+[19:36:48] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[19:36:48] [Server thread/INFO]: Clear tick list: false
+[19:36:48] [Server thread/INFO]: Mob Spawn Range: 4
+[19:36:48] [Server thread/INFO]: Anti X-Ray: true
+[19:36:48] [Server thread/INFO]: 	Engine Mode: 1
+[19:36:48] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[19:36:48] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[19:36:48] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[19:36:48] [Server thread/INFO]: Cane Growth Modifier: 100%
+[19:36:48] [Server thread/INFO]: Melon Growth Modifier: 100%
+[19:36:48] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[19:36:48] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[19:36:48] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[19:36:48] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[19:36:48] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[19:36:48] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[19:36:48] [Server thread/INFO]: Sending up to 10 chunks per packet
+[19:36:48] [Server thread/INFO]: Max TNT Explosions: 100
+[19:36:48] [Server thread/INFO]: Entity Activation Range: An 6 / Mo 8 / Mi 2
+[19:36:48] [Server thread/INFO]: Random Lighting Updates: false
+[19:36:48] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[19:36:48] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[19:36:48] [Server thread/INFO]: Structure Info Saving: true
+[19:36:48] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[19:36:48] [Server thread/INFO]: Max Entity Collisions: 1
+[19:36:48] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[19:36:48] [Server thread/INFO]: Preparing start region for level 8 (Seed: 0)
+[19:36:48] [Server thread/INFO]: -------- World Settings For [9] --------
+[19:36:48] [Server thread/INFO]: Item Merge Radius: 5.5
+[19:36:48] [Server thread/INFO]: Item Despawn Rate: 1200
+[19:36:48] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[19:36:48] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[19:36:48] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[19:36:48] [Server thread/INFO]: View Distance: 4
+[19:36:48] [Server thread/INFO]: Experience Merge Radius: 7.0
+[19:36:48] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[19:36:48] [Server thread/INFO]: Clear tick list: false
+[19:36:48] [Server thread/INFO]: Mob Spawn Range: 4
+[19:36:48] [Server thread/INFO]: Anti X-Ray: true
+[19:36:48] [Server thread/INFO]: 	Engine Mode: 1
+[19:36:48] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[19:36:48] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[19:36:48] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[19:36:48] [Server thread/INFO]: Cane Growth Modifier: 100%
+[19:36:48] [Server thread/INFO]: Melon Growth Modifier: 100%
+[19:36:48] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[19:36:48] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[19:36:48] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[19:36:48] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[19:36:48] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[19:36:48] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[19:36:48] [Server thread/INFO]: Sending up to 10 chunks per packet
+[19:36:48] [Server thread/INFO]: Max TNT Explosions: 100
+[19:36:48] [Server thread/INFO]: Entity Activation Range: An 6 / Mo 8 / Mi 2
+[19:36:48] [Server thread/INFO]: Random Lighting Updates: false
+[19:36:48] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[19:36:48] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[19:36:48] [Server thread/INFO]: Structure Info Saving: true
+[19:36:48] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[19:36:48] [Server thread/INFO]: Max Entity Collisions: 1
+[19:36:48] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[19:36:48] [Server thread/INFO]: Preparing start region for level 9 (Seed: 0)
+[19:36:48] [Server thread/INFO]: [Multiverse-Core] 10 - World(s) loaded.
+[19:36:48] [Server thread/INFO]: [Multiverse-Core] Version 2.5.0-b727 (API v20) Enabled - By Rigby, fernferret, lithium3141, main-- and dumptruckman
+[19:36:48] [Server thread/INFO]: [VoidSpawn] Enabling VoidSpawn v1.16.1
+[19:36:48] [Server thread/INFO]: [0;36;22m[[0;35;1mVoidSpawn[0;36;22m] [m[0;33;1mNo SkyBlock plugins found, disabling island mode support.[m
+[19:36:49] [Server thread/INFO]: [0;36;22m[[0;35;1mVoidSpawn[0;36;22m] [m[0;33;1mv1.16.1 by EnderCrest enabled[m
+[19:36:49] [Server thread/INFO]: [WorldGuard] Enabling WorldGuard v6.2.1-SNAPSHOT;1703-85693b9
+[19:36:49] [Server thread/INFO]: [WorldGuard] (world) TNT ignition is PERMITTED.
+[19:36:49] [Server thread/INFO]: [WorldGuard] (world) Lighters are PERMITTED.
+[19:36:49] [Server thread/INFO]: [WorldGuard] (world) Lava fire is blocked.
+[19:36:49] [Server thread/INFO]: [WorldGuard] (world) Fire spread is UNRESTRICTED.
+[19:36:49] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world'
+[19:36:49] [Server thread/INFO]: [WorldGuard] (1) TNT ignition is PERMITTED.
+[19:36:49] [Server thread/INFO]: [WorldGuard] (1) Lighters are PERMITTED.
+[19:36:49] [Server thread/INFO]: [WorldGuard] (1) Lava fire is blocked.
+[19:36:49] [Server thread/INFO]: [WorldGuard] (1) Fire spread is UNRESTRICTED.
+[19:36:49] [Server thread/INFO]: [WorldGuard] Loaded configuration for world '1'
+[19:36:49] [Server thread/INFO]: [WorldGuard] (2) TNT ignition is PERMITTED.
+[19:36:49] [Server thread/INFO]: [WorldGuard] (2) Lighters are PERMITTED.
+[19:36:49] [Server thread/INFO]: [WorldGuard] (2) Lava fire is blocked.
+[19:36:49] [Server thread/INFO]: [WorldGuard] (2) Fire spread is UNRESTRICTED.
+[19:36:49] [Server thread/INFO]: [WorldGuard] Loaded configuration for world '2'
+[19:36:49] [Server thread/INFO]: [WorldGuard] (3) TNT ignition is PERMITTED.
+[19:36:49] [Server thread/INFO]: [WorldGuard] (3) Lighters are PERMITTED.
+[19:36:49] [Server thread/INFO]: [WorldGuard] (3) Lava fire is blocked.
+[19:36:49] [Server thread/INFO]: [WorldGuard] (3) Fire spread is UNRESTRICTED.
+[19:36:49] [Server thread/INFO]: [WorldGuard] Loaded configuration for world '3'
+[19:36:49] [Server thread/INFO]: [WorldGuard] (4) TNT ignition is PERMITTED.
+[19:36:49] [Server thread/INFO]: [WorldGuard] (4) Lighters are PERMITTED.
+[19:36:49] [Server thread/INFO]: [WorldGuard] (4) Lava fire is blocked.
+[19:36:49] [Server thread/INFO]: [WorldGuard] (4) Fire spread is UNRESTRICTED.
+[19:36:49] [Server thread/INFO]: [WorldGuard] Loaded configuration for world '4'
+[19:36:49] [Server thread/INFO]: [WorldGuard] (5) TNT ignition is PERMITTED.
+[19:36:49] [Server thread/INFO]: [WorldGuard] (5) Lighters are PERMITTED.
+[19:36:49] [Server thread/INFO]: [WorldGuard] (5) Lava fire is blocked.
+[19:36:49] [Server thread/INFO]: [WorldGuard] (5) Fire spread is UNRESTRICTED.
+[19:36:49] [Server thread/INFO]: [WorldGuard] Loaded configuration for world '5'
+[19:36:49] [Server thread/INFO]: [WorldGuard] (6) TNT ignition is PERMITTED.
+[19:36:49] [Server thread/INFO]: [WorldGuard] (6) Lighters are PERMITTED.
+[19:36:49] [Server thread/INFO]: [WorldGuard] (6) Lava fire is blocked.
+[19:36:49] [Server thread/INFO]: [WorldGuard] (6) Fire spread is UNRESTRICTED.
+[19:36:49] [Server thread/INFO]: [WorldGuard] Loaded configuration for world '6'
+[19:36:49] [Server thread/INFO]: [WorldGuard] (7) TNT ignition is PERMITTED.
+[19:36:49] [Server thread/INFO]: [WorldGuard] (7) Lighters are PERMITTED.
+[19:36:49] [Server thread/INFO]: [WorldGuard] (7) Lava fire is blocked.
+[19:36:49] [Server thread/INFO]: [WorldGuard] (7) Fire spread is UNRESTRICTED.
+[19:36:49] [Server thread/INFO]: [WorldGuard] Loaded configuration for world '7'
+[19:36:49] [Server thread/INFO]: [WorldGuard] (8) TNT ignition is PERMITTED.
+[19:36:49] [Server thread/INFO]: [WorldGuard] (8) Lighters are PERMITTED.
+[19:36:49] [Server thread/INFO]: [WorldGuard] (8) Lava fire is blocked.
+[19:36:49] [Server thread/INFO]: [WorldGuard] (8) Fire spread is UNRESTRICTED.
+[19:36:49] [Server thread/INFO]: [WorldGuard] Loaded configuration for world '8'
+[19:36:49] [Server thread/INFO]: [WorldGuard] (9) TNT ignition is PERMITTED.
+[19:36:49] [Server thread/INFO]: [WorldGuard] (9) Lighters are PERMITTED.
+[19:36:49] [Server thread/INFO]: [WorldGuard] (9) Lava fire is blocked.
+[19:36:49] [Server thread/INFO]: [WorldGuard] (9) Fire spread is UNRESTRICTED.
+[19:36:49] [Server thread/INFO]: [WorldGuard] Loaded configuration for world '9'
+[19:36:49] [Server thread/INFO]: [WorldGuard] Loading region data...
+[19:36:50] [Server thread/INFO]: [Citizens] Enabling Citizens v2.0.16-SNAPSHOT (build 1267)
+[19:36:50] [Server thread/INFO]: [SkinsRestorer] Enabling SkinsRestorer v13.3
+[19:36:50] [Server thread/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [0;32;1mDetected Minecraft [0;33;1mv1_8_R3[0;32;1m, using [0;33;1mUniversalSkinFactory[0;32;1m.[m
+[19:36:50] [Server thread/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [0;32;1mDetected [0;33;1mMultiverse-Core[0;32;1m! Using it for dimensions.[m
+[19:36:50] [Server thread/INFO]: [skRayFall] Enabling skRayFall v1.9.12
+[19:36:50] [Server thread/INFO]: [skRayFall] Yay! You are running skRayFall 1.9.12!
+[19:36:50] [Server thread/INFO]: [skRayFall] Nathan and Lewis <3 you.
+[19:36:50] [Server thread/INFO]: [skRayFall] Cooking Bacon...
+[19:36:50] [Server thread/INFO]: [skRayFall] Getting more bacon for the army of citizens...
+[19:36:50] [Server thread/INFO]: [skRayFall] Got bacon for the EffectLib partical ninjas!
+[19:36:50] [Server thread/INFO]: [skRayFall] No Votifier Found! *Checks oven for finished bacon*
+[19:36:50] [Server thread/INFO]: [skRayFall] Enabling general 1.8+ bacon!
+[19:36:50] [Server thread/INFO]: [skRayFall] Getting the extra special 1.8.4 - 1.8.8 bacon!
+[19:36:50] [Server thread/INFO]: [skRayFall] Bacon is ready!
+[19:36:50] [Server thread/INFO]: [Essentials] Enabling Essentials v2.0.1-b612
+[19:36:50] [Server thread/INFO]: Attempting to convert old kits in config.yml to new kits.yml
+[19:36:50] [Server thread/INFO]: No kits found to migrate.
+[19:36:50] [Server thread/INFO]: [Essentials] Using 1.8.3+ BlockStateMeta provider as mob spawner provider.
+[19:36:50] [Server thread/INFO]: [Essentials] Using legacy item data provider as spawn egg provider.
+[19:36:50] [Server thread/INFO]: [Essentials] Using legacy potion meta provider as potion meta provider.
+[19:36:50] [Server thread/INFO]: Using locale es_ES
+[19:36:50] [Server thread/INFO]: [Essentials] Using Spigot 1.7.10+ ServerListPingEvent iterator
+[19:36:50] [Server thread/INFO]: [Essentials] Starting Metrics. Opt-out using the global bStats config.
+[19:36:50] [Server thread/INFO]: [Vault][Economy] Essentials Economy hooked.
+[19:36:50] [Server thread/INFO]: [Essentials] Using Vault based permissions (PermissionsEx)
+[19:36:50] [Server thread/INFO]: [UltraCosmetics] Enabling UltraCosmetics v2.4.9
+[19:36:50] [Server thread/INFO]: 06/23/2018 - UltraCosmetics [INFO]: -------------------------------------------------------------------
+[19:36:50] [Server thread/INFO]: 06/23/2018 - UltraCosmetics [INFO]: UltraCosmetics v2.4.9 is loading... (server: 1.8.8)
+[19:36:50] [Server thread/INFO]: 06/23/2018 - UltraCosmetics [INFO]: Thanks for downloading it!
+[19:36:50] [Server thread/INFO]: 06/23/2018 - UltraCosmetics [INFO]: Plugin by iSach.
+[19:36:50] [Server thread/INFO]: 06/23/2018 - UltraCosmetics [INFO]: Link: http://bit.ly/UltraCosmetics
+[19:36:51] [Server thread/INFO]: 06/23/2018 - UltraCosmetics [INFO]: Initializing module v1_8_R3
+[19:36:51] [Server thread/INFO]: 06/23/2018 - UltraCosmetics [INFO]: Module initialized
+[19:36:51] [Server thread/INFO]: 06/23/2018 - UltraCosmetics [INFO]: 
+[19:36:51] [Server thread/INFO]: 06/23/2018 - UltraCosmetics [INFO]: Morphs require Lib's Disguises!
+[19:36:51] [Server thread/INFO]: 06/23/2018 - UltraCosmetics [INFO]: 
+[19:36:51] [Server thread/INFO]: 06/23/2018 - UltraCosmetics [INFO]: Morphs disabled.
+[19:36:51] [Server thread/INFO]: 06/23/2018 - UltraCosmetics [INFO]: 
+[19:36:52] [Server thread/INFO]: [UltraCosmetics] Failed to check for an update on spigot. 
+[19:36:52] [Server thread/INFO]: 06/23/2018 - UltraCosmetics [INFO]: UltraCosmetics successfully finished loading and is now enabled!
+[19:36:52] [Server thread/INFO]: 06/23/2018 - UltraCosmetics [INFO]: -------------------------------------------------------------------
+[19:36:52] [Server thread/INFO]: [EssentialsChat] Enabling EssentialsChat v2.0.1-b612
+[19:36:52] [Server thread/INFO]: [HideAndCustomPlugins] Enabling HideAndCustomPlugins v1.8
+[19:36:52] [Server thread/INFO]: [HideAndCustomPlugins] Version: 1.8 Metrics started: http://mcstats.org/plugin/HideAndCustomPlugins
+[19:36:52] [Server thread/INFO]: [HideAndCustomPlugins] Version: 1.8 Successfully reloaded config.yml
+[19:36:52] [Server thread/INFO]: [HideAndCustomPlugins] Version: 1.8 Plugin has been activated successfully.
+[19:36:52] [Server thread/INFO]: [Skellett] Enabling Skellett v1.9.6
+[19:36:53] [Server thread/INFO]: [0;30;1m[[0;32;1mSkellett[0;30;1m] [0;33;1mRegistered [0;32;1m17 [0;33;1mEffects, [0;32;1m4[0;33;1m Conditions, [0;32;1m28[0;33;1m Expressions and [0;32;1m22[0;33;1m Events[m
+[19:36:53] [Server thread/INFO]: [0;30;1m[[0;32;1mSkellett[0;30;1m] [0;33;1m[0;31;1mFailed to check for an update on spigot[m
+[19:36:53] [Server thread/INFO]: [0;30;1m[[0;32;1mSkellett[0;30;1m] [0;33;1m[0;32;1mHas been enabled![m
+[19:36:53] [Server thread/INFO]: [TuSKe] Enabling TuSKe v1.8.1
+[19:36:53] [Server thread/INFO]: [TuSKe]  
+[19:36:53] [Server thread/INFO]: [TuSKe] 
+[19:36:53] [Server thread/INFO]: [TuSKe] 
+[19:36:53] [Server thread/INFO]: [TuSKe]  
+[19:36:53] [Server thread/INFO]: [TuSKe] Loaded 8 events, 12 conditions, 20 effects, 61 expressions and 0 types. Have fun!
+[19:36:53] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[19:36:53] [Server thread/INFO]: Done (9,932s)! For help, type "help" or "?"
+[19:36:53] [Server thread/INFO]: Using default channel type
+[19:36:54] [Server thread/INFO]: [Skript] Loading variables...
+[19:36:54] [Server thread/INFO]: [Skript] Loaded 214 variables in 0.0 seconds
+[19:36:56] [Server thread/INFO]: [Skript] All scripts loaded without errors.
+[19:36:56] [Server thread/INFO]: [Skript] Loaded 2 scripts with a total of 26 triggers and 1 command in 2.47 seconds
+[19:36:56] [Server thread/INFO]: [Skript] Finished loading.
+[19:36:56] [Server thread/INFO]: [ViaVersion] ViaVersion detected server version: 1.8.x(47)
+[19:36:57] [Server thread/INFO]: [Citizens] Cargando a 1 NPCs.
+[19:36:57] [Server thread/INFO]: [0;37;22m[21m--------------------------------------------[m
+[19:36:57] [Server thread/INFO]:  [m
+[19:36:57] [Server thread/INFO]: [0;33;22m[21mTHE BRIDGE [0;30;1m[21m- [0;37;22m [0;32;1mLoading [0;33;1mv.0.0.1[0;32;1m...[m
+[19:36:57] [Server thread/INFO]: [0;33;22m[21mTHE BRIDGE [0;30;1m[21m- [0;37;22m [0;32;1m[21mPlugin loaded![m
+[19:36:57] [Server thread/INFO]:  [m
+[19:36:57] [Server thread/INFO]: [0;37;22m[21m--------------------------------------------[m
+[19:36:57] [Craft Scheduler Thread - 7/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [0;32;1m----------------------------------------------[m
+[19:36:57] [Craft Scheduler Thread - 7/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [0;32;1m    +===============+[m
+[19:36:57] [Craft Scheduler Thread - 7/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [0;32;1m    | SkinsRestorer |[m
+[19:36:57] [Craft Scheduler Thread - 7/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [0;32;1m    |---------------|[m
+[19:36:57] [Craft Scheduler Thread - 7/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [0;32;1m    |  [0;33;1mBungee Mode[0;32;1m  |[m
+[19:36:57] [Craft Scheduler Thread - 7/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [0;32;1m    +===============+[m
+[19:36:57] [Craft Scheduler Thread - 7/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [0;32;1m----------------------------------------------[m
+[19:36:57] [Craft Scheduler Thread - 7/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [0;36;1m    Current version: [0;32;1m13.3[m
+[19:36:57] [Craft Scheduler Thread - 7/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [0;32;1m    This is the latest version![m
+[19:36:57] [Craft Scheduler Thread - 7/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [0;32;1m----------------------------------------------[m
+[19:47:39] [Thread-18/INFO]: UUID of player ElTuerkas_OL is b42a1449-42f2-4d89-b8c3-a050dd128dd5
+[19:47:39] [Server thread/INFO]: ElTuerkas_OL[/127.0.0.1:51450] logged in with entity id 4 at ([world]2.7364896807849863, 100.0, 1.5169440871809097)
+[19:52:26] [Server thread/INFO]: ElTuerkas_OL lost connection: Disconnected

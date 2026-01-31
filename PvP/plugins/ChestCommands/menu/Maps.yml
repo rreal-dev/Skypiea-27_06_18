@@ -1,0 +1,92 @@
+######################
+
+#+                  +#
+
+#   MENU SETTINGS    #
+
+#+                  +#
+
+######################
+
+
+
+menu-settings:
+
+
+
+  # name - appears as the title - REQUIRED
+
+  name: '&aSelector de mapas'
+
+
+
+  # rows - the number of rows of the chest - REQUIRED
+
+  rows: 1
+
+
+
+  # command - OPTIONAL (you can remove this or set it to '')
+
+  # Bind multiple commands using ; (command: 'menu; m; me')
+
+  command: 'Maps'
+
+
+
+  # auto-refresh - OPTIONAL
+
+  # How frequently the menu will be refreshed, in seconds.
+
+  # Useful if you have variables in items' descriptions.
+
+  auto-refresh: 5
+
+
+
+  # This command command will be execute when the menu is opened.
+
+  # Supports all the icon command types.
+
+  open-action: 'sound: note pling'
+
+
+
+  # open-with-item - OPTIONAL
+
+  # The menu will open only right-clicking with orange wool [35:1]
+
+  open-with-item:
+
+    id: 
+
+    left-click: false
+
+    right-click: true
+
+
+
+
+
+######################
+
+#+                  +#
+
+#       ITEMS        #
+
+#+                  +#
+
+######################
+
+
+
+Blossom:
+  COMMAND: 'ffa join Space'
+  NAME: '&e&lFree For All - Normal'
+  LORE:
+    - '&7Server: &6game_1638'
+    - '&7Map: &6Space(wings)'
+    - '&7Online: {online}'    
+  ID: firework
+  POSITION-X: 1
+  POSITION-Y: 1

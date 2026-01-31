@@ -1,0 +1,21 @@
+lastAccountName: x0rganoO
+timestamps:
+  login: 1503166076021
+  logout: 1503167419818
+ipAddress: 127.0.0.1
+logoutlocation:
+  world: Skywars
+  x: 998.9819168919956
+  y: 66.49886657426869
+  z: 13.872739831847852
+  yaw: 5.0535035
+  pitch: 11.587795
+money: '0.0'
+lastlocation:
+  world: Skywars
+  x: 993.6285044124329
+  y: 65.0
+  z: -2.1170414918075315
+  yaw: -277.2862
+  pitch: -3.0912175
+afk: false

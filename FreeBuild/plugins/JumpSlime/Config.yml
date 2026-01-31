@@ -1,0 +1,7 @@
+Jump:
+  Multiply: 9.0
+  Up: 2.0
+World: 'Skywars'
+Enable:
+  '1': true
+  '2': false

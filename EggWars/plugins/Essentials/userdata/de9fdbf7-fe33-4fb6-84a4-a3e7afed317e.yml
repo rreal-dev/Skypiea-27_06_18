@@ -1,0 +1,24 @@
+lastAccountName: xX_AlezSwagYT_Xx
+timestamps:
+  login: 1505698605012
+  logout: 1505698732024
+  kits:
+    firework: 1505084458421
+  lastteleport: 1505698604084
+ipAddress: 127.0.0.1
+afk: false
+logoutlocation:
+  world: Lobby
+  x: 1007.0910479619841
+  y: 31.49064323361055
+  z: 13.171119794187097
+  yaw: -231.19617
+  pitch: 13.5786295
+lastlocation:
+  world: Lobby
+  x: 1004.1722597213608
+  y: 29.0
+  z: 1.1998097856368442
+  yaw: 269.7072
+  pitch: 3.537837
+money: '50.0'

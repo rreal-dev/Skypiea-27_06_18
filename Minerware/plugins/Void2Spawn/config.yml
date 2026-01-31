@@ -1,0 +1,27 @@
+LowestLevel: -10
+ShowPermissionSet: false
+ShowConsoleMsg: false
+PermissionSet: '&6&l>> &bNo debes tener los suficientes permisos para esta accion!'
+ShowPermissionTp: true
+PermissionTp: '&6&l>> &bHey, ten cuidado estas cayendo al vacio!'
+Spawn: Lobby,-44,47,-19,359.95728,0
+Lobby:
+  useDefaults: false
+  allowVoidTP: true
+  LowestLevel: -5
+  Spawn: Lobby,-44,47,-19,359.95728,0
+Map1:
+  useDefaults: false
+  allowVoidTP: false
+  LowestLevel: -5
+  Spawn: Map1,-6,39,-11,0.0,0
+Map2:
+  useDefaults: false
+  allowVoidTP: false
+  LowestLevel: -5
+  Spawn: Map2,3990,10,19,0.0,0
+Map3:
+  useDefaults: false
+  allowVoidTP: false
+  LowestLevel: -5
+  Spawn: Map3,2011,12,42,0.0,0

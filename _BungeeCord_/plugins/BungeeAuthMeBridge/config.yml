@@ -1,0 +1,14 @@
+# List of servers which required to be authenticated
+serversList:
+  - AuthLobby
+  - AuthLobby2
+  - AuthLobby3
+  - AuthLobby4
+  - AuthLobby5
+  - AuthLobby6
+# List of commands allowed to be perform without being authenticated
+commandsWhitelist:
+  - /none
+# Kick all players who switch servers without being authenticated (plugin teleport)
+# Do not set this option to true unless you know what you're doing!
+serverSwitchRequiresAuth: false

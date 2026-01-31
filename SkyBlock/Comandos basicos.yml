@@ -1,0 +1,165 @@
+Comandos basicos
+================================
+PermissionsEx:
+
+Para darte rango
+/pex user <tunick> group set <turango>
+
+Para quitarle rango a alguien
+/pex user <nick> delete
+
+Para recargar permisos
+/pex reload
+
+================================
+Essentials:
+
+Para silenciar a un usuario
+/mute <nick> tiempo
+
+Para encarcelar a un usuario
+/jail nick <nombredelacarcel> <tiempo>
+
+Para espiar mensajes privados
+/socialspy
+
+Para kickear a un usuario (hecharlo)
+/kick <nick>
+
+Para banear a un usuario (no podra entrar otra vez)
+/ban <nick>
+
+Para banear a un usuario con todas sus cuentas
+/banip <nick>
+
+Para que nadie te pueda ver (te haces invisible para todos los users)
+/vanish
+
+Para mandar un broadcast
+/broadcast <mensaje>
+
+Para recargar configuraciones
+/essentials reload
+
+Para obtener kits (configure 4 kits para ti, puedes crear mas)
+/kit <nombre>
+
+Para ser intocable (el modo dios se desactiva en pvp)
+/god
+
+Destruccion masiva (si destruye todo)
+/nuke
+
+=================================
+Clear lag
+
+Para limpiar cosas en el piso
+/lagg clear
+
+Para descargar chunks (ayuda al rendimiento)
+/lagg unloadchunks
+
+Para ver el rendimiento del servidor
+/Lag
+
+==================================
+askyblock
+
+para recargar el plugin
+/asadmin reload
+
+para quitar los receteos a un usuario
+/asadmin clearreset <nick>
+
+==================================
+Citizens
+
+Para crear una estatua
+/npc create <nick>
+
+Para que los npc giren la cabeza
+/npc look
+
+==================================
+Holograpic displays
+
+Para poner un mensaje flotante
+/hd create <nombreholograma> <mensaje>
+
+Para quitar un mensaje
+/hd remove <nombreholograma>
+
+Para agregar una linea al mensaje
+/hd addline <nombreholograma> <mensaje>
+
+===================================
+
+animated frames
+
+Para crear un cartel con imagen
+/afcreate <nombre> <linkdetuimagen>
+puedes subir tu imagen a imgur o parecidos
+
+para quitar un cartel
+/afremove <nombre>
+
+nota: si el cartel se bugea es totalmente normal. se ajustara despues de un stop.
+
+===================================
+
+Plugins:
+
+action health: nos indica la salud de mobs y jugadores.
+animated frames: nos permite poner imagenes en item frames.
+animatedmenu: nos permite crear menus personalizados.
+animationlib: sin este plugin animatedmenu no sirve.
+askyblock: plugin para skyblock, editar con cuidado.
+auctionhouse: plugin de subastas /ah.
+authme: puedes quitarlo si tu servidor sera premium.
+citizens: nos permite crear npc´s.
+clearlag: limpiador de entidades, optimiza mejor tu servidor.
+comandnpc: nos permite asignar comandos a npc´s, 
+crazycrates: llaves para nuestro servidor /cc.
+customhelpmessage: menu de ayuda personalizado.
+duckhunt: minijuego en un mapa para usar /hunt.
+essentials: tpa, broadcast,kits un sin fin de utilidades.
+essentialsgeoip: nos permite saber de que pais son los jugadores.
+holographicdisplays: nos permite crear letras flotantes.
+jobs: trabajos para que ganen dinero nuestros jugadores.
+mapmanager: sin este plugin no funcionara animatedframes.
+massivecore: sin este plugin no sirve el plugin multiverse core
+messageannouncer: mensajes personalizados, cuidado al configurar
+multiverse core: plugin para crear mas mundos, super util.
+nopluginplus: los usuarios normales no podran ver los plugins.
+oldcombatmechanics: pvp 1.8, si quieres caracteristicas 1.12 quitalo
+permissionsex: rangos y permisos. configuralo a tu gusto!
+placeholderapi: necesario para messageannouncer.
+protocollib: funciona con skin restorer.
+protocolsupportstuff: compatibilidad con versiones 1.8, 1.7, 1.9, 1.11 si se desea un server completamente 1.12 quitalo.
+scoreboardplus: estadisticas, si desea que funcione muy bien, no ponga prefijos para rangos muy largos.
+shopchest: nos permite crear tiendas, los usuarios tambien podran.
+simpleapi: sin este plugin simplepets no sirve.
+simplepets: mascotas para nuestro servidor. asignadas por rango.
+skinsrestorer: nos permite cambiar nuestra skin, necesario si el servidor es no premium.
+tab: nuestro tab mas personalizado, se podran ver los rangos.
+titlemotd: mensaje de bienvenida personalizalo.
+vault: sirve para economia y otros plugins.
+worldedit: nos permite construir mas rapido altamente recomendado.
+worldguard: nos permite proteger zonas en nuestro servidor, viene protegidas todas las zonas.
+
+=================================================================================================
+
+Rangos:
+usuario
+yt
+vip
+elite
+ultimate
+mega
+yt+
+helper
+moderador
+moderadora
+constructor
+admin
+owner

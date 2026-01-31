@@ -1,0 +1,139 @@
+#BY UZUMAKI
+#- https://www.youtube.com/c/uzumaki
+
+
+
+
+
+on chat:
+	cancel event
+	broadcast "&8&l[&2%{points.%uuid of player%}%&8&l] %colored player's prefix% &7%player% &8» &7%message%"
+	
+command /setrank [<offline player>] [<text>]:
+	permission: staff.owner
+	permission message: &c&lSetRank &8> &7You Don't have permission!
+	trigger:
+		if arg-2 is not set:
+			send "&c&lSetRank &8> &7Use:"
+			send "&c/setrank &7<player> <rank>"
+		if arg-2 is set:
+			execute console command "pex user %arg-1% group set %arg-2%"
+			send "&c&lSetRank &7%arg-1% Is now a %arg-2%"
+			send "&c&lSetRank &7Your rank is now %arg-2%!" to arg 1	
+
+
+command /alert [<text>]:
+	aliases: /broadcast,/bc,/a
+	permission: staff.alert
+	permission message: &c&8┃ &bBroadCast &8┃ &cYou don't have Permission !
+	trigger:
+		if arg 1 is not set:
+			send "&cUse /alert (message)"
+		if arg 1 is set:
+			broadcast "&8┃ &bBroadCast &8┃ &8» &6%arg-1%"
+
+on right click on entity:
+	if name of event-entity contains "KITS":
+		open virtual chest inventory with size 3 named "&7&lKITS" to player
+		wait 1 ticks	
+		make a gui slot 11 of player with bow named "&8● &a&lNOOB &8●" with lore "&7" to close then run player command "kit noob"	
+		make a gui slot 13 of player with bow named "&8● &a&lNewbie &8●" with lore "&7" to close then run player command "kit newbie"
+		make a gui slot 15 of player with bow named "&8● &a&lRecruit &8●" with lore "&7" to close then run player command "kit recruit"
+	if name of event-entity contains "MARKET":		
+		make player execute command "ca"
+
+			
+every second:
+	loop all players:
+		if stylish scoreboard "1-%loop-player%" does not exist:
+			create new stylish scoreboard named "1-%loop-player%"
+			loop 15 times:
+				create a new id based score "1-%loop-player%Slot%loop-number%" with text "&%loop-number%" slot loop-number for stylish scoreboard "1-%loop-player%"
+		wait 3 ticks
+		if stylish scoreboard "1-%loop-player%" exist:
+			set title of stylish scoreboard "1-%loop-player%" to "&e✸ &7&lSKYPVP &e✸"
+			set stylish scoreboard of loop-player to "1-%loop-player%"
+			set the text of id "1-%loop-player%Slot15" to "&2&l&7%now%"				
+			set the text of id "1-%loop-player%Slot14" to "&2&l"					
+			set the text of id "1-%loop-player%Slot13" to "&7&l» &7&lPROFILE"	
+			set the text of id "1-%loop-player%Slot12" to "&2&3"
+			set the text of id "1-%loop-player%Slot11" to "&3» &7&lNICK &c%loop-player%"			
+			set the text of id "1-%loop-player%Slot10" to "&3» &7&lRANK %colored loop-player's prefix%"	
+			set the text of id "1-%loop-player%Slot9" to "&3» &7&lKILLS &c%{kills.%uuid of loop-player%}%"	
+			set the text of id "1-%loop-player%Slot8" to "&3» &7&lPOINTS &c%{points.%uuid of loop-player%}%"			
+			set the text of id "1-%loop-player%Slot7" to "&3» &7&lDEATHS &c%{deaths.%uuid of loop-player%}%"				
+			set the text of id "1-%loop-player%Slot6" to "&2&2"			
+			set the text of id "1-%loop-player%Slot5" to "&7&l» &7&lSERVER"	
+			set the text of id "1-%loop-player%Slot4" to "&1&3"			
+			set the text of id "1-%loop-player%Slot3" to "&3» &7&lONLINE &c%number of all players%"		
+			set the text of id "1-%loop-player%Slot2" to "&5&l"				
+			set the text of id "1-%loop-player%Slot1" to "&bwww.website.net"	
+
+on join:
+	set tab header to "&7&l【&8&l&m-----------------------------&r&7&l】%nl%" and footer to "%nl%&7&l【&8&l&m-----------------------------&r&7&l】" for player
+	send player title "&e✸ &6&lSKYPVP &e✸" with subtitle "" for 3 seconds
+	if {kills.%uuid of player%} is not set:
+		set {kills.%uuid of player%} to 0
+	if {points.%uuid of player%} is not set:
+		set {points.%uuid of player%} to 0		
+	if {deaths.%uuid of player%} is not set:
+		set {deaths.%uuid of player%} to 0		
+	set join message to "&8» %colored player's prefix% &7%player% &ahas joined"
+	wait 1 seconds
+	make console execute command "nte prefix %player% %player's prefix%"
+	
+	
+command /help:
+	trigger:
+		send "&8------------------"
+		send "&8» &7/spawn"		
+		send "&8» &7/msg <player>"
+		send "&8» &7/kits"
+		send "&8» &7/bounties"
+		send "&8» &7/aach list"		
+		send "&8» &7/aach top"			
+		send "&8------------------"		
+		
+command /cmc:
+	trigger:
+		loop 100 times:
+			send ""
+			
+command /spawn:
+	trigger:
+		if {tp-spawn.%player%} is not set:
+			set {tp-spawn.%player%} to true
+			set {_loc} to location of player
+			set {_l} to 3
+			send "&8» &c&lTeleporting please wait 3 seconds."
+			loop 3 times:
+				if location of player is {_loc}:
+					wait 1 seconds
+					remove 1 from {_l}
+					if {_l} = 0:
+						send "&8» &a&lTeleported."
+						make console execute command "mvtp %player% world"
+						delete {tp-spawn.%player%} 
+				else:
+					delete {tp-spawn.%player%} 
+					send "&8» &c&lTeleport canceled."
+					stop loop
+					stop
+	
+	
+on quit:
+	delete {tp-spawn.%player%} 
+	set quit message to "&8» %colored player's prefix% &7%player% &ahas left"
+	
+	
+on death of player:
+	add 1 to {kills.%uuid of attacker%}
+	add 1 to {deaths.%uuid of victim%}
+	add 5 to {points.%uuid of attacker%}	
+	force event-player to respawn
+	if attacker is player:
+		set death message to "&8» &c%victim% &7has been killed by &c%attacker%"
+	else:
+		set death message to "&8» &c%victim% &7died"
+	
+	

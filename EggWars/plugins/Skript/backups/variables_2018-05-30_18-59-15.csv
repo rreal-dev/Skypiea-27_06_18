@@ -1,0 +1,59 @@
+# === Skript's variable storage ===
+# Please do not modify this file manually!
+#
+# version: 2.2-SNAPSHOT
+
+fnaf.willcraftero, long, 0000000000000002
+fnaf.winwopanda2, long, 0000000000000002
+joined.willcraftero, boolean, 01
+luckyblock, itemtype, 8803616C6C0F00057479706573800941727261794C697374810676616C7565733080064F626A656374800180084974656D446174618306747970656964030000001307646174614D696E02FFFF07646174614D617802FFFF06616D6F756E740300000001046974656D00046D6574618022436F6E66696775726174696F6E53657269616C697A61626C655F4974656D4D657461810576616C756520805676616C75653A0A20203D3D3A204974656D4D6574610A20206D6574612D747970653A20554E53504543494649430A2020646973706C61792D6E616D653A20225C786137655C7861376C4C75636B7920626C6F636B220A05626C6F636B000C656E6368616E746D656E747300086E756D4974656D730300000001
+luckyblock.furiousgammer, long, 0000000000000017
+luckyblock.imjelly_, long, 000000000000001F
+luckyblock.louk40270, long, 000000000000000D
+luckyblock.thefolivoro, long, 0000000000000014
+luckyblock.willcraftero, long, 000000000000001E
+luckyblock.winwopanda2, long, 0000000000000006
+luckyblock.xx_alezswagyt_xx, long, 0000000000000015
+luckyblock.xxiarley_ytxx, long, 0000000000000002
+luckyblock.yannickgamer, long, 0000000000000016
+luckyblocks::furiousgammer, double, 405B000000000000
+luckyblocks::imjelly_, double, 4035000000000000
+luckyblocks::louk40270, double, 4000000000000000
+luckyblocks::thefolivoro, double, 406D200000000000
+luckyblocks::willcraftero, double, 40B0D80000000000
+luckyblocks::winwopanda2, double, 4095C40000000000
+luckyblocks::xx_alezswagyt_xx, double, 4058C00000000000
+luckyblocks::xxiarley_ytxx, double, 4040000000000000
+luckyblocks::yannickgamer, double, 4035000000000000
+luckyblocks.total, double, 40B7E90000000000
+tntbow.willcraftero, boolean, 01
+tntbow.winwopanda2, boolean, 01
+tntbow.xx_alezswagyt_xx, boolean, 01
+wandsfire.winwopanda2, boolean, 01
+wandsfire.xx_alezswagyt_xx, boolean, 01
+wandsfire.xxiarley_ytxx, boolean, 01
+wandsrayo.willcraftero, boolean, 01
+wandsrayo.xx_alezswagyt_xx, boolean, 01
+wandsregen.imjelly_, boolean, 01
+wandsregen.willcraftero, boolean, 01
+wandsshield.willcraftero, boolean, 01
+wandsshield.winwopanda2, boolean, 01
+wandsshield.xx_alezswagyt_xx, boolean, 01
+wandsshield.xxiarley_ytxx, boolean, 01
+wandsshield.yannickgamer, boolean, 01
+wandsslime.winwopanda2, boolean, 01
+wandsslime.xx_alezswagyt_xx, boolean, 01
+wandsslime.xxiarley_ytxx, boolean, 01
+wandstnt.imjelly_, boolean, 01
+wandstnt.winwopanda2, boolean, 01
+wandswhite.imjelly_, boolean, 01
+wandswhite.willcraftero, boolean, 01
+wandswhite.xxiarley_ytxx, boolean, 01
+zombie.furiousgammer, long, 0000000000000003
+zombie.imjelly_, long, 0000000000000003
+zombie.thefolivoro, long, 0000000000000001
+zombie.willcraftero, long, 0000000000000003
+zombie.xx_alezswagyt_xx, long, 0000000000000004
+zombie.xxiarley_ytxx, long, 0000000000000001
+zombie.yannickgamer, long, 0000000000000002
+

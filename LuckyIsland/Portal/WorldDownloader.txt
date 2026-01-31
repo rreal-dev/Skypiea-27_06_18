@@ -1,0 +1,4 @@
+#Estes opciones son de solo un mundo de un servidor con multiworld.
+#Fri Sep 01 22:18:39 CDT 2017
+WorldName=Portal
+LastSaved=1504322319467

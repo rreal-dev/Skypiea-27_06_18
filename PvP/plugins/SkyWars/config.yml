@@ -1,0 +1,160 @@
+# -------------------------------- # 
+# 
+# SKYWARS
+# By CookLoco
+# Battle with players in the sky
+# 
+# -------------------------------- #
+
+# Check if exists a new update (RECOMMENDED YOU LEAVE TRUE)
+check_updates: true
+
+# Debug mode
+# enable if you have some crash/error and need send me (CookLoco) the server log
+debug: false
+
+# Debug database (MySQL)
+# enable if you have some crash/error and need send me (CookLoco) the server log
+debug-database: false
+
+# Available languages:
+#       en: English (Default)
+#       es: Spanish
+#       nl: Dutch
+locale: en
+
+# Rows/Lines from the Kit Menu (WAITING GAME)
+kitmenu_rows: 3
+
+# If is true, players with the permission (skywars.kit.KitName) can buy this kit
+kit_permission: false
+
+# Maximum time for every arena/game
+maxtime: 1200
+
+# Lobby coords [MultiArena/Lobby]
+# type /sw lobbyspawn to set the Lobby Spawn
+spawn: LobbyLI,-24.5,13.0,-1.5,0,-89.25001
+
+# Bungee lobby server to teleport when player leave or game ends (BungeeMode)
+lobby_server: Lobby
+
+# Lobby server list for random tp (BUNGEECORD SERVERS)
+lobbies_servers:
+- Lobby
+
+# max slots used per generated chest (IN GAME)
+max_items_types_chest: 15
+
+economy:
+  # Economy types:
+  #     Custom: included per default in SkyWars (HIGHLY RECOMMENDED)
+  #     Vault: hook with Vault and other plugin like Essentials or iConomy
+  #     PlayerPoints: hook with PlayerPoints
+  #     Craftconomy3: hook with CraftConomy3
+  mode: Custom
+  # Currency set when you has been configured CraftConomy3 (Default: Dollar)
+  craftconomy3_currency: Dollar
+
+reward:
+  # reward that receive every survivor when a player die
+  death: 1
+  # reward for kill some player
+  kill: 2
+  # reward for winner
+  win: 10
+  wincmd:
+    # Enable or disable winner commands (EXECUTED BY CONSOLE)
+    enabled: false
+    # Commands list (VARIABLES: %winner% , %map%)
+    # 	FORMAT: 'CHANCE/CMD'
+    # 	Example: 90/give %winner% minecraft:diamond_block 1
+    # 	CHANCE: 0-100
+    list:
+    - 20/money give %winner% 20
+    - 100/say %winner% won a game!
+
+mode:
+  # Plugin Modes:
+  #       BungeeMode: Only one game per server (better performance)
+  #       MultiArena: Unlimited games per server (underperforming with many games)
+  #       Lobby: Only Lobby System for Bungee Servers (before SkyWarsLobby)
+  plugin: MultiArena
+  # Auto Start when a game ends (BungeeMode)
+  bungee-autostart: true
+  # Select a random map from configured arenas
+  bungeerandom: true
+  # Select the same map all the time (BUNGEERANDOM MUST BE FALSE)
+  bungeemapset: default
+
+server:
+  # BungeeMode settings for Sign System (MySQL REQUIRED)
+  # enable if this server is in BungeeMode and you have other server (Lobby)
+  # with SkyWars in mode Lobby for the Sign System (MySQL REQUIRED IN BOTH SERVERS)
+  enabled: false
+  # bungee name that correspond to this server
+  bungeeid: SkyWars-1
+
+data:
+  # Types:
+  #     SQLite: Local File (Default)
+  #     MySQL: MySQL Server required
+  type: SQLite
+  mysql:
+    # MySQL server address/ip
+    server: localhost
+    # database name
+    db: SkyWars
+    # MySQL User
+    user: root
+    # MySQL Port
+    port: 3306
+    # MySQL password
+    password: password
+    tablename:
+      # Table name of player data
+      data: SkyWars_Data
+      # Table name of custom economy data
+      economy: SkyWars_Economy
+      # Table name of servers info
+      servers: SkyWars_Servers
+
+options:
+  # enable or disable weather in arena worlds
+  weather: false
+  # enable or disable mobs spawn in arena worlds
+  creaturespawn: false
+  # save inventory when player join to the game and restored when leave
+  saveInventory: true
+  # force teleport to spawn when a player join
+  forceLobbySpawn: true
+  # sequencial spawn points in arena
+  orderedSpawnPoints: true
+  # disable pvp in Lobby world
+  disablePvP-Outside-The-Arena: false
+  # disable all damage in Lobby
+  disableDamage-Outside-The-Arena: false
+  # enable or disable leave message when player leave from the server
+  leaveMessage: false
+  # enable or disable join message when player join to the server
+  joinMessage: false
+  # disable leave item (bed)
+  disableLeaveItem: true
+  # disable separated Tab per world (RECOMMEND YOU LEAVE FALSE FOR 1.8 & 1.9 SERVERS)
+  disablePerWorldTab: false
+  # disable separated chat per world
+  disablePerWorldChat: false
+  # disable spectator mode when player die
+  disableSpectatorMode-Death: false
+  # true: remove all cage, false: remove cage's floor
+  removeAllCageOnStart: false
+
+block:
+  commands:
+    # Commands blocked for players in game (in arena)
+    ingame:
+    - help
+    - spawn
+    - home
+
+editmode: false

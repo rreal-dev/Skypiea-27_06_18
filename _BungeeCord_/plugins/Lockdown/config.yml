@@ -1,0 +1,92 @@
+# +----------------------------------------------------+
+# <            Plugin Lockdown by Moocow9m             >
+# <  Change the options you want on lockdown in here!  >
+# <               http://wiki.ess3.net/mc/             >
+# +----------------------------------------------------+
+
+Enabled: true
+Motd:
+  lockdown:
+    Amount: 3
+    '0':
+      '1': '&cLockdown Enabled1'
+      '2': '&cSorry1'
+    '1':
+      '1': '&cLockdown Enabled2'
+      '2': '&cSorry2'
+    '2':
+      '1': '&cLockdown Enabled3'
+      '2': '&cSorry3'
+  message: '&cLockdown Enabled'
+  login:
+    label: '&cMaintenance in progress'
+    Amount: 4
+    '0': '&cKicked message default 1'
+    '1': '&cdefault2'
+    '2': '&cdefault3'
+    '3': '&cdefault4'
+  offline:
+    Active: false
+    Amount: 3
+    '0':
+      '1': '&aLockdown Disabled1'
+      '2': '&aYAY1'
+    '1':
+      '1': '&aLockdown Disabled2'
+      '2': '&aYAY2'
+    '2':
+      '1': '&aLockdown Disabled3'
+      '2': '&aYAY3'
+  Player:
+    Message:
+      Enabled: true
+      message: '&cLockdown Enabled'
+Access:
+  Amount: 3
+  '0': Default1
+  '1': Default2
+  '2': Default3
+Login:
+  Access:
+    Amount: 3
+    '0': Default1
+    '1': Default2
+    '2': Default3
+Countdown:
+  time: 10
+  Color:
+    Code: '&4'
+  Message: Lockdown in %num%
+Update:
+  Check:
+    enabled: true
+    receive:
+      Amount: 3
+      '0': Default1
+      '1': Default2
+      '2': Default3
+    timer:
+      'On': false
+      Minutes: 720
+liveEdit:
+  Enabled: true
+  check: 6
+Favicon:
+  changeFavicon: false
+  Favicon: Favicon.png
+  newFavicon: Favicon2.png
+pingLines:
+  changePingLines: true
+  pingLines:
+    '0': '&8&m Sorry only one line...'
+
+Server:
+  in:
+    offline:
+      mode: false
+      allowed:
+        by:
+          command:
+          - Default1
+          - Default2
+          - Default3

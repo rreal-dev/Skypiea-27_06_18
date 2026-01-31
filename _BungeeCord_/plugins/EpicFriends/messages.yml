@@ -1,0 +1,104 @@
+# Author: TheWinuXs
+# Version: 6.2.5.0
+# Config all messages here ! :)
+
+
+NO_PERMISSION: "&cNo tienes permiso para ejecutar ese comando."
+
+# for help page:
+
+HELP_TOP: "&8--------------------- &2&lAMIGOS &8---------------------"
+HELP_ADD: " &e/amigo add <miembro> &8- &7Para añadir a un amigo."
+HELP_REMOVE: " &e/amigo remove <miembro> &8- &7Remueve a un amigo."
+HELP_ACCEPT: " &e/amigo accept <miembro> &8- &7Aceptar una solicitud de amistad."
+HELP_DECLINE: " &e/amigo decline <miembro> &8- &7Rechazar una solicitud de amistad."
+HELP_JUMP: " &e/amigo jump <miembro> &8- &7Ir a tu amigo"
+HELP_LIST: " &e/amigo list &8- &7Mostrar tu lista de amigos"
+HELP_REQUESTS: " &e/amigo requests &8- &7Mostrar las solicitudes de tus amigos"
+HELP_MSG: " &e/amigo msg <miembro> <msg> &8- &7Envia un mensaje a un amigo !"
+HELP_TOGGLE: " &e/amigo toggle <jump/msg/requests/notifications> &8- &7Config. !"
+HELP_BOTTOM: "&8-----------------------------------------------------"
+
+HELP_HOVER_ADD: "&2/amigo add <miembro>"
+HELP_HOVER_REMOVE: "&2/amigo remove <miembro>"
+HELP_HOVER_ACCEPT: "&2/amigo accept <miembro>"
+HELP_HOVER_DECLINE: "&2/amigo decline <miembro>"
+HELP_HOVER_JUMP: "&2/amigo jump <miembro>"
+HELP_HOVER_LIST: "&2/amigo list"
+HELP_HOVER_REQUESTS: "&2/amigo requests"
+HELP_HOVER_MSG: "&2/amigo msg <miembro> <msg>"
+HELP_HOVER_TOGGLE: "&2/amigo toggle <jump/msg/requests/notifications>"
+
+# for help messages:
+
+INVALID_ADD: "&cError ! Usa: /amigo add <miembro>"
+INVALID_REMOVE: "&cError ! Usa: /amigo remove <miembro>"
+INVALID_ACCEPT: "&cError ! Usa: /amigo accept <miembro>"
+INVALID_DECLINE: "&cError ! Usa: /amigo decline <miembro>"
+INVALID_JUMP: "&cError ! Usa: /amigo jump <miembro>"
+INVALID_MSG: "&cError ! Usa: /amigo msg <miembro> <msg>"
+INVALID_TOGGLE: "&cError ! Usa: /amigo toggle <jump/msg/requests/notifications>"
+
+# for /f list:
+
+LIST_TOP: "&8----------------- &2Lista de Amigos (%NUMBER OF FRIENDS%) %PAGE%/%MAX-PAGE% &8-----------------"
+LIST_PLAYER: "%CODE-REMOVE% %CODE-PLAYER% %CODE-JUMP% %CODE-MSG% %STATUS%"
+LIST_BOTTOM: "&8-----------------------------------------------------"
+
+
+# Other messages:
+
+FULL_FRIENDLIST: "&cTienes llena la lista de amigos, Remueve algunos para poder aceptar mas. !"
+FRIEND_FULL_FRIENDLIST: "&cEl jugador tiene la lista de amigos llenas !"
+SENDED_INVITE: "&aHa enviado con exito la solicitud a &6%PLAYER%"
+GET_INVITE: "&aRecibiste una solicitud de amistad de &e%PLAYER%"
+NO_FRIEND: "&cEste jugador no esta en tu lista de amigos !"
+FRIEND_REMOVE: "&cHas eliminado correctamente a &c&l%PLAYER%&c de tu lista de amigos !"
+FRIEND_REMOVE_PLAYER: "&e%PLAYER% &cTe ha eliminado de su lista de amigos !"
+NOT_INVITED: "&cNo recibiste una solicitud de este jugador. !"
+FRIEND_ACCEPT: "&a&lSOLICITUD ACEPTADA &aAhora son amigos con &e%PLAYER%&a !"
+NOT_ACCEPTED: "&cSu solicitud a &e%PLAYER% &cno fue aceptada !"
+NOT_ACCEPTING: "&cUsted no acepto la solicitud de &e%PLAYER%&c !"
+ALREADY_INVITED: "&cYa has enviado la solicitud a ese Jugador que sea tu amigo !"
+ALREADY_FRIEND: "&cEste jugador ya es tu amigo !"
+SELF_INTERACT: "&cNo puedes interactuar contigo mismo !"
+FRIEND_JOIN: "&e%PLAYER%&a Se unio al servidor !"
+FRIEND_LEAVE: "&e%PLAYER%&c Ha dejado el servidor !"
+REQUESTS_JOIN: "&aTienes &c%REQUEST%&a solicitudes !"
+SERVER_OFFLINE: "&8- &6Servidor: &cAPAGADO!"
+SERVER_ONLINE: "&8- &6Servidor: &2%SERVER%"
+CODE_REMOVE: "&4&l[X]"
+CODE_JUMP: "&5&l[JUMP]"
+CODE_MSG: "&6&l[MSG]"
+CODE_ACCEPT: "&a&l[&r&aACEPTAR&l]"
+CODE_DECLINE: "&c&l[&r&cNO ACEPTAR&l]"
+CODE_PLAYER: "&8%PLAYER%"
+HOVER_REMOVE: "&cHaz clic aqui para eliminar a este amigo"
+HOVER_JUMP: "&aHaga clic aqui para ir a este ir hacia tu amigo"
+HOVER_MSG: "&aHaga clic aqui para enviar un mensaje a &l%PLAYER%"
+HOVER_RAPID_REPLY: "&aHaga clic aqui para responder a &l%PLAYER%"
+DISABLED_SERVERS: "&cLos amigos estan inhabilitados en este servidor."
+NOT_IN_MYSQL: "&cEste jugador nunca se ha unido a la network !"
+NOT_ONLINE: "&c%PLAYER% no esta conectado !"
+SAME_SERVER: "&c%PLAYER% Esta en el mismo servidor que usted !"
+NO_REQUESTS: "&cNo tienes solicitudes de amistad para aceptar !"
+
+# Placeholder %RECEIVER%, %SENDER%, %SERVER-RECEIVER%, %SERVER-SENDER%, %MESSAGE%
+MSG_TO: "&aA &b%RECEIVER%: &f%MESSAGE%"
+MSG_FROM: "&cDE &b%SENDER%: &f%MESSAGE%"
+
+MSG_ON: "&aHas activado los Mensajes."
+MSG_OFF: "&cHas desactivado los Mensajes."
+NOTIF_ON: "&aHa activado las notificaciones(Unio/Dejo/Sonido)."
+NOTIF_OFF: "&cHa desactivado las notificaciones(Unio/Dejo/Sonido)."
+REQUESTS_ON: "&aHas activado las solicitudes de amistad."
+REQUESTS_OFF: "&cHas desactivado las solicitudes de amistad."
+NOT_ACCEPT_MSG: "&cEste jugador no acepta los mensajes !"
+NOT_ACCEPT_REQUESTS: "&cEste jugador no acepta las solicitudes de amistad !"
+JUMP_ON: "&aAhora tus amigos pueden llegar en el servidor donde te encuentras."
+JUMP_OFF: "&cAhora tus amigos no pueden llegar en el servidor donde te encuentras."
+NOT_ACCEPT_JUMP: "&cEste jugador no deja que nadie vaya hacia el !"
+SOUND_ON: "&6Sonifo &aENCENDIDO"
+SOUND_OFF: "&6Sonido &cAPAGADO"
+
+DISALLOWED_TO_JUMP: "No se permite la entrada de amigos en este servidor."

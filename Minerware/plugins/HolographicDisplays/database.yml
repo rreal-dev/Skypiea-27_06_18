@@ -1,0 +1,19 @@
+skybox:
+  location: Lobby, -30.576, 48.000, 12.455
+  lines:
+  - '&3&lSkyBoxs'
+  - '&r&o(Botón derecho)'
+  - '&7&nDisponible en la versión 2.0'
+bienvenida:
+  location: Lobby, -43.474, 49.000, -6.586
+  lines:
+  - '&c&l{player}'
+  - ' '
+  - '&6&l> &rEstás, en una nueva modalidad nueva del servidor.'
+  - '&6&l> &rEste juego cuenta con varios minijuegos en N°1.'
+  - '&6&l> &rSe podria hacer llamar "Arcade Games", En fin..'
+  - '&6&l> &rInvita a tus amigos y diviertete!'
+  - '&6&l> &rEn cada una de las modalidades!'
+  - '  '
+  - '&6&l¡DESCUBRELOS!'
+  - '&b* www.google.com *'

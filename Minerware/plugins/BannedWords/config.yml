@@ -1,0 +1,29 @@
+#Example Type All, Default
+#All - scanning all words with capital and small letters
+#Default - scanning the written word example shit and put SHIT out the message if you put SHIT comes out
+#Replace All for All or Default 
+Type: All
+Words:
+  - Mierda
+  - Rata
+  - L
+  - Ez
+  - Retrasado
+  - Puto
+  - Gay
+  - Subnormal
+  - Tarado
+  - Imbecil
+  - Puta
+Warning:
+  Enable: true
+  Message:
+    - '&a&l---------------------------------------------------'
+    - ''
+    - '&e&l    ¡No puedes insultar a los demás usuarios!'
+    - '&e&l ¡Ten cuidado puedes ser sancionado de varias formas!'
+    - ''
+    - '&a&l---------------------------------------------------'
+
+NoPermission: '&a&l> &bDebes obtener un rank superior a los &r&nVIPs&b!'
+ConfigReload: '&3&l[!] &r&nLa configuración fue re-cargada correctamente.'

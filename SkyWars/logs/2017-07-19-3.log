@@ -1,0 +1,973 @@
+[12:19:50] [Server thread/INFO]: Starting minecraft server version 1.8.7
+[12:19:50] [Server thread/INFO]: Loading properties
+[12:19:50] [Server thread/INFO]: Default game type: SURVIVAL
+[12:19:50] [Server thread/INFO]: This server is running CraftBukkit version git-Spigot-6d16e64-b105298 (MC: 1.8.7) (Implementing API version 1.8.7-R0.1-SNAPSHOT)
+[12:19:50] [Server thread/WARN]: Couldn't load server icon
+java.lang.IllegalArgumentException: Must be 64 pixels wide
+	at org.apache.commons.lang.Validate.isTrue(Validate.java:136) ~[Spigot.jar:git-Spigot-6d16e64-b105298]
+	at org.bukkit.craftbukkit.v1_8_R3.CraftServer.loadServerIcon0(CraftServer.java:1671) ~[Spigot.jar:git-Spigot-6d16e64-b105298]
+	at org.bukkit.craftbukkit.v1_8_R3.CraftServer.loadServerIcon0(CraftServer.java:1659) ~[Spigot.jar:git-Spigot-6d16e64-b105298]
+	at org.bukkit.craftbukkit.v1_8_R3.CraftServer.loadIcon(CraftServer.java:748) [Spigot.jar:git-Spigot-6d16e64-b105298]
+	at org.bukkit.craftbukkit.v1_8_R3.CraftServer.<init>(CraftServer.java:249) [Spigot.jar:git-Spigot-6d16e64-b105298]
+	at net.minecraft.server.v1_8_R3.PlayerList.<init>(PlayerList.java:71) [Spigot.jar:git-Spigot-6d16e64-b105298]
+	at net.minecraft.server.v1_8_R3.DedicatedPlayerList.<init>(SourceFile:14) [Spigot.jar:git-Spigot-6d16e64-b105298]
+	at net.minecraft.server.v1_8_R3.DedicatedServer.init(DedicatedServer.java:176) [Spigot.jar:git-Spigot-6d16e64-b105298]
+	at net.minecraft.server.v1_8_R3.MinecraftServer.run(MinecraftServer.java:524) [Spigot.jar:git-Spigot-6d16e64-b105298]
+	at java.lang.Thread.run(Unknown Source) [?:1.8.0_131]
+[12:19:51] [Server thread/INFO]: Debug logging is disabled
+[12:19:51] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[12:19:51] [Server thread/INFO]: Using 4 threads for Netty based IO
+[12:19:51] [Server thread/INFO]: Generating keypair
+[12:19:51] [Server thread/INFO]: Starting Minecraft server on *:25565
+[12:19:51] [Server thread/INFO]: Using default channel type
+[12:19:51] [Server thread/WARN]: Plugin `OP_Message v1.2' uses the space-character (0x20) in its name `OP Message' - this is discouraged
+[12:19:51] [Server thread/INFO]: Set PluginClassLoader as parallel capable
+[12:19:52] [Server thread/INFO]: [WorldEdit] Loading WorldEdit v6.1.3;7a097ca
+[12:19:52] [Server thread/INFO]: [MessageCoolDown] Loading MessageCoolDown v3.0
+[12:19:52] [Server thread/INFO]: [Essentials] Loading Essentials vTeamCity
+[12:19:52] [Server thread/INFO]: [PlaceholderAPI] Loading PlaceholderAPI v2.7.1
+[12:19:52] [Server thread/INFO]: [ClearLag] Loading ClearLag v2.9.7
+[12:19:52] [Server thread/INFO]: [ArmorstandCommands] Loading ArmorstandCommands v5.5
+[12:19:52] [Server thread/INFO]: [AwesomeChatColor] Loading AwesomeChatColor v3.0
+[12:19:52] [Server thread/INFO]: [NametagEdit] Loading NametagEdit v4.0.2
+[12:19:52] [Server thread/INFO]: [ProtocolLib] Loading ProtocolLib v3.6.4
+[12:19:53] [Server thread/INFO]: [WorldGuard] Loading WorldGuard v6.1.2;e38d98d
+[12:19:53] [Server thread/INFO]: [SkinsRestorer] Loading SkinsRestorer v12.9.4
+[12:19:53] [Server thread/INFO]: [GUIReporter] Loading GUIReporter v2.0.0
+[12:19:53] [Server thread/INFO]: [csm] Loading CustomServerMessages v5.2
+[12:19:53] [Server thread/INFO]: [MaxBans] Loading MaxBans v2.0
+[12:19:53] [Server thread/INFO]: [EssentialsChat] Loading EssentialsChat vTeamCity
+[12:19:53] [Server thread/INFO]: [PermissionsEx] Loading PermissionsEx v1.23.4
+[12:19:53] [Server thread/WARN]: [PermissionsEx] This server is in offline mode. Unless this server is configured to integrate with a supported proxy (see http://dft.ba/-8ous), UUIDs *may not be stable*!
+[12:19:53] [Server thread/INFO]: [NoWeather] Loading NoWeather v2.0
+[12:19:53] [Server thread/INFO]: [OP_Message] Loading OP_Message v1.2
+[12:19:53] [Server thread/INFO]: [CustomJoinItems] Loading CustomJoinItems v1.5.2
+[12:19:53] [Server thread/INFO]: [ServerListPlus] Loading ServerListPlus v3.4.7
+[12:19:53] [Server thread/INFO]: [Vault] Loading Vault v1.5.6-b49
+[12:19:53] [Server thread/INFO]: [TitleManager] Loading TitleManager v1.5.11
+[12:19:53] [Server thread/INFO]: [MiniaturePets] Loading MiniaturePets v1.4.1
+[12:19:53] [Server thread/INFO]: [ArmorStandTools] Loading ArmorStandTools v2.1.4
+[12:19:53] [Server thread/INFO]: [HolographicDisplays] Loading HolographicDisplays v2.1.10
+[12:19:53] [Server thread/INFO]: [HideAndCustomPlugins] Loading HideAndCustomPlugins v1.4.8
+[12:19:53] [Server thread/INFO]: [ChestCommands] Loading ChestCommands v3.1.4
+[12:19:53] [Server thread/INFO]: [AParkour] Loading AParkour v2.7
+[12:19:53] [Server thread/INFO]: [GadgetsMenu] Loading GadgetsMenu v3.6.13
+[12:19:53] [Server thread/INFO]: [SkyWars] Loading SkyWars v1.7.8
+[12:19:53] [Server thread/INFO]: [LeaderHeads] Loading LeaderHeads v2.8.0
+[12:19:53] [Server thread/INFO]: [ProtocolLib] Enabling ProtocolLib v3.6.4
+[12:19:53] [Server thread/INFO]: [ProtocolLib] Started structure compiler thread.
+[12:19:53] [Server thread/INFO]: [SkinsRestorer] Enabling SkinsRestorer v12.9.4
+[12:19:53] [Server thread/INFO]: [0;32;1mDetected Minecraft [0;33;1mv1_8_R3[0;32;1m, using [0;33;1mUniversalSkinFactory[m
+[12:19:53] [Server thread/INFO]: [Vault] Enabling Vault v1.5.6-b49
+[12:19:53] [Server thread/INFO]: [Vault] [Economy] Essentials Economy found: Waiting
+[12:19:53] [Server thread/INFO]: [Vault] [Permission] PermissionsEx found: Waiting
+[12:19:53] [Server thread/INFO]: [Vault] [Permission] SuperPermissions loaded as backup permission system.
+[12:19:53] [Server thread/INFO]: [Vault] [Chat] PermissionsEx found: Waiting
+[12:19:53] [Server thread/INFO]: [Vault] Enabled Version 1.5.6-b49
+[12:19:53] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[12:19:53] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[12:19:53] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[12:19:53] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[12:19:53] [Server thread/INFO]: **** Beginning UUID conversion, this may take A LONG time ****
+[12:19:53] [Server thread/INFO]: Preparing level "Lobby"
+[12:19:53] [Server thread/INFO]: -------- World Settings For [Lobby] --------
+[12:19:53] [Server thread/INFO]: Item Despawn Rate: 6000
+[12:19:53] [Server thread/INFO]: Item Merge Radius: 2.5
+[12:19:53] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[12:19:53] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[12:19:53] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[12:19:53] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[12:19:53] [Server thread/INFO]: Clear tick list: false
+[12:19:53] [Server thread/INFO]: Experience Merge Radius: 3.0
+[12:19:53] [Server thread/INFO]: View Distance: 10
+[12:19:53] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[12:19:53] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[12:19:53] [Server thread/INFO]: Random Lighting Updates: false
+[12:19:53] [Server thread/INFO]: Sending up to 10 chunks per packet
+[12:19:53] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[12:19:53] [Server thread/INFO]: Anti X-Ray: true
+[12:19:53] [Server thread/INFO]: 	Engine Mode: 1
+[12:19:53] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[12:19:53] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[12:19:53] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[12:19:53] [Server thread/INFO]: Cane Growth Modifier: 100%
+[12:19:53] [Server thread/INFO]: Melon Growth Modifier: 100%
+[12:19:53] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[12:19:53] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[12:19:53] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[12:19:53] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[12:19:53] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[12:19:53] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[12:19:53] [Server thread/INFO]: Structure Info Saving: true
+[12:19:53] [Server thread/INFO]: Mob Spawn Range: 4
+[12:19:53] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[12:19:53] [Server thread/INFO]: Max TNT Explosions: 100
+[12:19:53] [Server thread/INFO]: Max Entity Collisions: 8
+[12:19:53] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[12:19:53] [Server thread/INFO]: -------- World Settings For [Lobby_nether] --------
+[12:19:53] [Server thread/INFO]: Item Despawn Rate: 6000
+[12:19:53] [Server thread/INFO]: Item Merge Radius: 2.5
+[12:19:53] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[12:19:53] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[12:19:53] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[12:19:53] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[12:19:53] [Server thread/INFO]: Clear tick list: false
+[12:19:53] [Server thread/INFO]: Experience Merge Radius: 3.0
+[12:19:53] [Server thread/INFO]: View Distance: 10
+[12:19:53] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[12:19:53] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[12:19:53] [Server thread/INFO]: Random Lighting Updates: false
+[12:19:53] [Server thread/INFO]: Sending up to 10 chunks per packet
+[12:19:53] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[12:19:53] [Server thread/INFO]: Anti X-Ray: true
+[12:19:53] [Server thread/INFO]: 	Engine Mode: 1
+[12:19:53] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[12:19:53] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[12:19:53] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[12:19:53] [Server thread/INFO]: Cane Growth Modifier: 100%
+[12:19:53] [Server thread/INFO]: Melon Growth Modifier: 100%
+[12:19:53] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[12:19:53] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[12:19:53] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[12:19:53] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[12:19:53] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[12:19:53] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[12:19:53] [Server thread/INFO]: Structure Info Saving: true
+[12:19:53] [Server thread/INFO]: Mob Spawn Range: 4
+[12:19:53] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[12:19:53] [Server thread/INFO]: Max TNT Explosions: 100
+[12:19:53] [Server thread/INFO]: Max Entity Collisions: 8
+[12:19:53] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[12:19:53] [Server thread/INFO]: -------- World Settings For [Lobby_the_end] --------
+[12:19:53] [Server thread/INFO]: Item Despawn Rate: 6000
+[12:19:53] [Server thread/INFO]: Item Merge Radius: 2.5
+[12:19:53] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[12:19:53] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[12:19:53] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[12:19:53] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[12:19:53] [Server thread/INFO]: Clear tick list: false
+[12:19:53] [Server thread/INFO]: Experience Merge Radius: 3.0
+[12:19:53] [Server thread/INFO]: View Distance: 10
+[12:19:53] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[12:19:53] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[12:19:53] [Server thread/INFO]: Random Lighting Updates: false
+[12:19:53] [Server thread/INFO]: Sending up to 10 chunks per packet
+[12:19:53] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[12:19:53] [Server thread/INFO]: Anti X-Ray: true
+[12:19:53] [Server thread/INFO]: 	Engine Mode: 1
+[12:19:53] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[12:19:53] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[12:19:53] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[12:19:53] [Server thread/INFO]: Cane Growth Modifier: 100%
+[12:19:53] [Server thread/INFO]: Melon Growth Modifier: 100%
+[12:19:53] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[12:19:53] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[12:19:53] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[12:19:53] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[12:19:53] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[12:19:53] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[12:19:53] [Server thread/INFO]: Structure Info Saving: true
+[12:19:53] [Server thread/INFO]: Mob Spawn Range: 4
+[12:19:53] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[12:19:53] [Server thread/INFO]: Max TNT Explosions: 100
+[12:19:53] [Server thread/INFO]: Max Entity Collisions: 8
+[12:19:53] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[12:19:53] [Server thread/INFO]: Preparing start region for level 0 (Seed: 0)
+[12:19:54] [Server thread/INFO]: Preparing start region for level 1 (Seed: 7022124786863936582)
+[12:19:55] [Server thread/INFO]: Preparing spawn area: 68%
+[12:19:55] [Server thread/INFO]: Preparing start region for level 2 (Seed: 7022124786863936582)
+[12:19:56] [Server thread/INFO]: [WorldEdit] Enabling WorldEdit v6.1.3;7a097ca
+[12:19:56] [Server thread/INFO]: WEPIF: Using the Bukkit Permissions API.
+[12:19:57] [Server thread/INFO]: [WorldEdit] Using com.sk89q.worldedit.bukkit.adapter.impl.Spigot_v1_8_R3 as the Bukkit adapter
+[12:19:57] [Server thread/INFO]: [MessageCoolDown] Enabling MessageCoolDown v3.0
+[12:19:57] [Server thread/INFO]: [0;32;22m----------------------------[m
+[12:19:57] [Server thread/INFO]: [0;32;1mMessageCoolDown 3.0 by [0;31;22mRoyendero[m
+[12:19:57] [Server thread/INFO]: [0;32;22m----------------------------[m
+[12:19:57] [Server thread/INFO]: [Essentials] Enabling Essentials vTeamCity
+[12:19:57] [Server thread/INFO]: Bukkit version format changed. Version not checked.
+[12:19:57] [Server thread/INFO]: git-Spigot-6d16e64-b105298 (MC: 1.8.7)
+[12:19:57] [Server thread/INFO]: 1.8.7-R0.1-SNAPSHOT
+[12:19:57] [Server thread/INFO]: Using locale es_ES
+[12:19:57] [Server thread/INFO]: Using locale es_ES
+[12:19:57] [Server thread/INFO]: [Vault][Economy] Essentials Economy hooked.
+[12:19:57] [Server thread/INFO]: Essentials: Using config file enhanced permissions.
+[12:19:57] [Server thread/INFO]: Permissions listed in as player-commands will be given to all users.
+[12:19:57] [Server thread/INFO]: [PlaceholderAPI] Enabling PlaceholderAPI v2.7.1
+[12:19:57] [Server thread/INFO]: [PlaceholderAPI] Placeholder expansion registration initializing...
+[12:19:57] [Server thread/INFO]: [ClearLag] Enabling ClearLag v2.9.7
+[12:19:57] [Server thread/INFO]: [ClearLag] Loading modules...
+[12:19:57] [Server thread/INFO]: [ClearLag] Modules enabed, loading config values
+[12:19:57] [Server thread/INFO]: [ClearLag] Modules have been loaded!
+[12:19:57] [Server thread/INFO]: [ClearLag] Clearlag is now enabled!
+[12:19:57] [Thread-10/INFO]: [ClearLag] Checking for updates compatible with your bukkit version [1.8]...
+[12:19:57] [Server thread/INFO]: [ArmorstandCommands] Enabling ArmorstandCommands v5.5
+[12:19:57] [Server thread/INFO]: [ArmorstandCommands] Config.yml found, loading!
+[12:19:57] [Server thread/INFO]: [AwesomeChatColor] Enabling AwesomeChatColor v3.0
+[12:19:57] [Server thread/INFO]: [0;32;22m----------------------------[m
+[12:19:57] [Server thread/INFO]: [0;32;1mAwesomeChatColor by [0;31;22mRoyendero[m
+[12:19:57] [Server thread/INFO]: [0;32;22m----------------------------[m
+[12:19:57] [Server thread/WARN]: [AwesomeChatColor] Default system encoding may have misread config.yml from plugin jar
+[12:19:57] [Server thread/INFO]: [NametagEdit] Enabling NametagEdit v4.0.2
+[12:19:57] [Server thread/INFO]: [NametagEdit] Found PermissionsEx! Hooking in.
+[12:19:57] [Server thread/INFO]: [WorldGuard] Enabling WorldGuard v6.1.2;e38d98d
+[12:19:58] [Server thread/INFO]: [WorldGuard] (Lobby) TNT ignition is PERMITTED.
+[12:19:58] [Server thread/INFO]: [WorldGuard] (Lobby) Lighters are PERMITTED.
+[12:19:58] [Server thread/INFO]: [WorldGuard] (Lobby) Lava fire is blocked.
+[12:19:58] [Server thread/INFO]: [WorldGuard] (Lobby) Fire spread is UNRESTRICTED.
+[12:19:58] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'Lobby'
+[12:19:58] [Server thread/INFO]: [WorldGuard] (Lobby_nether) TNT ignition is PERMITTED.
+[12:19:58] [Server thread/INFO]: [WorldGuard] (Lobby_nether) Lighters are PERMITTED.
+[12:19:58] [Server thread/INFO]: [WorldGuard] (Lobby_nether) Lava fire is blocked.
+[12:19:58] [Server thread/INFO]: [WorldGuard] (Lobby_nether) Fire spread is UNRESTRICTED.
+[12:19:58] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'Lobby_nether'
+[12:19:58] [Server thread/INFO]: [WorldGuard] (Lobby_the_end) TNT ignition is PERMITTED.
+[12:19:58] [Server thread/INFO]: [WorldGuard] (Lobby_the_end) Lighters are PERMITTED.
+[12:19:58] [Server thread/INFO]: [WorldGuard] (Lobby_the_end) Lava fire is blocked.
+[12:19:58] [Server thread/INFO]: [WorldGuard] (Lobby_the_end) Fire spread is UNRESTRICTED.
+[12:19:58] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'Lobby_the_end'
+[12:19:58] [Server thread/INFO]: [WorldGuard] Loading region data...
+[12:19:58] [Server thread/INFO]: [GUIReporter] Enabling GUIReporter v2.0.0
+[12:19:58] [Server thread/INFO]: Start of GUIReporter
+[12:19:58] [Server thread/INFO]: [csm] Enabling CustomServerMessages v5.2
+[12:19:58] [Server thread/INFO]: [0;34;1m[[0;36;1mCSM[0;34;1m] [0;33;1m[0;32;1mEnabled Custom Server Messages![m
+[12:19:58] [Server thread/INFO]: [MaxBans] Enabling MaxBans v2.0
+[12:19:58] [Server thread/INFO]: [MaxBans] Using SQLite
+[12:19:58] [Server thread/INFO]: [MaxBans] Loading from DB...
+[12:19:58] [Server thread/INFO]: [MaxBans] Loading bans
+[12:19:58] [Server thread/INFO]: [MaxBans] Loading ipbans
+[12:19:58] [Server thread/INFO]: [MaxBans] Loading mutes
+[12:19:58] [Server thread/INFO]: [MaxBans] Loading player names...
+[12:19:58] [Server thread/INFO]: [MaxBans] Loading IP History
+[12:19:58] [Server thread/INFO]: [MaxBans] Loading warn history...
+[12:19:58] [Server thread/INFO]: [MaxBans] Loading chat commands...
+[12:19:58] [Server thread/INFO]: [MaxBans] Loading history...
+[12:19:58] [Server thread/INFO]: [MaxBans] Starting DNS blacklist
+[12:19:58] [Server thread/INFO]: [MaxBans] Loading proxys...
+[12:19:59] [Server thread/INFO]: [EssentialsChat] Enabling EssentialsChat vTeamCity
+[12:19:59] [Server thread/INFO]: [PermissionsEx] Enabling PermissionsEx v1.23.4
+[12:19:59] [Server thread/INFO]: [PermissionsEx] Initializing file backend
+[12:19:59] [Thread-10/INFO]: [ClearLag] No updates found!
+[12:19:59] [Server thread/INFO]: [PermissionsEx] Permissions file successfully reloaded
+[12:19:59] [Thread-12/INFO]: [0;34;1m[[0;36;1mCSM[0;34;1m] [0;33;1mNo update available.[m
+[12:19:59] [Server thread/INFO]: WEPIF: PermissionsEx detected! Using PermissionsEx for permissions.
+[12:19:59] [Server thread/INFO]: [Vault][Permission] PermissionsEx hooked.
+[12:19:59] [Server thread/INFO]: [Vault][Chat] PermissionsEx_Chat hooked.
+[12:19:59] [Server thread/INFO]: Essentials: Using PermissionsEx based permissions.
+[12:19:59] [Server thread/INFO]: [NoWeather] Enabling NoWeather v2.0
+[12:19:59] [Server thread/INFO]: [NoWeather] Invalid world in config: world
+[12:19:59] [Server thread/INFO]: [NoWeather] Invalid world in config: world_nether
+[12:19:59] [Server thread/INFO]: [NoWeather] Invalid world in config: world_the_end
+[12:19:59] [Server thread/INFO]: [OP_Message] Enabling OP_Message v1.2
+[12:19:59] [Server thread/INFO]: [OP_Message] Successfully enabled v1.2
+[12:19:59] [Server thread/INFO]: [CustomJoinItems] Enabling CustomJoinItems v1.5.2
+[12:19:59] [Server thread/INFO]: [ServerListPlus] Enabling ServerListPlus v3.4.7
+[12:19:59] [Server thread/INFO]: [ServerListPlus] [Core] Reloading configuration...
+[12:19:59] [Server thread/INFO]: [ServerListPlus] [Core] Loaded configuration: ServerStatusConf
+[12:19:59] [Server thread/INFO]: [ServerListPlus] [Core] Loaded configuration: PluginConf
+[12:19:59] [Server thread/INFO]: [ServerListPlus] [Core] Reloading saved player identities...
+[12:19:59] [Server thread/INFO]: [ServerListPlus] Successfully loaded!
+[12:19:59] [Server thread/INFO]: [ServerListPlus] ServerListPlus v3.4.7 enabled.
+[12:19:59] [Server thread/INFO]: [TitleManager] Enabling TitleManager v1.5.11
+[12:19:59] [Server thread/INFO]: [MiniaturePets] Enabling MiniaturePets v1.4.1
+[12:20:01] [Server thread/INFO]: [MiniaturePets] Starting to calculate Radians!
+[12:20:04] [Server thread/INFO]: [MiniaturePets] Hello! If you are having problems with WorldGuard, such as being unable to spawn pets in regions, try to follow this steps:
+[12:20:04] [Server thread/INFO]: [MiniaturePets] [1] Open the WorldGuard main config
+[12:20:04] [Server thread/INFO]: [MiniaturePets] [2] Press CTRL_+ F or use the search tool. Now search for 'block-plugin-spawning'.
+[12:20:04] [Server thread/INFO]: [MiniaturePets] [3] Change the value to: 'false'
+[12:20:04] [Server thread/INFO]: [MiniaturePets] [4] Restrart the server or reload WorldGuard
+[12:20:04] [Server thread/INFO]: [MiniaturePets] Recognized protcol lib
+[12:20:04] [Server thread/INFO]: [0;31;1mCaution using protocol lib listener (Non configurable)[m
+[12:20:04] [Server thread/INFO]: [ArmorStandTools] Enabling ArmorStandTools v2.1.4
+[12:20:04] [Server thread/INFO]: [ArmorStandTools] WorldGuard plugin found. WorldGuard support enabled.
+[12:20:04] [Server thread/INFO]: [HolographicDisplays] Enabling HolographicDisplays v2.1.10
+[12:20:04] [Server thread/INFO]: [HolographicDisplays] Found ProtocolLib, adding support for player relative variables.
+[12:20:04] [Server thread/INFO]: [HideAndCustomPlugins] Enabling HideAndCustomPlugins v1.4.8
+[12:20:04] [Server thread/INFO]: [HideAndCustomPlugins] Version: 1.4.8 Metrics started: http://mcstats.org/plugin/HideAndCustomPlugins
+[12:20:04] [Server thread/INFO]: [HideAndCustomPlugins] Version: 1.4.8 Successfully reloaded config.yml
+[12:20:04] [Server thread/INFO]: [HideAndCustomPlugins] Version: 1.4.8 Plugin has been activated successfully.
+[12:20:04] [Server thread/INFO]: [ChestCommands] Enabling ChestCommands v3.1.4
+[12:20:04] [Server thread/INFO]: [AParkour] Enabling AParkour v2.7
+[12:20:04] [Server thread/INFO]: [GadgetsMenu] Enabling GadgetsMenu v3.6.13
+[12:20:05] [Server thread/INFO]: [GadgetsMenu] [0;31;1mRequired Lib's Disguises and 1.9+ spigot to enable Morphs![m
+[12:20:05] [Server thread/INFO]: [GadgetsMenu] [Placeholder] PlaceholderAPI hooked.
+[12:20:06] [Server thread/INFO]: [SkyWars] Enabling SkyWars v1.7.8
+[12:20:06] [Server thread/INFO]: [SkyWars] [0;32;1mLoading all config files[m
+[12:20:06] [Server thread/INFO]: [SkyWars] [0;32;1mEconomy: [0;33;1mVault[m
+[12:20:07] [Server thread/INFO]: [SkyWars] [0;32;1mLoading lang files[m
+[12:20:07] [Server thread/INFO]: [SkyWars] [0;32;1mLoading arenas (Games)[m
+[12:20:07] [Server thread/INFO]: -------- World Settings For [beach] --------
+[12:20:07] [Server thread/INFO]: Item Despawn Rate: 6000
+[12:20:07] [Server thread/INFO]: Item Merge Radius: 2.5
+[12:20:07] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[12:20:07] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[12:20:07] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[12:20:07] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[12:20:07] [Server thread/INFO]: Clear tick list: false
+[12:20:07] [Server thread/INFO]: Experience Merge Radius: 3.0
+[12:20:07] [Server thread/INFO]: View Distance: 10
+[12:20:07] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[12:20:07] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[12:20:07] [Server thread/INFO]: Random Lighting Updates: false
+[12:20:07] [Server thread/INFO]: Sending up to 10 chunks per packet
+[12:20:07] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[12:20:07] [Server thread/INFO]: Anti X-Ray: true
+[12:20:07] [Server thread/INFO]: 	Engine Mode: 1
+[12:20:07] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[12:20:07] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[12:20:07] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[12:20:07] [Server thread/INFO]: Cane Growth Modifier: 100%
+[12:20:07] [Server thread/INFO]: Melon Growth Modifier: 100%
+[12:20:07] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[12:20:07] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[12:20:07] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[12:20:07] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[12:20:07] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[12:20:07] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[12:20:07] [Server thread/INFO]: Structure Info Saving: true
+[12:20:07] [Server thread/INFO]: Mob Spawn Range: 4
+[12:20:07] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[12:20:07] [Server thread/INFO]: Max TNT Explosions: 100
+[12:20:07] [Server thread/INFO]: Max Entity Collisions: 8
+[12:20:07] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[12:20:07] [Server thread/INFO]: Preparing start region for level 3 (Seed: 0)
+[12:20:07] [Server thread/INFO]: [WorldGuard] (beach) TNT ignition is PERMITTED.
+[12:20:07] [Server thread/INFO]: [WorldGuard] (beach) Lighters are PERMITTED.
+[12:20:07] [Server thread/INFO]: [WorldGuard] (beach) Lava fire is blocked.
+[12:20:07] [Server thread/INFO]: [WorldGuard] (beach) Fire spread is UNRESTRICTED.
+[12:20:07] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'beach'
+[12:20:08] [Server thread/INFO]: -------- World Settings For [birdhouse] --------
+[12:20:08] [Server thread/INFO]: Item Despawn Rate: 6000
+[12:20:08] [Server thread/INFO]: Item Merge Radius: 2.5
+[12:20:08] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[12:20:08] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[12:20:08] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[12:20:08] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[12:20:08] [Server thread/INFO]: Clear tick list: false
+[12:20:08] [Server thread/INFO]: Experience Merge Radius: 3.0
+[12:20:08] [Server thread/INFO]: View Distance: 10
+[12:20:08] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[12:20:08] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[12:20:08] [Server thread/INFO]: Random Lighting Updates: false
+[12:20:08] [Server thread/INFO]: Sending up to 10 chunks per packet
+[12:20:08] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[12:20:08] [Server thread/INFO]: Anti X-Ray: true
+[12:20:08] [Server thread/INFO]: 	Engine Mode: 1
+[12:20:08] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[12:20:08] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[12:20:08] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[12:20:08] [Server thread/INFO]: Cane Growth Modifier: 100%
+[12:20:08] [Server thread/INFO]: Melon Growth Modifier: 100%
+[12:20:08] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[12:20:08] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[12:20:08] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[12:20:08] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[12:20:08] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[12:20:08] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[12:20:08] [Server thread/INFO]: Structure Info Saving: true
+[12:20:08] [Server thread/INFO]: Mob Spawn Range: 4
+[12:20:08] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[12:20:08] [Server thread/INFO]: Max TNT Explosions: 100
+[12:20:08] [Server thread/INFO]: Max Entity Collisions: 8
+[12:20:08] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[12:20:08] [Server thread/INFO]: Preparing start region for level 4 (Seed: 0)
+[12:20:09] [Server thread/INFO]: [WorldGuard] (birdhouse) TNT ignition is PERMITTED.
+[12:20:09] [Server thread/INFO]: [WorldGuard] (birdhouse) Lighters are PERMITTED.
+[12:20:09] [Server thread/INFO]: [WorldGuard] (birdhouse) Lava fire is blocked.
+[12:20:09] [Server thread/INFO]: [WorldGuard] (birdhouse) Fire spread is UNRESTRICTED.
+[12:20:09] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'birdhouse'
+[12:20:09] [Server thread/INFO]: -------- World Settings For [candy] --------
+[12:20:09] [Server thread/INFO]: Item Despawn Rate: 6000
+[12:20:09] [Server thread/INFO]: Item Merge Radius: 2.5
+[12:20:09] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[12:20:09] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[12:20:09] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[12:20:09] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[12:20:09] [Server thread/INFO]: Clear tick list: false
+[12:20:09] [Server thread/INFO]: Experience Merge Radius: 3.0
+[12:20:09] [Server thread/INFO]: View Distance: 10
+[12:20:09] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[12:20:09] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[12:20:09] [Server thread/INFO]: Random Lighting Updates: false
+[12:20:09] [Server thread/INFO]: Sending up to 10 chunks per packet
+[12:20:09] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[12:20:09] [Server thread/INFO]: Anti X-Ray: true
+[12:20:09] [Server thread/INFO]: 	Engine Mode: 1
+[12:20:09] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[12:20:09] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[12:20:09] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[12:20:09] [Server thread/INFO]: Cane Growth Modifier: 100%
+[12:20:09] [Server thread/INFO]: Melon Growth Modifier: 100%
+[12:20:09] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[12:20:09] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[12:20:09] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[12:20:09] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[12:20:09] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[12:20:09] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[12:20:09] [Server thread/INFO]: Structure Info Saving: true
+[12:20:09] [Server thread/INFO]: Mob Spawn Range: 4
+[12:20:09] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[12:20:09] [Server thread/INFO]: Max TNT Explosions: 100
+[12:20:09] [Server thread/INFO]: Max Entity Collisions: 8
+[12:20:09] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[12:20:09] [Server thread/INFO]: Preparing start region for level 5 (Seed: 0)
+[12:20:09] [Server thread/INFO]: [WorldGuard] (candy) TNT ignition is PERMITTED.
+[12:20:09] [Server thread/INFO]: [WorldGuard] (candy) Lighters are PERMITTED.
+[12:20:09] [Server thread/INFO]: [WorldGuard] (candy) Lava fire is blocked.
+[12:20:09] [Server thread/INFO]: [WorldGuard] (candy) Fire spread is UNRESTRICTED.
+[12:20:09] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'candy'
+[12:20:10] [Server thread/INFO]: -------- World Settings For [glass] --------
+[12:20:10] [Server thread/INFO]: Item Despawn Rate: 6000
+[12:20:10] [Server thread/INFO]: Item Merge Radius: 2.5
+[12:20:10] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[12:20:10] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[12:20:10] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[12:20:10] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[12:20:10] [Server thread/INFO]: Clear tick list: false
+[12:20:10] [Server thread/INFO]: Experience Merge Radius: 3.0
+[12:20:10] [Server thread/INFO]: View Distance: 10
+[12:20:10] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[12:20:10] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[12:20:10] [Server thread/INFO]: Random Lighting Updates: false
+[12:20:10] [Server thread/INFO]: Sending up to 10 chunks per packet
+[12:20:10] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[12:20:10] [Server thread/INFO]: Anti X-Ray: true
+[12:20:10] [Server thread/INFO]: 	Engine Mode: 1
+[12:20:10] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[12:20:10] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[12:20:10] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[12:20:10] [Server thread/INFO]: Cane Growth Modifier: 100%
+[12:20:10] [Server thread/INFO]: Melon Growth Modifier: 100%
+[12:20:10] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[12:20:10] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[12:20:10] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[12:20:10] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[12:20:10] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[12:20:10] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[12:20:10] [Server thread/INFO]: Structure Info Saving: true
+[12:20:10] [Server thread/INFO]: Mob Spawn Range: 4
+[12:20:10] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[12:20:10] [Server thread/INFO]: Max TNT Explosions: 100
+[12:20:10] [Server thread/INFO]: Max Entity Collisions: 8
+[12:20:10] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[12:20:10] [Server thread/INFO]: Preparing start region for level 6 (Seed: 0)
+[12:20:10] [Server thread/INFO]: [WorldGuard] (glass) TNT ignition is PERMITTED.
+[12:20:10] [Server thread/INFO]: [WorldGuard] (glass) Lighters are PERMITTED.
+[12:20:10] [Server thread/INFO]: [WorldGuard] (glass) Lava fire is blocked.
+[12:20:10] [Server thread/INFO]: [WorldGuard] (glass) Fire spread is UNRESTRICTED.
+[12:20:10] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'glass'
+[12:20:11] [Server thread/INFO]: -------- World Settings For [jungle] --------
+[12:20:11] [Server thread/INFO]: Item Despawn Rate: 6000
+[12:20:11] [Server thread/INFO]: Item Merge Radius: 2.5
+[12:20:11] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[12:20:11] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[12:20:11] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[12:20:11] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[12:20:11] [Server thread/INFO]: Clear tick list: false
+[12:20:11] [Server thread/INFO]: Experience Merge Radius: 3.0
+[12:20:11] [Server thread/INFO]: View Distance: 10
+[12:20:11] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[12:20:11] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[12:20:11] [Server thread/INFO]: Random Lighting Updates: false
+[12:20:11] [Server thread/INFO]: Sending up to 10 chunks per packet
+[12:20:11] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[12:20:11] [Server thread/INFO]: Anti X-Ray: true
+[12:20:11] [Server thread/INFO]: 	Engine Mode: 1
+[12:20:11] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[12:20:11] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[12:20:11] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[12:20:11] [Server thread/INFO]: Cane Growth Modifier: 100%
+[12:20:11] [Server thread/INFO]: Melon Growth Modifier: 100%
+[12:20:11] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[12:20:11] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[12:20:11] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[12:20:11] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[12:20:11] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[12:20:11] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[12:20:11] [Server thread/INFO]: Structure Info Saving: true
+[12:20:11] [Server thread/INFO]: Mob Spawn Range: 4
+[12:20:11] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[12:20:11] [Server thread/INFO]: Max TNT Explosions: 100
+[12:20:11] [Server thread/INFO]: Max Entity Collisions: 8
+[12:20:11] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[12:20:11] [Server thread/INFO]: Preparing start region for level 7 (Seed: 0)
+[12:20:11] [Server thread/INFO]: [WorldGuard] (jungle) TNT ignition is PERMITTED.
+[12:20:11] [Server thread/INFO]: [WorldGuard] (jungle) Lighters are PERMITTED.
+[12:20:11] [Server thread/INFO]: [WorldGuard] (jungle) Lava fire is blocked.
+[12:20:11] [Server thread/INFO]: [WorldGuard] (jungle) Fire spread is UNRESTRICTED.
+[12:20:11] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'jungle'
+[12:20:11] [Server thread/INFO]: -------- World Settings For [mushroom] --------
+[12:20:11] [Server thread/INFO]: Item Despawn Rate: 6000
+[12:20:11] [Server thread/INFO]: Item Merge Radius: 2.5
+[12:20:11] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[12:20:11] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[12:20:11] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[12:20:11] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[12:20:11] [Server thread/INFO]: Clear tick list: false
+[12:20:11] [Server thread/INFO]: Experience Merge Radius: 3.0
+[12:20:11] [Server thread/INFO]: View Distance: 10
+[12:20:11] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[12:20:11] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[12:20:11] [Server thread/INFO]: Random Lighting Updates: false
+[12:20:11] [Server thread/INFO]: Sending up to 10 chunks per packet
+[12:20:11] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[12:20:11] [Server thread/INFO]: Anti X-Ray: true
+[12:20:11] [Server thread/INFO]: 	Engine Mode: 1
+[12:20:11] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[12:20:11] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[12:20:11] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[12:20:11] [Server thread/INFO]: Cane Growth Modifier: 100%
+[12:20:11] [Server thread/INFO]: Melon Growth Modifier: 100%
+[12:20:11] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[12:20:11] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[12:20:11] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[12:20:11] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[12:20:11] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[12:20:11] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[12:20:11] [Server thread/INFO]: Structure Info Saving: true
+[12:20:11] [Server thread/INFO]: Mob Spawn Range: 4
+[12:20:11] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[12:20:11] [Server thread/INFO]: Max TNT Explosions: 100
+[12:20:11] [Server thread/INFO]: Max Entity Collisions: 8
+[12:20:11] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[12:20:11] [Server thread/INFO]: Preparing start region for level 8 (Seed: 0)
+[12:20:12] [Server thread/INFO]: [WorldGuard] (mushroom) TNT ignition is PERMITTED.
+[12:20:12] [Server thread/INFO]: [WorldGuard] (mushroom) Lighters are PERMITTED.
+[12:20:12] [Server thread/INFO]: [WorldGuard] (mushroom) Lava fire is blocked.
+[12:20:12] [Server thread/INFO]: [WorldGuard] (mushroom) Fire spread is UNRESTRICTED.
+[12:20:12] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'mushroom'
+[12:20:12] [Server thread/INFO]: -------- World Settings For [music] --------
+[12:20:12] [Server thread/INFO]: Item Despawn Rate: 6000
+[12:20:12] [Server thread/INFO]: Item Merge Radius: 2.5
+[12:20:12] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[12:20:12] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[12:20:12] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[12:20:12] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[12:20:12] [Server thread/INFO]: Clear tick list: false
+[12:20:12] [Server thread/INFO]: Experience Merge Radius: 3.0
+[12:20:12] [Server thread/INFO]: View Distance: 10
+[12:20:12] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[12:20:12] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[12:20:12] [Server thread/INFO]: Random Lighting Updates: false
+[12:20:12] [Server thread/INFO]: Sending up to 10 chunks per packet
+[12:20:12] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[12:20:12] [Server thread/INFO]: Anti X-Ray: true
+[12:20:12] [Server thread/INFO]: 	Engine Mode: 1
+[12:20:12] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[12:20:12] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[12:20:12] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[12:20:12] [Server thread/INFO]: Cane Growth Modifier: 100%
+[12:20:12] [Server thread/INFO]: Melon Growth Modifier: 100%
+[12:20:12] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[12:20:12] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[12:20:12] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[12:20:12] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[12:20:12] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[12:20:12] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[12:20:12] [Server thread/INFO]: Structure Info Saving: true
+[12:20:12] [Server thread/INFO]: Mob Spawn Range: 4
+[12:20:12] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[12:20:12] [Server thread/INFO]: Max TNT Explosions: 100
+[12:20:12] [Server thread/INFO]: Max Entity Collisions: 8
+[12:20:12] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[12:20:12] [Server thread/INFO]: Preparing start region for level 9 (Seed: 0)
+[12:20:12] [Server thread/INFO]: [WorldGuard] (music) TNT ignition is PERMITTED.
+[12:20:12] [Server thread/INFO]: [WorldGuard] (music) Lighters are PERMITTED.
+[12:20:12] [Server thread/INFO]: [WorldGuard] (music) Lava fire is blocked.
+[12:20:12] [Server thread/INFO]: [WorldGuard] (music) Fire spread is UNRESTRICTED.
+[12:20:12] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'music'
+[12:20:13] [Server thread/INFO]: -------- World Settings For [nether] --------
+[12:20:13] [Server thread/INFO]: Item Despawn Rate: 6000
+[12:20:13] [Server thread/INFO]: Item Merge Radius: 2.5
+[12:20:13] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[12:20:13] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[12:20:13] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[12:20:13] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[12:20:13] [Server thread/INFO]: Clear tick list: false
+[12:20:13] [Server thread/INFO]: Experience Merge Radius: 3.0
+[12:20:13] [Server thread/INFO]: View Distance: 10
+[12:20:13] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[12:20:13] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[12:20:13] [Server thread/INFO]: Random Lighting Updates: false
+[12:20:13] [Server thread/INFO]: Sending up to 10 chunks per packet
+[12:20:13] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[12:20:13] [Server thread/INFO]: Anti X-Ray: true
+[12:20:13] [Server thread/INFO]: 	Engine Mode: 1
+[12:20:13] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[12:20:13] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[12:20:13] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[12:20:13] [Server thread/INFO]: Cane Growth Modifier: 100%
+[12:20:13] [Server thread/INFO]: Melon Growth Modifier: 100%
+[12:20:13] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[12:20:13] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[12:20:13] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[12:20:13] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[12:20:13] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[12:20:13] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[12:20:13] [Server thread/INFO]: Structure Info Saving: true
+[12:20:13] [Server thread/INFO]: Mob Spawn Range: 4
+[12:20:13] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[12:20:13] [Server thread/INFO]: Max TNT Explosions: 100
+[12:20:13] [Server thread/INFO]: Max Entity Collisions: 8
+[12:20:13] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[12:20:13] [Server thread/INFO]: Preparing start region for level 10 (Seed: 0)
+[12:20:13] [Server thread/INFO]: [WorldGuard] (nether) TNT ignition is PERMITTED.
+[12:20:13] [Server thread/INFO]: [WorldGuard] (nether) Lighters are PERMITTED.
+[12:20:13] [Server thread/INFO]: [WorldGuard] (nether) Lava fire is blocked.
+[12:20:13] [Server thread/INFO]: [WorldGuard] (nether) Fire spread is UNRESTRICTED.
+[12:20:13] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'nether'
+[12:20:13] [Server thread/INFO]: -------- World Settings For [raimbow] --------
+[12:20:13] [Server thread/INFO]: Item Despawn Rate: 6000
+[12:20:13] [Server thread/INFO]: Item Merge Radius: 2.5
+[12:20:13] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[12:20:13] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[12:20:13] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[12:20:13] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[12:20:13] [Server thread/INFO]: Clear tick list: false
+[12:20:13] [Server thread/INFO]: Experience Merge Radius: 3.0
+[12:20:13] [Server thread/INFO]: View Distance: 10
+[12:20:13] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[12:20:13] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[12:20:13] [Server thread/INFO]: Random Lighting Updates: false
+[12:20:13] [Server thread/INFO]: Sending up to 10 chunks per packet
+[12:20:13] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[12:20:13] [Server thread/INFO]: Anti X-Ray: true
+[12:20:13] [Server thread/INFO]: 	Engine Mode: 1
+[12:20:13] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[12:20:13] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[12:20:13] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[12:20:13] [Server thread/INFO]: Cane Growth Modifier: 100%
+[12:20:13] [Server thread/INFO]: Melon Growth Modifier: 100%
+[12:20:13] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[12:20:13] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[12:20:13] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[12:20:13] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[12:20:13] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[12:20:13] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[12:20:13] [Server thread/INFO]: Structure Info Saving: true
+[12:20:13] [Server thread/INFO]: Mob Spawn Range: 4
+[12:20:13] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[12:20:13] [Server thread/INFO]: Max TNT Explosions: 100
+[12:20:13] [Server thread/INFO]: Max Entity Collisions: 8
+[12:20:13] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[12:20:13] [Server thread/INFO]: Preparing start region for level 11 (Seed: 0)
+[12:20:14] [Server thread/INFO]: [WorldGuard] (raimbow) TNT ignition is PERMITTED.
+[12:20:14] [Server thread/INFO]: [WorldGuard] (raimbow) Lighters are PERMITTED.
+[12:20:14] [Server thread/INFO]: [WorldGuard] (raimbow) Lava fire is blocked.
+[12:20:14] [Server thread/INFO]: [WorldGuard] (raimbow) Fire spread is UNRESTRICTED.
+[12:20:14] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'raimbow'
+[12:20:14] [Server thread/INFO]: -------- World Settings For [savannah] --------
+[12:20:14] [Server thread/INFO]: Item Despawn Rate: 6000
+[12:20:14] [Server thread/INFO]: Item Merge Radius: 2.5
+[12:20:14] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[12:20:14] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[12:20:14] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[12:20:14] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[12:20:14] [Server thread/INFO]: Clear tick list: false
+[12:20:14] [Server thread/INFO]: Experience Merge Radius: 3.0
+[12:20:14] [Server thread/INFO]: View Distance: 10
+[12:20:14] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[12:20:14] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[12:20:14] [Server thread/INFO]: Random Lighting Updates: false
+[12:20:14] [Server thread/INFO]: Sending up to 10 chunks per packet
+[12:20:14] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[12:20:14] [Server thread/INFO]: Anti X-Ray: true
+[12:20:14] [Server thread/INFO]: 	Engine Mode: 1
+[12:20:14] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[12:20:14] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[12:20:14] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[12:20:14] [Server thread/INFO]: Cane Growth Modifier: 100%
+[12:20:14] [Server thread/INFO]: Melon Growth Modifier: 100%
+[12:20:14] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[12:20:14] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[12:20:14] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[12:20:14] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[12:20:14] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[12:20:14] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[12:20:14] [Server thread/INFO]: Structure Info Saving: true
+[12:20:14] [Server thread/INFO]: Mob Spawn Range: 4
+[12:20:14] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[12:20:14] [Server thread/INFO]: Max TNT Explosions: 100
+[12:20:14] [Server thread/INFO]: Max Entity Collisions: 8
+[12:20:14] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[12:20:14] [Server thread/INFO]: Preparing start region for level 12 (Seed: 0)
+[12:20:15] [Server thread/INFO]: [WorldGuard] (savannah) TNT ignition is PERMITTED.
+[12:20:15] [Server thread/INFO]: [WorldGuard] (savannah) Lighters are PERMITTED.
+[12:20:15] [Server thread/INFO]: [WorldGuard] (savannah) Lava fire is blocked.
+[12:20:15] [Server thread/INFO]: [WorldGuard] (savannah) Fire spread is UNRESTRICTED.
+[12:20:15] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'savannah'
+[12:20:15] [Server thread/INFO]: -------- World Settings For [sport] --------
+[12:20:15] [Server thread/INFO]: Item Despawn Rate: 6000
+[12:20:15] [Server thread/INFO]: Item Merge Radius: 2.5
+[12:20:15] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[12:20:15] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[12:20:15] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[12:20:15] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[12:20:15] [Server thread/INFO]: Clear tick list: false
+[12:20:15] [Server thread/INFO]: Experience Merge Radius: 3.0
+[12:20:15] [Server thread/INFO]: View Distance: 10
+[12:20:15] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[12:20:15] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[12:20:15] [Server thread/INFO]: Random Lighting Updates: false
+[12:20:15] [Server thread/INFO]: Sending up to 10 chunks per packet
+[12:20:15] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[12:20:15] [Server thread/INFO]: Anti X-Ray: true
+[12:20:15] [Server thread/INFO]: 	Engine Mode: 1
+[12:20:15] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[12:20:15] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[12:20:15] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[12:20:15] [Server thread/INFO]: Cane Growth Modifier: 100%
+[12:20:15] [Server thread/INFO]: Melon Growth Modifier: 100%
+[12:20:15] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[12:20:15] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[12:20:15] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[12:20:15] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[12:20:15] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[12:20:15] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[12:20:15] [Server thread/INFO]: Structure Info Saving: true
+[12:20:15] [Server thread/INFO]: Mob Spawn Range: 4
+[12:20:15] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[12:20:15] [Server thread/INFO]: Max TNT Explosions: 100
+[12:20:15] [Server thread/INFO]: Max Entity Collisions: 8
+[12:20:15] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[12:20:15] [Server thread/INFO]: Preparing start region for level 13 (Seed: 0)
+[12:20:15] [Server thread/INFO]: [WorldGuard] (sport) TNT ignition is PERMITTED.
+[12:20:15] [Server thread/INFO]: [WorldGuard] (sport) Lighters are PERMITTED.
+[12:20:15] [Server thread/INFO]: [WorldGuard] (sport) Lava fire is blocked.
+[12:20:15] [Server thread/INFO]: [WorldGuard] (sport) Fire spread is UNRESTRICTED.
+[12:20:15] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'sport'
+[12:20:16] [Server thread/INFO]: -------- World Settings For [stars] --------
+[12:20:16] [Server thread/INFO]: Item Despawn Rate: 6000
+[12:20:16] [Server thread/INFO]: Item Merge Radius: 2.5
+[12:20:16] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[12:20:16] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[12:20:16] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[12:20:16] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[12:20:16] [Server thread/INFO]: Clear tick list: false
+[12:20:16] [Server thread/INFO]: Experience Merge Radius: 3.0
+[12:20:16] [Server thread/INFO]: View Distance: 10
+[12:20:16] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[12:20:16] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[12:20:16] [Server thread/INFO]: Random Lighting Updates: false
+[12:20:16] [Server thread/INFO]: Sending up to 10 chunks per packet
+[12:20:16] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[12:20:16] [Server thread/INFO]: Anti X-Ray: true
+[12:20:16] [Server thread/INFO]: 	Engine Mode: 1
+[12:20:16] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[12:20:16] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[12:20:16] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[12:20:16] [Server thread/INFO]: Cane Growth Modifier: 100%
+[12:20:16] [Server thread/INFO]: Melon Growth Modifier: 100%
+[12:20:16] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[12:20:16] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[12:20:16] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[12:20:16] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[12:20:16] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[12:20:16] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[12:20:16] [Server thread/INFO]: Structure Info Saving: true
+[12:20:16] [Server thread/INFO]: Mob Spawn Range: 4
+[12:20:16] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[12:20:16] [Server thread/INFO]: Max TNT Explosions: 100
+[12:20:16] [Server thread/INFO]: Max Entity Collisions: 8
+[12:20:16] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[12:20:16] [Server thread/INFO]: Preparing start region for level 14 (Seed: 0)
+[12:20:16] [Server thread/INFO]: [WorldGuard] (stars) TNT ignition is PERMITTED.
+[12:20:16] [Server thread/INFO]: [WorldGuard] (stars) Lighters are PERMITTED.
+[12:20:16] [Server thread/INFO]: [WorldGuard] (stars) Lava fire is blocked.
+[12:20:16] [Server thread/INFO]: [WorldGuard] (stars) Fire spread is UNRESTRICTED.
+[12:20:16] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'stars'
+[12:20:17] [Server thread/INFO]: -------- World Settings For [swords] --------
+[12:20:17] [Server thread/INFO]: Item Despawn Rate: 6000
+[12:20:17] [Server thread/INFO]: Item Merge Radius: 2.5
+[12:20:17] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[12:20:17] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[12:20:17] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[12:20:17] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[12:20:17] [Server thread/INFO]: Clear tick list: false
+[12:20:17] [Server thread/INFO]: Experience Merge Radius: 3.0
+[12:20:17] [Server thread/INFO]: View Distance: 10
+[12:20:17] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[12:20:17] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[12:20:17] [Server thread/INFO]: Random Lighting Updates: false
+[12:20:17] [Server thread/INFO]: Sending up to 10 chunks per packet
+[12:20:17] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[12:20:17] [Server thread/INFO]: Anti X-Ray: true
+[12:20:17] [Server thread/INFO]: 	Engine Mode: 1
+[12:20:17] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[12:20:17] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[12:20:17] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[12:20:17] [Server thread/INFO]: Cane Growth Modifier: 100%
+[12:20:17] [Server thread/INFO]: Melon Growth Modifier: 100%
+[12:20:17] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[12:20:17] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[12:20:17] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[12:20:17] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[12:20:17] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[12:20:17] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[12:20:17] [Server thread/INFO]: Structure Info Saving: true
+[12:20:17] [Server thread/INFO]: Mob Spawn Range: 4
+[12:20:17] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[12:20:17] [Server thread/INFO]: Max TNT Explosions: 100
+[12:20:17] [Server thread/INFO]: Max Entity Collisions: 8
+[12:20:17] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[12:20:17] [Server thread/INFO]: Preparing start region for level 15 (Seed: 0)
+[12:20:17] [Server thread/INFO]: [WorldGuard] (swords) TNT ignition is PERMITTED.
+[12:20:17] [Server thread/INFO]: [WorldGuard] (swords) Lighters are PERMITTED.
+[12:20:17] [Server thread/INFO]: [WorldGuard] (swords) Lava fire is blocked.
+[12:20:17] [Server thread/INFO]: [WorldGuard] (swords) Fire spread is UNRESTRICTED.
+[12:20:17] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'swords'
+[12:20:17] [Server thread/INFO]: -------- World Settings For [taiga] --------
+[12:20:17] [Server thread/INFO]: Item Despawn Rate: 6000
+[12:20:17] [Server thread/INFO]: Item Merge Radius: 2.5
+[12:20:17] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[12:20:17] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[12:20:17] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[12:20:17] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[12:20:17] [Server thread/INFO]: Clear tick list: false
+[12:20:17] [Server thread/INFO]: Experience Merge Radius: 3.0
+[12:20:17] [Server thread/INFO]: View Distance: 10
+[12:20:17] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[12:20:17] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[12:20:17] [Server thread/INFO]: Random Lighting Updates: false
+[12:20:17] [Server thread/INFO]: Sending up to 10 chunks per packet
+[12:20:17] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[12:20:17] [Server thread/INFO]: Anti X-Ray: true
+[12:20:17] [Server thread/INFO]: 	Engine Mode: 1
+[12:20:17] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[12:20:17] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[12:20:17] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[12:20:17] [Server thread/INFO]: Cane Growth Modifier: 100%
+[12:20:17] [Server thread/INFO]: Melon Growth Modifier: 100%
+[12:20:17] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[12:20:17] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[12:20:17] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[12:20:17] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[12:20:17] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[12:20:17] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[12:20:17] [Server thread/INFO]: Structure Info Saving: true
+[12:20:17] [Server thread/INFO]: Mob Spawn Range: 4
+[12:20:17] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[12:20:17] [Server thread/INFO]: Max TNT Explosions: 100
+[12:20:17] [Server thread/INFO]: Max Entity Collisions: 8
+[12:20:17] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[12:20:17] [Server thread/INFO]: Preparing start region for level 16 (Seed: 0)
+[12:20:17] [Server thread/INFO]: [WorldGuard] (taiga) TNT ignition is PERMITTED.
+[12:20:17] [Server thread/INFO]: [WorldGuard] (taiga) Lighters are PERMITTED.
+[12:20:17] [Server thread/INFO]: [WorldGuard] (taiga) Lava fire is blocked.
+[12:20:17] [Server thread/INFO]: [WorldGuard] (taiga) Fire spread is UNRESTRICTED.
+[12:20:17] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'taiga'
+[12:20:18] [Server thread/INFO]: -------- World Settings For [time] --------
+[12:20:18] [Server thread/INFO]: Item Despawn Rate: 6000
+[12:20:18] [Server thread/INFO]: Item Merge Radius: 2.5
+[12:20:18] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[12:20:18] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[12:20:18] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[12:20:18] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[12:20:18] [Server thread/INFO]: Clear tick list: false
+[12:20:18] [Server thread/INFO]: Experience Merge Radius: 3.0
+[12:20:18] [Server thread/INFO]: View Distance: 10
+[12:20:18] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[12:20:18] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[12:20:18] [Server thread/INFO]: Random Lighting Updates: false
+[12:20:18] [Server thread/INFO]: Sending up to 10 chunks per packet
+[12:20:18] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[12:20:18] [Server thread/INFO]: Anti X-Ray: true
+[12:20:18] [Server thread/INFO]: 	Engine Mode: 1
+[12:20:18] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[12:20:18] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[12:20:18] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[12:20:18] [Server thread/INFO]: Cane Growth Modifier: 100%
+[12:20:18] [Server thread/INFO]: Melon Growth Modifier: 100%
+[12:20:18] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[12:20:18] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[12:20:18] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[12:20:18] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[12:20:18] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[12:20:18] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[12:20:18] [Server thread/INFO]: Structure Info Saving: true
+[12:20:18] [Server thread/INFO]: Mob Spawn Range: 4
+[12:20:18] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[12:20:18] [Server thread/INFO]: Max TNT Explosions: 100
+[12:20:18] [Server thread/INFO]: Max Entity Collisions: 8
+[12:20:18] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[12:20:18] [Server thread/INFO]: Preparing start region for level 17 (Seed: 0)
+[12:20:18] [Server thread/INFO]: [WorldGuard] (time) TNT ignition is PERMITTED.
+[12:20:18] [Server thread/INFO]: [WorldGuard] (time) Lighters are PERMITTED.
+[12:20:18] [Server thread/INFO]: [WorldGuard] (time) Lava fire is blocked.
+[12:20:18] [Server thread/INFO]: [WorldGuard] (time) Fire spread is UNRESTRICTED.
+[12:20:18] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'time'
+[12:20:18] [Server thread/INFO]: -------- World Settings For [trees] --------
+[12:20:18] [Server thread/INFO]: Item Despawn Rate: 6000
+[12:20:18] [Server thread/INFO]: Item Merge Radius: 2.5
+[12:20:18] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[12:20:18] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[12:20:18] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[12:20:18] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[12:20:18] [Server thread/INFO]: Clear tick list: false
+[12:20:18] [Server thread/INFO]: Experience Merge Radius: 3.0
+[12:20:18] [Server thread/INFO]: View Distance: 10
+[12:20:18] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[12:20:18] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[12:20:18] [Server thread/INFO]: Random Lighting Updates: false
+[12:20:18] [Server thread/INFO]: Sending up to 10 chunks per packet
+[12:20:18] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[12:20:18] [Server thread/INFO]: Anti X-Ray: true
+[12:20:18] [Server thread/INFO]: 	Engine Mode: 1
+[12:20:18] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[12:20:18] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[12:20:18] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[12:20:18] [Server thread/INFO]: Cane Growth Modifier: 100%
+[12:20:18] [Server thread/INFO]: Melon Growth Modifier: 100%
+[12:20:18] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[12:20:18] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[12:20:18] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[12:20:18] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[12:20:18] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[12:20:18] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[12:20:18] [Server thread/INFO]: Structure Info Saving: true
+[12:20:18] [Server thread/INFO]: Mob Spawn Range: 4
+[12:20:18] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[12:20:18] [Server thread/INFO]: Max TNT Explosions: 100
+[12:20:18] [Server thread/INFO]: Max Entity Collisions: 8
+[12:20:18] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[12:20:18] [Server thread/INFO]: Preparing start region for level 18 (Seed: 0)
+[12:20:18] [Server thread/INFO]: [WorldGuard] (trees) TNT ignition is PERMITTED.
+[12:20:18] [Server thread/INFO]: [WorldGuard] (trees) Lighters are PERMITTED.
+[12:20:18] [Server thread/INFO]: [WorldGuard] (trees) Lava fire is blocked.
+[12:20:18] [Server thread/INFO]: [WorldGuard] (trees) Fire spread is UNRESTRICTED.
+[12:20:18] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'trees'
+[12:20:19] [Server thread/INFO]: [SkyWars] [0;33;1m16 arenas [0;32;1mhave been enabled[m
+[12:20:19] [Server thread/INFO]: [SkyWars] [0;32;1mHolograpichDisplays hook enabled ([0;33;1m1 [0;32;1mHologram(s))[m
+[12:20:19] [Server thread/INFO]: [SkyWars] [0;32;1mMetrics enabled[m
+[12:20:19] [Server thread/INFO]: [SkyWars] [0;32;1mPlaceholderAPI hook enabled[m
+[12:20:19] [Server thread/INFO]: Leaked by BSMC | Cracked by Infinityy@blackspigot[m
+[12:20:19] [Server thread/INFO]: [LeaderHeads] Enabling LeaderHeads v2.8.0
+[12:20:19] [Server thread/INFO]: [LeaderHeads] Correctly initialized skin manager
+[12:20:19] [Server thread/INFO]: [LeaderHeads] Hooked into HolographicDisplays
+[12:20:20] [Server thread/INFO]: [LeaderHeads] Loading custom statistic: example.yml
+[12:20:20] [Server thread/INFO]: [LeaderHeads] Loaded automatic reward: votes
+[12:20:20] [Server thread/INFO]: [LeaderHeads] Loaded automatic reward: kills
+[12:20:20] [Server thread/INFO]: [0;31;1m[LeaderHeads] Cracked by t0r@BlackSpigotMC[m
+[12:20:20] [Server thread/INFO]: [LeaderHeads] Statistic is not in list, adding it: sw-wins
+[12:20:20] [Server thread/INFO]: [LeaderHeads] Statistic is not in list, adding it: sw-kills
+[12:20:20] [Server thread/INFO]: [LeaderHeads] Statistic is not in list, adding it: sw-deaths
+[12:20:20] [Server thread/INFO]: [LeaderHeads] Statistic is not in list, adding it: sw-played
+[12:20:20] [Server thread/INFO]: [LeaderHeads] Statistic is not in list, adding it: sw-arrow-shot
+[12:20:20] [Server thread/INFO]: [LeaderHeads] Statistic is not in list, adding it: sw-arrow-hit
+[12:20:20] [Server thread/INFO]: [LeaderHeads] Statistic is not in list, adding it: sw-blocks-break
+[12:20:20] [Server thread/INFO]: [LeaderHeads] Statistic is not in list, adding it: sw-blocks-placed
+[12:20:20] [Server thread/INFO]: [LeaderHeads] Statistic is not in list, adding it: sw-time-played
+[12:20:20] [Server thread/INFO]: [LeaderHeads] Statistic is not in list, adding it: sw-distance-walk
+[12:20:20] [Server thread/INFO]: [SkyWars] [0;32;1mLeaderHeads hook enabled[m
+[12:20:20] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[12:20:20] [Server thread/INFO]: Done (27,315s)! For help, type "help" or "?"
+[12:20:20] [Server thread/INFO]: 'settings.spawn-radius' in bukkit.yml has been moved to 'spawn-protection' in server.properties. I will move your config for you.
+[12:20:20] [Server thread/ERROR]: Couldn't load server icon
+java.lang.IllegalStateException: Must be 64 pixels wide
+	at org.apache.commons.lang3.Validate.validState(Validate.java:826) ~[Spigot.jar:git-Spigot-6d16e64-b105298]
+	at net.minecraft.server.v1_8_R3.MinecraftServer.a(MinecraftServer.java:618) [Spigot.jar:git-Spigot-6d16e64-b105298]
+	at net.minecraft.server.v1_8_R3.MinecraftServer.run(MinecraftServer.java:530) [Spigot.jar:git-Spigot-6d16e64-b105298]
+	at java.lang.Thread.run(Unknown Source) [?:1.8.0_131]
+[12:20:21] [Craft Scheduler Thread - 15/INFO]: [Vault] Checking for Updates ... 
+[12:20:21] [Craft Scheduler Thread - 15/INFO]: [Vault] No new version available
+[12:20:32] [Server thread/WARN]: [HideAndCustomPlugins] A new update is available! (1.7.3) current: 1.4.8
+[12:20:32] [Server thread/WARN]: [HideAndCustomPlugins] You can get it at: http://dev.bukkit.org/bukkit-plugins/hideandcustomplugins/

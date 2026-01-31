@@ -1,0 +1,14 @@
+lobby:
+  world: "BuildUHC"
+  x: 0
+  y: 67
+  z: 0
+  yaw: 0
+  pitch: 0
+lobbysethotbar:
+  world: "BuildUHC"
+  x: 0
+  y: 63
+  z: 0
+  yaw: 0
+  pitch: 0

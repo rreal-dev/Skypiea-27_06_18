@@ -1,0 +1,82 @@
+failed: '&cHAS FALLADO!'
+success: "&a\xc9XITO"
+potato-name: '&cPatata caliente'
+only-players-won: "&e\xa1S\xf3lo &c<players> &eha ganado esta ronda!"
+all-players-won: "&e\xa1Todos los jugadores han tenido la victoria en esta ronda!"
+all-players-lost: "&c\xa1Todos los jugadores perdieron esta ronda!"
+avoid-hot-potato-title: '&c<timer>&c'
+avoid-hot-potato-subtitle: '&9Evita las papas calientes'
+avoid-hot-potato-lost: "&9\xa1Has estallado!"
+avoid-hot-potato-success: "&9\xa1No volaste!"
+knockback-everyone-title: '&c<timer>&c'
+knockback-everyone-subtitle: '&9Empuja a todos!'
+knockback-everyone-lost: "&c\xa1Se cay\xf3 del tablero!"
+knockback-everyone-success: "&c\xa1Todav\xeda est\xe1s en el suelo!"
+keep-moving-title: '&c<timer>&c'
+keep-moving-subtitle: '&9SIGUE MOVIENDOTE!'
+keep-moving-lost: '&9Te has dejado de mover!'
+keep-moving-success: "&9\xa1Eres un Usain Bolt!"
+hatch-eggs-title: '&c<timer>&c'
+hatch-eggs-subtitle: '&9Huevos de escotilla'
+hatch-eggs-lost: '&9No tienes suficientes huevos!'
+hatch-eggs-success: '&cEchaste ocho huevos'
+jump-in-void-title: ' '
+jump-in-void: "&6SALTAR AL VAC\xcdO!"
+jump-in-void-subtitle: '&6&lESPERA!!!'
+jump-in-void-lost: "&9\xa1No ca\xedste!"
+jump-in-void-success: "&9\xa1Fuiste r\xe1pido!"
+build-craftingtable-title: '&c<timer>&c'
+build-craftingtable-subtitle: "&a\xa1Construye CraftingTable!"
+build-craftingtable-lost: "&9\xa1No has crafteado la elaboraci\xf3n!"
+build-craftingtable-success: "&9Has construido la elaboraci\xf3n!"
+ride-cow-title: '&c<timer>&c'
+ride-cow-subtitle: "&9\xa1Monte una vaca!"
+ride-cow-lost: "&9\xa1No montaste en una vaca!"
+ride-cow-success: "&e\xa1Eres un vaquero!"
+avoid-tnt-explosion-title: '&c<timer>&c'
+avoid-tnt-explosion-subtitle: '&9Evite las explosiones TNT!'
+avoid-tnt-lost: '&9Te has soplado!'
+avoid-tnt-success: "&9\xa1Sobreviviste!"
+milk-cow-title: '&a<timer>'
+milk-cow-subtitle: '&aVaca lechera'
+milk-cow-lost: "&9\xa1No has orde\xf1ado la vaca!"
+milk-cow-success: "&9\xa1Otro d\xeda en la vida de un granjero!"
+get-on-a-platform-title: "&6\xa1CONSIGA UNA PLATAFORMA!"
+get-on-a-platform-subtitle: "&aR\xc1PIDO!!"
+get-on-a-platform-lost: "&a\xa1Eso fue demasiado r\xe1pido para ti!"
+get-on-a-platform-success: "&a\xa1Fuiste r\xe1pido!"
+pvp-title: '&a<timer>'
+pvp-subtitle: "&9\xa1M\xe1talos a todos!"
+pvp-lost: '&9No es realmente un PvP-er!'
+pvp-success: '&9Sobreviviste en el infierno!'
+build-a-snowman-title: '&a<timer>'
+build-a-snowman-subtitle: "&9Construir un mu\xf1eco de nieve!"
+build-a-snowman-success: "&9Construyes un mu\xf1eco de nieve!"
+build-a-snowman-lost: "&9No construiste un mu\xf1eco de nieve!"
+stay-sneak-title: '&6PERMANEZCA DESPIERTO!'
+stay-sneak-subtitle: '&6&lSERIAMENTE'
+stay-sneak-lost: "&9\xa1Dejaste de esconderte!"
+stay-sneak-success: "&9\xa1Eres realmente un ninja!"
+eat-cake-title: '&a<timer>'
+eat-cake-subtitle: "&a\xa1Comer el pastel!"
+eat-cake-lost: '&aNo comiste el pastel!'
+eat-cake-success: '&aTe has comido el pastel!'
+craft-item-title: '&a<timer>'
+craft-item-subtitle: '&eCraft &c<item>'
+craft-item-lost: '&9No has elaborado el elemento correcto!'
+craft-item-success: '&9Ha creado el elemento correcto!'
+player-killed: "&e\xa1&6<player> ha muerto por &c<killer>&e!"
+player-got-milk: '&aTienes la leche!!'
+top-format: "&e\xa1&6<player> &etiene &c<score> &epuntos!"
+game-doesnt-exists: "&cEl juego no est\xe1 disponibles!"
+game-is-full: "&c\xa1Este juego est\xe1 lleno!"
+is-in-game: "&c\xa1La partida est\xe1 en juego!"
+already-in-game: "&c\xa1Ya est\xe1s en una partida!"
+player-joined: '&b&lMiner&a&lWare &8| &e<player> &bse ha unido al juego &e(&c<in>&e/&c<max>&e)'
+not-in-game: '&cYou are not in any game.'
+player-left: '&b&lMiner&a&lWare &8| &e<player> &bha abandonado el juego &e(&c<in>&e/&c<max>&e)'
+two-minutes-left: "&e\xa1La partida iniciar\xe1 en 2 minutos!"
+one-minute-left: "&e\xa1La partida iniciar\xe1 en 1 minuto!"
+game-starting-in: "&b\xa1La partida iniciar\xe1 en &c<timer> &bsegundos!"
+minigames-requirement: "&c\xa1Es necesario 3 jugadores para iniciar la partida!"
+bungeecord-motd: <gamestate>,&a<inGame>/<max>

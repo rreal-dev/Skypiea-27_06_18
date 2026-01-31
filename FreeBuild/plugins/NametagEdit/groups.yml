@@ -1,0 +1,26 @@
+Groups:
+  default:
+    Permission: nte.default
+    Prefix: '&8[&7Usuario&8] '
+    Suffix: '&f'
+    SortPriority: 1
+  VIP:
+    Permission: nte.vip
+    Prefix: '&6[&eVIP&6] '
+    Suffix: '&f'
+    SortPriority: 2
+  MVP:
+    Permission: nte.mvp
+    Prefix: '&9[&bMVP&9] '
+    Suffix: '&f'
+    SortPriority: 2
+  Mod:
+    Permission: nte.mod
+    Prefix: '&7[&aMod&7] '
+    Suffix: '&f'
+    SortPriority: 2
+  Admin:
+    Permission: nte.admin
+    Prefix: '&4[&cAdmin&4] '
+    Suffix: ''
+    SortPriority: 1

@@ -1,0 +1,177 @@
+# Citizens NPC Storage
+
+last-created-npc-id: 3
+npc:
+  '0':
+    metadata:
+      player-skin-textures: eyJ0aW1lc3RhbXAiOjE1MjkzMTYzMTE4MzYsInByb2ZpbGVJZCI6IjZhY2NmZDczMmRhYTQyZmM5N2NlM2EyYTMzMzEwZTU4IiwicHJvZmlsZU5hbWUiOiJ4RnJ1dHkiLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzY1NjJlNzc5MDQyMDE2ZDI3M2Q2OGNlZjhkOWE3NmVmZTdhMThmNGFiZjczYjY1OGI4YTBkZDFiNTg1YTkwNTYifX19
+      cached-skin-uuid-name: xfruty
+      cached-skin-uuid: 6accfd73-2daa-42fc-97ce-3a2a33310e58
+      player-skin-name: xfruty
+      player-skin-signature: q+G19tXs7puUXWgmlK+NUp+1GJS2oZmyafB/weoqfj+G4Jh8ig3qMLTGteiwsmb9P/thAMJIez0xqt5j5ECsBGShkxx6gKPc578dSVCCZmrVcdSVXqOqUCFB4kiU/xUc895zv8gq9cP533vJJOUANcHKjKXAeH/M5XfK3BVlbo1A4O1X0rzJcAzFK9NJ9xUloWhVaOwQ+A+i/PSFmjB5Q8o86HYxPoAb5gnob0aLZ+nMIhGk5runLkOgkjrYz/JepGauf2gBN3SRdd7NA1nFpvmJ7nCeYGalUtu9PH1QqDvBs3wFXQE3+JArUkbcv5yf7cqmxe8zKoLu+wk+E3lOfwM5qphklBR/eSdlOcqFTIURILg/TPgd9tw1nToFMC0+0u86w+AulkPLa5UAphMTd0b2Fm+latHJPovccMTP13cWrFjBt6AzwFF3JLoG74cknbY41SKqFPkhqD2/2ZkpaLVInNBJ4on5OhYkViNCFTtgybwl3yBrfD1cPwgwOkINexdwiURxGAMd/e6hnlB7c4C3FsX33L9oCrjTGt9p16IAOm44L1HM4B4MErNG2tP7PaCUEasqyvLC1iBQ4e7+BaHQ8Ugm1jCIMMsbc8dpPkfnBKFq0zx2sTAA5l60ckW0GGpqrQm0l65LtrtCEeTeyDc6iH2dGtzYOji9vGRRKEE=
+    name: "\xa78[\xa7a\xa7lTIENDA\xa78]"
+    uuid: 76c54d36-aa88-4384-9c98-f74b8d38c1bd
+    traits:
+      inventory: {}
+      spawned: true
+      lookclose:
+        enabled: false
+        range: '5.0'
+        realisticlooking: false
+      location:
+        world: Survival
+        x: '67.26173196946945'
+        y: '72.0'
+        z: '30.298404926360025'
+        yaw: '-115.8382568359375'
+        pitch: '0.0'
+      owner:
+        owner: xFruty
+        uuid: a73de420-a34d-3b4d-9bb8-4f43ad635d90
+    traitnames: inventory,type,owner,spawned,location
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '2':
+    metadata:
+      player-skin-textures: eyJ0aW1lc3RhbXAiOjE1MjkzMTYzMTEzMjQsInByb2ZpbGVJZCI6ImY2ZWIyMjY5MDVhZDQxZWRiZmFmNTNjZDE1MjkwZTM3IiwicHJvZmlsZU5hbWUiOiJDcmVhdGl2ZSIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDkxZTFlYTZkZjcwMzYyNjUwODRiZTdlZWY2MzYzZTVlZTdlOTJkNTQ1MDgzZWFmYTMzNDM3OTMyNjE4NWQzYSJ9fX0=
+      cached-skin-uuid-name: creative
+      cached-skin-uuid: f6eb2269-05ad-41ed-bfaf-53cd15290e37
+      player-skin-name: creative
+      player-skin-signature: NwuZ8fw0WgdeLVg8u7rfQmDkndWHTGddj/6a9clVVAGXrECKoOhINo5AWJtl7yoM2HRW6ztPp2aM/Olotavncct0qHAJkMLDfZbjsVquMaH6YsXjpR2nQf7Jda+u3ekLpQJPILF+fTg73PMIqQTmugFUDG1q5xSH/Dj755idB/QxE+px5I2pNCPzkEhahT5Uc+rqsmyH5sZ/UKOwlajJ0l39ARkfMCxGKn1SdAbDGyYg5O6UG4PL4k8JtneOTmkkX69++q+xPKNU0oG3Mbb8U/xlKGqpejuAAgfX+b0dz9DcrecIK6im0trsWNeQr0R5K8PLcng35AtPiAEjDKJwUG2kZ4hFhFt/qhqL0eUzUuYCV2qI6Gsr4aJS9POZBHIydcyC/uiRELpGpo3XS4Q7tsBp6C6bNFJnComWx6/YxD1GBC35LOjrferulICUA0uY3XroqaEPNzZpk/E9h25yYM0YgDXtPTZmDNJLwiSNQXePL7joK+RaKReGs0tna89ESSsol9Qv2Ya4w6/708bJXtKT3DZDQhXNAu4h60HMmBVTIfCA60sSZJFXIJiTTFpmj+x3gTRIHNw9nOmxJzCnwuBVYgJXdd213Oy4FKgRHX1X0VdFIklfwaT+G6GD+jOHtiUvMYgmmkpocrpU41nLtmgFBH3FPHfHTQF67CNuweY=
+    name: "\xa76\xa7lCREATIVO"
+    uuid: b38d5ac3-6eea-4abc-8ce4-9c1ece10b8b9
+    traits:
+      inventory:
+        '0':
+          type: DIAMOND_BLOCK
+          amount: 1
+          durability: 0
+          mdata: 0
+      location:
+        world: world
+        x: '-448.4869080833663'
+        y: '5.5'
+        z: '173.6582777988749'
+        yaw: '358.4269104003906'
+        pitch: '-1.0709004402160645'
+      equipment:
+        hand:
+          type: DIAMOND_BLOCK
+          amount: 1
+          durability: 0
+          mdata: 0
+      spawned: true
+      owner:
+        owner: xFruty
+        uuid: a73de420-a34d-3b4d-9bb8-4f43ad635d90
+    traitnames: equipment,inventory,type,owner,spawned,location
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '1':
+    metadata:
+      player-skin-textures: eyJ0aW1lc3RhbXAiOjE1MjkzMTYzMTIxODcsInByb2ZpbGVJZCI6IjRlOTRmNDVjNzU5YzQyOTNhZjE2ZmRmMjE5MjM3YTVkIiwicHJvZmlsZU5hbWUiOiJNaW5lciIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDQ4ODcwY2E3N2FhNjk5ZDAxNzA5M2I4Mjc3OWQwYTU5OGRjNGYzZjQ5ZDM1MTUzMmFlNGQ5NjMzZGNjMmE1YSJ9fX0=
+      cached-skin-uuid-name: miner
+      cached-skin-uuid: 4e94f45c-759c-4293-af16-fdf219237a5d
+      player-skin-name: miner
+      player-skin-signature: fimDkJ62L4zSDZLxjmN6F3NlCbQph21P8kmA0idbAEppE54fs+urTWG1z+eNHi7xCZ2iAFGiAmW1aQlYmjHrDVzjJvh9gMLrwxHH9c+dmdYR2QzhDh8pswbLvxSwdcOMaQ5bgnHGUPgba33H2F4pmX4LUwXV401H/r7KxrHQxpQvVW5pQKIS5oRVZYNtFyWsR+1YaLZ3F7haY+gN/T4nhMRNzgfhrRKae/uespkKHrue1pUIl2NtyokvJzcUe6HIIhTFsSdFfHujz1x/2Bl6bhA5e2ClbY0uK7x3QRCusGRcK9cpH9FwtbSHAuQRbtid+bEh+Zvt+jWyekJdVvogM2SEBZAwg6rY8gmhfaE6IQNlMib70bhIfMVkrmUeDn+stp6Blr0o8av7zWw/Rdzacr/Awrr4T9jMGJfmn3Ayj2iEXnvc8kjFInWJY24jQMjGGcsGVr+LFJJPUHlmtVQ+j1PuRkLL6ot7LZ+69H2Kv0CDPiRqezcGrz14+pMpyV9DN8S1KuwjwmG13RFaCWvNNs73pPy/JYIYVzI5UMyV9SioqEUFtM/fosxurJ53NdJZR+VAw91j61Xbednfhk+vDsqilOu8PZ5ZfbuT6vpU30xwqlJTcLNIq1FE2/Bol2GW0Weyz7BKNV1FntmQHsJmGLcIfRTzNRWlq18W3WY5gDI=
+    name: "\xa7a\xa7lSURVIVAL"
+    uuid: e573c602-e11b-4485-afc4-e4c6c50e6e95
+    traits:
+      inventory:
+        '0':
+          type: DIAMOND_PICKAXE
+          amount: 1
+          durability: 0
+          mdata: 0
+          meta: {}
+          enchantments:
+            DIG_SPEED: 1
+      location:
+        world: world
+        x: '-493.4710821652359'
+        y: '5.5'
+        z: '218.50177334505221'
+        yaw: '269.9920654296875'
+        pitch: '1.297895073890686'
+      equipment:
+        hand:
+          type: DIAMOND_PICKAXE
+          amount: 1
+          durability: 0
+          mdata: 0
+          meta: {}
+          enchantments:
+            DIG_SPEED: 1
+      spawned: true
+      owner:
+        owner: xFruty
+        uuid: a73de420-a34d-3b4d-9bb8-4f43ad635d90
+    traitnames: equipment,inventory,type,owner,spawned,location
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '3':
+    metadata:
+      player-skin-textures: eyJ0aW1lc3RhbXAiOjE1MjkzMTYzMTIyMTUsInByb2ZpbGVJZCI6IjAxOWQ2MjNjNDdhMjQ3NjJhNWQzOTE1MTE4M2NjOWYwIiwicHJvZmlsZU5hbWUiOiJTa3l3YXJzIiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9lN2U1OWQwOTczOTIwZjgyMzNhNTlhZWUwMzA4MmJiM2UzMDJmZTcyZTZlZWZmOGQ3YzczODE5NjczODY3Nzk3In19fQ==
+      cached-skin-uuid-name: skywars
+      cached-skin-uuid: 019d623c-47a2-4762-a5d3-9151183cc9f0
+      player-skin-name: skywars
+      player-skin-signature: yfBYEaSr+TtN8zDf0xtR4cZQ9Wn/LeaKtZxtMqeV1VSRI4+CPA8Tcvv1rJ9qiyKkcyLohk6/Yxa8+8baBRVOdYQ3/aULym9/tMj0o4hjg8+/pp8SncT/8/ZjWovakVmgOuv296DYKoKePGXM1zOT00rdfsnzs2vbYT2pRcqqHfnREjP7e2afi3v3SuWd2C3YBhjJ1ltMajlt8vdzBIh29xGEhUivYQXJmVssYOgnIdFEqpZE2mFH/XA1kRRNf3sEYAQ4j/fYD0RXHMBevssFACAjAKbeI/T1rnmEbtseMVF3A+sq15alOpwsApslfkjA+7ZrQrfggxWVd/goAZEChgVqe8DiXUy8Apc8RsMnFuUuTDVqVpDxNMd0F3AgjoxBsQ5cWdFq8ylVKou9AY7Rd/AotpHd3wNUe3QM2GNBTklGJHO084ONeeT64TlJIdZjx0ztWKaja3eIz0SFBkmCNdXjmiui8sQzzFLZTIOQktUsh5rItrAnxktK7PBQttufO4EA//T3yQjibsPmMrvoo75PgcftVz1rO6k6YaXuP8Oorp8BpC+cmrwIVVyLbIg2vfWPSRDd+ufchTEZdJQaKXpLPQa6kva4j3Hwgro4nR06jgZRtSZSys67qM51R8FU50saeN7bB5oFJCUFaLkOv/Mq95/DYxXU+3stI2LCp7o=
+    name: "\xa7b\xa7lSKYWARS"
+    uuid: 52f3b4ad-de65-4e37-842d-ced47c1129c8
+    traits:
+      location:
+        world: world
+        x: '-448.4803034164203'
+        y: '5.5'
+        z: '263.41716262062346'
+        yaw: '180.7022705078125'
+        pitch: '-0.3196313679218292'
+      inventory:
+        '0':
+          type: BOW
+          amount: 1
+          durability: 0
+          mdata: 0
+          meta: {}
+          enchantments:
+            DURABILITY: 1
+      spawned: true
+      equipment:
+        hand:
+          type: BOW
+          amount: 1
+          durability: 0
+          mdata: 0
+          meta: {}
+          enchantments:
+            DURABILITY: 1
+        boots:
+          type: DIAMOND_BOOTS
+          amount: 1
+          durability: 0
+          mdata: 0
+          meta: {}
+          enchantments:
+            DURABILITY: 1
+      owner:
+        owner: xFruty
+        uuid: a73de420-a34d-3b4d-9bb8-4f43ad635d90
+    traitnames: equipment,inventory,type,owner,spawned,location
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true

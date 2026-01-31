@@ -1,0 +1,75 @@
+Plugin:
+  Updates: true
+  Metrics: true
+Event:
+  Join:
+    Enable: true
+    Message: ''
+  Quit:
+    Enable: true
+    Message: ''
+  Whitelist:
+    Enable: true
+    Message: "&6&l>> &bEn estos momentos estamos en mantenimiento, puedes obtener\
+      \ mas informaci\xf3n en nuestros foros y/o redes sociales del servidor!"
+  ServerFull:
+    Enable: true
+    Message: "&6&l>> &bNuestros servidores por el momento est\xe1n, todos llenos puedes\
+      \ entrar igualmente si te haces VIP. Puedes obtenerlo en nuestra tienda oficial."
+Server:
+  Motd:
+    Enable: true
+    Messages:
+    - '&6&l>> &r&nServidor configurado &c&lBowSpleef!'
+Command:
+  Say:
+    Enable: true
+    Message: '&c&lAlert! &f&l%Message'
+  Me:
+    Enable: true
+    Message: '&e* %Player &7%Message'
+  Plugins:
+    Enable: false
+    Message: '&c&l(!) &7No tienes los suficientes permisos para este comando.'
+  Version:
+    Enable: false
+    Message: '&c&l(!) &7No tienes los suficientes permisos para este comando.'
+  Seed:
+    Enable: false
+    Message: '&c&l(!) &7No tienes los suficientes permisos para este comando.'
+DeathMessages:
+  Enable: false
+  Messages:
+    Drowned: ''
+    FallDamage: ''
+    Void: ''
+    Lava: ''
+    Fire: ''
+    Explosion: ''
+    Magic: ''
+    Suffocated: ''
+    Projectile: ''
+    Starved: ''
+    Withered: ''
+    Died: ''
+    Player: ''
+    Slain:
+      Pigman: ''
+      Zombie: ''
+      Spider: ''
+      Silverfish: ''
+      Slime: ''
+      Creeper: ''
+      MagmaCube: ''
+      Enderman: ''
+      EnderDragon: ''
+      CaveSpider: ''
+      IronGolem: ''
+      Wolf: ''
+      Giant: ''
+      Wither: ''
+      Skeleton: ''
+      Blaze: ''
+      Ghast: ''
+      Witch: ''
+      WitherSkeleton: ''

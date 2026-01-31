@@ -1,0 +1,265 @@
+#                 _   _ ____        _   _____       _                
+#     /\         | | (_)  _ \      | | |  __ \     | |               
+#    /  \   _ __ | |_ _| |_) | ___ | |_| |  | | ___| |_   ___  _____ 
+#   / /\ \ | '_ \| __| |  _ < / _ \| __| |  | |/ _ \ | | | \ \/ / _ \
+#  / ____ \| | | | |_| | |_) | (_) | |_| |__| |  __/ | |_| |>  <  __/
+# /_/    \_\_| |_|\__|_|____/ \___/ \__|_____/ \___|_|\__,_/_/\_\___|
+
+### AntiBotDeluxeEX Config
+#
+# NOTE: Most of these configurations  here have been tried and tested to work.
+#       It is not recommended that you change them unless you are
+#       getting bots joining your server.
+#
+
+# Please insert your MySQL Data to store the datas
+# It is not needed!
+
+MySQL:
+  UseMySQL: false
+  Login:
+    Username: ""
+    Password: ""
+    Host: ""
+    Port: 3306
+    Database: "antibot"
+
+# General Settings 
+General:
+  Prefix: "&c&lAntiBot &8\xbb &7"
+  Log: true
+  Debug: false
+  MaxPlayersPerIP: 4
+  MinimumAllowedTPS: 18.0
+  MaxPlayersPerSecond: 6
+  MaxConnectionsPerSecond: 4
+  
+  
+  # Warmup means that the Plugin waits a certain amount of time before start checking
+  # Useful when your server has a lot of poeple joining after restart
+  Warumup:
+    UseWarmup: false
+    WarmupTime: 20
+  
+  
+# Autowhitelisting whitelists a player if he played on a server and did some things to be sure his is not a bot
+AutoWhitelist:
+  AutoWhitelist: false
+  AutoWhiteListTimeInMinutes: 5
+
+# General Country Settings
+CountrySettings:
+  # The Method is the way the plugin checks a player, if it is on blacklist the plugin will blacklist the countries
+  # you indicated below, if it is on whitelist only the players from the indicated countries will be able to join
+  # Example - Blacklist: Player A from Germany joins a Server where Germany is Blacklisted = Disallow
+  # Example - Whitelist: Player B from Germany joins a Server where Bulgaria is Whitelisted and Germany not = Disallow
+  # Example - Whitelist: Player C from Bulgaria joins a Server where Bulgaria is Whitelisted = Allow
+    
+  CheckingMethod: BLACKLIST
+  
+  # Which Countries are blacklisted / whitelist (List: http://dev.maxmind.com/geoip/legacy/codes/iso3166/)
+  Countries:
+    - Germany
+    - Bulgaria
+    - Austria
+    - Switzerland
+    # Put Countries with space in ""
+    - "Czech Republic"
+
+# Manage in which Priority the Plugin should Check    
+CheckPriorities:
+  - AlreadyOnlinePrevention
+  - Whitelist
+  - MaxPlayersPerSecond
+  - MaxConnections
+  - ServerPerformance
+  - GeoCheck
+  - MaxPlayersPerIP
+  - APNDetection
+ # - DNSDetection # can cause false positives
+ # - ProxyDetecting
+ # - ServerListPing
+ # - BlacklistCheck
+
+# This Setting is about Proxy prevention  
+ProxySettings:
+  
+  #This Services can return false positives, try to remove one of this links or contact the support of the website.
+  
+  #Put here your own proxy services in the following syntax:
+  # For using " replace it with ~
+  # For using : replace with ^
+  #SITE:WHAT TO RETURN
+  ProxySites:
+    - "http://www.stopforumspam.com/api?ip=%ip%:<appears>yes</appears>"
+    - "http://www.shroomery.org/ythan/proxycheck.php?ip=%ip%:Y"
+    - "http://proxycheck.io/v1/%ip%&vpn=1&asn=1&node=1&time=0:~yes~"
+
+# Do not change this if you dont know what this is!
+  ProxyServices:
+    - "bl.spamcop.net"
+    - "all.s5h.net"
+    - "dyna.spamrats.com"
+    - "ubl.unsubscore.com"
+    - "psbl.surriel.com"
+    - "xbl.spamhaus.org"
+ # If you having Problems with Bots add this to the list:
+ #  - "zen.spamhaus.org"
+ 
+ 
+# Block APN's to prevent servers from botting
+  APN:
+    - OVH
+    - INFOLINK
+    - TELEF
+    - CHINANET
+    - GoDaddy
+    - PARSONLINE
+    - "CORPORACION NACIONAL"
+    - "contabo"
+    - "server"
+    
+BlacklistSettings:
+  DownloadBlacklists: true
+  Blacklists:
+    - "https://lists.blocklist.de/lists/ssh.txt"
+    - "https://lists.blocklist.de/lists/mail.txt"
+    - "https://lists.blocklist.de/lists/apache.txt"
+    - "https://lists.blocklist.de/lists/imap.txt"
+    - "https://lists.blocklist.de/lists/ftp.txt"
+    - "https://lists.blocklist.de/lists/sip.txt"
+    - "https://lists.blocklist.de/lists/bots.txt"
+    - "https://lists.blocklist.de/lists/strongips.txt"
+    - "https://lists.blocklist.de/lists/bruteforcelogin.txt"
+    - "https://lists.blocklist.de/lists/all.txt"
+    - "http://www.openbl.org/lists/base.txt"
+    - "http://cinsscore.com/list/ci-badguys.txt"
+    - "https://www.stopforumspam.com/downloads/toxic_ip_cidr.txt"
+    - "http://blocklist.greensnow.co/greensnow.txt"
+    - "http://myip.ms/files/blacklist/csf/latest_blacklist.txt"
+    
+AdminAlerts:
+  GeoCheck: "%prefix%&f&l%name% &7[&e%ip%&7] &fgot detected &7- &cGeoCheck &7[&e%country%&7]"
+  ServerListPing: "%prefix%&f&l%name% &7[&e%ip%&7] &fgot detected &7- &0&l&nServerListPing"
+  MaxPlayersPerIP: "%prefix%&f&l%name% &7[&e%ip%&7] &fgot detected &7- &0&l&nMaxPlayersPerIP &7[&e%ipcount%&7]"
+  MaxPlayersPerSecond: "%prefix%&f&l%name% &7[&e%ip%&7] &fgot detected &7- &0&l&nMaxPlayersPerSecond &7[&e%playercount%& &7- &ep/s &7]"
+  ServerPerformance: "%prefix%&f&l%name% &7[&e%ip%&7] &fgot detected &7- &0&l&nServerPerformance &7- Server is running quite slow %tps%"
+  ProxyDetecting: "%prefix%&f&l%name% &7[&e%ip%&7] &fgot detected &7- &0&l&nProxyDetecting"
+  DNSDetection: "%prefix%&f&l%name% &7[&e%ip%&7] &fgot detected &7- &0&l&nDNSDetection"
+  APNDetection: "%prefix%&f&l%name% &7[&e%ip%&7] &fgot detected &7- &0&l&nAPNDetection &7[&e%apn%&7]"
+  BlacklistCheck: "%prefix%&f&l%name% &7[&e%ip%&7] &fgot detected &7- &0&l&nBlackListCheck"
+  AlreadyOnlinePrevention: "%prefix%&f&l%name% &7[&e%ip%&7] &fgot detected &7- &0&l&nAlreadyOnlinePrevention"
+  MaxConnections: "%prefix%&f&l%name% &7[&e%ip%&7] &fgot detected &7- &0&l&nMaxConnections - Added them to the Blacklist"
+  Whitelisted: "%prefix%&f&l%name% &fgot whitelisted &aautomatically"
+  
+    
+KickMessages:
+  ServerListPing:
+    - "&c&lAntiBot &8\xbb &7"
+    - "&7You've got kicked from our System"
+    - "  "
+    - "&7Por favor añada el servidor a tu lista de servidores"
+    - "&7y actualize y vuelva a intentar conectarse"
+    - "   "
+    - "&eSi tienes problemas comunicate con el Staff!"
+  GeoCheck:
+    - "&c&lAntiBot &8\xbb &7"
+    - "&7You've got kicked from our System"
+    - "  "
+    - "&7We do not allow your Country on this Server"
+    - "   "
+    - "&7If you think that is an issue contact us!"
+  MaxPlayersPerIP:
+    - "&c&lAntiBot &8\xbb &7"
+    - "&7You've got kicked from our System"
+    - "  "
+    - "&7Estan entrando muchos jugadores con tu misma IP"
+    - "   "
+    - "&eSi crees que esto es un error comunicate con el Staff"
+  MaxPlayersPerSecond:
+    - "&c&lAntiBot &8\xbb &7"
+    - "&7You've got kicked from our System"
+    - "  "
+    - "&7Estan entrando muchos jugadores al mismo tiempo"
+    - "   "
+    - "&eEspera unos segundos y vuelve a intentar"
+  ServerPerformance:
+    - "&c&lAntiBot &8\xbb &7"
+    - "&7You've got kicked from our System"
+    - "  "
+    - "&7Our Server is running slow, try it again in a few seconds!"
+    - "   "
+    - "&7If you think that is an issue contact us!"
+  BlacklistCheck:
+    - "&c&lAntiBot &8\xbb &7"
+    - "&7You've got kicked from our System"
+    - "  "
+    - "&7Your IP Address is blocked on this Server."
+    - "   "
+    - "&7If you think that is an issue contact us!"
+  ProxyDetecting:
+    - "&c&lAntiBot &8\xbb &7"
+    - "&7You've got kicked from our System"
+    - "  "
+    - "&7Your IP Address is detected as an proxy."
+    - "   "
+    - "&7If you think that is an issue contact us!"
+  DNSDetection:
+    - "&c&lAntiBot &8\xbb &7"
+    - "&7You've got kicked from our System"
+    - "  "
+    - "&7Your IP Address is detected as an proxy / dns."
+    - "   "
+    - "&7If you think that is an issue contact us!"
+  APNDetection:
+    - "&c&lAntiBot &8\xbb &7"
+    - "&7You've got kicked from our System"
+    - "  "
+    - "&7Your Hosting Provider is blocked."
+    - "   "
+    - "&7If you think that is an issue contact us!"
+  MaxConnections:
+    - "&c&lAntiBot &8\xbb &7"
+    - "&7You've got kicked from our System"
+    - "  "
+    - "&7Estas intentando entrar muy rapido."
+    - "   "
+    - "&eEspera unos segundos y vuelve a intentar!"
+  AlreadyOnlinePrevention:
+    - "&c&lAntiBot &8\xbb &7"
+    - "&7You've got kicked from our System"
+    - "  "
+    - "&7Ahora mismo esta conectado un jugador con el mismo nombre."
+    - "   "
+    - "&eSi crees que esto es un error comunicate con el Staff!"
+    
+
+Messages:
+  NoPermission: "&cYou don't have the &apermission&c to &eperform&c this &ocommand"
+  OpenGui: "&7Loading &bDeluxe&7-&aGUI&7 from &e[&7%sender%&e]"
+  OpenGuiOther: "&aSuccesfully &7loaded the &bDeluxe&7-&aGUI &7for &e[&7%player%&e]"
+  RemoveNotification: "&7Switched &cBot&7-Notification &7to: &cNot Receiving notifications!"
+  AddNotification: "&7Switched &cBot&7-Notification &7to: &aReceiving notifications!"
+  ChangedNotification: "&aYou have changed the &cBot&7-&cNotification &7from [&e%player%&7]"
+  IsInBlacklist: "&cThis player is already in the &7Blacklist&c!"
+  IsntInBlacklist: "&cThis player isn't in the &7Blacklist&c!"
+  AddedToBlacklist: "&aPlayer has been &eadded&a to the &7Blacklist&a!"
+  RemovedFromBlacklist: "&aPlayer has been &eremoved&a from the &7Blacklist&a!"
+  IPIsInBlacklist: "&cThis IP is already in the &7Blacklist&c!"
+  IPIsntInBlacklist: "&cThis IP isn't in the &7Blacklist&c!"
+  IPAddedToBlacklist: "&aIP has been &eadded&a to the &7Blacklist&a!"
+  IPRemovedFromBlacklist: "&aIP has been &eremoved&a from the &7Blacklist&a!"
+  PlayerWasNotOnlineSinceYet: "&cThe &eplayer&c haven't been online on your &7server&c, yet!"
+  BlacklistsDownloading: "&7Blacklists are still downloading [&b%percent%&7%&7] &e%count% &7left!"
+  CouldntFindPlayer: "&cThe player &7[&e%player%&7] &cisn't online on this server!"
+  AddedToWhitelist: "&aPlayer has been &eadded&a to the &fWhitelist&a!"
+  RemovedFromWhitelist: "&cPlayer has been &eremoved&c from the &fWhitelist&c!"
+
+
+
+ConsoleCleaner:
+  IgnoreStrings:
+    - "UUID of player"
+    - "logged in with entity id"
+    - "com.mojang.authlib.GameProfile@"
+    - "lost connection"

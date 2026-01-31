@@ -1,0 +1,132 @@
+GadgetsMenu Wardrobe:
+  Leather:
+    Helmet:
+      Name: '&eLeather Helmet'
+      Lore: ''
+    Chestplate:
+      Name: '&eLeather Chestplate'
+      Lore: ''
+    Leggings:
+      Name: '&eLeather Leggings'
+      Lore: ''
+    Boots:
+      Name: '&eLeather Boots'
+      Lore: ''
+  Chain:
+    Helmet:
+      Name: '&eChain Helmet'
+      Lore: ''
+    Chestplate:
+      Name: '&eChain Chestplate'
+      Lore: ''
+    Leggings:
+      Name: '&eChain Leggings'
+      Lore: ''
+    Boots:
+      Name: '&eChain Boots'
+      Lore: ''
+  Iron:
+    Helmet:
+      Name: '&eIron Helmet'
+      Lore: ''
+    Chestplate:
+      Name: '&eIron Chestplate'
+      Lore: ''
+    Leggings:
+      Name: '&eIron Leggings'
+      Lore: ''
+    Boots:
+      Name: '&eIron Boots'
+      Lore: ''
+  Gold:
+    Helmet:
+      Name: '&eGold Helmet'
+      Lore: ''
+    Chestplate:
+      Name: '&eGold Chestplate'
+      Lore: ''
+    Leggings:
+      Name: '&eGold Leggings'
+      Lore: ''
+    Boots:
+      Name: '&eGold Boots'
+      Lore: ''
+  Diamond:
+    Helmet:
+      Name: '&eDiamond Helmet'
+      Lore: ''
+    Chestplate:
+      Name: '&eDiamond Chestplate'
+      Lore: ''
+    Leggings:
+      Name: '&eDiamond Leggings'
+      Lore: ''
+    Boots:
+      Name: '&eDiamond Boots'
+      Lore: ''
+  Enchant:
+    Helmet:
+      Name: '&eEnchant Helmet'
+      Lore: ''
+    Chestplate:
+      Name: '&eEnchant Chestplate'
+      Lore: ''
+    Leggings:
+      Name: '&eEnchant Leggings'
+      Lore: ''
+    Boots:
+      Name: '&eEnchant Boots'
+      Lore: ''
+  Remove Enchant:
+    Helmet:
+      Name: '&eRemove Enchant Helmet'
+      Lore: ''
+    Chestplate:
+      Name: '&eRemove Enchant Chestplate'
+      Lore: ''
+    Leggings:
+      Name: '&eRemove Enchant Leggings'
+      Lore: ''
+    Boots:
+      Name: '&eRemove Enchant Boots'
+      Lore: ''
+  Remove Helmet:
+    Name: '&3Reset Helmet'
+    Material: 95
+    MaterialData: 14
+    Lore: ''
+    Play Sound:
+      Allow: true
+      Sound: NOTE_PLING
+  Remove Chestplate:
+    Name: '&3Reset Chestplate'
+    Material: 95
+    MaterialData: 14
+    Lore: ''
+    Play Sound:
+      Allow: true
+      Sound: NOTE_PLING
+  Remove Leggings:
+    Name: '&3Reset Leggings'
+    Material: 95
+    MaterialData: 14
+    Lore: ''
+    Play Sound:
+      Allow: true
+      Sound: NOTE_PLING
+  Remove Boots:
+    Name: '&3Reset Boots'
+    Material: 95
+    MaterialData: 14
+    Lore: ''
+    Play Sound:
+      Allow: true
+      Sound: NOTE_PLING
+Reset Wardrobe:
+  Name: '&3Reset Wardrobe'
+  Material: 95
+  MaterialData: 14
+  Lore: ''
+  Play Sound:
+    Allow: true
+    Sound: NOTE_PLING

@@ -1,0 +1,3 @@
+#Server configurado por xFruty
+#www.youtube.com/itzfruty
+eula=true

@@ -1,0 +1,57 @@
+# Citizens NPC Storage
+
+
+last-created-npc-id: 4
+npc:
+  '4':
+    metadata:
+      player-skin-textures: eyJ0aW1lc3RhbXAiOjE1Mjk3NzI5MzkwNjIsInByb2ZpbGVJZCI6ImU0MDE1NTBiZjNkNzRlMThiMzYxNWQzNDNjNTliMjA3IiwicHJvZmlsZU5hbWUiOiJaZWFsb2NrIiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9hNDAyZDY4MGRhNjZjMmQyNTBiNjVlM2ZlNDZhNzE5YzM1MWFjMzQ2NzhkYTM5NjNmNzcxNjVmYWQzZWY2MzhjIiwibWV0YWRhdGEiOnsibW9kZWwiOiJzbGltIn19fX0=
+      cached-skin-uuid-name: zealock
+      cached-skin-uuid: e401550b-f3d7-4e18-b361-5d343c59b207
+      player-skin-name: zealock
+      player-skin-signature: P3dldfW5MgtQ78AMIjhNLu/jorrb3MP/1HSfcr+hU3hi80XHwJkXkn/RiENfGksRwPfyh6W1TpoOJrBrOf6/svhwjtkRvVYjxAvOw90yXh9QUzvjJviFj8IniRhkzors32cGyNtaiJhqv/HzLHP+7/pP2JzvyUot9hQynFbKgl/XuC6rDRmqNCA5ZZud19josSqB4iuVS14JTlNDwBHaoVEdXLeWSbFMiRD0tP3b/qv8JDlSS3dis3TbEj+fkqK96yp9tGdwUR1Z/MktiyOp8/Xe/nloUzc88dytZ3o0hgrDK3mVMX7GMLuUJ/RpLmT6KBa02oX9ve1qdu+/oYbRYzsE8xID4FrEzM+0XKJGx56a0w3SfnhMiGTDPlJvZNNBp7ex3F/Ey/mbiIOwHuNRXMswLFa8/1QINjYtpFrJEzop65Q5N8XwUeRtgwNMmJjPkjW+PmZBuDUbiBWTyWRNcf9S3tpS8sF6pun1wAxqh6dGZ8ozDtDvFP9lF2ViUPt9Wg5SjrwpciO6PFeDEeHDmkCgPSMdMkv0Y/xnGVgDpWhuSz7lL//xBZhGnUuRqTS6GY8YoaZAz0cZrawlajL8i0TyM/2pqIkg1Ir/ixxo5c2umH65Q1W3icpjq1IYnkAidGgG12opjmcH0WjvyRYKHLutffpk+++Ig7Mh1y466s4=
+    name: "&e&lCLICK AQU\xcd!"
+    uuid: cdf9603a-f792-44f7-a3d9-9cc7311ed302
+    traits:
+      spawned: true
+      location:
+        world: Lobby
+        x: '-39.60686356324612'
+        y: '45.0625'
+        z: '-10.558243891161808'
+        yaw: '141.48150634765625'
+        pitch: '0.3163447678089142'
+      inventory: {}
+    traitnames: spawned,type,inventory,location
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '3':
+    metadata:
+      player-skin-textures: eyJ0aW1lc3RhbXAiOjE1Mjk3NzI5MzkwNjIsInByb2ZpbGVJZCI6ImU0MDE1NTBiZjNkNzRlMThiMzYxNWQzNDNjNTliMjA3IiwicHJvZmlsZU5hbWUiOiJaZWFsb2NrIiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9hNDAyZDY4MGRhNjZjMmQyNTBiNjVlM2ZlNDZhNzE5YzM1MWFjMzQ2NzhkYTM5NjNmNzcxNjVmYWQzZWY2MzhjIiwibWV0YWRhdGEiOnsibW9kZWwiOiJzbGltIn19fX0=
+      cached-skin-uuid-name: zealock
+      cached-skin-uuid: e401550b-f3d7-4e18-b361-5d343c59b207
+      player-skin-name: zealock
+      player-skin-signature: P3dldfW5MgtQ78AMIjhNLu/jorrb3MP/1HSfcr+hU3hi80XHwJkXkn/RiENfGksRwPfyh6W1TpoOJrBrOf6/svhwjtkRvVYjxAvOw90yXh9QUzvjJviFj8IniRhkzors32cGyNtaiJhqv/HzLHP+7/pP2JzvyUot9hQynFbKgl/XuC6rDRmqNCA5ZZud19josSqB4iuVS14JTlNDwBHaoVEdXLeWSbFMiRD0tP3b/qv8JDlSS3dis3TbEj+fkqK96yp9tGdwUR1Z/MktiyOp8/Xe/nloUzc88dytZ3o0hgrDK3mVMX7GMLuUJ/RpLmT6KBa02oX9ve1qdu+/oYbRYzsE8xID4FrEzM+0XKJGx56a0w3SfnhMiGTDPlJvZNNBp7ex3F/Ey/mbiIOwHuNRXMswLFa8/1QINjYtpFrJEzop65Q5N8XwUeRtgwNMmJjPkjW+PmZBuDUbiBWTyWRNcf9S3tpS8sF6pun1wAxqh6dGZ8ozDtDvFP9lF2ViUPt9Wg5SjrwpciO6PFeDEeHDmkCgPSMdMkv0Y/xnGVgDpWhuSz7lL//xBZhGnUuRqTS6GY8YoaZAz0cZrawlajL8i0TyM/2pqIkg1Ir/ixxo5c2umH65Q1W3icpjq1IYnkAidGgG12opjmcH0WjvyRYKHLutffpk+++Ig7Mh1y466s4=
+    name: "&e&lCLICK AQU\xcd!"
+    uuid: 7c1b8a93-1da1-4f34-80b7-7befcda5c106
+    traits:
+      spawned: true
+      location:
+        world: Lobby
+        x: '-47.487611767168715'
+        y: '45.0625'
+        z: '-10.527461102142453'
+        yaw: '214.21588134765625'
+        pitch: '-1.9524030685424805'
+      inventory: {}
+    traitnames: spawned,type,inventory,location
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true

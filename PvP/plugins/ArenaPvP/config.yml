@@ -1,0 +1,92 @@
+ReceiveItemsOnJoin: true
+AllowDropBeforeGameStarts: false
+AllowBuildBeforeGameStarts: false
+AllowConsumeBeforeGameStarts: false
+TeleportToGlobalSpawnOnJoin: true
+RemoveSpectatorsWhenMatchIsEnd: true
+DisableEnderPearlDamage: true
+LoseHungerInLobby: false
+EnableTwoVSTwo: true
+EnableThreeVSThree: true
+RankedMenu: true
+DefaultElo: 1000
+DefaultRankedLeft: 10
+DailyRanked: 20
+UnRankedWinsRequirement: 10
+UnlimitedRankedDisplay: '&lLLENO'
+HologramStats:
+  Format: '&a#<position> &7- &a<playerName> &7- &a<elo>'
+  UpdateTime: 3600
+InventoryName:
+  SpectatorTeleport: '&aClick to head for teleport'
+MatchChat:
+  Enable: true
+  Format: '&6[Duelo] <playerDisplayName>: <message>'
+SpectatorChat:
+  Enable: true
+  Format: '&b[Espectador] <playerDisplayName>: <message>'
+MatchTime:
+  Enabled: true
+  Format: <min>:<sec>
+LockRanked:
+  Enabled: false
+  From: 20
+CooldownEnderPearl:
+  Enabled: true
+  Time: 10
+EloTop:
+  Format: '&a<position>. <player> con <rating>'
+EloGlobal:
+  Format: '&a<position>. <player> con <rating>'
+GameTitle:
+  Enabled: true
+  FadeIn: 20
+  Stay: 20
+  FadeOut: 20
+  Title: '&6Comenzado en'
+  SubTitle: '&a&l<time>'
+DropInventoryAtDeath:
+  TwoVSTwo: true
+  ThreeVSThree: true
+  PartyFFA: true
+  PartyFights: true
+PartyChat:
+  CommandUsage: '&aUsa el comando: /party chat <message>'
+  Format: '&a<player> : <message>'
+HealthBar:
+  Enabled: true
+  Display: '&4❤'
+InLobby-Enabled: false
+InLobby-Title: '&e&lArena PvP'
+InLobby:
+  Lines:
+  - ' '
+  - '&fNick: &e<player>'
+  - '&aRanked: <ranked>'
+  - ' '
+  - '&aJugadores:&f <size>'
+  - ' '
+  - '&aEn Espera:&f <inLobby>'
+  - '&aEn Juego:&f <inGame>'
+  - ' '
+  - '&b@EpicCraft'
+InGame-Enabled: true
+InGame-Title: '&b&l1vs1 Server'
+InGame:
+  Lines:
+  - Tiempo Servidor
+  - '      &6<serverTime>'
+  - Tiempo Partida
+  - '      &6<matchTime>'
+  - ' '
+  - Kit
+  - '      &9<kit>'
+  - Tu elo
+  - '      &a<rating>'
+  - Oponente
+  - '      &a<opponent>'
+  - ' '
+  - '&b@EpicCraft'
+Location:
+  GlobalSpawn: Hub,8.5,9.0,-12.5,-359.41116,1.0384315
+  KitEditing: Hub,-8.766581628050687,14.0,44.5907909267887,90.16174,0.6551806

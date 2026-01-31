@@ -1,0 +1,23 @@
+###Kit Price (if price is 0, the kit is free)
+price: 350
+###Icon in menu
+icon:
+  ###Slot in menu (0-53)
+  slot: 5
+  ###Item in menu (ID,DATA)
+  item: 30,0
+###Description of the kit
+contents:
+  - 15 webs
+  - Leather helmet &7(&cRed&7)
+  - Leather tunic &7(&9Blue&7)
+  - Leather leggings &7(&cRed&7)
+  - Leather boots &7(&9Blue&7)
+###Item in kit
+items:
+  ###ID,AMOUNT,DATA,ECHANTMENT:LEVEL,ECHANTMENT:LEVEL,ECHANTMENT:LEVEL,..,name:&aCUSTOM NAME,lore:&7CUSTOM LORE,lore:&7CUSTOM LORE,lore:&7CUSTOM LORE,leather_color:255-0-0,...
+  - 30,15,0
+  - 298,1,0,leather_color:255-0-0
+  - 299,1,0,leather_color:0-0-255
+  - 300,1,0,leather_color:255-0-0
+  - 301,1,0,leather_color:0-0-255

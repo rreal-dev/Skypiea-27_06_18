@@ -1,0 +1,9 @@
+{
+  "serverid": "30acf169-e466-4134-b412-95c972e1a131",
+  "dburi": "default",
+  "alias2uri": {
+    "default": "flatfile",
+    "flatfile": "flatfile://mstore",
+    "mongodb": "mongodb://localhost:27017/mstore"
+  }
+}

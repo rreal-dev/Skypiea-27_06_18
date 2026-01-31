@@ -1,0 +1,25 @@
+# 
+#  ExampleDestination:
+#    world: it will be the world name
+#    pos:
+#      X:
+#      Y:
+#      Z:
+
+
+portal:
+  world: Space
+  pos:
+    X: 5024.981755972015
+    Y: 195.55467093782792
+    Z: 81.74297592514277
+    pitch: 81.074844
+    yaw: 169.37164
+vortex:
+  world: PvP
+  pos:
+    X: 970.4758446770087
+    Y: 116.0
+    Z: -87.33054994732701
+    pitch: 29.557837
+    yaw: 188.90431

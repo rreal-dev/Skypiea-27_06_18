@@ -1,0 +1,32 @@
+# 
+#  ExampleDestination:
+#    world: it will be the world name
+#    pos:
+#      X:
+#      Y:
+#      Z:
+
+fishslap:
+  world: Cubecraft
+  pos:
+    X: 2002.5827583709204
+    Y: 151.0
+    Z: -64.30000001192093
+    pitch: -0.4395781
+    yaw: -181.96889
+vortex:
+  world: Halloween
+  pos:
+    X: 2075.095542091743
+    Y: 167.0
+    Z: 20.22417039674901
+    pitch: 35.891434
+    yaw: -358.85312
+games:
+  world: Halloween
+  pos:
+    X: 2000.39011258646
+    Y: 49.0
+    Z: -47.50708920453069
+    pitch: -15.062422
+    yaw: -178.57181

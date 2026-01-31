@@ -1,0 +1,87 @@
+armorstand-protection: true
+select-enabled: '&e[ASC] &7Armorstand selection &a[Enabled]!'
+select-disabled: '&e[ASC] &7Armorstand selection &c[Disabled]!'
+error: '&e[ASC] &cPlease select an armorstand first!'
+no-perm: '&e[ASC] &cYou don''t have permission to use this armorstand!'
+already-exits: '&e[ASC] &cThis armorstand is already created!'
+created: '&e[ASC] &aArmorStand created!'
+removed: '&e[ASC] &aArmorStand removed!'
+not-exits: '&e[ASC] &cNot exits!'
+command-added: '&e[ASC] &aCommand added!'
+selected-armorstand: '&e[ASC] &aArmorstand Selected!'
+cooldown: 0
+armor-list:
+- Skywars:1011:66:2
+- Skywars:1012:67:18
+- LobbyLI:7:12:-12
+- PvP:997:18:10
+- Space:5041:118:96
+- Space:5041:118:110
+- PvP:967:18:10
+- PvP:969:18:4
+Skywars:1011:66:2:
+  permission: 'null'
+  type: player
+  rightclick:
+    commands:
+    - Maps
+  leftclick:
+    commands:
+    - sw join
+Skywars:1012:67:18:
+  permission: 'null'
+  type: player
+  rightclick:
+    commands:
+    - Maps
+  leftclick:
+    commands:
+    - sw join
+LobbyLI:7:12:-12:
+  permission: chestcommands.open.maps2.yml
+  type: player
+  rightclick:
+    commands:
+    - Maps
+  leftclick:
+    commands:
+    - sw join
+PvP:997:18:10:
+  permission: 'null'
+  type: player
+  rightclick:
+    commands:
+    - maps
+Space:5041:118:96:
+  permission: 'null'
+  type: player
+  leftclick:
+    commands:
+    - maps2
+  rightclick:
+    commands:
+    - maps2
+Space:5041:118:110:
+  permission: 'null'
+  type: player
+  rightclick:
+    commands:
+    - leave
+  leftclick:
+    commands:
+    - leave
+PvP:967:18:10:
+  permission: 'null'
+  type: player
+  rightclick:
+    commands:
+    - arenapvp ranked
+PvP:969:18:4:
+  permission: 'null'
+  type: player
+  rightclick:
+    commands:
+    - Informacion
+  leftclick:
+    commands:
+    - Informacion

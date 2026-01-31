@@ -1,0 +1,48 @@
+PREFIX: '&aTienda > &f'
+MSG:
+  INGAMEONLY: Este comando solo se puede usar en juego.
+  NOACCESS: No tienes acceso a este comando.
+  NOTLOADED: Your data isn't loaded yet, please try again later.
+  NOTLOADEDTARGET: This player's data isn't loaded yet, please try again later.
+  RELOADED: Configuracion recargada!
+  INVALIDSHOP: La tienda &c%shop%&f no existe.
+  NOACCESSTOSHOP: No tienes acceso a la tienda &c%shop%&f.
+  NODIRECTACCESSTOSHOP: You can't access the &c%shop%&f shop.
+  MAINMENUDISABLED: You can't use this command. Please use /shop <id> instead.
+  GAMEMODEBANNED: You can't access the shop when in gamemode %gamemode%.
+  GAMEMODEBANNEDTARGET: '%player% can''t access the shop when in gamemode %gamemode%.'
+  ITEM:
+    FULLINVENTORY: No tienes espacio libre en tu inventario.
+    CANNOTAFFORD: Necesitas &c%price%$&f para comprar &c%amount% x %item%&f.
+    CANNOTBUY: No puedes comprar este articulo.
+    CANNOTSELL: No puedes vender este articulo.
+    BOUGHT: Compraste &c%amount% x %item%&f por &c%price%$&f.
+    BOUGHTFREE: Recibiste &c%amount% x %item%&f.
+    NOTENOUGH: No tienes &c%amount% x %item%&f para vender.
+    SOLD: Has vendido &a%amount% x %item%&f for &a%price%$&f.
+    SOLDFREE: Regalaste &a%amount% x %item%&f.
+    SOLDALL: Vendiste todo %item%&f (&a%amount% x %item%&f) por &a%price%$&f.
+    SOLDALLFREE: Regalaste todo %item%&f (&a%amount% x %item%&f).
+    NOACCESS: No tiene acceso a este elemento.
+  ENCHANT:
+    CANNOTAPPLY: El encantamiento &c%enchantment%&f no se puede aplicar a este item.
+    ALREADYAPPLIED: Este item ya tiene &c%enchantment%&f aplicado.
+    LEVELDIFF: Necesitas un item con al menos &c%enchantment% %level%&f aplicado.
+    CANNOTAFFORD: Necesitas &c%price%$&f para comprar &c%enchantment%&f.
+    MAX: Este item ya tiene la cantidad maxima de encantamientos (%amount%).
+    TOOMANY: No puedes encantar mas de %amount% items a la vez.
+    BOUGHT: Compraste el encantamiento &c%enchantment%&f por &c%price%$&f.
+  PERMISSION:
+    PERMISSIONSDISABLED: Los permisos estan deshabilitados, pongase en contacto con el propietario del servidor.
+    ALREADYHAVE: Ya tienes el permiso &c%permission%&f.
+    CANNOTAFFORD: Necesitas &c%price%$&f para comprar &c%permission%&f.
+    BOUGHT: Compraste el permiso &c%permission%&f por &c%price%$&f.
+  COMMAND:
+    BOUGHT: Compraste el comando por &c%price%$&f.
+    CANNOTAFFORD: Necesitas &c%price%$&f para comprar este comando.
+DIALOG:
+  AMOUNTSELECTION:
+    BUY:
+      NAME: '&2Comprar %item%'
+    SELL:
+      NAME: '&cVender %item%'

@@ -1,0 +1,23 @@
+lastAccountName: _MrPaulPvP_
+timestamps:
+  login: 1500841667759
+  lastteleport: 1499914161347
+  logout: 1500591219479
+ipAddress: 127.0.0.1
+lastlocation:
+  world: Lobby
+  x: 1018.0103157374358
+  y: 66.0
+  z: 36.21189858768468
+  yaw: -247.36072
+  pitch: 59.484005
+logoutlocation:
+  world: Lobby
+  x: 998.5
+  y: 66.0
+  z: -14.5
+  yaw: 0.7727896
+  pitch: 0.0
+afk: false
+nickname: _MrPaulPvP_
+money: '65.0'

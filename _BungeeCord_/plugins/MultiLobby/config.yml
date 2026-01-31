@@ -1,0 +1,96 @@
+balancing:
+  logingroup: AuthServers #If player joins where to send him ?
+  fallbackgroup: Lobbies #If player type /lobby or movemenow
+  enabledgroups:
+    - Lobbies
+    - AuthServers
+  Lobbies:
+    - Lobby
+
+  AuthServers:
+    - Lobby
+
+#Restricts the max number of players per lobby server
+limit: 40
+
+#Detect if lobby server is offline and redirect players to other lobby which is online (this feature may take additional resources especially RAM, by default this feature is disabled)
+offlinedetection: true
+
+#How often should MultiLobby check the lobby servers if they are online or offline, the interval is in secs. (By default there is an interval 25 seconds, this means that MultiLobby pings all of your lobby servers every 25 secs, if lobby server does not respond to the ping = server is down and MultiLobby will no more be sending players to this server). If there is no online lobby, all players that are trying to connect will be kicked
+detectioninterval: 25
+
+#Socket timeout for offline detection or external lobby status in miliseconds. Do not touch this value util you have problems with pinging. If you have higher ping between bungee and lobby machines raise this value 2x higher than the ping value between lobby and bungee machines. Default is 100.
+socket-timeout: 200
+
+#Allows your players use "slash-server-commands". So if your lobby server is called "Lobby2", you can use /Lobby2 to teleport to Lobby2! (it works only for lobby servers).
+slash-lobby: false
+
+#Command blacklist (from here you can deny some commands on certain servers, there are 2 examples, if you have auth servers, then you probably do not want to let players teleport to lobby without logging-in. If you want to use this feature font forget to change option enabled: true!
+cmdblacklist:
+  enabled: true
+  AuthLobby:
+    - /lobby
+    - /hub
+    - /op
+    - /plugins
+    - /server
+    - /servers
+
+#Should command /glag show you local or external number of player connected to lobby servers ? (false=internal bungee status)
+glag-external-status: true
+
+#Motd:
+motd: '&6My Super Network'
+motdenabled: false
+
+#Kick-move (When player is kicked from non-lobby server should MultiLobby teleport him to a lobby server ? This function is known as "movemenow")
+kick-move: false
+
+#If the kick reason contains one of the following phrases or words, player will be kicked out of the network instead to a lobby server (works only if the kick-move is enabled)
+kick-move-reason-blacklist:
+  - "ban"
+  - "kick"
+
+#Enable lobby-to-lobby balancing?
+#This feature will balance players in lobby servers, this means when you are on lobby server and you want to connect to another lobby server the only option is execute /lobby <num>, but if you want to integrate it with some inventory menu plugins where the player can choose what lobby to go on you need to disable this feature!
+lobby-to-lobby-balancing: false
+
+#Shared chat:
+enable-shared-chat: false
+shared-chat-format: "&7[&e%server%&7]&f %playername%: %msg%"
+
+#Glist:
+#To use the custom glist you have to disable module "cmd_list" in your bungeecord in modules.yml (delete the line) and delete the file cmd_list.jar from "modules" folder located also in your bungeecord folder.
+custom-glist: false
+glist-format: "&a[%server%] &f(%numplayers%): %playerlist%"
+glist-total: "Total player online: %totalnum%"
+
+#Enable /player command ?
+player-enabled: false
+
+#Enable debug:
+debug: false
+
+#Enable /lobby and /hub command
+lobbycommand: true
+
+#Every 5 seconds prints info about server status into console (players, server load, allocated RAM), this feature is great if you are trying to analyze Bungee-side lags.
+printinfo: false
+
+#Messages:
+enablekickmsg: false
+kickmsg: "You have been moved to fallback server: &reason"
+spamblock: "Blocked as a spam!"
+alternatives: "Alternatives"
+playernotfound: "Player was not found!"
+ison: " is playing in "
+badarguments: "Bad arguments"
+name: "name"
+noperm: "You do not have permission to perform this command!"
+wrongnumber: "You input wrong number! Use: /lobby <number>"
+cmdblock: "You cannot use this command here!"
+noonlinelobbyfound: "No online lobby at the moment, please try again later!"
+
+
+#Do not touch the version
+version: 4

@@ -1,0 +1,28 @@
+lastlocation:
+  world: bw2
+  x: 15.300000011920925
+  y: 196.5329328031078
+  z: -84.69999998807907
+  yaw: -239.19548
+  pitch: -78.48909
+lastAccountName: vatikin
+timestamps:
+  login: 1528981298885
+  logout: 1528981598667
+  lastteleport: 1528981562328
+ipAddress: 190.247.140.110
+logoutlocation:
+  world: world
+  x: -434.76057913572606
+  y: 181.0
+  z: 558.6999999880791
+  yaw: 333.51276
+  pitch: 9.0495615
+homes:
+  home:
+    world: bw2
+    x: 3.6526833764819617
+    y: 218.0
+    z: -104.06896839401013
+    yaw: 225.14734
+    pitch: 15.567044

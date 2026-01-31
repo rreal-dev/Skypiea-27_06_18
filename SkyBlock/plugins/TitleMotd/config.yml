@@ -1,0 +1,34 @@
+# Like this plugin? Check out TitleMotdAdvanced
+# The advanced version of this plugin with 400+ placholders and animations
+# @ http://www.mvdw-software.be/
+
+# Message on first join
+firstjoin:
+  # Broadcast the message to all players
+  broadcast: false
+  # Title message
+  title: '&d&l♣&2&kii&aSkyblock&2&kii&d&l♣'
+  # Subtitle message
+  subtitle: '&aBienvenido %player%!'
+  # Fade in time in TICKS (20 ticks = 1 sec)
+  fadein: 35
+  # Stay on screen time in TICKS
+  staytime: 150
+  # Fade out time in TICKS
+  fadeout: 35
+
+# Message on rejoin
+rejoin:
+  # Broadcast the message to all players
+  broadcast: false
+  # Title message
+  title: '&d&l♣&2&kii&aSkyblock&2&kii&d&l♣'
+  # Subtitle message
+  subtitle: '&aBienvenido %player%!'
+  # Fade in time in TICKS (20 ticks = 1 sec)
+  fadein: 35
+  # Stay on screen time in TICKS
+  staytime: 120
+  # Fade out time in TICKS
+  fadeout: 35
+

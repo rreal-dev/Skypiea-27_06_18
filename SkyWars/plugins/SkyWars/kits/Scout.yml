@@ -1,0 +1,17 @@
+###Kit Price (if price is 0, the kit is free)
+price: 600
+###Icon in menu
+icon:
+  ###Slot in menu (0-53)
+  slot: 16
+  ###Item in menu (ID,DATA)
+  item: 373,16386
+###Description of the kit
+contents:
+  - 3 Pociones De Velocidad
+  - 1 Espada De Piedra
+###Item in kit
+items:
+  ###ID,AMOUNT,DATA,ECHANTMENT:LEVEL,ECHANTMENT:LEVEL,ECHANTMENT:LEVEL,..,name:&aCUSTOM NAME,lore:&7CUSTOM LORE,lore:&7CUSTOM LORE,lore:&7CUSTOM LORE,leather_color:255-0-0,...
+  - 373,3,16386
+  - 268,1,0

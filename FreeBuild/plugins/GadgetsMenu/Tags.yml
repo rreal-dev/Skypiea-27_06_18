@@ -1,0 +1,262 @@
+GadgetsMenu Tags:
+  '1':
+    Name: '&c&lPro&4&lPvper'
+    Material: 421
+    MaterialData: 0
+    Permission: gadgetsmenu.tag.1
+    Tag: '&c&lPro&4&lPvper '
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '2':
+    Name: '&c&lPro&b&lBuilder'
+    Material: 421
+    MaterialData: 0
+    Permission: gadgetsmenu.tag.2
+    Tag: '&c&lPro&b&lBuilder '
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '3':
+    Name: "&4&lI \u2764 You"
+    Material: 421
+    MaterialData: 0
+    Permission: gadgetsmenu.tag.3
+    Tag: "&4&lI \u2764 You "
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '4':
+    Name: '&2&lY&b&lO&2&lL&b&lO'
+    Material: 421
+    MaterialData: 0
+    Permission: gadgetsmenu.tag.4
+    Tag: '&2&lY&b&lO&2&lL&b&lO '
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '5':
+    Name: '&a&l:)'
+    Material: 421
+    MaterialData: 0
+    Permission: gadgetsmenu.tag.5
+    Tag: '&a&l:) '
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '6':
+    Name: '&a&lB&b&lA&d&lE'
+    Material: 421
+    MaterialData: 0
+    Permission: gadgetsmenu.tag.6
+    Tag: '&a&lB&b&lA&d&lE '
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '7':
+    Name: '&b&lRedstoner'
+    Material: 421
+    MaterialData: 0
+    Permission: gadgetsmenu.tag.7
+    Tag: '&b&lRedstoner '
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '8':
+    Name: '&c&lMine&b&lcraft'
+    Material: 421
+    MaterialData: 0
+    Permission: gadgetsmenu.tag.8
+    Tag: '&c&lMine&b&lcraft '
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '9':
+    Name: '&b&lN&e&lU&9&lB'
+    Material: 421
+    MaterialData: 0
+    Permission: gadgetsmenu.tag.9
+    Tag: '&b&lN&e&lU&9&lB '
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '10':
+    Name: '&c&lAce'
+    Material: 421
+    MaterialData: 0
+    Permission: gadgetsmenu.tag.10
+    Tag: '&c&lAce '
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '11':
+    Name: '&6&lLegion'
+    Material: 421
+    MaterialData: 0
+    Permission: gadgetsmenu.tag.11
+    Tag: '&6&lLegion '
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '12':
+    Name: '&5&lHercules'
+    Material: 421
+    MaterialData: 0
+    Permission: gadgetsmenu.tag.12
+    Tag: '&5&lHercules '
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '13':
+    Name: '&b&lImperial'
+    Material: 421
+    MaterialData: 0
+    Permission: gadgetsmenu.tag.13
+    Tag: '&b&lImperial '
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '14':
+    Name: '&e&lAndroid'
+    Material: 421
+    MaterialData: 0
+    Permission: gadgetsmenu.tag.14
+    Tag: '&e&lAndroid '
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '15':
+    Name: '&c&lHellhound'
+    Material: 421
+    MaterialData: 0
+    Permission: gadgetsmenu.tag.15
+    Tag: '&c&lHellhound '
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '16':
+    Name: '&a&lBones'
+    Material: 421
+    MaterialData: 0
+    Permission: gadgetsmenu.tag.16
+    Tag: '&a&lBones '
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '17':
+    Name: '&9&lMajin'
+    Material: 421
+    MaterialData: 0
+    Permission: gadgetsmenu.tag.17
+    Tag: '&9&lMajin '
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '18':
+    Name: '&d&lCosmic'
+    Material: 421
+    MaterialData: 0
+    Permission: gadgetsmenu.tag.18
+    Tag: '&d&lCosmic '
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '19':
+    Name: '&d&lThor'
+    Material: 421
+    MaterialData: 0
+    Permission: gadgetsmenu.tag.19
+    Tag: '&d&lThor '
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '20':
+    Name: '&9&lUnknown'
+    Material: 421
+    MaterialData: 0
+    Permission: gadgetsmenu.tag.20
+    Tag: '&9&lUnknown '
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '21':
+    Name: '&5&lTarzan'
+    Material: 421
+    MaterialData: 0
+    Permission: gadgetsmenu.tag.21
+    Tag: '&5&lTarzan '
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '22':
+    Name: '&2&lWildling'
+    Material: 421
+    MaterialData: 0
+    Permission: gadgetsmenu.tag.22
+    Tag: '&2&lWildling '
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '23':
+    Name: '&c&lOverlord'
+    Material: 421
+    MaterialData: 0
+    Permission: gadgetsmenu.tag.23
+    Tag: '&c&lOverlord '
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '24':
+    Name: '&b&lWinter'
+    Material: 421
+    MaterialData: 0
+    Permission: gadgetsmenu.tag.24
+    Tag: '&b&lWinter '
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '25':
+    Name: '&2&lViking'
+    Material: 421
+    MaterialData: 0
+    Permission: gadgetsmenu.tag.25
+    Tag: '&2&lViking '
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+Reset Tag:
+  Name: '&3Reiniciar Tag'
+  Material: 95
+  MaterialData: 14
+  Lore: ''
+  Play Sound:
+    Allow: true
+    Sound: NOTE_PLING
+  Run Commands:
+    Allow: false
+    Commands: ''

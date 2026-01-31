@@ -1,0 +1,225 @@
+######################
+
+#+                  +#
+
+#   MENU SETTINGS    #
+
+#+                  +#
+
+######################
+
+
+
+menu-settings:
+
+
+
+  # name - appears as the title - REQUIRED
+
+  name: '&aMapas'
+
+
+
+  # rows - the number of rows of the chest - REQUIRED
+
+  rows: 2
+
+
+
+  # command - OPTIONAL (you can remove this or set it to '')
+
+  # Bind multiple commands using ; (command: 'menu; m; me')
+
+  command: 'Maps'
+
+
+
+  # auto-refresh - OPTIONAL
+
+  # How frequently the menu will be refreshed, in seconds.
+
+  # Useful if you have variables in items' descriptions.
+
+  auto-refresh: 5
+
+
+
+  # This command command will be execute when the menu is opened.
+
+  # Supports all the icon command types.
+
+  open-action: 'sound: note pling'
+
+
+
+  # open-with-item - OPTIONAL
+
+  # The menu will open only right-clicking with orange wool [35:1]
+
+  open-with-item:
+
+    id: 
+
+    left-click: false
+
+    right-click: true
+
+
+
+
+
+######################
+
+#+                  +#
+
+#       ITEMS        #
+
+#+                  +#
+
+######################
+
+
+
+Blossom:
+  COMMAND: 'sw join Blossom'
+  NAME: '&e&lMapa &6-> &aBlossom'
+  LORE:
+    - 'Click para entrar!'
+  ID: sponge
+  POSITION-X: 1
+  POSITION-Y: 1
+
+Bonsai:
+  COMMAND: 'sw join Bonsai'
+  NAME: '&e&lMapa &6-> &aBonsai'
+  LORE:
+    - 'Click para entrar!'
+  ID: sponge
+  POSITION-X: 2
+  POSITION-Y: 1
+
+Birdhous:
+  COMMAND: 'sw join Clouds'
+  NAME: '&e&lMapa &6-> &aClouds'
+  LORE:
+    - 'Click para entrar!'
+  ID: sponge
+  POSITION-X: 3
+  POSITION-Y: 1
+
+CrossRoads:
+  COMMAND: 'sw join CrossRoads'
+  NAME: '&e&lMapa &6-> &aCrossRoads'
+  LORE:
+    - 'Click para entrar!'
+  ID: sponge
+  POSITION-X: 4
+  POSITION-Y: 1
+
+Glass:
+  COMMAND: 'sw join glass'
+  NAME: '&e&lMapa &6-> &aGlass'
+  LORE:
+    - 'Click para entrar!'
+  ID: 20
+  POSITION-X: 5
+  POSITION-Y: 1
+
+Jungle:
+  COMMAND: 'sw join jungle'
+  NAME: '&e&lMapa &6-> &aJungle'
+  LORE:
+    - 'Click para entrar!'
+  ID: leaves:3
+  POSITION-X: 6
+  POSITION-Y: 1
+
+Mushroom:
+  COMMAND: 'sw join mushroom'
+  NAME: '&e&lMapa &6-> &aMushroom'
+  LORE:
+    - 'Click para entrar!'
+  ID: 40
+  POSITION-X: 7
+  POSITION-Y: 1
+
+Nether:
+  COMMAND: 'sw join nether'
+  NAME: '&e&lMapa &6-> &aNether'
+  LORE:
+    - 'Click para entrar!'
+  ID: 87
+  POSITION-X: 8
+  POSITION-Y: 1
+
+Rainbow:
+  COMMAND: 'sw join rainbow'
+  NAME: '&e&lMapa &6-> &aRainbow'
+  LORE:
+    - 'Click para entrar!'
+  ID: wool:1
+  POSITION-X: 1
+  POSITION-Y: 2
+
+Savannah:
+  COMMAND: 'sw join savannah'
+  NAME: '&e&lMapa &6-> &aSavannah'
+  LORE:
+    - 'Click para entrar!'
+  ID: 162
+  POSITION-X: 2
+  POSITION-Y: 2
+
+Sport:
+  COMMAND: 'sw join sport'
+  NAME: '&e&lMapa &6-> &aSport'
+  LORE:
+    - 'Click para entrar!'
+  ID: 332
+  POSITION-X: 3
+  POSITION-Y: 2
+
+Stars:
+  COMMAND: 'sw join stars'
+  NAME: '&e&lMapa &6-> &aStars'
+  LORE:
+    - 'Click para entrar!'
+  ID: 399
+  POSITION-X: 4
+  POSITION-Y: 2
+
+Swords:
+  COMMAND: 'sw join swords'
+  NAME: '&e&lMapa &6-> &aSwords'
+  LORE:
+    - 'Click para entrar!'
+  ID: 267
+  POSITION-X: 5
+  POSITION-Y: 2
+
+Taiga:
+  COMMAND: 'sw join taiga'
+  NAME: '&e&lMapa &6-> &aTaiga'
+  LORE:
+    - 'Click para entrar!'
+  ID: dirt:2
+  POSITION-X: 6
+  POSITION-Y: 2
+
+Time:
+  COMMAND: 'sw join time'
+  NAME: '&e&lMapa &6-> &aTime'
+  LORE:
+    - 'Click para entrar!'
+  ID: 347
+  POSITION-X: 7
+  POSITION-Y: 2
+
+Trees:
+  COMMAND: 'sw join trees'
+  NAME: '&e&lMapa &6-> &aTrees'
+  LORE:
+    - 'Click para entrar!'
+  ID: 2
+  POSITION-X: 8
+  POSITION-Y: 2

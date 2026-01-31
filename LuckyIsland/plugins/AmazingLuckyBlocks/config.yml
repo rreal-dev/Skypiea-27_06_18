@@ -1,0 +1,28 @@
+Worlds-list:
+- world
+Wands:
+  Regen:
+    cooldown-time: 20
+    required-permission: false
+    permission: amazinglb.wands.regenwand
+  Dragon-breath:
+    cooldown-time: 30
+    required-permission: false
+    permission: amazinglb.wands.dragonbreathwand
+  Invisibility:
+    cooldown-time: 20
+    required-permission: false
+    permission: amazinglb.wands.invwand
+  TNT:
+    cooldown-time: 10
+    required-permission: false
+    permission: amazinglb.wands.tntwand
+  Slime:
+    cooldown-time: 30
+    required-permission: false
+    permission: amazinglb.wands.slimewand
+  Lightning:
+    cooldown-time: 30
+    required-permission: false
+    permission: amazinglb.wands.lightning
+Reload-permission: amazinglb.reload

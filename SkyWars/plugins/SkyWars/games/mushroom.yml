@@ -1,0 +1,24 @@
+name: mushroom
+min_players: 2
+max_players: 12
+spectator_spawn: mushroom,48997.5,50.886456055686274,27.5,0,-175.48853
+spawnpoints:
+- mushroom,48977.5,36.0,-14.5,0,-32.754456
+- mushroom,48963.5,36.0,-6.5,0,-39.9989
+- mushroom,48955.5,36.0,6.5,0,-88.84357
+- mushroom,48955.5,36.0,50.5,0,-105.69983
+- mushroom,48963.5,36.0,63.5,0,-137.91852
+- mushroom,48977.5,36.0,71.5,0,-165.95142
+- mushroom,49017.5,36.0,71.5,0,-200.67645
+- mushroom,49031.5,36.0,63.5,0,-212.97949
+- mushroom,49039.5,36.0,50.5,0,-255.73022
+- mushroom,49039.5,36.0,6.5,0,-282.77472
+- mushroom,49031.5,36.0,-6.5,0,-319.96057
+- mushroom,49017.5,36.0,-14.5,0,-327.77954
+countdown:
+  starting: 30
+  starting_message: 90,60,30,10,9,8,7,6,5,4,3,2,1
+  starting_full: 10
+  end: 10
+options:
+  abilities: true

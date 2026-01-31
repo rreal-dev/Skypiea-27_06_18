@@ -1,0 +1,70 @@
+MySQL:
+  Enabled: false
+  Host: localhost
+  Database: aparkour
+  User: root
+  Password: example
+EndOptions:
+  Rewards:
+    Normal:
+      Enabled: true
+      Commands:
+      - sw coins add 10 %player%
+    Vip:
+      Enabled: true
+      Permission: aparkour.vip
+      Commands:
+      - sw coins add 5 %player%
+  Firework:
+    Enabled: true
+  TpToParkourSpawn:
+    Enabled: false
+ReturnOnFly:
+  Enabled: true
+ReturnOnFall:
+  Enabled: true
+  BlocksDistance: 5
+RestartItem:
+  Enabled: true
+  ID: 166
+  Name: '&4&lRestart'
+  Lore: '&7Return to the start of the course to start again!'
+ActionBarTimer:
+  Enabled: true
+Hologram:
+  Enabled: true
+  Location:
+    World: Skywars
+    X: 1013.3782160668882
+    Y: 67.63989840288518
+    Z: 23.299938365799957
+Sounds:
+  ParkourStart:
+    Enabled: true
+    Sound: CLICK
+    Volume: 10
+    Pitch: 2
+  ParkourEnd:
+    Enabled: true
+    Sound: NOTE_PLING
+    Volume: 10
+    Pitch: 1
+  Fly:
+    Enabled: true
+    Sound: BAT_TAKEOFF
+    Volume: 10
+    Pitch: 2
+  Fall:
+    Enabled: true
+    Sound: BAT_TAKEOFF
+    Volume: 10
+    Pitch: 2
+  Return:
+    Enabled: true
+    Sound: BAT_TAKEOFF
+    Volume: 10
+    Pitch: 2
+Plates:
+  Start: Skywars, 1013.2053626966081, 66.0, 23.26220827345405
+  End: Skywars, 1034.300000011921, 83.0, 35.770820557023335
+Spawnloc: Skywars, 1012.5195569640629, 65.0, 22.519587484833334, -45.582397, 7.291837

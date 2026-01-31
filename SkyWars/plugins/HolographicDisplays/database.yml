@@ -1,0 +1,110 @@
+kills1:
+  location: SkyWars, 991.678, 68.917, -10.489
+  lines:
+  - '&e&l1st'
+  - '&9<sw-kills_name_1>'
+  - '&6<sw-kills_score_1> Kills'
+kills2:
+  location: SkyWars, 991.655, 67.961, -9.518
+  lines:
+  - '&e&l2d'
+  - '&9<sw-kills_name_2>'
+  - '&6<sw-kills_score_2> Kills'
+kills3:
+  location: SkyWars, 991.703, 68.066, -11.535
+  lines:
+  - '&e&l3rd'
+  - '&9<sw-kills_name_3>'
+  - '&6<sw-kills_score_3> Kills'
+wins1:
+  location: SkyWars, 1005.340, 69.116, -10.497
+  lines:
+  - '&e&l1st'
+  - '&9<sw-wins_name_1>'
+  - '&6<sw-wins_score_1> Wins'
+wins2:
+  location: SkyWars, 1005.293, 68.092, -11.510
+  lines:
+  - '&e&l2d'
+  - '&9<sw-wins_name_2>'
+  - '&6<sw-wins_score_2> Wins'
+wins3:
+  location: SkyWars, 1005.242, 68.092, -9.536
+  lines:
+  - '&e&l3rd'
+  - '&9<sw-wins_name_3>'
+  - '&6<sw-wins_score_3> Wins'
+kill5:
+  location: SkyWars, 991.594, 66.993, -12.462
+  lines:
+  - '&e&l5th'
+  - '&9<sw-kills_name_5>'
+  - '&6<sw-kills_score_5> Kills'
+kills4:
+  location: SkyWars, 991.620, 66.919, -8.435
+  lines:
+  - '&e&l4th'
+  - '&9<sw-kills_name_4>'
+  - '&6<sw-kills_score_4> Kills'
+wins4:
+  location: SkyWars, 1005.478, 67.052, -12.518
+  lines:
+  - '&e&l4th'
+  - '&9<sw-wins_name_4>'
+  - '&6<sw-wins_score_4> Wins'
+wins5:
+  location: SkyWars, 1005.503, 66.993, -8.491
+  lines:
+  - '&e&l5th'
+  - '&9<sw-wins_name_5>'
+  - '&6<sw-wins_score_5> Wins'
+maps:
+  location: SkyWars, 1011.7, 70.4, 2
+  lines:
+  - '&e&lSkyWars'
+  - '&7Kits + Habilidades'
+  - ' '
+  - '&dClick Izquierdo'
+  - '&7Partida Random'
+  - ' '
+  - '&dClick Derecho'
+  - '&7Seleccionar Mapa'
+maps2:
+  location: SkyWars, 1012.5, 70.4, 18
+  lines:
+  - '&e&lSkyWars'
+  - '&7Kits + Habilidades'
+  - ' '
+  - '&dClick Izquierdo'
+  - '&7Partida Random'
+  - ' '
+  - '&dClick Derecho'
+  - '&7Seleccionar Mapa'
+willy:
+  location: Skywars, 981.020, 69.527, 28.840
+  lines:
+  - '&aPero Madre Mia Willy.'
+vegeta:
+  location: Skywars, 984.740, 69.519, 28.463
+  lines:
+  - "&aQue Haces Aqui Compa\xf1ero."
+reward1:
+  location: Skywars, 1005.381, 67.886, 19.700
+  lines:
+  - '&aClick to open reward menu'
+reward2:
+  location: Skywars, 991.412, 67.923, 19.640
+  lines:
+  - '&aClick to open reward menu'
+rewardsub1:
+  location: Skywars, 1005.426, 67.509, 19.691
+  lines:
+  - '&cYou have 0 reward!'
+rewardsub2:
+  location: Skywars, 991.383, 67.521, 19.700
+  lines:
+  - '&cYou have 0 reward!'
+b:
+  location: Skywars, 990.643, 68.013, -1.444
+  lines:
+  - '&a&lClick To Open a Cubelet'

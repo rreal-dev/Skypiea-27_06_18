@@ -1,0 +1,64 @@
+Name: Prueba
+MaxPlayersPerTeam: 1
+Teams: 2
+MinPlayers: 2
+Countdown: 10
+Generators: 10
+Lobby: -28.57155289566259;242.0;-53.33388026158059;90.0;305.40018;Prueba
+Center: -6.001734187747929;186.23971917396355;-48.809801007774496;90.0;15.449982;Prueba
+Time: 0
+GameCountdown: 10
+FullCountdown: 10
+OldMode: false
+Team:
+  '1':
+    Spawn: -3.5;182.0;-92.5;90.0;-8.622168;Prueba
+    Villager: -7.6360624623752225;157.0;-98.43152343621722;89.85;318.67737;Prueba
+    Egg: -8.276514199789016;158.0;-93.67519163935614;89.85;76.57745;Prueba
+    Respawn: -3.5;157.0;-92.5;90.0;-8.622168;Prueba
+  '2':
+    Spawn: -1.5;182.0;-4.5;89.7;178.27754;Prueba
+    Villager: -6.081336329924296;157.0;-0.882555728970059;24.899988;222.97757;Prueba
+    Egg: -5.234220808430953;158.0;-6.203342819921977;90.0;198.07765;Prueba
+    Respawn: -1.5;157.0;-4.5;89.7;178.27754;Prueba
+Generator:
+  '1':
+    Type: diamond
+    Loc: -6.0;158.0;-49.0;0.0;0.0;Prueba
+    DefLevel: 2
+  '2':
+    Type: gold
+    Loc: -5.0;158.0;-50.0;0.0;0.0;Prueba
+    DefLevel: 2
+  '3':
+    Type: iron
+    Loc: 2.0;158.0;-5.0;0.0;0.0;Prueba
+    DefLevel: 1
+  '4':
+    Type: iron
+    Loc: 0.0;158.0;-94.0;0.0;0.0;Prueba
+    DefLevel: 1
+  '5':
+    Type: diamond
+    Loc: 2.0;158.0;-4.0;0.0;0.0;Prueba
+    DefLevel: 0
+  '6':
+    Type: diamond
+    Loc: -6.0;158.0;-51.0;0.0;0.0;Prueba
+    DefLevel: 2
+  '7':
+    Type: gold
+    Loc: 0.0;158.0;-95.0;0.0;0.0;Prueba
+    DefLevel: 1
+  '8':
+    Type: gold
+    Loc: -7.0;158.0;-50.0;0.0;0.0;Prueba
+    DefLevel: 2
+  '9':
+    Type: diamond
+    Loc: 0.0;158.0;-93.0;0.0;0.0;Prueba
+    DefLevel: 0
+  '10':
+    Type: gold
+    Loc: 2.0;158.0;-6.0;0.0;0.0;Prueba
+    DefLevel: 1

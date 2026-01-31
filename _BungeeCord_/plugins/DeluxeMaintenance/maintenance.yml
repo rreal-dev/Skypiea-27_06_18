@@ -1,0 +1,6 @@
+maintenance:
+  global:
+    enable: false
+    reason: ' '
+  authlobby: {}
+  authlobby2: {}

@@ -1,0 +1,4 @@
+#Estes opciones son de solo un mundo de un servidor con multiworld.
+#Mon Sep 04 20:31:19 CDT 2017
+WorldName=Space
+LastSaved=1504575079192

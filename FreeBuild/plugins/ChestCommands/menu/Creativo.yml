@@ -1,0 +1,133 @@
+######################
+#+                  +#
+#   MENU SETTINGS    #
+#+                  +#
+######################
+
+menu-settings:
+
+  # name - appears as the title - REQUIRED
+  name: '&8Menu de parcelas'
+
+  # rows - the number of rows of the chest - REQUIRED
+  rows: 5
+
+  # command - OPTIONAL (you can remove this or set it to '')
+  # Bind multiple commands using ; (command: 'menu; m; me')
+  command: 'xFrutym3nuy3x3xd'
+
+  # auto-refresh - OPTIONAL
+  # How frequently the menu will be refreshed, in seconds.
+  # Useful if you have variables in items' descriptions.
+  auto-refresh: 0
+
+  # This command command will be execute when the menu is opened.
+  # Supports all the icon command types.
+  open-action: 'sound: note pling'
+
+  # open-with-item - OPTIONAL
+  # The menu will open only right-clicking with orange wool [35:1]
+  open-with-item:
+    id: 7
+    left-click: false
+    right-click: true
+
+
+######################
+#+                  +#
+#       ITEMS        #
+#+                  +#
+######################
+
+
+
+MenuDC:
+  NAME: '&aMenu de configuracion'
+  LORE:
+    - '&cAqui encontraras un menu para realizar'
+    - '&clas acciones de manera rapida.'
+  ID: 44
+  POSITION-X: 5
+  POSITION-Y: 1
+
+
+pauto:
+  COMMAND: 'plotme auto'
+  NAME: "&7\xbb &eCrear Parcela"
+  LORE:
+    - "&7\xbb &aClick para crear una parcela automatica!"
+  ID: brick
+  POSITION-X: 3
+  POSITION-Y: 3
+
+
+phome:
+  COMMAND: 'plotme home'
+  NAME: "&7\xbb &eIr a mi Parcela"
+  LORE:
+    - "&7\xbb &aClick para ir a tu parcela!"
+  ID: 54
+  POSITION-X: 4
+  POSITION-Y: 3
+
+
+pclear:
+  COMMAND: 'open: LimpiarConfirmar.yml'
+  NAME: "&7\xbb &cLimpiar Parcela"
+  LORE:
+    - "&7\xbb &aClick para limpiar tu parcela!"
+  ID: 2
+  POSITION-X: 6
+  POSITION-Y: 3
+
+
+pdispose:
+  COMMAND: 'open: EliminarConfirmar.yml'
+  NAME: "&7\xbb &cEliminar Parcela"
+  LORE:
+    - "&7\xbb &aClick para eliminar tu parcela!"
+  ID: 166
+  POSITION-X: 5
+  POSITION-Y: 3
+  
+  
+pbiome:
+  COMMAND: 'open: xFrutyBiomas.yml'
+  NAME: "&7\xbb &cCambiar Bioma"
+  LORE:
+    - "&7\xbb &aClick para ver los biomas!"
+  ID: dirt
+  POSITION-X: 7
+  POSITION-Y: 3
+  
+ 
+Spawn:
+  COMMAND: 'spawn'
+  NAME: '&8[&e&lLOBBY&8]'
+  LORE:
+    - "&7\xbb &aVolver al spawn!"
+  ID: bed
+  ENCHANTMENT: 'sharpness, 5'
+  POSITION-X: 6
+  POSITION-Y: 5
+
+
+Info:
+  COMMAND: ''
+  NAME: '&8[&a&lINFORMACIÓN&8]'
+  LORE:
+    - '&7Diviertete y juega con tus amigos!'
+  ID: skull:3
+  POSITION-X: 5
+  POSITION-Y: 5
+  
+  
+Tienda:
+  COMMAND: 'server: Lobby'
+  NAME: '&8[&b&lLobby&8]'
+  LORE:
+    - 'Ir al Lobby'
+  ID: 138
+  ENCHANTMENT: 'sharpness, 5'
+  POSITION-X: 4
+  POSITION-Y: 5

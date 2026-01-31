@@ -1,0 +1,1279 @@
+groups:
+  Stone:
+    permissions:
+    - multiverse.teleport.*
+    - multiverse.access.*
+    - chestcommands.open.*
+    - Friends.Commands.Add
+    - essentials.msg
+    - essentials.spawn
+    - essentials.pay
+    - essentials.mail
+    - essentials.fly
+    - teleport.tp
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.nick.magic
+    - RewardsPlusPlus.rewards
+    - Rewards.rewards
+    - essentials.nick.format
+    - essentials.balance
+    - essentials.chat.color
+    - essentials.chat.format
+    - sign.use
+    - essentials.chat.magic
+    - custom.help.use
+    - essentials.msg
+    - essentials.msg.color
+    - essentials.msg.format
+    - essentials.msg.magic
+    - essentials.spawn
+    - ultracosmetics.command.*
+    - ultracosmetics.command.gadgets
+    - ultracosmetics.command.selfview
+    - ultracosmetics.command.menu
+    - ultracosmetics.command.give
+    - ultracosmetics.command.toggle
+    - ultracosmetics.command.clear
+    - ultracosmetics.command.treasure
+    - ultracosmetics.openmenu
+    options:
+      build: true
+      rank: '600'
+      prefix: '&8:Stone:&8 '
+      default: true
+  Iron:
+    inheritance:
+    - Stone
+    permissions:
+    - multiverse.teleport.*
+    - multiverse.access.*
+    - rewards.dailyiron
+    - RewardsPlusPlus.rewards
+    - flak.i
+    - chestcommands.open.*
+    - Friends.Commands.Add
+    - rewards.dailyiron
+    - sign.use
+    - essentials.msg
+    - essentials.spawn
+    - essentials.pay
+    - essentials.mail
+    - essentials.fly
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.nick.magic
+    - essentials.nick.format
+    - essentials.balance
+    - essentials.chat.color
+    - essentials.chat.format
+    - essentials.chat.magic
+    - essentials.msg
+    - essentials.msg.color
+    - essentials.msg.format
+    - essentials.msg.magic
+    - essentials.spawn
+    - ultracosmetics.command.*
+    - ultracosmetics.command.gadgets
+    - ultracosmetics.command.selfview
+    - ultracosmetics.command.menu
+    - ultracosmetics.command.give
+    - ultracosmetics.command.toggle
+    - ultracosmetics.command.clear
+    - ultracosmetics.command.treasure
+    - ultracosmetics.openmenu
+    - ultracosmetics.gadgets.*
+    - ultracosmetics.pets.*
+    - ultracosmetics.mounts.*
+    - ultracosmetics.morphs.*
+    - ultracosmetics.hats.*
+    - ultracosmetics.particleeffects.*
+    - ultracosmetics.suits.*
+    - ultracosmetics.emotes.*
+    - custom.help.use
+    options:
+      rank: '600'
+      prefix: '&a&k;;&7Iron&a&k;;&7'
+  Lapiz:
+    inheritance:
+    - Stone
+    permissions:
+    - multiverse.teleport.*
+    - multiverse.access.*
+    - rewards.dailyiron
+    - rewards.dailylapiz
+    - RewardsPlusPlus.rewards
+    - flak.l
+    - rewards.dailyiron
+    - RewardsPlusPlus.rewards
+    - flak.i
+    - chestcommands.open.*
+    - Friends.Commands.Add
+    - rewards.dailyiron
+    - essentials.msg
+    - essentials.spawn
+    - essentials.pay
+    - essentials.mail
+    - essentials.fly
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.nick.magic
+    - essentials.nick.format
+    - essentials.balance
+    - essentials.chat.color
+    - essentials.chat.format
+    - essentials.chat.magic
+    - essentials.msg
+    - essentials.msg.color
+    - essentials.msg.format
+    - essentials.msg.magic
+    - essentials.spawn
+    - ultracosmetics.command.*
+    - ultracosmetics.command.gadgets
+    - ultracosmetics.command.selfview
+    - ultracosmetics.command.menu
+    - ultracosmetics.command.give
+    - ultracosmetics.command.toggle
+    - ultracosmetics.command.clear
+    - ultracosmetics.command.treasure
+    - ultracosmetics.openmenu
+    - ultracosmetics.gadgets.*
+    - ultracosmetics.pets.*
+    - ultracosmetics.mounts.*
+    - ultracosmetics.morphs.*
+    - ultracosmetics.hats.*
+    - ultracosmetics.particleeffects.*
+    - ultracosmetics.suits.*
+    - ultracosmetics.emotes.*
+    - sign.use
+    options:
+      rank: '600'
+      prefix: '&a&k;;&9Lapiz&a&k;;&1'
+  Gold:
+    inheritance:
+    - Stone
+    permissions:
+    - multiverse.teleport.*
+    - multiverse.access.*
+    - rewards.dailyiron
+    - rewards.dailylapiz
+    - rewards.dailygold
+    - RewardsPlusPlus.rewards
+    - flak.i
+    - flak.g
+    - rewards.dailyiron
+    - RewardsPlusPlus.rewards
+    - flak.i
+    - chestcommands.open.*
+    - Friends.Commands.Add
+    - rewards.dailyiron
+    - essentials.msg
+    - essentials.spawn
+    - essentials.pay
+    - essentials.mail
+    - essentials.fly
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.nick.magic
+    - essentials.nick.format
+    - essentials.balance
+    - essentials.chat.color
+    - essentials.chat.format
+    - essentials.chat.magic
+    - essentials.msg
+    - essentials.msg.color
+    - essentials.msg.format
+    - essentials.msg.magic
+    - essentials.spawn
+    - ultracosmetics.command.*
+    - ultracosmetics.command.gadgets
+    - ultracosmetics.command.selfview
+    - ultracosmetics.command.menu
+    - ultracosmetics.command.give
+    - ultracosmetics.command.toggle
+    - ultracosmetics.command.clear
+    - ultracosmetics.command.treasure
+    - ultracosmetics.openmenu
+    - ultracosmetics.gadgets.*
+    - ultracosmetics.pets.*
+    - ultracosmetics.mounts.*
+    - ultracosmetics.morphs.*
+    - ultracosmetics.hats.*
+    - ultracosmetics.particleeffects.*
+    - ultracosmetics.suits.*
+    - ultracosmetics.emotes.*
+    - sign.use
+    - custom.help.use
+    options:
+      rank: '600'
+      prefix: '&a&k;;&6Gold&a&k;;&e'
+  Youtuber:
+    inheritance:
+    - Stone
+    permissions:
+    - multiverse.teleport.*
+    - multiverse.access.*
+    - chestcommands.open.*
+    - Friends.Commands.Add
+    - essentials.msg
+    - essentials.spawn
+    - essentials.pay
+    - sign.use
+    - custom.help.use
+    - essentials.mail
+    - essentials.fly
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.nick.magic
+    - essentials.nick.format
+    - essentials.balance
+    - essentials.chat.color
+    - essentials.chat.format
+    - essentials.chat.magic
+    - essentials.msg
+    - essentials.msg.color
+    - essentials.msg.format
+    - essentials.msg.magic
+    - essentials.spawn
+    - ultracosmetics.command.*
+    - ultracosmetics.command.gadgets
+    - ultracosmetics.command.selfview
+    - ultracosmetics.command.menu
+    - ultracosmetics.command.give
+    - ultracosmetics.command.toggle
+    - ultracosmetics.command.clear
+    - ultracosmetics.command.treasure
+    - ultracosmetics.openmenu
+    - ultracosmetics.gadgets.*
+    - ultracosmetics.pets.*
+    - ultracosmetics.mounts.*
+    - ultracosmetics.morphs.*
+    - ultracosmetics.hats.*
+    - ultracosmetics.particleeffects.*
+    - ultracosmetics.suits.*
+    - ultracosmetics.emotes.*
+    options:
+      rank: '500'
+      prefix: '&c&k::&f&lYou&c&lTuber&4&k::&f'
+  Obsidian:
+    inheritance:
+    - Stone
+    permissions:
+    - multiverse.teleport.*
+    - multiverse.access.*
+    - chestcommands.open.*
+    - Friends.Commands.Add
+    - essentials.msg
+    - essentials.spawn
+    - essentials.pay
+    - sign.use
+    - custom.help.use
+    - essentials.mail
+    - essentials.fly
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.nick.magic
+    - essentials.nick.format
+    - essentials.balance
+    - essentials.chat.color
+    - essentials.chat.format
+    - essentials.chat.magic
+    - essentials.msg
+    - essentials.msg.color
+    - essentials.msg.format
+    - essentials.msg.magic
+    - essentials.spawn
+    - ultracosmetics.command.*
+    - ultracosmetics.command.gadgets
+    - ultracosmetics.command.selfview
+    - ultracosmetics.command.menu
+    - ultracosmetics.command.give
+    - ultracosmetics.command.toggle
+    - ultracosmetics.command.clear
+    - ultracosmetics.command.treasure
+    - ultracosmetics.openmenu
+    - ultracosmetics.gadgets.*
+    - ultracosmetics.pets.*
+    - ultracosmetics.mounts.*
+    - ultracosmetics.morphs.*
+    - ultracosmetics.hats.*
+    - ultracosmetics.particleeffects.*
+    - ultracosmetics.suits.*
+    - ultracosmetics.emotes.*
+    - rewards.dailyiron
+    - rewards.dailylapiz
+    - rewards.dailygold
+    - rewards.dailydiamond
+    - rewards.dailyesmerald
+    - rewards.dailyobsidian
+    - RewardsPlusPlus.rewards
+    - flak.i
+    - flak.g
+    - flak.d
+    - flak.e
+    - flak.o
+    options:
+      rank: '400'
+      prefix: '&d&k::&5Obsidian&d&k::&5 '
+  Diamond:
+    inheritance:
+    - Stone
+    permissions:
+    - multiverse.teleport.*
+    - multiverse.access.*
+    - rewards.dailyiron
+    - rewards.dailylapiz
+    - rewards.dailygold
+    - rewards.dailydiamond
+    - RewardsPlusPlus.rewards
+    - flak.i
+    - sign.use
+    - custom.help.use
+    - flak.g
+    - flak.d
+    - chestcommands.open.*
+    - Friends.Commands.Add
+    - essentials.msg
+    - essentials.spawn
+    - essentials.pay
+    - essentials.mail
+    - essentials.fly
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.nick.magic
+    - essentials.nick.format
+    - essentials.balance
+    - essentials.chat.color
+    - essentials.chat.format
+    - essentials.chat.magic
+    - essentials.msg
+    - essentials.msg.color
+    - essentials.msg.format
+    - essentials.msg.magic
+    - essentials.spawn
+    - ultracosmetics.command.*
+    - ultracosmetics.command.gadgets
+    - ultracosmetics.command.selfview
+    - ultracosmetics.command.menu
+    - ultracosmetics.command.give
+    - ultracosmetics.command.toggle
+    - ultracosmetics.command.clear
+    - ultracosmetics.command.treasure
+    - ultracosmetics.openmenu
+    - ultracosmetics.gadgets.*
+    - ultracosmetics.pets.*
+    - ultracosmetics.mounts.*
+    - ultracosmetics.morphs.*
+    - ultracosmetics.hats.*
+    - ultracosmetics.particleeffects.*
+    - ultracosmetics.suits.*
+    - ultracosmetics.emotes.*
+    options:
+      rank: '401'
+      prefix: '&b&k:&bDiamond&b&k:&b '
+  Emerald:
+    inheritance:
+    - Stone
+    permissions:
+    - multiverse.teleport.*
+    - multiverse.access.*
+    - chestcommands.open.*
+    - Friends.Commands.Add
+    - essentials.msg
+    - essentials.spawn
+    - essentials.pay
+    - essentials.mail
+    - rewards.dailyiron
+    - rewards.dailylapiz
+    - rewards.dailygold
+    - rewards.dailydiamond
+    - rewards.dailyesmerald
+    - RewardsPlusPlus.rewards
+    - flak.i
+    - flak.g
+    - sign.use
+    - custom.help.use
+    - flak.d
+    - flak.e
+    - essentials.fly
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.nick.magic
+    - essentials.nick.format
+    - essentials.balance
+    - essentials.chat.color
+    - essentials.chat.format
+    - essentials.chat.magic
+    - essentials.msg
+    - essentials.msg.color
+    - essentials.msg.format
+    - essentials.msg.magic
+    - essentials.spawn
+    - ultracosmetics.command.*
+    - ultracosmetics.command.gadgets
+    - ultracosmetics.command.selfview
+    - ultracosmetics.command.menu
+    - ultracosmetics.command.give
+    - ultracosmetics.command.toggle
+    - ultracosmetics.command.clear
+    - ultracosmetics.command.treasure
+    - ultracosmetics.openmenu
+    - ultracosmetics.gadgets.*
+    - ultracosmetics.pets.*
+    - ultracosmetics.mounts.*
+    - ultracosmetics.morphs.*
+    - ultracosmetics.hats.*
+    - ultracosmetics.particleeffects.*
+    - ultracosmetics.suits.*
+    - ultracosmetics.emotes.*
+    options:
+      rank: '402'
+      prefix: '&a&k:&aEmerald&a&k:&a '
+  Builder:
+    inheritance:
+    - Stone
+    permissions:
+    - multiverse.teleport.*
+    - multiverse.access.*
+    - chestcommands.open.*
+    - Friends.Commands.Add
+    - essentials.msg
+    - sign.use
+    - custom.help.use
+    - teleport.tp
+    - essentials.spawn
+    - essentials.pay
+    - essentials.mail
+    - essentials.fly
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.nick.magic
+    - essentials.nick.format
+    - essentials.balance
+    - essentials.chat.color
+    - essentials.chat.format
+    - essentials.chat.magic
+    - essentials.msg
+    - essentials.msg.color
+    - essentials.msg.format
+    - essentials.msg.magic
+    - essentials.spawn
+    - ultracosmetics.command.*
+    - ultracosmetics.command.gadgets
+    - ultracosmetics.command.selfview
+    - ultracosmetics.command.menu
+    - ultracosmetics.command.give
+    - ultracosmetics.command.toggle
+    - ultracosmetics.command.clear
+    - ultracosmetics.command.treasure
+    - ultracosmetics.openmenu
+    - ultracosmetics.gadgets.*
+    - ultracosmetics.pets.*
+    - ultracosmetics.mounts.*
+    - ultracosmetics.morphs.*
+    - ultracosmetics.hats.*
+    - ultracosmetics.particleeffects.*
+    - ultracosmetics.suits.*
+    - ultracosmetics.emotes.*
+    options:
+      rank: '300'
+      prefix: '&2&k;;&7&L[&9&lBuilder&7&l]&2&k;;&b'
+  Mod:
+    inheritance:
+    - Usuario
+    permissions:
+    - multiverse.teleport.*
+    - multiverse.access.*
+    - chestcommands.open.*
+    - Friends.Commands.Add
+    - essentials.msg
+    - essentials.spawn
+    - essentials.pay
+    - teleport.tp
+    - essentials.mail
+    - essentials.fly
+    - sign.use
+    - custom.help.use
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.nick.magic
+    - essentials.nick.format
+    - essentials.balance
+    - essentials.chat.color
+    - essentials.chat.format
+    - essentials.chat.magic
+    - essentials.msg
+    - essentials.msg.color
+    - essentials.msg.format
+    - essentials.msg.magic
+    - essentials.spawn
+    - ultracosmetics.command.*
+    - ultracosmetics.command.gadgets
+    - ultracosmetics.command.selfview
+    - ultracosmetics.command.menu
+    - ultracosmetics.command.give
+    - ultracosmetics.command.toggle
+    - ultracosmetics.command.clear
+    - ultracosmetics.command.treasure
+    - ultracosmetics.openmenu
+    - ultracosmetics.gadgets.*
+    - ultracosmetics.pets.*
+    - ultracosmetics.mounts.*
+    - ultracosmetics.morphs.*
+    - ultracosmetics.hats.*
+    - ultracosmetics.particleeffects.*
+    - ultracosmetics.suits.*
+    - ultracosmetics.emotes.*
+    - essentials.*
+    options:
+      rank: '200'
+      prefix: '&c&k::&3&lMOD&c&k::&7'
+    worlds:
+      '''':
+        options:
+          prefix: '&c&k::&3&lMOD&c&k::&7'
+  Helper:
+    inheritance:
+    - Usuario
+    permissions:
+    - multiverse.teleport.*
+    - multiverse.access.*
+    - chestcommands.open.*
+    - Friends.Commands.Add
+    - essentials.msg
+    - essentials.spawn
+    - essentials.pay
+    - sign.use
+    - custom.help.use
+    - essentials.mail
+    - essentials.fly
+    - essentials.nick
+    - teleport.tp
+    - essentials.nick.color
+    - essentials.nick.magic
+    - essentials.nick.format
+    - essentials.balance
+    - essentials.chat.color
+    - essentials.chat.format
+    - essentials.chat.magic
+    - essentials.msg
+    - essentials.msg.color
+    - essentials.msg.format
+    - essentials.msg.magic
+    - essentials.spawn
+    - ultracosmetics.command.*
+    - ultracosmetics.command.gadgets
+    - ultracosmetics.command.selfview
+    - ultracosmetics.command.menu
+    - ultracosmetics.command.give
+    - ultracosmetics.command.toggle
+    - ultracosmetics.command.clear
+    - ultracosmetics.command.treasure
+    - ultracosmetics.openmenu
+    - ultracosmetics.gadgets.*
+    - ultracosmetics.pets.*
+    - ultracosmetics.mounts.*
+    - ultracosmetics.morphs.*
+    - ultracosmetics.hats.*
+    - ultracosmetics.particleeffects.*
+    - ultracosmetics.suits.*
+    - ultracosmetics.emotes.*
+    - essentials.*
+    options:
+      rank: '200'
+      prefix: '&b&k:&4&k:&a&lAyudante&b&k:&4&k:&d '
+  Admin:
+    inheritance:
+    - Usuario
+    permissions:
+    - multiverse.teleport.*
+    - multiverse.access.*
+    - chestcommands.open.*
+    - Friends.Commands.Add
+    - essentials.msg}
+    - sign.use
+    - custom.help.use
+    - essentials.spawn
+    - essentials.pay
+    - essentials.mail
+    - essentials.fly
+    - essentials.nick
+    - essentials.nick.color
+    - essentials.nick.magic
+    - essentials.nick.format
+    - essentials.balance
+    - essentials.chat.color
+    - essentials.chat.format
+    - essentials.chat.magic
+    - essentials.msg
+    - teleport.tp
+    - essentials.msg.color
+    - essentials.msg.format
+    - essentials.msg.magic
+    - essentials.spawn
+    - ultracosmetics.command.*
+    - ultracosmetics.command.gadgets
+    - ultracosmetics.command.selfview
+    - ultracosmetics.command.menu
+    - ultracosmetics.command.give
+    - ultracosmetics.command.toggle
+    - ultracosmetics.command.clear
+    - ultracosmetics.command.treasure
+    - ultracosmetics.openmenu
+    - ultracosmetics.gadgets.*
+    - ultracosmetics.pets.*
+    - ultracosmetics.mounts.*
+    - ultracosmetics.morphs.*
+    - ultracosmetics.hats.*
+    - ultracosmetics.particleeffects.*
+    - ultracosmetics.suits.*
+    - ultracosmetics.emotes.*
+    - essentials.*
+    - '*'
+    options:
+      rank: '100'
+      prefix: '&7&l[&6&k::&4&lAdmin&6&k::&7&l]&c&l'
+  Creador:
+    inheritance:
+    - Usuario
+    permissions:
+    - '*'
+    - Gabri525
+    - Lockette.admin.break
+    - nametags.color.dark_red
+    - lockette.admin.bypass
+    - lockette.admin.snoop
+    - plotme.admin
+    - teleport.tp
+    - lockette.admin.create.*
+    - residence.admin
+    - creativegates.use
+    - skyblock.newisland
+    - RankPrefixPlus.owner
+    - skyblock.join
+    - chestcommands.open.Selection.yml
+    - skywars.selection
+    - skywars.use
+    - skyblock.reload
+    - skyblock.build
+    - skyblock.set
+    - skyblock.reset
+    - skyblock.owner.set
+    - skyblock.messages
+    - gadgetsmenu.hats.*
+    - gadgetsmenu.particles.*
+    - gadgetsmenu.suits.*
+    - gadgetsmenu.gadgets.*
+    - gadgetsmenu.pets.*
+    - gadgetsmenu.morphs.*
+    - gadgetsmenu.banners.*
+    - gadgetsmenu.emotes.*
+    - gadgetsmenu.cloaks.*
+    - customjoinitems.staff
+    - chestcommands.open.Menu.yml
+    options:
+      rank: '1'
+      prefix: '&7&l[&a&l&kI&4&lOwner&a&k&lI&7&l]&6'
+users:
+  130cps: {}
+  preedator:
+    group:
+    - Creador
+  dj4448:
+    group:
+    - Diamond
+  fakerpapuh:
+    group:
+    - Youtuber
+  yosmanlol:
+    group:
+    - Admin
+  gysusjb_ecu:
+    group:
+    - Admin
+  drew583:
+    group:
+    - CreadorOficcial
+  alvinb15:
+    group:
+    - CreadorOficcial
+    permissions:
+    - achievements.kills10
+  robbyrotten: {}
+  s1l3ntthund3r: {}
+  emadiosyt:
+    group:
+    - Admin
+  rafahd:
+    group:
+    - Youtuber
+  petergamerlyt:
+    group:
+    - Youtuber
+  alex2003:
+    group:
+    - Admin
+  crazywither876:
+    group:
+    - Admin
+  immilo270:
+    group:
+    - Emerald
+  kingdark_yt:
+    group:
+    - Admin
+  xxlimoxx:
+    group:
+    - Youtuber
+    permissions:
+    - achievements.kills10
+  corriebrownrigg:
+    group:
+    - CreadorOficcial
+  gergi23:
+    permissions:
+    - achievements.kills10
+  martinplayhd:
+    group:
+    - Diamond
+  derpydinoobor:
+    group:
+    - Heroe
+  berserkgameryt:
+    group:
+    - Admin
+    permissions:
+    - sw.kit.Digger
+    - swr.colorglass.blue
+  83771ffa-b124-3e33-b805-ae44fbe13456:
+    group:
+    - Configurador
+    permissions:
+    - skywars.kit.Pyromaniac
+    - skywars.kit.Swordsman
+    - chestcommands.open.selection.yml
+    - chestcommands_open_selection.yml
+    - 'null'
+    - ast.skywars
+    - achievements.kills10
+    - nte.yta
+    - swr.colorglass.blue
+    - sw.kit.Digger
+    options:
+      name: ImJellyswag_UwU
+  2006409a-f948-3728-8014-2180a94b2e94:
+    group:
+    - Stone
+    options:
+      name: ShadowCreeper22
+  ff78d940-eb2a-3a51-a721-c642ceb46040:
+    group:
+    - Admin
+    options:
+      name: JWalkalize
+  69e86b67-e779-3d91-80ac-2317c0b72f51:
+    group:
+    - Heroe
+    options:
+      name: TheSebasMC
+  6a356010-be27-3f8e-b1cb-247c3cd9b68f:
+    group:
+    - Admin
+    options:
+      name: Snake_Eye_13
+  c5b6d088-5822-3c97-8068-079bee8a45c2:
+    group:
+    - Creador
+    options:
+      name: rostislav2001
+  ae5cbc80-4e7e-3ced-af3d-5fe73cdb7bd5:
+    group:
+    - Admin
+    options:
+      name: SoulDanniels
+  ff1fb900-4b49-3e95-a87b-edb230618784:
+    group:
+    - Admin
+    options:
+      name: xRyanPays
+  ddca8033-e683-3a50-b1fe-8855f8b1802a:
+    group:
+    - Admin
+    options:
+      name: ImAnderson_UwU
+    permissions:
+    - achievements.kills10
+  c54a609f-1631-3aad-b20d-965b8b0dfe85:
+    group:
+    - Admin
+    options:
+      name: Nasseer_
+  3d73732d-e30c-35b5-8b41-792886578a69:
+    group:
+    - Admin
+    options:
+      name: bryan0273
+  fa4b5ff0-45fb-36db-8c70-23bf3558b6c0:
+    group:
+    - Admin
+    options:
+      name: steve1357
+  c0943555-bb7e-3ff5-a04a-3e1d33a67487:
+    group:
+    - Youtuber
+    options:
+      name: Fab1an
+  d7021d2c-8487-3286-a4e4-a6e1d5e2db36:
+    group:
+    - Obsidian
+    options:
+      name: Combo
+  80d00d43-a867-3a55-a297-d2ce70d24c93:
+    group:
+    - Diamond
+    options:
+      name: yoloPvP
+  ed754f4d-2a1b-3649-a56c-4ee82a4df187:
+    group:
+    - Youtuber
+    options:
+      name: TheFixterYT
+  cd612b99-6157-339d-8a3a-a567ffad5147:
+    group:
+    - Heroe
+    options:
+      name: Mauricio
+  dca30508-4c84-3a3d-a0fb-a7132377d690:
+    group:
+    - Youtuber
+    options:
+      name: userbyrosti
+  santielpapipro:
+    group:
+    - Youtuber
+  4574d6bb-4a79-3b25-84b8-cf792814ea27:
+    group:
+    - Obsidian
+    options:
+      name: Komyusyou
+  c0b6430d-ef94-3e44-8db2-95703eae9ef1:
+    group:
+    - Admin
+    options:
+      name: Schwarzenegger
+  bdeca99c-a236-3864-9494-b32383ac91db:
+    group:
+    - Admin
+    options:
+      name: GokoGamer
+  b6bf6ab3-a2b3-3d6d-9e4b-14f97b919edf:
+    group:
+    - Admin
+    options:
+      name: SilentDeath
+  b6f46a85-f6d4-314a-9151-7e1bc211afbd:
+    group:
+    - Youtuber
+    options:
+      name: The_Alezz_Swag
+      prefix: '&c&k::&c&lYou&f&lTuber&7-&2&lAdmin&c&k::'
+    worlds:
+      '&6&lMod&c&k::':
+        options:
+          prefix: '&c&k::&c&lYou&f&lTuber'
+    permissions:
+    - nte.caca1
+    - nte.caca
+    - nte.youtuberadmin
+  590884ba-c35f-3911-b956-413699644520:
+    group:
+    - Youtuber
+    options:
+      name: Aizen_X
+  f0694872-e32e-3ec6-92e1-ee8e0949a50b:
+    group:
+    - Admin
+    options:
+      name: spores
+  c11cc2c3-b15f-3643-b81d-78451d5f4d75:
+    group:
+    - Diamond
+    options:
+      name: bleizz_7u7
+  5b012626-957f-3a8a-a794-6865713b61f4:
+    options:
+      name: Richiyo7u7
+  ec077d52-f351-3cf0-b315-8fb630e08dbe:
+    group:
+    - Diamond
+    options:
+      name: MrSlimeYT
+  1582ff65-4022-3b01-b14f-ef39ce846684:
+    group:
+    - Diamond
+    options:
+      name: matthaw
+  ddfb1579-2dfe-3736-98fe-6ca189ceb8c8:
+    group:
+    - Diamond
+    options:
+      name: NoHacksJustMarz
+  2ad1e9cc-2757-31f0-b28f-7e6b48b17a02:
+    group:
+    - Diamond
+    options:
+      name: Joncrack
+  5957da96-6683-3575-adc5-08974550310c:
+    group:
+    - Youtuber
+    options:
+      name: thecraft_YT
+  e576dc03-739c-37ff-9ac0-e23da8708465:
+    group:
+    - Admin
+    options:
+      name: fabian1234567890
+  4d0a6cd9-2259-3717-90a6-949957929df0:
+    group:
+    - Diamond
+    options:
+      name: ELvidGFX
+  cfd88962-e1ea-3858-bd39-4b930b264590:
+    group:
+    - Youtuber
+    options:
+      name: Leo_Anonimo
+  stone:
+    permissions:
+    - Skinsrestorer.playercmds
+    - skinsrestorer.playercmds
+  89572515-bd28-3dd3-863d-b6f88d12e9e1:
+    group: []
+    options:
+      name: Bambam82002
+  6423d334-45a3-377a-a649-30d29e9dfe34:
+    group:
+    - Admin
+    options:
+      name: AxiL
+  4b6a2937-2217-384c-8f40-9c1823df672c:
+    worlds:
+      The:
+        permissions:
+        - group
+    options:
+      name: jean_master
+    group:
+    - Youtuber
+  33e236fb-10ce-33b4-b1d4-8dda7b8b76b8:
+    group:
+    - Admin
+    options:
+      name: Pedro_HD
+  a492ff93-bdda-3de6-ba11-684a5f9ffb41:
+    group:
+    - Admin
+    options:
+      name: SCHWARZENEGGER
+  6bab8018-f553-373e-8c3c-cbfcb0b5ceb4:
+    group:
+    - Admin
+    options:
+      name: XxLuis_YTxX
+  ecc6774c-2316-339d-8eb1-e1cc0327b191:
+    group:
+    - Creador
+    options:
+      name: SebasYT
+  22071f87-90b4-3dc2-ac5a-d03b22e0649a:
+    group:
+    - Obsidian
+    options:
+      name: SrJunior7w7
+  ca2a4500-1805-3b97-91d7-307d1ccabce4:
+    group:
+    - Mod
+    options:
+      name: Gabrielitho7u7
+  0eb464be-2174-368b-8722-07af07c1a6cc:
+    group:
+    - Youtuber
+    options:
+      name: MiguelSCYT
+  fcd3f15e-755a-3c5e-a792-a82fbfdc30e3:
+    group:
+    - Diamond
+    options:
+      name: Marchuu
+  0da67ce5-4c26-3553-97b2-b18fe6e6b934:
+    group:
+    - Diamond
+    options:
+      name: BubblyWolf
+  life_xd:
+    group:
+    - Diamond
+  narutouzumaki5:
+    group:
+    - Diamond
+  kenkekaneki:
+    group:
+    - Diamond
+  da071df7-8b78-3883-9b64-43fadf57cb31:
+    group:
+    - Diamond
+    options:
+      name: Joel_LT
+  643d4b66-d3f4-386c-b8a7-87519e7cbc84:
+    group:
+    - Diamond
+    options:
+      name: ElTkGratis
+  fc96aa97-d93e-3108-a81f-738f48683fce:
+    group:
+    - Diamond
+    options:
+      name: holasoyjesus
+  6099ae6f-868a-3cdc-b154-220a2afda079:
+    group:
+    - Mod
+    options:
+      name: BIONIC_BR
+  67b38a0f-be72-3bbb-946b-1ab723e334fc:
+    group:
+    - Admin
+    options:
+      name: ecep
+  752102e8-6022-3c86-afb6-2385b97ae7b4:
+    group:
+    - Youtuber
+    options:
+      name: NerdyGuyRanting
+  02d0007a-dbb4-3f94-8f7f-5e12a2a263e6:
+    group:
+    - Diamond
+    options:
+      name: neonvioleta360
+  d252359c-57b5-3fd6-9d98-7a3966baedd0:
+    group:
+    - Builder
+    options:
+      name: PandaGamer1418
+  f3265edb-91df-4ea9-9a37-a0d57420a1aa:
+    group:
+    - Creador
+    options:
+      name: ImJelly_
+  3f79f1e0-a515-43bf-a4b0-f82bf1752cdc:
+    group:
+    - Admin
+    options:
+      name: TheJoePvP
+    permissions:
+    - '*'
+  7dd3ee62-07eb-4ede-93eb-dbc65d3af6ec:
+    group:
+    - Admin
+    options:
+      name: GabrielGamerPvPz
+  146610f4-a515-3d73-9d78-32e356b5e124:
+    group:
+    - Obsidian
+    options:
+      name: xXYoaGamerXx
+  4449b2fc-247a-3ab8-a778-cc2a640ce522:
+    group:
+    - Creador
+    options:
+      name: ImJellyswag_UwU3
+  munchingdonuts:
+    group:
+    - Diamond
+  4dd8d834-3765-3194-90e5-c30e3c12a870:
+    group:
+    - Obsidian
+    options:
+      name: iFelipe_HG
+  c20a2223-195d-3c4e-a208-b584bcd75ec6:
+    group:
+    - Obsidian
+    options:
+      name: NicoC0D
+  72903d85-cc68-3258-9569-e535ff030fb7:
+    group:
+    - Obsidian
+    options:
+      name: LeonardoHACK
+  20ef1f08-cc5a-3212-af05-0beb467ded91:
+    group:
+    - Diamond
+    options:
+      name: Isaac_Gonzales
+  4325427d-adb9-38d2-882e-6518c1c5c557:
+    group:
+    - Diamond
+    options:
+      name: TheRobots
+  962c1587-d71e-346a-af88-08ba617ab403:
+    group:
+    - Creador
+    options:
+      name: ImJellyswag_UwU4
+  aa4e0a36-92d6-3dd0-9532-a3c77f5bb1b7:
+    group:
+    - Diamond
+    options:
+      name: marcraft12
+  da6481af-1e44-3cab-86c0-083a25f9db6f:
+    group:
+    - Creador
+    options:
+      name: legitmon
+  577897b0-bb81-31e7-84c9-345412053c4d:
+    group:
+    - CreadorOficcial
+    options:
+      name: iTzNeneBoom14
+  d1830f8d-1fc9-36bb-9ca2-66116ddf3909:
+    group:
+    - Youtuber
+    options:
+      name: RickyRB
+  1b354d15-ec1d-3a69-b752-0e0890b6cbbd:
+    group:
+    - Admin
+    options:
+      name: yohan12
+  justindoggs26:
+    group:
+    - DueÃ±o
+  91ea0f98-529c-39eb-b1cf-980b97958efb:
+    group:
+    - Diamond
+    options:
+      name: meme203
+  6dfca263-4c4d-31c8-a078-64b672e5efe2:
+    group:
+    - Obsidian
+    options:
+      name: karatekarl04
+    permissions:
+    - ast.skywars
+  58dd25bd-b47b-385e-ae75-7290f0b9b139:
+    group:
+    - Admin
+    options:
+      name: SebasDev
+  f4893515-55db-3f9a-8790-6ed55e910fa5:
+    group:
+    - Diamond
+    options:
+      name: SlimeSr
+  jerohanro:
+    group:
+    - Diamond
+  843f37b0-9254-327e-b7d3-afe29718925b:
+    group:
+    - Diamond
+    options:
+      name: jerohanro
+  dbfecebe-7249-3946-9a66-352cff1adebd:
+    group:
+    - CreadorOficcial
+    options:
+      name: Indiferente
+  indirente:
+    group:
+    - CreadorOfficial
+  e1a095e0-cafa-3469-bf02-69b954861b03:
+    group:
+    - Helper
+  f5ebaa07-63b6-3ea6-b812-05b6a0be48ef:
+    group:
+    - Diamond
+    options:
+      name: vineeh
+  bd6d0f3f-f597-3697-84e2-874f628a939d:
+    group:
+    - Diamond
+    options:
+      name: DinosaurioPvP
+  ff8ef042-4bdf-3c37-a4df-3d7438c85955:
+    group:
+    - Diamond
+    options:
+      name: Cacbetin
+  30a2a072-351f-3f82-9bb6-a02b08d26d10:
+    group:
+    - Diamond
+    options:
+      name: cristian16
+  f16cf3d8-49cd-3c7b-8a0e-ed90c9f39a5c:
+    group:
+    - Diamond
+    options:
+      name: animatedAngel
+  f3009d37-57ed-3760-8a30-d9614a502091:
+    group:
+    - Obsidian
+    options:
+      name: ericXD
+  b4d3041d-7bb2-3a92-8941-5f4b42f16a5a:
+    group:
+    - Diamond
+    options:
+      name: Sr_matheusTK
+  f6f43cfb-2cde-3221-89f8-cb4b0de63e97:
+    group:
+    - Mod
+    options:
+      name: ImWalky
+  aa868b99-0f4a-3efc-9dc7-0b4fa8527107:
+    permissions: []
+    options:
+      name: PineAppleGrits
+  dafd3c06-98f9-35d5-a192-b4426bdc5484:
+    group:
+    - Diamond
+    options:
+      name: iTzArkcrazy
+  5c2ecfe1-ff31-3396-97b6-346be92c25a3:
+    group:
+    - Diamond
+  93f695f0-6f71-3491-9b88-83288342dc29:
+    group:
+    - Creador
+    options:
+      name: ItsJelly_
+  678cd8b6-c9e4-3bf6-9c4e-50da160d5a06:
+    group:
+    - Admin
+    options:
+      name: GabrielGamerPvPz
+  095215f3-569c-3313-a722-52ea1b486ff9:
+    group:
+    - Creador
+    options:
+      name: xX_AlezSwagYT_Xx
+  973c8e38-d27b-3b97-869a-63f8d408da8c:
+    group:
+    - Obsidian
+    options:
+      name: YannickGamer
+  deb028e1-9e66-340f-80e9-29d6458ed12c:
+    group:
+    - Obsidian
+  de9fdbf7-fe33-4fb6-84a4-a3e7afed317e:
+    group:
+    - Creador
+    options:
+      name: xX_AlezSwagYT_Xx
+  6fe83029-fb6b-335d-80bb-3bc284db9304:
+    group:
+    - Creador
+    options:
+      name: ELTuerkas777
+  ximechavez:
+    group:
+    - Admin
+schema-version: 1

@@ -1,0 +1,15 @@
+Wands:
+  Regen:
+    name: '&dRegen wand &7- &6Right Click'
+  Dragon-breath:
+    name: '&cDragon breath wand &7- &6Right Click'
+  Invisibility:
+    name: '&8Invisibility wand &7- &6Right Click'
+  TNT:
+    name: '&4TNT wand &7- &6Right Click'
+  Slime:
+    name: '&2Slime wand &7- &6Right Click'
+  Lightning:
+    name: '&eLightning wand &7- &6Right Click'
+Cooldown-message: '&cYou cannot use this wand for %time% seconds'
+need-permission: '&cYou not have permission for use this wand'

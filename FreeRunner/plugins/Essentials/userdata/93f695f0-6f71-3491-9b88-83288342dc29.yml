@@ -1,0 +1,29 @@
+lastAccountName: ItsJelly_
+timestamps:
+  login: 1503789661137
+  lastteleport: 1503789660227
+  logout: 1503789062374
+ipAddress: 187.225.92.153
+lastlocation:
+  world: Cubecraft
+  x: 2008.6329137317482
+  y: 46.61213571939521
+  z: 19.42360038632313
+  yaw: -154.04486
+  pitch: 13.623435
+logoutlocation:
+  world: Cubecraft
+  x: 2008.6329137317482
+  y: 46.61213571939521
+  z: 19.42360038632313
+  yaw: -154.04486
+  pitch: 13.623435
+afk: false
+homes:
+  home:
+    world: Apokono2
+    x: 2000.5139078423651
+    y: 46.0
+    z: 7.432145321090286
+    yaw: 180.63306
+    pitch: -4.3954015

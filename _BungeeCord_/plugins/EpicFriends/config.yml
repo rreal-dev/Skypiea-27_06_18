@@ -1,0 +1,86 @@
+#   ______       _      ______    _                _    
+#  |  ____|     (_)    |  ____|  (_)              | |    
+#  | |__   _ __  _  ___| |__ _ __ _  ___ _ __   __| |___ 
+#  |  __| | '_ \| |/ __|  __| '__| |/ _ \ '_ \ / _` / __|
+#  | |____| |_) | | (__| |  | |  | |  __/ | | | (_| \__ \
+#  |______| .__/|_|\___|_|  |_|  |_|\___|_| |_|\__,_|___/
+#         | |                                            
+#         |_|   
+# 
+#  Author: TheWinuXs
+#  Version: 6.2.5.4
+
+# Active debug mode for print stacktrace of the error in the console
+debug-mode: false
+# Type of storage (sqlite or mysql)
+backend: sqlite
+sqlite:
+  file: plugins/EpicFriends/data.db
+mysql:
+  host: 199.127.62.90
+  port: 3306
+  database: epicfriends
+  user: root
+  password: ''
+# Command alias for /friend
+alias:
+- friend
+- amigos
+- amigo
+- friends
+disabled:
+  # Disable plugin in certain server
+  servers:
+  - Auth
+  - server-faction
+# Default the friends list is in chat
+# But If you want a GUI in certain servers add it here:
+GUI:
+- Lobby
+- Lobby2
+- KitPvP
+- SkyWars
+- SkyWars2
+- SkyWars3
+- SkyWars4
+- ArenaPvP
+- OpPrision
+- SkyBlock
+- Factions
+- FFa
+- Creativo
+- SurvivalOP
+- EggWars
+- EggWars2
+- Lobby3
+- Lobby4
+- Practice
+- Survival
+friends-list:
+  chat:
+    max-per-page: 10
+    classify-by-online: true
+  GUI:
+    max-per-page: 10
+    classify-by-online: true
+    auto-resize: true
+# Private msg
+msg: true
+# If you use BungeePerms for the permissions
+useBungeePerms: true
+default-max-friends: 30
+# Every {save-data} the players settings are saved. But If you set {save-data} 
+# to 0 it's saved immediately (NOT RECOMMENDED)
+# (time in SECONDS)
+save-data: 10
+# 
+disallowed-servers-to-jump:
+- server14
+- server19
+sounds:
+  requests: true
+  join: true
+  left: true
+disabled_servers:
+- Auth
+- server-faction

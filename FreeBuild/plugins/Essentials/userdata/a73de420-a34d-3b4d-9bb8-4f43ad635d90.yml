@@ -1,0 +1,36 @@
+lastAccountName: xFruty
+timestamps:
+  login: 1483454193297
+  logout: 1483454342896
+  lastteleport: 1483452887079
+  mute: 0
+  kits:
+    mvp: 1483371784510
+    usuario: 1483371795776
+    vip: 1483371789933
+ipAddress: 127.0.0.1
+lastlocation:
+  world: Skywars
+  x: -28.5
+  y: 68.0
+  z: 4.5
+  yaw: -179.72116
+  pitch: -2.5043008
+godmode: false
+logoutlocation:
+  world: world
+  x: -448.0597628922575
+  y: 4.0
+  z: 218.4398169895063
+  yaw: 269.95752
+  pitch: -0.5843546
+muted: false
+socialspy: false
+homes:
+  home:
+    world: tron
+    x: 0.5
+    y: 76.0
+    z: 0.5
+    yaw: -3.8398333
+    pitch: 83.73942

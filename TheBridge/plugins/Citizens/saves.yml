@@ -1,0 +1,59 @@
+# Citizens NPC Storage
+
+
+last-created-npc-id: 0
+npc:
+  '0':
+    metadata:
+      player-skin-textures: eyJ0aW1lc3RhbXAiOjE1MjkzMTYxNzU3NTIsInByb2ZpbGVJZCI6ImI0MmExNDQ5NDJmMjRkODliOGMzYTA1MGRkMTI4ZGQ1IiwicHJvZmlsZU5hbWUiOiJFbFR1ZXJrYXNfT0wiLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2RhYzg5ZDllNzQ2ZjU0MDIyZjA5NmUwM2IxYzZkYzEzYTAyYTY0MDk5MjdlMzNiMWI1N2E3ZDkwY2Q0YWNhZDEifX19
+      cached-skin-uuid-name: eltuerkas_ol
+      cached-skin-uuid: b42a1449-42f2-4d89-b8c3-a050dd128dd5
+      player-skin-signature: Wby/3Uj25aiPAaaEEDXKvKrmt3W+fxU18z2YO8CmHeRGEB9Q5LazLZHC+KE+wNNvvLFu/v5IC5rvigpnA2DEh5lqLRJMAe9fT6RmUP9SAYfwOu1GUp1By3DVPx1yK0Epx3WJkuiYiKCnmHroTHPoHnVMeFV5qCxJV2UgPGO+BQQcT2D3Np7kwEpPj6poSB8Twb1mPe5IcsyOIjsuvjJxEA426HH7TeSiGJKeTkEk9QpypGEDUv1z4BdyPW+FOPybdTZnTCEFpSwoHSEhR2Vn/4VXhDA2VQ6QfzNqfMbCMh6FW56eatl7i3ZAX9W2fgiren56ADZ1Plo2DTXE7faP4RiCsq7qDhJKsslw0z9k3bpBS4QHYjjvZxFSZnV/7HcV3zVARx1Z9baXc0gwxK2JmyMgMAUikXz1QYvUuUZ45rpCZrJEnavay+hT3qmJIVnyrQznl6O+yK5hmXw1nj2uBRbQwou49MmH0axFn5wfa7NlJHRpk77r2e+WLKDIy8ZVERQAIQ6QiJEh7xm+Y3Fg1Lje0iJxHmSNofxZfpC4imrAOE8Enzs25moEtX0SIxlRVcdt/aeChD4Kwo6cG9Fy6xbTl1QObnhp7n1VAUfp3KzaF8fPnDtIU8LPlcooSCGp+VLlitWNRCNRiLroIrQhG6LfsDtjLb35JE5e5ksNP4g=
+      nameplate-visible: true
+      swim: false
+    name: ElTuerkas_OL
+    uuid: 7b393cfc-f79b-4b06-bcd8-5b0ba78753e0
+    traits:
+      spawned: true
+      location:
+        world: world
+        x: '13.052134037589967'
+        y: '102.0'
+        z: '-1.8035761350305988'
+        yaw: '-7.4549102783203125'
+        pitch: '-55.31053924560547'
+      inventory:
+        '0':
+          type: BOOK
+          amount: 1
+          durability: 0
+          mdata: 0
+      speech: chat
+      text:
+        talk-close: false
+        random-talker: true
+        realistic-looking: false
+        range: '5.0'
+        talkitem: default
+        text:
+          '0': Hi, I'm <npc>!
+      equipment:
+        hand:
+          type: BOOK
+          amount: 1
+          durability: 0
+          mdata: 0
+      lookclose:
+        enabled: true
+        range: '5.0'
+        realisticlooking: false
+      owner:
+        owner: ElTuerkas_OL
+        uuid: c69cc246-4c33-33ff-a728-430bac7c4f68
+    traitnames: inventory,text,type,lookclose,equipment,owner,location,speech,spawned
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true

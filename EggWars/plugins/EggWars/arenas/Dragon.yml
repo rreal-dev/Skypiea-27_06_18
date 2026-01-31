@@ -1,0 +1,98 @@
+Name: Dragon
+MaxPlayersPerTeam: 1
+Teams: 4
+MinPlayers: 4
+Countdown: 20
+Generators: 16
+Lobby: 1830.0081631316589;210.0;-313.203600656073;88.34998;-176.40001;Dragon
+Center: 1830.0081631316589;210.0;-313.203600656073;88.34998;-176.40001;Dragon
+Time: 0
+GameCountdown: 10
+FullCountdown: 10
+OldMode: false
+Team:
+  '1':
+    Spawn: 1895.5;83.0;-324.5;90.0;185.40002;Dragon
+    Villager: 1902.300000011921;36.0;-323.30000001192093;81.75003;222.90027;Dragon
+    Egg: 1902.716303937965;35.0;-330.55516244549864;89.85;91.199646;Dragon
+    Respawn: 1899.4043465722646;35.0;-324.66023147751326;90.0;114.1499;Dragon
+  '2':
+    Spawn: 1832.5;80.0;-382.5;90.0;356.09973;Dragon
+    Villager: 1833.699999988079;34.0;-390.30000001192093;90.0;114.74988;Dragon
+    Egg: 1826.1965798908834;33.0;-390.54328535642236;90.0;114.14996;Dragon
+    Respawn: 1832.6084627206512;33.0;-387.785332787265;90.0;355.19974;Dragon
+  '3':
+    Spawn: 1832.5;81.0;-263.5;87.30001;191.24971;Dragon
+    Villager: 1831.300000011921;34.0;-256.699999988079;90.0;326.0997;Dragon
+    Egg: 1838.5992075355769;33.0;-256.3465088282974;90.0;218.99976;Dragon
+    Respawn: 1832.652575179508;33.0;-259.54260329947516;90.0;179.99968;Dragon
+  '4':
+    Spawn: 1765.5;83.0;-324.5;83.250015;-86.550316;Dragon
+    Villager: 1758.699999988079;36.0;-325.69999998807907;85.04999;-313.2003;Dragon
+    Egg: 1758.501323567872;35.0;-318.4248415353385;90.0;-14.400306;Dragon
+    Respawn: 1761.4360644278381;35.0;-324.496166921861;88.650024;-90.75031;Dragon
+Generator:
+  '1':
+    Type: diamond
+    Loc: 1904.0;37.0;-323.0;0.0;0.0;Dragon
+    DefLevel: 0
+  '2':
+    Type: gold
+    Loc: 1828.0;29.0;-323.0;0.0;0.0;Dragon
+    DefLevel: 2
+  '3':
+    Type: diamond
+    Loc: 1756.0;37.0;-327.0;0.0;0.0;Dragon
+    DefLevel: 0
+  '4':
+    Type: gold
+    Loc: 1830.0;35.0;-393.0;0.0;0.0;Dragon
+    DefLevel: 1
+  '5':
+    Type: diamond
+    Loc: 1830.0;35.0;-255.0;0.0;0.0;Dragon
+    DefLevel: 0
+  '6':
+    Type: diamond
+    Loc: 1829.0;29.0;-328.0;0.0;0.0;Dragon
+    DefLevel: 2
+  '7':
+    Type: gold
+    Loc: 1756.0;37.0;-323.0;0.0;0.0;Dragon
+    DefLevel: 1
+  '8':
+    Type: diamond
+    Loc: 1833.0;29.0;-322.0;0.0;0.0;Dragon
+    DefLevel: 2
+  '9':
+    Type: iron
+    Loc: 1829.0;34.0;-257.0;0.0;0.0;Dragon
+    DefLevel: 1
+  '10':
+    Type: gold
+    Loc: 1834.0;29.0;-327.0;0.0;0.0;Dragon
+    DefLevel: 2
+  '11':
+    Type: diamond
+    Loc: 1834.0;35.0;-393.0;0.0;0.0;Dragon
+    DefLevel: 0
+  '12':
+    Type: gold
+    Loc: 1834.0;35.0;-255.0;0.0;0.0;Dragon
+    DefLevel: 1
+  '13':
+    Type: iron
+    Loc: 1835.0;34.0;-391.0;0.0;0.0;Dragon
+    DefLevel: 1
+  '14':
+    Type: gold
+    Loc: 1904.0;37.0;-327.0;0.0;0.0;Dragon
+    DefLevel: 1
+  '15':
+    Type: iron
+    Loc: 1902.0;36.0;-322.0;0.0;0.0;Dragon
+    DefLevel: 1
+  '16':
+    Type: iron
+    Loc: 1758.0;36.0;-328.0;0.0;0.0;Dragon
+    DefLevel: 1

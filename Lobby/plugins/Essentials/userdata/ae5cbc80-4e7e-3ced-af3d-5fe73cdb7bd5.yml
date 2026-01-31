@@ -1,0 +1,21 @@
+timestamps:
+  lastteleport: 1503789000982
+  login: 1503789001273
+  logout: 1503789062374
+lastlocation:
+  world: Cubecraft
+  x: 1991.6799635534019
+  y: 51.60635950781294
+  z: -43.476638914165676
+  yaw: -180.90851
+  pitch: -7.13801
+lastAccountName: SoulDanniels
+ipAddress: 189.215.156.103
+logoutlocation:
+  world: Cubecraft
+  x: 2011.5077305329803
+  y: 47.0
+  z: 17.219521098476676
+  yaw: 355.0386
+  pitch: 2.4097834
+money: '1100000000000'

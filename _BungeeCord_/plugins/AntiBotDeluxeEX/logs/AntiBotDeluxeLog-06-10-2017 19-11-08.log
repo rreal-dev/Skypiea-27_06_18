@@ -1,0 +1,25 @@
+[19:11:14] - [AntiBotDeluxeEX] > Licensing to IPv4-Address 187.225.121.166
+[19:11:16] - [AntiBotDeluxeEX] > You do not have connection to the internet, starting in safe mode!
+[19:11:16] - [AntiBotDeluxeEX] > Webpanel server started...
+[19:11:16] - [AntiBotDeluxeEX] > Couldn't find GeoLite2-City.mmdb, starting download-operation
+[19:11:16] - [AntiBotDeluxeEX] > java.io.FileNotFoundException: https://pastebin.com/XdPRtuPB187225121166version812license1731674185uid183709usernameaddada
+	at sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1872)
+	at sun.net.www.protocol.http.HttpURLConnection.access$200(HttpURLConnection.java:91)
+	at sun.net.www.protocol.http.HttpURLConnection$9.run(HttpURLConnection.java:1466)
+	at sun.net.www.protocol.http.HttpURLConnection$9.run(HttpURLConnection.java:1464)
+	at java.security.AccessController.doPrivileged(Native Method)
+	at java.security.AccessController.doPrivilegedWithCombiner(AccessController.java:782)
+	at sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1463)
+	at sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:254)
+	at a.b.c.d.e.f.g.h.i.j.k.l.m.n.o.p.q.r.s.t.u.v.w.x.y.z.1.2.3.4.5.6.7.8.9.0.w.z.e.f.z.u.h.f.e.s.d.g.u.z.g.d.f.v.g.j.z.z.d.a.b.c.d.e.f.g.h.i.j.k.l.m.n.o.p.q.r.s.t.u.v.w.x.y.z.1.2.3.4.5.6.7.8.9.0.w.z.e.f.z.u.h.f.e.s.d.g.u.z.g.d.f.v.g.j.z.z.d.a.b.c.d.e.f.g.h.i.j.k.l.m.n.o.p.q.r.s.t.u.v.w.x.y.z.1.2.3.4.5.6.7.8.9.0.w.z.e.f.z.u.h.f.e.s.d.g.u.z.g.d.f.v.g.j.z.z.d..IIllIIlIIllIIlIIllIIllIIIllIlllIIlIllIIlIllIIIlIIlIIllIllIIIllIIlIIlllIIIlllIIIlIllIIlIIlIlIllIlIIlIIllIlIIIllIIlIIlIlllIIlIIlllIIIlllIlllIlllIIlIlIIlIIlllIIIllIIllIlIIllIIllIIIllIIlIlIIIlIIIllIlIlIIlIlIIIlIIllIIlllIlIlIIIllIIlIllIIlIIlIIllIllIlllIIIlIIIlIIllIIlllIllIllIIllIlIl.IIllIIlIllIIlIlllIIllIIIllIIIllIlIIlIIIllIIlllIIllIllIlIIlllIIlllIlIlIIlllIIlllIIIllIIllIIlIIIllIIIlllIIIllIllIIIlllIIllIllIlllIIIllIIIllIIlIlIIllIIlIIIlllIIllIIllIllIlllIIIlIIlIIIlIIllIlIIllIlllIlIIIllIIIlIIIllIIIlIlIllIIllIlIllIIllIIIlIIIllIIIlIlIllIIllIlIll(LicenseRepository.java)
+	at de.deluxedevs.antibotdeluxeex.bungee.AntiBotDeluxeEX.onEnable(AntiBotDeluxeEX.java)
+	at net.md_5.bungee.api.plugin.PluginManager.enablePlugins(PluginManager.java:227)
+	at net.md_5.bungee.BungeeCord.start(BungeeCord.java:273)
+	at net.md_5.bungee.BungeeCordLauncher.main(BungeeCordLauncher.java:55)
+	at net.md_5.bungee.Bootstrap.main(Bootstrap.java:15)
+
+[19:11:16] - [AntiBotDeluxeEX] > Loaded Countries [Germany, Bulgaria, Austria, Switzerland, Czech Republic]
+[19:11:28] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=11&bots=0&players=0&ram=7&maxram=494&cpu=15.2&hour=7&uuid=183709&
+[19:12:16] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=12&bots=0&players=0&ram=9&maxram=494&cpu=3.6&hour=7&uuid=183709&
+[19:13:16] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=13&bots=0&players=0&ram=7&maxram=494&cpu=0.2&hour=7&uuid=183709&
+[19:14:16] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=14&bots=0&players=0&ram=7&maxram=494&cpu=0.1&hour=7&uuid=183709&

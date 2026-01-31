@@ -1,0 +1,200 @@
+######################
+#+                  +#
+#   MENU SETTINGS    #
+#+                  +#
+######################
+
+
+menu-settings:
+  name: '&4&k::&9&lTravel&4&k::'
+  rows: 5
+  command: 'travel'
+
+######################
+#+                  +#
+#       ITEMS        #
+#+                  +#
+######################
+
+
+a:
+  COMMAND: 'server: luckyisland'
+  NAME: '&4&k::&e&lLucky Islands&4&k::'
+  LORE:
+    - '&7Go to lucky islands'
+  ID: 19
+  POSITION-X: 4
+  POSITION-Y: 3
+  
+  
+b:
+  COMMAND: 'say: Proximamente...'
+  NAME: ''
+  LORE:
+    - '&cIn maintenance'
+    - '&7Que servidor te gustaria'
+    - 'que fuera el proximo?'
+  ID: 06
+  POSITION-X: 5
+  POSITION-Y: 1
+  
+c:
+  COMMAND: 'server: SkyBlock'
+  NAME: '&4&k::&2&lSkyBlock&7&k::'
+  LORE:
+    - '&7Go to SkyBlock'
+  ID: 98
+  POSITION-X: 6
+  POSITION-Y: 3
+  
+
+ 
+d:
+  COMMAND: 'server: FreeBuild'
+  NAME: '&4&k::&b&lFreeBuild&4&k::'
+  LORE:
+    - '&7-&e Survival'
+    - '&7-&e Creativo'
+
+  ID: 2
+  POSITION-X: 5
+  POSITION-Y: 3
+  
+e:
+  COMMAND: 'server: pvp'
+  NAME: '&a&k::&3&lPvP&a&k::'
+  LORE:
+    - '&7Go to PvP'
+  ID: diamond sword
+  POSITION-X: 6
+  POSITION-Y: 2
+  
+f:
+  COMMAND: 'server: eggwars'
+  NAME: '&3&k::&6&lEggWars&3&k::'
+  LORE:
+    - '&7Go to eggwars'
+  ID: 122
+  POSITION-X: 4
+  POSITION-Y: 2
+  
+g:
+  COMMAND: 'server: TheBridge'
+  NAME: '&4&k::&b&lTheBridge&4&k::'
+  LORE:
+    - '&7Go to TheBridge'
+  ID: wool:11
+  POSITION-X: 3
+  POSITION-Y: 3
+  
+h:
+  COMMAND: 'server: FreeRunner'
+  NAME: '&7&k::&6&lFreeRunner&7&k::'
+  LORE:
+    - '&7Go to parkour'
+  ID: 305
+  POSITION-X: 4
+  POSITION-Y: 1
+  
+i:
+  COMMAND: 'server: skywars'
+  NAME: '&7&k::&3&lSkyWars&7&k::'
+  LORE:
+    - '&7Go to skywars'
+  ID: bow
+  POSITION-X: 3
+  POSITION-Y: 2
+  
+j:
+  COMMAND: 'server: Bedwars'
+  NAME: '&5&k::&7&lBedwars&5&k::'
+  LORE:
+    - '&7Go to Bedwars'
+  ID: bed
+  POSITION-X: 5
+  POSITION-Y: 2
+  
+k:
+  COMMAND: 'server: FFA'
+  NAME: '&7&k::&a&lFFA&7&k::'
+  LORE:
+    - '&7Go to Free For All'
+  ID: 346
+  POSITION-X: 7
+  POSITION-Y: 2
+ 
+m:
+  COMMAND: 'server: SkyPvP'
+  NAME: '&4&k::&6&lSkyPvP&4&k::'
+  LORE:
+    - '&7Go to SkyPvP'
+  ID: golden apple
+  POSITION-X: 6
+  POSITION-Y: 1
+  
+n:
+  COMMAND: 'Server: Mineware'
+  NAME: '&2&k::&6&lMineware&2&k::'
+  LORE:
+    - '&cIn maintenance'  
+    - '&7Go to Mineware'
+  ID: 47
+  POSITION-X: 7
+  POSITION-Y: 3
+  
+lobby:
+  COMMAND: 'Server: lobby'
+  NAME: '&4&k::&9&lLobby&4&k::'
+  LORE:
+    - '&7Go to lobby'
+  ID: 138
+  POSITION-X: 1
+  POSITION-Y: 5
+  
+playerinfo:
+  COMMAND: '&6Estas jugando a Skypiea, diviertete jugando con amigos.'
+  NAME: '&6Player Info: &2{player}'
+  LORE:
+    - '&9Points: &7{money}'
+    - '&9Player Online: &7{online}'
+  ID: skull:3
+  SKULL-OWNER: {player}
+  POSITION-X: 4
+  POSITION-Y: 5
+  
+close:
+  NAME: '&9Close menu'
+  LORE:
+    - '&7Close the compass menu'
+  ID: book
+  POSITION-X: 5
+  POSITION-Y: 5
+  
+store:
+  NAME: '&6Store: &2tuserver.com'
+  LORE:
+    - '&7Purchase epic ranks and'
+    - '&7cool loking miniatures'
+  ID: skull:3
+  SKULL-OWNER: ELTuerkas_OL
+  KEEP-OPEN: true
+  POSITION-X: 6
+  POSITION-Y: 5
+  
+SocialMedia:
+  COMMAND: 'tell:&2 Discord: https://discord.gg/EFYsSG9'
+  NAME: '&f&k::&4&lSocial Media&f&k::'
+  LORE:
+    - '&bKeep an eye out on our social media for'
+    - '&bnews, updates, givewats, and more!'
+    - ''
+    - '&aTwitter: &6twitter.com/'
+    - '&aYouTube: &6youtube.com/'
+    - '&aTwitch: &6www.twitch.tv/'
+    - '&aFacebook: &6facebook.com/'
+    - ''
+    - '&6Click to view links'
+  ID: sign
+  KEEP-OPEN: true
+  POSITION-X: 9
+  POSITION-Y: 5

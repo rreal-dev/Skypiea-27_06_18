@@ -1,0 +1,1105 @@
+Select Hat: '&3GadgetsMenu Hat'
+GadgetsMenu Hats:
+  '1':
+    Name: '&eHamburger Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: YTZlZjFjMjVmNTE2ZjJlN2Q2Zjc2Njc0MjBlMzNhZGNmM2NkZjkzOGNiMzdmOWE0MWE4YjM1ODY5ZjU2OWIifX19
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.1
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '2':
+    Name: '&eChocolate Frosted Donut Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: NTlkYTU0ZmYzNjZlNzM4ZTMxZGU5MjkxOTk4NmFiYjRkNTBjYTk0NGZhOTkyNmFmNjM3NThiNzQ0OGYxOCJ9fX0=
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.2
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '3':
+    Name: '&eSandwich Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: OTQ5NjU4OWZiNWMxZjY5Mzg3YjdmYjE3ZDkyMzEyMDU4ZmY2ZThlYmViM2ViODllNGY3M2U3ODE5NjExM2IifX19
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.3
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '4':
+    Name: '&eComputer Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: OGFlNTJhZThjOThhYzE5ZmQwNzYzN2E0NjlmZmEyNTZhYjBiM2IxMGVjZTYyNDMxODYxODhiYTM4ZGYxNTQifX19
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.4
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '5':
+    Name: '&eInstagram Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: MjViM2YyY2ZhMDczOWM0ZTgyODMxNmYzOWY5MGIwNWJjMWY0ZWQyN2IxZTM1ODg4NTExZjU1OGQ0Njc1In19fQ==
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.5
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '6':
+    Name: '&eFacebook Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: ZGViNDYxMjY5MDQ0NjNmMDdlY2ZjOTcyYWFhMzczNzNhMjIzNTliNWJhMjcxODIxYjY4OWNkNTM2N2Y3NTc2MiJ9fX0=
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.6
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '7':
+    Name: '&eTwitter Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: MzY4NWEwYmU3NDNlOTA2N2RlOTVjZDhjNmQxYmEyMWFiMjFkMzczNzFiM2Q1OTcyMTFiYjc1ZTQzMjc5In19fQ==
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.7
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '8':
+    Name: '&eYoutube Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: YjQzNTNmZDBmODYzMTQzNTM4NzY1ODYwNzViOWJkZjBjNDg0YWFiMDMzMWI4NzJkZjExYmQ1NjRmY2IwMjllZCJ9fX0=
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.8
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '9':
+    Name: '&eGold Steve Head Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: ZjkzN2UxYzQ1YmI4ZGEyOWIyYzU2NGRkOWE3ZGE3ODBkZDJmZTU0NDY4YTVkZmI0MTEzYjRmZjY1OGYwNDNlMSJ9fX0=
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.9
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '10':
+    Name: '&eDiamond Steve Head Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: MTBiOGViMzMzNjIyYWU3ZGU5YjUzYjM2MDJmNDFmNjNkYjljMjUyOGI1YmUyMzFhYzk2NTE2NjExZmIxYSJ9fX0=
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.10
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '11':
+    Name: '&eEmerald Steve Head Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: YjViNjU2ZGE2NjZkMjc1OWU4MTk1NjQyMTQyZTExOWU2NTg1ODUyYzY2MTllMmFkNzlhZTJhZDE4MTQ2NSJ9fX0=
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.11
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '12':
+    Name: '&e''''Scared'''' Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: NjM2ZTI2YzQ0NjU5ZTgxNDhlZDU4YWE3OWU0ZDYwZGI1OTVmNDI2NDQyMTE2ZjgxYjU0MTVjMjQ0NmVkOCJ9fX0=
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.12
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '13':
+    Name: '&e''''Angel'''' Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: M2UxZGViYzczMjMxZjhlZDRiNjlkNWMzYWMxYjFmMThmMzY1NmE4OTg4ZTIzZjJlMWJkYmM0ZTg1ZjZkNDZhIn19fQ==
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.13
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '14':
+    Name: '&e''''Embarrased'''' Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: ZjcyMGRmOTExYzA1MjM3NzA2NTQwOGRiNzhhMjVjNjc4Zjc5MWViOTQ0YzA2MzkzNWFlODZkYmU1MWM3MWIifX19
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.14
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '15':
+    Name: '&e''''Sad'''' Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: MTQ5NjhhYzVhZjMxNDY4MjZmYTJiMGQ0ZGQxMTRmZGExOTdmOGIyOGY0NzUwNTUzZjNmODg4MzZhMjFmYWM5In19fQ==
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.15
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '16':
+    Name: '&e''''Cool'''' Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: ODY4ZjRjZWY5NDlmMzJlMzNlYzVhZTg0NWY5YzU2OTgzY2JlMTMzNzVhNGRlYzQ2ZTViYmZiN2RjYjYifX19
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.16
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '17':
+    Name: '&e''''Suprised'''' Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: YmMyYjliOWFlNjIyYmQ2OGFkZmY3MTgwZjgyMDZlYzQ0OTRhYmJmYTEzMGU5NGE1ODRlYzY5MmU4OTg0YWIyIn19fQ==
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.17
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '18':
+    Name: '&e''''Dead'''' Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: YjM3MWU0ZTFjZjZhMWEzNmZkYWUyNzEzN2ZkOWI4NzQ4ZTYxNjkyOTk5MjVmOWFmMmJlMzAxZTU0Mjk4YzczIn19fQ==
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.18
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '19':
+    Name: '&e''''Forever Crying'''' Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: MWYxYjg3NWRlNDljNTg3ZTNiNDAyM2NlMjRkNDcyZmYyNzU4M2ExZjA1NGYzN2U3M2ExMTU0YjViNTQ5OCJ9fX0=
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.19
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '20':
+    Name: '&e''''Big Grin'''' Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: NTA1OWQ1OWViNGU1OWMzMWVlY2Y5ZWNlMmY5Y2YzOTM0ZTQ1YzBlYzQ3NmZjODZiZmFlZjhlYTkxM2VhNzEwIn19fQ==
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.20
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '21':
+    Name: '&e''''Wink'''' Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: ZjRlYTJkNmY5MzlmZWZlZmY1ZDEyMmU2M2RkMjZmYThhNDI3ZGY5MGIyOTI4YmMxZmE4OWE4MjUyYTdlIn19fQ==
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.21
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '22':
+    Name: '&e''''Derp'''' Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: M2JhYWJlNzI0ZWFlNTljNWQxM2Y0NDJjN2RjNWQyYjFjNmI3MGMyZjgzMzY0YTQ4OGNlNTk3M2FlODBiNGMzIn19fQ==
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.22
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '23':
+    Name: '&e''''Mustache'''' Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: MzYzNmYyNzI0YWE2YWE0ZGU3YWM0NmMxOWYzYzg0NWZiMTQ4NDdhNTE4YzhmN2UwM2Q3OTJjODJlZmZiMSJ9fX0=
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.23
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '24':
+    Name: '&e''''Big Smile'''' Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: N2ZmYWNjZjE3ODc5YjE3ODkxZmM1ZWY2NjQ3MmNjMDY2YTg1YmZhMzFiNmQ3ODZjMzJhZmVlNDc5NjA2OGQifX19
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.24
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '25':
+    Name: '&e''''Smile'''' Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: NTJlOTgxNjVkZWVmNGVkNjIxOTUzOTIxYzFlZjgxN2RjNjM4YWY3MWMxOTM0YTQyODdiNjlkN2EzMWY2YjgifX19
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.25
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '26':
+    Name: '&eNetherlands Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: YzIzY2YyMTBlZGVhMzk2ZjJmNWRmYmNlZDY5ODQ4NDM0ZjkzNDA0ZWVmZWFiZjU0YjIzYzA3M2IwOTBhZGYifX19
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.26
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '27':
+    Name: '&eNorway Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: ZTA1OTZlMTY1ZWMzZjM4OWI1OWNmZGRhOTNkZDZlMzYzZTk3ZDljNjQ1NmU3YzJlMTIzOTczZmE2YzVmZGEifX19
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.27
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '28':
+    Name: '&eSweden Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: ZTkxMDkwNGJmZjljODZmNmVkNDc2ODhlOTQyOWMyNmU4ZDljNWQ1NzQzYmQzZWJiOGU2ZjUwNDBiZTE5Mjk5OCJ9fX0=
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.28
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '29':
+    Name: '&eChile Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: ZWQxZGRkYzY2NTYxNGM5ZjY0ODdiYTljNjY2ZGE3NTc5NTYxNTg5YTQ5NGVmNzQ0YWFmOGY0Zjg4YTE2In19fQ==
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.29
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '30':
+    Name: '&eMonaco Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: NWRiMjY3OGNjYWJhNzkzNDQxMmNiOTdlZTE2ZDQxNjQ2M2EzOTI1NzRjNTkwNjM1MmYxOGRlYTQyODk1ZWUifX19
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.30
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '31':
+    Name: '&eCanada Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: ZjI0MWE2OTdmNmRmYjFjNTdjZGEzMjdiYWE2NzMyYTc4MjhjMzk4YmU0ZWJmZGJkMTY2YzIzMmJjYWUyYiJ9fX0=
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.31
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '32':
+    Name: '&eUnited States Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: N2QxNWQ1NjYyMDJhYzBlNzZjZDg5Nzc1OWRmNWQwMWMxMWY5OTFiZDQ2YzVjOWEwNDM1N2VhODllZTc1In19fQ==
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.32
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '33':
+    Name: '&eItaly Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: YTU2YzVjYzE3MzE5YTZjOWVjODQ3MjUyZTRkMjc0NTUyZDk3ZGE5NWUxMDg1MDcyZGJhNDlkMTE3Y2YzIn19fQ==
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.33
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '34':
+    Name: '&eEngland Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: YmVlNWM4NTBhZmJiN2Q4ODQzMjY1YTE0NjIxMWFjOWM2MTVmNzMzZGNjNWE4ZTIxOTBlNWMyNDdkZWEzMiJ9fX0=
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.34
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '35':
+    Name: '&eGermany Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: NWU3ODk5YjQ4MDY4NTg2OTdlMjgzZjA4NGQ5MTczZmU0ODc4ODY0NTM3NzQ2MjZiMjRiZDhjZmVjYzc3YjNmIn19fQ==
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.35
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '36':
+    Name: '&eSingapore Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: OGI1ZWQxMWY3OTdmM2ZjNjFlYWY4ZGFmYjZiZjMyMzRkMzFiOTZhYjc1OTZiZDJkZjcyMmQyZWYzNDczYzI3In19fQ==
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.36
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '37':
+    Name: '&eFrance Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: YmEyNTI4N2QxMTQwZmIxNzQxZDRiNmY3ZTY1NjcyZjllNjRmZmZlODBlYTczNzFjN2YzZWM1YTZmMDQwMzkifX19
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.37
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '38':
+    Name: '&e''''A'''' Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: OWM2MGRhMjk0NGExNzdkZDA4MjY4ZmJlYzA0ZTQwODEyZDFkOTI5NjUwYmU2NjUyOWIxZWU1ZTFlN2VjYSJ9fX0=
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.38
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '39':
+    Name: '&e''''B'''' Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: ODA0MWY1ZTg2OTgzZDM2ZWFlYzRlMTY3YjJiYmI1YTM3Mjc2MDdjZGU4OGY3NTU1Y2ExYjUyMmEwMzliYiJ9fX0=
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.39
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '40':
+    Name: '&e''''C'''' Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: ZDk0NTk5NmM4YWU5MWUzNzYxOTZkNGRjNjc2ZmVjMzFmZWFjNzkwYTJmMTk1YjI5ODFhNzAzY2ExZDE2Y2I2In19fQ==
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.40
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '41':
+    Name: '&e''''D'''' Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: MTY0MTE1MGY0ODFlODQ5MmY3MTI4Yzk0ODk5NjI1NGQyZDkxZmM5MGY1YThmZjRkOGFjNWMzOWE2YTg4YSJ9fX0=
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.41
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '42':
+    Name: '&e''''E'''' Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: ZGIyNTE0ODdmZjhlZWYyZWJjN2E1N2RhYjZlM2Q5ZjFkYjdmYzkyNmRkYzY2ZmVhMTRhZmUzZGZmMTVhNDUifX19
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.42
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '43':
+    Name: '&e''''F'''' Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: N2U0MzM2NTZiNDQzNjY4ZWQwM2RhYzhjNDQyNzIyYTJhNDEyMjFiZThiYjQ4ZTIzYjM1YmQ4YzJlNTlmNjMifX19
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.43
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '44':
+    Name: '&e''''G'''' Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: OTk1ODYzYjczNjM3NjA1ZmVhY2JiMTczYjc3ZDVlMTU1ZTY1MjA0Yzc4ZDVjNzkxMWY3MzhmMjhkZWI2MCJ9fX0=
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.44
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '45':
+    Name: '&e''''H'''' Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: M2MxZDM1OGQ5MjcwNzQyODljYzI2YmZmNWIxMjQwNzQ2ZjlmNGYwY2M0NmY5NDJmNTk4MWM2NTk1ZjcyZGQifX19
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.45
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '46':
+    Name: '&e''''I'''' Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: OGYyMjk1ODY1YmRhNGU0Nzk3OWQzNmI4YTg4N2E3NWExM2IwMzRlNjk4OGY3ODY3MGI2NGExZTY0NDJjIn19fQ==
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.46
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '47':
+    Name: '&e''''J'''' Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: ZTM0NDYyYjU1ZDdmNTgyMzY4MGFkMTNmMmFkYmQ3ZDFlZDQ2YmE1MTAxMDE3ZWQ0YjM3YWVlZWI3NzVkIn19fQ==
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.47
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '48':
+    Name: '&e''''K'''' Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: NzczMzI1YTkzNWMwNjdiNmVmMjI3MzY3ZjYyY2E0YmY0OWY2N2FkYjlmNmRhMzIwOTFlMmQzMmM1ZGRlMzI4In19fQ==
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.48
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '49':
+    Name: '&e''''L'''' Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: MjVhMWUzMzI4YzU3MWFhNDk1ZDljNWY0OTQ4MTVjY2ExNzZjM2FjYjE4NGZlYjVhN2I5Yzk2Y2U4ZTUyZmNlIn19fQ==
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.49
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '50':
+    Name: '&e''''M'''' Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: ZDQ2N2JmNmJlOTVlNWM4ZTlkMDE5NzdhMmYwYzQ4N2VkNWIwZGU1Yzg3OTYzYTJlYjE1NDExYzQ0MmZiMmIifX19
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.50
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '51':
+    Name: '&e''''N'''' Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: ODIzZTQzNGQ2Mzk1ZmU3ZTYzNDkyNDMxYmRlZTU3ODJiZDVlZTViYzhjYWI3NTU5NDY3YmRkMWY5M2I5MjVhIn19fQ==
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.51
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '52':
+    Name: '&e''''O'''' Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: ODg0NDU0NjZiZGM1YWQ1YmNlYTgyMjM5YzRlMWI1MTBmNmVhNTI2MmQ4MmQ4YTk2ZDcyOTFjMzQyZmI4OSJ9fX0=
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.52
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '53':
+    Name: '&e''''P'''' Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: ZjlkZTYwMWRlZTNmZmVjYTRkNTQ1OTVmODQ0MjAxZDBlZDIwOTFhY2VjNDU0OGM2OTZiYjE2YThhMTU4ZjYifX19
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.53
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '54':
+    Name: '&e''''Q'''' Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: NjZjYTc2OWJkZTI1ZDRjYzQxZTE5ZTQyYWRjMzVhYjRjMTU1N2I3NmFmMjMyNjQ5YWNjOTk2N2ZmMTk4ZjEzIn19fQ==
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.54
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '55':
+    Name: '&e''''R'''' Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: NjdhMTg4ODA1MTYyY2E1ZGQ0ZjQ2NDljNjYxZDNmNmQyM2M0MjY2MmFlZjAxNjQ1YjFhOTdmNzhiM2YxMzIxOSJ9fX0=
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.55
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '56':
+    Name: '&e''''S'''' Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: NjBkMDlkZmQ5ZjVkZTYyNDMyMzNlMGUzMzI1YjZjMzQ3OTMzNWU3Y2NmMTNmMjQ0OGQ0ZTFmN2ZjNGEwZGYifX19
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.56
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '57':
+    Name: '&e''''T'''' Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: NjRjNzU2MTliOTFkMjQxZjY3ODM1MGFkOTIzN2MxMzRjNWUwOGQ4N2Q2ODYwNzQxZWRlMzA2YTRlZjkxIn19fQ==
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.57
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '58':
+    Name: '&e''''U'''' Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: ZTlmNmQyYzZkNTI4NWY4ODJhZTU1ZDFlOTFiOGY5ZWZkZmM5YjM3NzIwOGJmNGM4M2Y4OGRkMTU2NDE1ZSJ9fX0=
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.58
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '59':
+    Name: '&e''''V'''' Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: ZGNlMjdhMTUzNjM1ZjgzNTIzN2Q4NWM2YmY3NGY1YjFmMmU2MzhjNDhmZWU4YzgzMDM4ZDA1NThkNDFkYTcifX19
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.59
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '60':
+    Name: '&e''''W'''' Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: YWVkY2Y0ZmZjYjUzYjU2ZDQyYmFhYzlkMGRmYjExOGUzNDM0NjIzMjc0NDJkZDliMjlkNDlmNTBhN2QzOGIifX19
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.60
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '61':
+    Name: '&e''''X'''' Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: ODM2MThmZjEyMTc2NDBiZWM1YjUyNWZhMmE4ZTY3MWM3NWQyYTdkN2NiMmRkYzMxZDc5ZDlkODk1ZWFiMSJ9fX0=
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.61
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '62':
+    Name: '&e''''Y'''' Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: ZDljMWQyOWEzOGJjZjExM2I3ZThjMzRlMTQ4YTc5ZjlmZTQxZWRmNDFhYThiMWRlODczYmIxZDQzM2IzODYxIn19fQ==
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.62
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '63':
+    Name: '&e''''Z'''' Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: YjkyOTU3MzQxOTVkMmM3ZmEzODliOTg3NTdlOTY4NmNlNjQzN2MxNmM1OGJkZjJiNGNkNTM4Mzg5YjU5MTIifX19
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.63
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '64':
+    Name: '&eEnderchest Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: YTZjYzQ4NmMyYmUxY2I5ZGZjYjJlNTNkZDlhM2U5YTg4M2JmYWRiMjdjYjk1NmYxODk2ZDYwMmI0MDY3In19fQ==
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.64
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '65':
+    Name: '&eBlaze Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: Yjc4ZWYyZTRjZjJjNDFhMmQxNGJmZGU5Y2FmZjEwMjE5ZjViMWJmNWIzNWE0OWViNTFjNjQ2Nzg4MmNiNWYwIn19fQ==
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.65
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '66':
+    Name: '&eEnderman Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: N2E1OWJiMGE3YTMyOTY1YjNkOTBkOGVhZmE4OTlkMTgzNWY0MjQ1MDllYWRkNGU2YjcwOWFkYTUwYjljZiJ9fX0=
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.66
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '67':
+    Name: '&eSlime Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: MTZhZDIwZmMyZDU3OWJlMjUwZDNkYjY1OWM4MzJkYTJiNDc4YTczYTY5OGI3ZWExMGQxOGM5MTYyZTRkOWI1In19fQ==
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.67
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '68':
+    Name: '&eOcelot Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: NTY1N2NkNWMyOTg5ZmY5NzU3MGZlYzRkZGNkYzY5MjZhNjhhMzM5MzI1MGMxYmUxZjBiMTE0YTFkYjEifX19
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.68
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '69':
+    Name: '&eEnderdragon Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: NzRlY2MwNDA3ODVlNTQ2NjNlODU1ZWYwNDg2ZGE3MjE1NGQ2OWJiNGI3NDI0YjczODFjY2Y5NWIwOTVhIn19fQ==
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.69
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '70':
+    Name: '&eCave Spider Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: NDE2NDVkZmQ3N2QwOTkyMzEwN2IzNDk2ZTk0ZWViNWMzMDMyOWY5N2VmYzk2ZWQ3NmUyMjZlOTgyMjQifX19
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.70
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '71':
+    Name: '&ePigzombie Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: NzRlOWM2ZTk4NTgyZmZkOGZmOGZlYjMzMjJjZDE4NDljNDNmYjE2YjE1OGFiYjExY2E3YjQyZWRhNzc0M2ViIn19fQ==
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.71
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '72':
+    Name: '&eChicken Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: MTYzODQ2OWE1OTljZWVmNzIwNzUzNzYwMzI0OGE5YWIxMWZmNTkxZmQzNzhiZWE0NzM1YjM0NmE3ZmFlODkzIn19fQ==
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.72
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '73':
+    Name: '&ePig Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: NjIxNjY4ZWY3Y2I3OWRkOWMyMmNlM2QxZjNmNGNiNmUyNTU5ODkzYjZkZjRhNDY5NTE0ZTY2N2MxNmFhNCJ9fX0=
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.73
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '74':
+    Name: '&eCow Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: NWQ2YzZlZGE5NDJmN2Y1ZjcxYzMxNjFjNzMwNmY0YWVkMzA3ZDgyODk1ZjlkMmIwN2FiNDUyNTcxOGVkYzUifX19
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.74
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '75':
+    Name: '&eSquid Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: MDE0MzNiZTI0MjM2NmFmMTI2ZGE0MzRiODczNWRmMWViNWIzY2IyY2VkZTM5MTQ1OTc0ZTljNDgzNjA3YmFjIn19fQ==
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.75
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '76':
+    Name: '&eHorse Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: NjE5MDI4OTgzMDg3MzBjNDc0NzI5OWNiNWE1ZGE5YzI1ODM4YjFkMDU5ZmU0NmZjMzY4OTZmZWU2NjI3MjkifX19
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.76
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '77':
+    Name: '&eBird Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: Yjk2MjczNzBmZWRiZDBiYWU3YmFlNmQ2Zjg1ODM1NTU3NjM3ODljMWJkOTNmYTYzOWNmYTNkZmQ0OGUzNDg1MCJ9fX0=
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.77
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '78':
+    Name: '&ePoke Ball Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: ZDQzZDRiN2FjMjRhMWQ2NTBkZGY3M2JkMTQwZjQ5ZmMxMmQyNzM2ZmMxNGE4ZGMyNWMwZjNmMjlkODVmOGYifX19
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.78
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '79':
+    Name: '&eMario Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: ZGJhOGQ4ZTUzZDhhNWE3NTc3MGI2MmNjZTczZGI2YmFiNzAxY2MzZGU0YTliNjU0ZDIxM2Q1NGFmOTYxNSJ9fX0=
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.79
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '80':
+    Name: '&eScrambled Rubik''s Cube Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: NWQ4NmU3YmQyOGMxNDZmNzE1MTRjNzgyY2FjMDU1ODYwZDFmMzcyYjRhOWJlM2ZlNjVjZmUxMTA0NzMzYmEifX19
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.80
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '81':
+    Name: '&eFreddy Fazbear Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: ZWQzZjNlMTE0YzYzMWNhZGM4YTU2MDYwMjFiNGI0ZjllMTVmYTZlYzg5ZDNlZWViMWNlYzgyNWNmMjliODgzIn19fQ==
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.81
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '82':
+    Name: '&eBonnie Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: MmYzZmFjYTNkMTNlNmVjMzczZDdhMjhkYWI4OTU5ZmMyYjdjY2NlNWZiNjE3YjFjNTYzYWFkYmIwMzkzMiJ9fX0=
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.82
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '83':
+    Name: '&eJake Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: NTNkMTg3N2JlOTVhOWVkYjg2ZGYyMjU2ZjIzOTU4MzI0YzJlYzE5ZWY5NDI3N2NlMmZiNWMzMzAxODQxZGMifX19
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.83
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '84':
+    Name: '&eDoge Hat'
+    UsePlayerSkull: false
+    UseUrlFormat: true
+    Owner: Notch
+    Url: YjlhZmIyZTVmMGI5NzdjNGM2ODNlMDE3ZDJiNDdmY2QxNDg4YWI1NjM5Nzc2NmU1YjM4MDQwNWExMzkyNjAifX19
+    Material: 1
+    MaterialData: 0
+    Permission: gadgetsmenu.hat.84
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+Reset Hat:
+  Name: '&3Reiniciar Sombrero'
+  Material: 95
+  MaterialData: 14
+  Lore: ''
+  Play Sound:
+    Allow: true
+    Sound: NOTE_PLING
+  Run Commands:
+    Allow: false
+    Commands: ''

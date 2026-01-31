@@ -1,0 +1,5 @@
+Messages:
+  Prefix: "&6Friends &7|"
+  FriendQuit: "%PREFIX% &3%PLAYER% &cis now offline!"
+  FriendJoin: "%PREFIX% &3%PLAYER% &ais now online!"
+  FriendChatFormat: "%PREFIX% &3%PLAYER% &c>> &f%MESSAGE%"

@@ -1,0 +1,49 @@
+[19:15:34] - [AntiBotDeluxeEX] > Licensing to IPv4-Address 187.225.121.166
+[19:15:36] - [AntiBotDeluxeEX] > You do not have connection to the internet, starting in safe mode!
+[19:15:36] - [AntiBotDeluxeEX] > Webpanel server started...
+[19:15:36] - [AntiBotDeluxeEX] > Couldn't find GeoLite2-City.mmdb, starting download-operation
+[19:15:36] - [AntiBotDeluxeEX] > java.io.FileNotFoundException: https://pastebin.com/XdPRtuPB187225121166version812license1731674185uid183709usernameaddada
+	at sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1872)
+	at sun.net.www.protocol.http.HttpURLConnection.access$200(HttpURLConnection.java:91)
+	at sun.net.www.protocol.http.HttpURLConnection$9.run(HttpURLConnection.java:1466)
+	at sun.net.www.protocol.http.HttpURLConnection$9.run(HttpURLConnection.java:1464)
+	at java.security.AccessController.doPrivileged(Native Method)
+	at java.security.AccessController.doPrivilegedWithCombiner(AccessController.java:782)
+	at sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1463)
+	at sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:254)
+	at a.b.c.d.e.f.g.h.i.j.k.l.m.n.o.p.q.r.s.t.u.v.w.x.y.z.1.2.3.4.5.6.7.8.9.0.w.z.e.f.z.u.h.f.e.s.d.g.u.z.g.d.f.v.g.j.z.z.d.a.b.c.d.e.f.g.h.i.j.k.l.m.n.o.p.q.r.s.t.u.v.w.x.y.z.1.2.3.4.5.6.7.8.9.0.w.z.e.f.z.u.h.f.e.s.d.g.u.z.g.d.f.v.g.j.z.z.d.a.b.c.d.e.f.g.h.i.j.k.l.m.n.o.p.q.r.s.t.u.v.w.x.y.z.1.2.3.4.5.6.7.8.9.0.w.z.e.f.z.u.h.f.e.s.d.g.u.z.g.d.f.v.g.j.z.z.d..IIllIIlIIllIIlIIllIIllIIIllIlllIIlIllIIlIllIIIlIIlIIllIllIIIllIIlIIlllIIIlllIIIlIllIIlIIlIlIllIlIIlIIllIlIIIllIIlIIlIlllIIlIIlllIIIlllIlllIlllIIlIlIIlIIlllIIIllIIllIlIIllIIllIIIllIIlIlIIIlIIIllIlIlIIlIlIIIlIIllIIlllIlIlIIIllIIlIllIIlIIlIIllIllIlllIIIlIIIlIIllIIlllIllIllIIllIlIl.IIllIIlIllIIlIlllIIllIIIllIIIllIlIIlIIIllIIlllIIllIllIlIIlllIIlllIlIlIIlllIIlllIIIllIIllIIlIIIllIIIlllIIIllIllIIIlllIIllIllIlllIIIllIIIllIIlIlIIllIIlIIIlllIIllIIllIllIlllIIIlIIlIIIlIIllIlIIllIlllIlIIIllIIIlIIIllIIIlIlIllIIllIlIllIIllIIIlIIIllIIIlIlIllIIllIlIll(LicenseRepository.java)
+	at de.deluxedevs.antibotdeluxeex.bungee.AntiBotDeluxeEX.onEnable(AntiBotDeluxeEX.java)
+	at net.md_5.bungee.api.plugin.PluginManager.enablePlugins(PluginManager.java:227)
+	at net.md_5.bungee.BungeeCord.start(BungeeCord.java:273)
+	at net.md_5.bungee.BungeeCordLauncher.main(BungeeCordLauncher.java:55)
+	at net.md_5.bungee.Bootstrap.main(Bootstrap.java:15)
+
+[19:15:37] - [AntiBotDeluxeEX] > Loaded Countries [Germany, Bulgaria, Austria, Switzerland, Czech Republic]
+[19:15:39] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=15&bots=0&players=0&ram=5&maxram=494&cpu=38.1&hour=7&uuid=183709&
+[19:15:53] - [AntiBotDeluxeEX] > [Ping] Ping from [127.0.0.1] has been catched!
+[19:16:10] - [AntiBotDeluxeEX] > 
+---------------------------------------------------------------
+[Task] Starting Check for [ImJelly_]
+Client will be checked with IP [127.0.0.1]
+Client [ImJelly_] has failed Whitelist [INTERN] 
+Preparing AlreadyOnlinePrevention [INTERN]
+He absolved checking AlreadyOnlinePrevention [INTERN] 
+Preparing MaxPlayersPerSecond [INTERN]
+He absolved checking MaxPlayersPerSecond [INTERN] 
+Preparing MaxConnections [INTERN]
+He absolved checking MaxConnections [INTERN] 
+Preparing GeoCheck [INTERN]
+He absolved checking GeoCheck [INTERN] 
+Preparing MaxPlayersPerIP [INTERN]
+He absolved checking MaxPlayersPerIP [INTERN] 
+Preparing APNDetection [WEBBASED]
+He absolved checking APNDetection [WEBBASED] 
+Check done in 96ms
+---------------------------------------------------------------
+
+  
+
+[19:16:10] - [AntiBotDeluxeEX] > Player [ImJelly_] has joined!
+[19:16:36] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=16&bots=0&players=0&ram=15&maxram=494&cpu=4.0&hour=7&uuid=183709&
+[19:17:36] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=17&bots=0&players=0&ram=10&maxram=494&cpu=0.3&hour=7&uuid=183709&
+[19:18:36] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=18&bots=0&players=0&ram=8&maxram=494&cpu=0.2&hour=7&uuid=183709&

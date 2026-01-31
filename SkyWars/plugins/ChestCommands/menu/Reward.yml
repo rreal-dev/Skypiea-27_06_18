@@ -1,0 +1,410 @@
+######################
+#+                  +#
+#   MENU SETTINGS    #
+#+                  +#
+######################
+
+
+menu-settings:
+  name: '&6&lReward'
+  rows: 6
+  command: 'rewards'
+
+######################
+#+                  +#
+#       ITEMS        #
+#+                  +#
+######################
+
+
+a:
+  NAME: ''
+  LORE:
+  ID: stained glass pane:3
+  KEEP-OPEN: true
+  POSITION-X: 1
+  POSITION-Y: 1
+  
+a1:
+  NAME: ''
+  LORE:
+  ID: stained glass pane:3
+  KEEP-OPEN: true
+  POSITION-X: 2
+  POSITION-Y: 1
+  
+a2:
+  NAME: ''
+  LORE:
+  ID: stained glass pane:3
+  KEEP-OPEN: true
+  POSITION-X: 3
+  POSITION-Y: 1
+  
+a3:
+  NAME: ''
+  LORE:
+  ID: stained glass pane:3
+  KEEP-OPEN: true
+  POSITION-X: 4
+  POSITION-Y: 1
+  
+a4:
+  NAME: ''
+  LORE:
+  ID: stained glass pane:3
+  KEEP-OPEN: true
+  POSITION-X: 5
+  POSITION-Y: 1
+  
+a5:
+  NAME: ''
+  LORE:
+  ID: stained glass pane:3
+  KEEP-OPEN: true
+  POSITION-X: 6
+  POSITION-Y: 1
+  
+a6:
+  NAME: ''
+  LORE:
+  ID: stained glass pane:3
+  KEEP-OPEN: true
+  POSITION-X: 7
+  POSITION-Y: 1
+  
+a7:
+  NAME: ''
+  LORE:
+  ID: stained glass pane:3
+  KEEP-OPEN: true
+  POSITION-X: 8
+  POSITION-Y: 1
+  
+a8:
+  NAME: ''
+  LORE:
+  ID: stained glass pane:3
+  KEEP-OPEN: true
+  POSITION-X: 9
+  POSITION-Y: 1
+  
+a9:
+  NAME: ''
+  LORE:
+  ID: stained glass pane:3
+  KEEP-OPEN: true
+  POSITION-X: 1
+  POSITION-Y: 2
+
+a10:
+  NAME: ''
+  LORE:
+  ID: stained glass pane:3
+  KEEP-OPEN: true
+  POSITION-X: 9
+  POSITION-Y: 2
+  
+a11:
+  NAME: ''
+  LORE:
+  ID: stained glass pane:3
+  KEEP-OPEN: true
+  POSITION-X: 1
+  POSITION-Y: 3
+  
+a12:
+  NAME: ''
+  LORE:
+  ID: stained glass pane:3
+  KEEP-OPEN: true
+  POSITION-X: 2
+  POSITION-Y: 3
+  
+a13:
+  NAME: ''
+  LORE:
+  ID: stained glass pane:3
+  KEEP-OPEN: true
+  POSITION-X: 3
+  POSITION-Y: 3
+  
+a14:
+  NAME: ''
+  LORE:
+  ID: stained glass pane:3
+  KEEP-OPEN: true
+  POSITION-X: 4
+  POSITION-Y: 3
+  
+a15:
+  NAME: ''
+  LORE:
+  ID: stained glass pane:3
+  KEEP-OPEN: true
+  POSITION-X: 6
+  POSITION-Y: 3
+  
+a16:
+  NAME: ''
+  LORE:
+  ID: stained glass pane:3
+  KEEP-OPEN: true
+  POSITION-X: 7
+  POSITION-Y: 3
+  
+a17:
+  NAME: ''
+  LORE:
+  ID: stained glass pane:3
+  KEEP-OPEN: true
+  POSITION-X: 8
+  POSITION-Y: 3
+  
+a18:
+  NAME: ''
+  LORE:
+  ID: stained glass pane:3
+  KEEP-OPEN: true
+  POSITION-X: 9
+  POSITION-Y: 3
+  
+a19:
+  NAME: ''
+  LORE:
+  ID: stained glass pane:3
+  KEEP-OPEN: true
+  POSITION-X: 1
+  POSITION-Y: 4
+  
+a20:
+  NAME: ''
+  LORE:
+  ID: stained glass pane:3
+  KEEP-OPEN: true
+  POSITION-X: 9
+  POSITION-Y: 4
+  
+a21:
+  NAME: ''
+  LORE:
+  ID: stained glass pane:3
+  KEEP-OPEN: true
+  POSITION-X: 1
+  POSITION-Y: 5
+  
+a22:
+  NAME: ''
+  LORE:
+  ID: stained glass pane:3
+  KEEP-OPEN: true
+  POSITION-X: 9
+  POSITION-Y: 5
+  
+a23:
+  NAME: ''
+  LORE:
+  ID: stained glass pane:3
+  KEEP-OPEN: true
+  POSITION-X: 1
+  POSITION-Y: 6
+  
+a24:
+  NAME: ''
+  LORE:
+  ID: stained glass pane:3
+  KEEP-OPEN: true
+  POSITION-X: 2
+  POSITION-Y: 6
+  
+a25:
+  NAME: ''
+  LORE:
+  ID: stained glass pane:3
+  KEEP-OPEN: true
+  POSITION-X: 3
+  POSITION-Y: 6
+  
+a26:
+  NAME: ''
+  LORE:
+  ID: stained glass pane:3
+  KEEP-OPEN: true
+  POSITION-X: 4
+  POSITION-Y: 6
+  
+a27:
+  NAME: ''
+  LORE:
+  ID: stained glass pane:3
+  KEEP-OPEN: true
+  POSITION-X: 5
+  POSITION-Y: 6
+  
+a28:
+  NAME: ''
+  LORE:
+  ID: stained glass pane:3
+  KEEP-OPEN: true
+  POSITION-X: 6
+  POSITION-Y: 6
+  
+a29:
+  NAME: ''
+  LORE:
+  ID: stained glass pane:3
+  KEEP-OPEN: true
+  POSITION-X: 7
+  POSITION-Y: 6
+  
+a30:
+  NAME: ''
+  LORE:
+  ID: stained glass pane:3
+  KEEP-OPEN: true
+  POSITION-X: 8
+  POSITION-Y: 6
+  
+a31:
+  NAME: ''
+  LORE:
+  ID: stained glass pane:3
+  KEEP-OPEN: true
+  POSITION-X: 9
+  POSITION-Y: 6
+  
+b:
+  COMMAND: 'op: Reward 1'
+  NAME: '&3Daily Points Boost'
+  LORE:
+    - '&7Claim a daily experience bonus'
+    - ''
+    - '&dRewards:'
+    - '&9- &720 Points'
+    - ''
+    - '&a24 hour'
+  ID: diamond
+  POSITION-X: 2
+  POSITION-Y: 2
+  
+b1:
+  COMMAND: 'op: Reward 2'
+  NAME: '&7Iron Rank - Points Bonus'
+  LORE:
+    - '&7Claim Iron a rank´s Bonus'
+    - ''
+    - '&dRewards: (Chance)'
+    - '&9- &750 Points'
+    - '&9- &735 Points'
+    - '&9- &7100 Points'
+    - ''
+    - '&a24 hour'
+  ID: diamond
+  PERMISSION: 'flak.i'
+  VIEW-PERMISSION: '&4[&c&lERROR&4] &cNo tienes permiso para este Reward'
+  POSITION-X: 3
+  POSITION-Y: 2
+  
+b2:
+  COMMAND: 'op: Reward 3'
+  NAME: '&1Lapiz Rank - Points Bonus'
+  LORE:
+    - '&7Claim lapiz a rank´s Bonus'
+    - ''
+    - '&dRewards: (Chance)'
+    - '&9- &7100 Points'
+    - '&9- &750 Points'
+    - '&9- &7150 Points'
+    - ''
+    - '&a24 hour'
+  ID: diamond
+  PERMISSION: 'flak.l'
+  VIEW-PERMISSION: '&4[&c&lERROR&4] &cNo tienes permiso para este Reward'
+  POSITION-X: 4
+  POSITION-Y: 2
+  
+b3:
+  COMMAND: 'op: Reward 4'
+  NAME: '&6Gold Rank - Points Bonus'
+  LORE:
+    - '&7Claim gold a rank´s Bonus'
+    - ''
+    - '&dRewards: (Chance)'
+    - '&9- &7140 Points'
+    - '&9- &770 Points'
+    - '&9- &7200 Points'
+    - ''
+    - '&a24 hour'
+  ID: diamond
+  PERMISSION: 'flak.g'
+  VIEW-PERMISSION: '&4[&c&lERROR&4] &cNo tienes permiso para este Reward'
+  POSITION-X: 5
+  POSITION-Y: 2
+  
+b4:
+  COMMAND: 'op: Reward 5'
+  NAME: '&bDiamond Rank - Points Bonus'
+  LORE:
+    - '&7Claim diamond a rank´s Bonus'
+    - ''
+    - '&dRewards: (Chance)'
+    - '&9- &7200 Points'
+    - '&9- &7100 Points'
+    - '&9- &7250 Points'
+    - ''
+    - '&a24 hour'
+  ID: diamond
+  PERMISSION: 'flak.d'
+  VIEW-PERMISSION: '&4[&c&lERROR&4] &cNo tienes permiso para este Reward'
+  POSITION-X: 6
+  POSITION-Y: 2
+  
+b5:
+  COMMAND: 'op: Reward 6'
+  NAME: '&aEmerald Rank - Points Bonus'
+  LORE:
+    - '&7Claim emerald a rank´s Bonus'
+    - ''
+    - '&dRewards: (Chance)'
+    - '&9- &7240 Points'
+    - '&9- &7150 Points'
+    - '&9- &7300 Points'
+    - ''
+    - '&a24 hour'
+  ID: diamond
+  PERMISSION: 'flak.e'
+  VIEW-PERMISSION: '&4[&c&lERROR&4] &cNo tienes permiso para este Reward'
+  POSITION-X: 7
+  POSITION-Y: 2
+  
+b6:
+  COMMAND: 'op: Reward 7'
+  NAME: '&5Obsidian Rank - Points Bonus'
+  LORE:
+    - '&7Claim obsidian a rank´s Bonus'
+    - ''
+    - '&dRewards: (Chance)'
+    - '&9- &7300 Points'
+    - '&9- &7200 Points'
+    - '&9- &7400 Points'
+    - ''
+    - '&a24 hour'
+  ID: diamond
+  PERMISSION: 'flak.o'
+  VIEW-PERMISSION: '&4[&c&lERROR&4] &cNo tienes permiso para este Reward'
+  POSITION-X: 8
+  POSITION-Y: 2
+  
+vote:
+  COMMAND: 'tell: coloca aqui la url de 40Servidores'
+  NAME: '&5Vote - Points Bonus'
+  LORE:
+    - '&7All rank´s Bonus'
+    - ''
+    - '&dRewards: (Chance)'
+    - '&9- &7'
+    - ''
+    - '&a24 hour'
+  ID: diamond
+  POSITION-X: 5
+  POSITION-Y: 3

@@ -1,0 +1,21 @@
+timestamps:
+  lastteleport: 1505711777643
+  login: 1505711683744
+  logout: 1505708592341
+lastlocation:
+  world: Lobby
+  x: 743.3578110337238
+  y: 173.79614512876083
+  z: 174.84945479867355
+  yaw: -113.57042
+  pitch: 40.991783
+lastAccountName: Angorcraft
+ipAddress: 200.125.244.98
+logoutlocation:
+  world: Lobby
+  x: 1008.8655051351216
+  y: 29.0
+  z: -2.7889399555970167
+  yaw: -131.69174
+  pitch: 16.676273
+afk: false

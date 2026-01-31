@@ -1,0 +1,241 @@
+######################
+#+                  +#
+#   MENU SETTINGS    #
+#+                  +#
+######################
+
+menu-settings:
+
+  # name - appears as the title - REQUIRED
+  name: '&8Biomas'
+
+  # rows - the number of rows of the chest - REQUIRED
+  rows: 3
+
+  # command - OPTIONAL (you can remove this or set it to '')
+  # Bind multiple commands using ; (command: 'menu; m; me')
+  command: 'xFruty3jn4snmx'
+
+  # auto-refresh - OPTIONAL
+  # How frequently the menu will be refreshed, in seconds.
+  # Useful if you have variables in items' descriptions.
+  auto-refresh: 0
+
+  # This command command will be execute when the menu is opened.
+  # Supports all the icon command types.
+  open-action: ''
+
+  # open-with-item - OPTIONAL
+  # The menu will open only right-clicking with orange wool [35:1]
+  open-with-item:
+    id: 7
+    left-click: false
+    right-click: true
+
+
+######################
+#+                  +#
+#       ITEMS        #
+#+                  +#
+######################
+
+
+
+SWAMPLAND:
+  COMMAND: 'plotme biome SWAMPLAND'
+  NAME: '&7SWAMPLAND'
+  LORE:
+    - '&aCambiar bioma a SWAMPLAND!'
+  ID: 2
+  POSITION-X: 1
+  POSITION-Y: 1
+
+
+FOREST:
+  COMMAND: 'plotme biome FOREST'
+  NAME: '&6FOREST'
+  LORE:
+    - '&aCambiar bioma a FOREST!'
+  ID: 2
+  POSITION-X: 2
+  POSITION-Y: 1
+
+
+TAIGA:
+  COMMAND: 'plotme biome TAIGA'
+  NAME: '&5TAIGA'
+  LORE:
+    - '&aCambiar bioma a TAIGA!'
+  ID: 2
+  POSITION-X: 3
+  POSITION-Y: 1
+
+
+DESERT:
+  COMMAND: 'plotme biome DESERT'
+  NAME: '&eDESERT'
+  LORE:
+    - '&aCambiar bioma a DESERT!'
+  ID: 2
+  POSITION-X: 4
+  POSITION-Y: 1
+
+
+PLAINS:
+  COMMAND: 'plotme biome PLAINS'
+  NAME: '&3PLAINS'
+  LORE:
+    - '&aCambiar bioma a PLAINS!'
+  ID: 2
+  POSITION-X: 5
+  POSITION-Y: 1
+
+
+HELL:
+  COMMAND: 'plotme biome HELL'
+  NAME: '&4HELL'
+  LORE:
+    - '&aCambiar bioma a HELL!'
+  ID: 2
+  POSITION-X: 6
+  POSITION-Y: 1
+
+
+SKY:
+  COMMAND: 'plotme biome SKY'
+  NAME: '&3SKY'
+  LORE:
+    - '&aCambiar bioma a SKY!'
+  ID: 2
+  POSITION-X: 7
+  POSITION-Y: 1
+
+
+OCEAN:
+  COMMAND: 'plotme biome OCEAN'
+  NAME: '&bOCEAN'
+  LORE:
+    - '&aCambiar bioma a OCEAN!'
+  ID: 2
+  POSITION-X: 8
+  POSITION-Y: 1
+
+
+RIVER:
+  COMMAND: 'plotme biome RIVER'
+  NAME: '&2RIVER'
+  LORE:
+    - '&aCambiar bioma a RIVER!'
+  ID: 2
+  POSITION-X: 9
+  POSITION-Y: 1
+
+
+EXTREME_HILLS:
+  COMMAND: 'plotme biome EXTREME_HILLS'
+  NAME: '&1EXTREME_HILLS'
+  LORE:
+    - '&aCambiar bioma a EXTREME_HILLS!'
+  ID: 2
+  POSITION-X: 1
+  POSITION-Y: 2
+
+
+FROZEN_OCEAN:
+  COMMAND: 'plotme biome FROZEN_OCEAN'
+  NAME: '&8FROZEN_OCEAN'
+  LORE:
+    - '&aCambiar bioma a FROZEN_OCEAN!'
+  ID: 2
+  POSITION-X: 2
+  POSITION-Y: 2
+
+
+FROZEN_RIVER:
+  COMMAND: 'plotme biome FROZEN_RIVER'
+  NAME: '&9FROZEN_RIVER'
+  LORE:
+    - '&aCambiar bioma a FROZEN_RIVER!'
+  ID: 2
+  POSITION-X: 3
+  POSITION-Y: 2
+
+
+ICE_PLAINS:
+  COMMAND: 'plotme biome ICE_PLAINS'
+  NAME: '&dICE_PLAINS'
+  LORE:
+    - '&aCambiar bioma a ICE_PLAINS!'
+  ID: 2
+  POSITION-X: 4
+  POSITION-Y: 2
+
+
+ICE_MOUNTAINS:
+  COMMAND: 'plotme biome ICE_MOUNTAINS'
+  NAME: '&fICE_MOUNTAINS'
+  LORE:
+    - '&aCambiar bioma a ICE_MOUNTAINS!'
+  ID: 2
+  POSITION-X: 5
+  POSITION-Y: 2
+
+
+MUSHROOM_ISLAND:
+  COMMAND: 'plotme biome MUSHROOM_ISLAND'
+  NAME: '&cMUSHROOM_ISLAND'
+  LORE:
+    - '&aCambiar bioma a MUSHROOM_ISLAND!'
+  ID: 2
+  POSITION-X: 6
+  POSITION-Y: 2
+
+
+MUSHROOM_SHORE:
+  COMMAND: 'plotme biome MUSHROOM_SHORE'
+  NAME: '&eMUSHROOM_SHORE'
+  LORE:
+    - '&aCambiar bioma a MUSHROOM_SHORE!'
+  ID: 2
+  POSITION-X: 7
+  POSITION-Y: 2
+
+
+BEACH:
+  COMMAND: 'plotme biome BEACH'
+  NAME: '&bBEACH'
+  LORE:
+    - '&aCambiar bioma a BEACH!'
+  ID: 2
+  POSITION-X: 8
+  POSITION-Y: 2
+
+
+DESERT_HILLS:
+  COMMAND: 'plotme biome DESERT_HILLS'
+  NAME: '&5DESERT_HILLS'
+  LORE:
+    - '&aCambiar bioma a DESERT_HILLS!'
+  ID: 2
+  POSITION-X: 9
+  POSITION-Y: 2
+
+
+FOREST_HILLS:
+  COMMAND: 'plotme biome FOREST_HILLS'
+  NAME: '&5FOREST_HILLS'
+  LORE:
+    - '&aCambiar bioma a FOREST_HILLS!'
+  ID: 2
+  POSITION-X: 1
+  POSITION-Y: 3
+
+
+JUNGLE:
+  COMMAND: 'plotme biome JUNGLE'
+  NAME: '&2JUNGLE'
+  LORE:
+    - '&aCambiar bioma a JUNGLE!'
+  ID: 2
+  POSITION-X: 2
+  POSITION-Y: 3

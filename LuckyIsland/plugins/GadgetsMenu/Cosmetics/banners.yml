@@ -1,0 +1,51 @@
+Banners:
+  Snow Bunny:
+    Name: '&eSnow Bunny Banner'
+    Credits: 15
+    Enabled: true
+    Lore: ''
+  Reindeer:
+    Name: '&eReindeer Banner'
+    Credits: 20
+    Enabled: true
+    Lore: ''
+  Holiday Tree:
+    Name: '&eHoliday Tree Banner'
+    Credits: 20
+    Enabled: true
+    Lore: ''
+  Santa:
+    Name: '&eSanta Banner'
+    Credits: 25
+    Enabled: true
+    Lore: ''
+  Holiday Wreath:
+    Name: '&eHoliday Wreath Banner'
+    Credits: 28
+    Enabled: true
+    Lore: ''
+  Heart:
+    Name: '&eHeart Banner'
+    Credits: 30
+    Enabled: true
+    Lore: ''
+  Guitar:
+    Name: '&eGuitar Banner'
+    Credits: 25
+    Enabled: true
+    Lore: ''
+  Dino:
+    Name: '&eDino Banner'
+    Credits: 40
+    Enabled: true
+    Lore: ''
+  Redpool:
+    Name: '&eRedpool Banner'
+    Credits: 42
+    Enabled: true
+    Lore: ''
+  Pengu:
+    Name: '&ePengu Banner'
+    Credits: 50
+    Enabled: true
+    Lore: ''

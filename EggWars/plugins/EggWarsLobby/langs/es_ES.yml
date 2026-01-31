@@ -1,0 +1,27 @@
+prefix: '&6[&eEggWars&6] &f'
+commands:
+  error:
+    noPerm: '&cNo tienes permisos!'
+    invalidNumber: "&cNumero inv\xe1lido!"
+    noPlayer: '&cThat player doesn''t exist!'
+stats:
+  kd: '&3KD: &6{0}'
+  loading: '&7Loading...'
+  wins: '&aWins: &6{0}'
+  eggs: '&aEggs removed: &6{0}'
+  kills: '&aKills: &6{0}'
+  coins: '&6Coins: &a{0}'
+  menuName: '&6EggWars Stats'
+  deaths: '&cDeaths: &6{0}'
+  played: '&9Played: &6{0}'
+  kdUnknown: '&cUnknown'
+holograms:
+  playerCommand: '&cThis is a player command. The console can''t execute it!'
+  doesntExist: '&cThis hologram doesn''t exist!'
+  teleport: '&2&l[Teleport]'
+  moved: '&aThe hologram &e{0} &ahas been moved!'
+  alreadyExists: '&cThis hologram already exists!'
+  use: '&cUse: &9/ewholo <create|remove|movehere> <Name>'
+  list: '&5&l----- &6Hologram list &5&l-----'
+  created: '&aHologram &e{0} &acreated!'
+  removed: '&aThe hologram &e{0} &ahas been removed!'

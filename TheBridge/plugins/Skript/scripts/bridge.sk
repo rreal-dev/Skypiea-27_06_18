@@ -1,0 +1,746 @@
+
+options:
+
+	plugin-version: 0.0.1
+	
+	config-loc: plugins/TheBridge/config.yml
+	
+	messages-loc: plugins/TheBridge/messages.yml
+
+	
+	
+on script load:	
+	set {_&} to "&"	
+	if yaml value "chat-format" from file "{@config-loc}" is not set:	
+		set yaml value "chat-format" from file "{@config-loc}" to "%{_&}%7[%{_&}%e[points]%{_&}%7] [player] %{_&}%8%{_&}%l- %{_&}%7[message]"	
+		
+	if yaml value "leave-item" from file "{@config-loc}" is not set:	
+		set yaml value "leave-item" from file "{@config-loc}" to "bed_item"	
+		
+	if yaml value "leave-item-name" from file "{@config-loc}" is not set:	
+		set yaml value "leave-item-name" from file "{@config-loc}" to "%{_&}%c%{_&}%lLeave"	
+		
+	if yaml value "prefix" from file "{@messages-loc}" is not set:
+		set yaml value "prefix" from file "{@messages-loc}" to "%{_&}%6%{_&}%lTHE BRIDGE %{_&}%8%{_&}%l- %{_&}%7"		
+
+	if yaml value "join-message" from file "{@messages-loc}" is not set:	
+		set yaml value "join-message" from file "{@messages-loc}" to "%{_&}%a[player] %{_&}%ehas joined to the game."	
+
+	if yaml value "left-message" from file "{@messages-loc}" is not set:	
+		set yaml value "left-message" from file "{@messages-loc}" to "%{_&}%a[player] %{_&}%ehas left the game."	
+		
+	if yaml value "starting-message" from file "{@messages-loc}" is not set:	
+		set yaml value "starting-message" from file "{@messages-loc}" to "%{_&}%e%{_&}%lStarting in %{_&}%6[seconds] %{_&}%eseconds"		
+		
+	if yaml value "ingame-status" from file "{@messages-loc}" is not set:	
+		set yaml value "ingame-status" from file "{@messages-loc}" to "%{_&}%cINGAME"
+		
+	if yaml value "starting-status" from file "{@messages-loc}" is not set:	
+		set yaml value "starting-status" from file "{@messages-loc}" to "%{_&}%3STARTING..."
+		
+	if yaml value "waiting-status" from file "{@messages-loc}" is not set:	
+		set yaml value "waiting-status" from file "{@messages-loc}" to "%{_&}%aWAITING"		
+		
+	if yaml value "in-game" from file "{@messages-loc}" is not set:		
+		set yaml value "in-game" from file "{@messages-loc}" to "%{_&}%3You are already in game."	
+		
+	if yaml value "not-in-game" from file "{@messages-loc}" is not set:		
+		set yaml value "not-in-game" from file "{@messages-loc}" to "%{_&}%c%{_&}%lYou are not in game."	
+		
+		
+	if yaml value "kill-message" from file "{@messages-loc}" is not set:		
+		set yaml value "kill-message" from file "{@messages-loc}" to "%{_&}%c[victim] %{_&}%ewas killed by %{_&}%c[killer]"			
+		
+	delete {THEBRIDGE::*}
+	set {THEBRIDGE::CONFIG::CHAT-FORMAT} to yaml value "chat-format" from file "{@config-loc}"	
+	set {THEBRIDGE::CONFIG::LEAVE-ITEM} to yaml value "leave-item" from file "{@config-loc}"
+	set {THEBRIDGE::CONFIG::LEAVE-ITEM} to {THEBRIDGE::CONFIG::LEAVE-ITEM} parsed as item
+	
+	set {THEBRIDGE::CONFIG::LEAVE-ITEM-NAME} to yaml value "leave-item-name" from file "{@config-loc}"		
+
+	set {THEBRIDGE::MESSAGES::PREFIX} to yaml value "prefix" from file "{@messages-loc}"
+	set {THEBRIDGE::MESSAGES::JOIN} to yaml value "join-message" from file "{@messages-loc}"	
+	set {THEBRIDGE::MESSAGES::LEFT} to yaml value "left-message" from file "{@messages-loc}"	
+	
+	set {THEBRIDGE::MESSAGES::IN-GAME} to yaml value "in-game" from file "{@messages-loc}"	
+	set {THEBRIDGE::MESSAGES::STATUS-WAITING} to yaml value "waiting-status" from file "{@messages-loc}"	
+	set {THEBRIDGE::MESSAGES::STATUS-INGAME} to yaml value "ingame-status" from file "{@messages-loc}"	
+	set {THEBRIDGE::MESSAGES::STATUS-STARTING} to yaml value "ingame-status" from file "{@messages-loc}"		
+	set {THEBRIDGE::MESSAGES::NOT-IN-GAME} to yaml value "not-in-game" from file "{@messages-loc}"		
+	set {THEBRIDGE::MESSAGES::KILL-MESSAGE} to yaml value "kill-message" from file "{@messages-loc}"			
+	
+	set {THEBRIDGE::MESSAGES::STARTING-IN} to yaml value "starting-message" from file "{@messages-loc}"		
+	
+	
+#
+# \\ CODE //
+#
+
+
+
+
+on load:
+	wait 0.5 seconds
+	send "&7&l--------------------------------------------" to console
+	send " " to console
+	send "%colored {THEBRIDGE::MESSAGES::PREFIX}% &aLoading &ev.{@plugin-version}&a..." to console
+	wait 1 tick
+	send "%colored {THEBRIDGE::MESSAGES::PREFIX}% &a&lPlugin loaded!" to console
+	send " " to console
+	send "&7&l--------------------------------------------" to console
+	loop {bridge.arenas::*}:
+		bridge_resetarena(loop-value)
+
+on unload:
+	send "&7&l--------------------------------------------" to console
+	send " " to console
+	send "%colored {THEBRIDGE::MESSAGES::PREFIX}% &aDisabling &ev.{@plugin-version}&a..." to console
+	send "%colored {THEBRIDGE::MESSAGES::PREFIX}% &ev.{@plugin-version} &adisabled!" to console
+	send " " to console
+	send "&7&l--------------------------------------------" to console
+	stop
+	
+on portal:
+	if {bridge.player.%uuid of player%.state} is "in-game":
+		if {bridge.arena.%{bridge.player.%uuid of player%.arena}%.status} is "INGAME":
+			if  metadata value "PORTAL" of player is not set:
+				set metadata value "PORTAL" of player to "true"
+				if {bridge.player.%uuid of player%.team} is "RED":
+					if location of player is within {bridge.arena.%{bridge.player.%uuid of player%.arena}%.portal.BLUE.pos1} to {bridge.arena.%{bridge.player.%uuid of player%.arena}%.portal.BLUE.pos2}:
+						bridge_goal(player, {bridge.player.%uuid of player%.arena})
+						wait 5 seconds
+						delete metadata value "PORTAL" of player
+				if {bridge.player.%uuid of player%.team} is "BLUE":
+					if location of player is within {bridge.arena.%{bridge.player.%uuid of player%.arena}%.portal.RED.pos1} to {bridge.arena.%{bridge.player.%uuid of player%.arena}%.portal.RED.pos2}:
+						bridge_goal(player, {bridge.player.%uuid of player%.arena})
+						wait 5 seconds
+						delete metadata value "PORTAL" of player					
+
+
+on join:
+	if {bridge.stats.kills.%uuid of player%} is not set:
+		set {bridge.stats.kills.%uuid of player%} to 0
+	if {bridge.stats.deaths.%uuid of player%} is not set:
+		set {bridge.stats.deaths.%uuid of player%} to 0
+	if {bridge.stats.wins.%uuid of player%} is not set:
+		set {bridge.stats.wins.%uuid of player%} to 0
+	if {bridge.stats.goals.%uuid of player%} is not set:
+		set {bridge.stats.goals.%uuid of player%} to 0	
+
+		
+
+command /bridge [<text>] [<text>] [<text>]:
+	executable by: players
+	trigger:
+		if arg-1 is not "help" or "createarena" or "setspawn" or "join" or "leave" or "setlobby" or "deleteArena" or "list" or "autojoin" or "savearena" or "setPortalPos1" or "setPortalPos2" or "autojoin" or "stats":
+			make player execute command "bridge help"
+			stop
+		if arg 1 is "help":
+			if player have permission "bridge.player":
+				send "&7&l----------------&8[ %colored {THEBRIDGE::MESSAGES::PREFIX}% &8]&7&l----------------"
+				send "&8&l● &7/bridge list                                               "
+				send "&8&l● &7/bridge join &8(&7arena_name&8)                            "
+				send "&8&l● &7/bridge autojoin                                           "
+				send "&8&l● &7/bridge leave                                             "
+			if player have permission "bridge.admin":
+				send "&8&l● &7/bridge setlobby                                           "
+				send "&8&l● &7/bridge createArena &8(&7arena_name&8)                     "
+				send "&8&l● &7/bridge deleteArena &8(&7arena_name&8)                     "
+				send "&8&l● &7/bridge setspawn &8(&7arena_name&8) &cred&7/&3blue&7/&alobby"	
+				send "&8&l● &7/bridge setPortalPos1 &8(&7arena_name&8) &cred&7/&3blue&7"				
+				send "&8&l● &7/bridge setPortalPos2 &8(&7arena_name&8) &cred&7/&3blue&7"
+				send "&7&l---------------------------------------------"
+				stop
+		if arg 1 is "join":		
+			if {bridge.player.%uuid of player%.state} is not set:
+				if {bridge.arena.%arg-2%.saved} is true:
+					if {bridge.arena.%arg-2%.status} is "WAITING":
+						if size of {bridge.arena.%arg-2%.ninjas::*} < 2:
+							bridge_clear_player(player)
+							bridge_tag(player, "clear")
+							set {bridge.player.%uuid of player%.state} to "in-game"
+							set {bridge.player.%uuid of player%.arena} to arg-2
+							set {bridge.player.%uuid of player%.kills} to 0
+							set slot 8 of player to {THEBRIDGE::CONFIG::LEAVE-ITEM} named "%colored {THEBRIDGE::CONFIG::LEAVE-ITEM-NAME}%"
+							add player to {bridge.arena.%arg-2%.ninjas::*}					
+							if size of {bridge.arena.%arg-2%.ninjas::*} = 2:
+								bridge_start_countdown(arg-2)											
+							set {_x} to {THEBRIDGE::MESSAGES::JOIN}
+							replace all "[player]" in {_x} with "%player's displayname%"
+							send "%colored {THEBRIDGE::MESSAGES::PREFIX}% %colored {_x}%" to {bridge.arena.%arg-2%.ninjas::*}
+							teleport player to {bridge.arena.%arg-2%.spawn.lobby}
+							if {bridge.arena.%arg-2%.red} is not set:	
+								set {bridge.arena.%arg-2%.red} to player
+								set {bridge.player.%uuid of player%.team} to "RED"
+								stop
+							if {bridge.arena.%arg-2%.blue} is not set:	
+								set {bridge.arena.%arg-2%.blue} to player	
+								set {bridge.player.%uuid of player%.team} to "BLUE"	
+								stop
+						else:
+							send "%colored {THEBRIDGE::MESSAGES::PREFIX}% &7This arena is full"
+							stop
+					else:
+						send "%colored {THEBRIDGE::MESSAGES::PREFIX}% &7This game is running"
+						stop
+				else:
+					send "%colored {THEBRIDGE::MESSAGES::PREFIX}% &7This arena not exists"
+					stop
+			else:
+				send "%colored {THEBRIDGE::MESSAGES::PREFIX}% %colored {THEBRIDGE::MESSAGES::IN-GAME}%"
+				stop
+		if arg 1 is "list":		
+			if {bridge.player.%uuid of player%.state} is not set:	
+				set {_slot} to 0
+				if size of {bridge.arenas::*} < 10:
+					set {_size} to 1
+				else:
+					set {_size} to 6
+				open virtual chest inventory with size {_size} named "&e● &7&lARENAS LIST &e●" to player	
+				wait 2 ticks
+				loop {bridge.arenas::*}:
+					make a gui slot {_slot} of player with green clay named "&7" with lore "&e&l» &7NAME: &c&l%loop-value% &e&l« ||||&e&l» &7PLAYING: &3%size of {bridge.arena.%loop-value%.ninjas::*}% &e&l«&e||||&e&l» &7STATE: &a%{bridge.arena.%loop-value%.status}% &e&l«" to run player command "bridge join %loop-value%"
+					add 1 to {_slot}
+		if arg 1 is "leave":	
+			if {bridge.player.%uuid of player%.state} is "in-game":
+				set {_x} to {THEBRIDGE::MESSAGES::LEFT}
+				replace all "[player]" in {_x} with "%player's displayname%"
+				send "%colored {THEBRIDGE::MESSAGES::PREFIX}% %colored {_x}%" to {bridge.arena.%{bridge.player.%uuid of player%.arena}%.ninjas::*}		
+				remove player from {bridge.arena.%{bridge.player.%uuid of player%.arena}%.ninjas::*}
+				if {bridge.arena.%{bridge.player.%uuid of player%.arena}%.status} is "INGAME":
+					if {bridge.player.%uuid of player%.team} is "BLUE":
+						bridge_winner({bridge.arena.%{bridge.player.%uuid of player%.arena}%.red}, {bridge.player.%uuid of player%.arena})	
+					if {bridge.player.%uuid of player%.team} is "RED":
+						bridge_winner({bridge.arena.%{bridge.player.%uuid of player%.arena}%.blue}, {bridge.player.%uuid of player%.arena})	
+					delete stylish scoreboard "BR2-%player%"	
+				else:
+					delete stylish scoreboard "BR1-%player%"
+				delete {bridge.player.%uuid of player%.arena}
+				delete {bridge.player.%uuid of player%.team}
+				delete {bridge.player.%uuid of player%.state}
+				bridge_clear_player(player)
+				bridge_tag(player, "clear")
+				teleport player to {bridge.lobby}	
+				set slot 0 of player to book named "&8&l» &7ARENAS"
+				set slot 4 of player to paper named "&8&l» &7STATS"	
+				set slot 8 of player to ender_chest named "&8&l» &9GADGETS"		
+			else:
+				send "%colored {THEBRIDGE::MESSAGES::PREFIX}% %colored {THEBRIDGE::MESSAGES::NOT-IN-GAME}%"
+				stop	
+		if arg 1 is "autojoin":		
+			if {bridge.player.%uuid of player%.state} is not set:
+				loop {bridge.arenas::*}:
+					if {bridge.arena.%loop-value%.status} is "WAITING":
+						make player execute command "bridge join %loop-value%"
+		if arg-1 is "stats":
+			send "&8&l●&7&l&m----------------------&8&l●"
+			send ""
+			send "&3&l» &7&lWINS &c%{bridge.stats.wins.%uuid of player%}%"	
+			send "&3&l» &7&lKILLS &c%{bridge.stats.kills.%uuid of player%}%"	
+			send "&3&l» &7&lPOINTS &c%{bridge.stats.goals.%uuid of player%}%"	
+			send "&3&l» &7&lDEATHS &c%{bridge.stats.deaths.%uuid of player%}%"				
+			send ""
+			send "&8&l●&7&l&m----------------------&8&l●"
+		if arg 1 is "createarena":	
+			if player has permission "bridge.admin":		
+				if arg-2 is set:
+					set {bridge.arena.%arg-2%.created} to true
+					send "%colored {THEBRIDGE::MESSAGES::PREFIX}% &aArena &c%arg-2% &ahas been created!"
+				else:
+					send "%colored {THEBRIDGE::MESSAGES::PREFIX}% &aSpecify Arena!"							
+		if arg 1 is "setspawn":
+			if player has permission "bridge.admin":		
+				if {bridge.arena.%arg-2%.created} is true:
+					if arg-3 is "RED" or "BLUE" or "lobby":
+						set {bridge.arena.%arg-2%.spawn.%arg-3%} to location of player
+						send "%colored {THEBRIDGE::MESSAGES::PREFIX}% &aSpawn for &e%arg-3% &afor Arena has been set!"
+					else:
+						send "%colored {THEBRIDGE::MESSAGES::PREFIX}% &aSpecify team."							
+				else:
+					send "%colored {THEBRIDGE::MESSAGES::PREFIX}% &aThis arena not exists"						
+		if arg 1 is "setPortalPos1":
+			if player has permission "bridge.admin":		
+				if {bridge.arena.%arg-2%.created} is true:
+					if arg-3 is "RED" or "BLUE":
+						set {bridge.arena.%arg-2%.portal.%arg-3%.pos1} to location of player
+						send "%colored {THEBRIDGE::MESSAGES::PREFIX}% &aPos&8(&c1&8) &c%arg-3% &afor Arena has been set!"	
+					else:
+						send "%colored {THEBRIDGE::MESSAGES::PREFIX}% &aSpecify team."						
+				else:
+					send "%colored {THEBRIDGE::MESSAGES::PREFIX}% &aThis arena not exists"						
+		if arg 1 is "setPortalPos2":
+			if player has permission "bridge.admin":		
+				if {bridge.arena.%arg-2%.created} is true:
+					if arg-3 is "RED" or "BLUE":
+						set {bridge.arena.%arg-2%.portal.%arg-3%.pos2} to location of player
+						send "%colored {THEBRIDGE::MESSAGES::PREFIX}% &aPos&8(&c2&8) &c%arg-3% &afor Arena has been set!"	
+					else:
+						send "%colored {THEBRIDGE::MESSAGES::PREFIX}% &aSpecify team."							
+				else:
+					send "%colored {THEBRIDGE::MESSAGES::PREFIX}% &aThis arena not exists"						
+		if arg 1 is "setlobby":	
+			if player has permission "bridge.admin":
+				set {bridge.lobby} to location of player
+				send "%colored {THEBRIDGE::MESSAGES::PREFIX}% &aLobby set."						
+		if arg 1 is "savearena":	
+			if player has permission "bridge.admin":		
+				if {bridge.arena.%arg-2%.created} is true:
+					if {bridge.arena.%arg-2%.spawn.red} is set:
+						if {bridge.arena.%arg-2%.spawn.blue} is set:
+							if {bridge.arena.%arg-2%.spawn.lobby} is set:
+								if {bridge.arena.%arg-2%.portal.RED.pos2} is set:
+									if {bridge.arena.%arg-2%.portal.RED.pos1} is set:
+										if {bridge.arena.%arg-2%.portal.BLUE.pos2} is set:
+											if {bridge.arena.%arg-2%.portal.BLUE.pos1} is set:									
+												delete {bridge.arena.%arg-2%.created}
+												set {bridge.arena.%arg-2%.saved} to true
+												add arg-2 to {bridge.arenas::*}
+												send "%colored {THEBRIDGE::MESSAGES::PREFIX}% &aArena &c%arg-2% &ahas been saved."
+												bridge_resetarena(arg-2)	
+											else:
+												send "%colored {THEBRIDGE::MESSAGES::PREFIX}% &aPortal Pos1 For team &1blue is not set!"												
+										else:
+											send "%colored {THEBRIDGE::MESSAGES::PREFIX}% &aPortal Pos2 For team &1blue is not set!"														
+									else:
+										send "%colored {THEBRIDGE::MESSAGES::PREFIX}% &aPortal Pos1 For team &cred is not set!"												
+								else:
+									send "%colored {THEBRIDGE::MESSAGES::PREFIX}% &aPortal Pos2 For team &cred is not set!"											
+							else:
+								send "%colored {THEBRIDGE::MESSAGES::PREFIX}% &aLobby is not set!"						
+						else:
+							send "%colored {THEBRIDGE::MESSAGES::PREFIX}% &aSpawn &3blue &a is not set!"						
+					else:
+						send "%colored {THEBRIDGE::MESSAGES::PREFIX}% &aSpawn &cred &a is not set!"
+				else:
+					send "%colored {THEBRIDGE::MESSAGES::PREFIX}% &aThis arena not exists"
+		if arg 1 is "deletearena":	
+			if player has permission "bridge.admin":		
+				if {bridge.arena.%arg-2%.created} or {bridge.arena.%arg-2%.saved} is true:
+					delete {bridge.arena.%arg-2%.spawn.red}
+					delete {bridge.arena.%arg-2%.spawn.blue}
+					delete {bridge.arena.%arg-2%.spawn.lobby}
+					remove arg-2 from {bridge.arenas::*}
+					send "%colored {THEBRIDGE::MESSAGES::PREFIX}% &aArena &c%arg-2% &a has been deleted."
+				else:
+					send "%colored {THEBRIDGE::MESSAGES::PREFIX}% &aThis arena not exists"
+		
+		
+on chat:
+	if {bridge.player.%uuid of player%.state} is "in-game":
+		cancel event
+		set {_x} to {THEBRIDGE::CONFIG::CHAT-FORMAT}
+		replace all "[player]" in {_x} with "%player's displayname%"
+		replace all "[message]" in {_x} with "%message%"		
+		replace all "[points]" in {_x} with "%{bridge.stats.points.%uuid of player%}%"		
+		send "%colored {_x}%" to {bridge.arena.%{bridge.player.%uuid of player%.arena}%.ninjas::*}	
+
+on hunger bar change:	
+	if {bridge.player.%uuid of player%.state} is "in-game":
+		set player's hunger to 20
+		
+		
+on damage of player:
+	if {bridge.player.%uuid of victim%.state} is "in-game":
+		set {_arena} to {bridge.player.%uuid of victim%.arena}
+		if {bridge.arena.%{_arena}%.status} is "STARTING" or "WAITING":
+			cancel event
+			if damage cause is void:
+				teleport victim to {bridge.arena.%{_arena}%.spawn.lobby}
+		if {bridge.arena.%{_arena}%.status} is "INGAME":	
+			if attacker is player:
+				set metadata value "LAST-HIT" of victim to attacker	
+			if damage cause is fall:
+				cancel event
+			if damage cause is void:
+				cancel event
+				kill victim
+
+on death of player:
+	if {bridge.player.%uuid of victim%.state} is "in-game":		
+		set death message to ""
+		add 1 to {bridge.stats.deaths.%uuid of victim%}
+		cancel drops
+		if metadata value "LAST-HIT" of victim is not set:
+			set {_y} to "unknown"
+		else:
+			set {_y} to metadata value "LAST-HIT" of victim
+			set {_uuid} to uuid of {_y}
+			add 1 to {bridge.stats.kills.%{_uuid}%}
+			add 1 to {bridge.player.%{_uuid}%.kills}					
+		set {_x} to {THEBRIDGE::MESSAGES::KILL-MESSAGE}
+		replace all "[victim]" in {_x} with "%victim%"
+		replace all "[killer]" in {_x} with "%{_y}%"				
+		send "%colored {THEBRIDGE::MESSAGES::PREFIX}% %colored {_x}%" to {bridge.arena.%{bridge.player.%uuid of victim%.arena}%.ninjas::*}	
+		delete metadata value "PORTAL" of victim
+		wait 0.2 seconds
+		force victim to respawn	
+		wait 0.2 seconds
+		teleport victim to {bridge.arena.%{bridge.player.%uuid of victim%.arena}%.spawn.%{bridge.player.%uuid of victim%.team}%}		
+	
+on place:
+	if {bridge.player.%uuid of player%.state} is "in-game":
+		if {bridge.arena.%{bridge.player.%uuid of player%.arena}%.status} is "INGAME":
+			set {bridge.arena.%{bridge.player.%uuid of player%.arena}%.KILLMEPLS::%location of event-block%} to location of event-block
+
+
+on inventory click:
+	if {bridge.player.%uuid of player%.state} is "in-game":
+		if name of event-item is "%colored {THEBRIDGE::CONFIG::LEAVE-ITEM-NAME}%":
+			cancel event
+		if event-item is any chestplate or any helmet or any boots or any leggings:
+			cancel event
+		
+on drop:
+	if {bridge.player.%uuid of player%.state} is "in-game":
+		cancel event
+			
+on right click with anything:
+	if {bridge.player.%uuid of player%.state} is "in-game":
+		if name of event-item is "%colored {THEBRIDGE::CONFIG::LEAVE-ITEM-NAME}%":
+			make player execute command "bridge leave"
+	
+on quit:
+	if {bridge.player.%uuid of player%.state} is "in-game":
+		make player execute command "bridge leave"
+		stop
+
+	
+on break:
+	if {bridge.player.%uuid of player%.state} is "in-game":	
+		if {bridge.arena.%{bridge.player.%uuid of player%.arena}%.KILLMEPLS::%location of event-block%} is set:
+			delete {bridge.arena.%{bridge.player.%uuid of player%.arena}%.KILLMEPLS::%location of event-block%}
+			stop
+		else:
+			if event-block is clay:
+				if {bridge.arena.%{bridge.player.%uuid of player%.arena}%::PLACEBLOCKS::%location of event-block%} is not set:
+					set {bridge.arena.%{bridge.player.%uuid of player%.arena}%::OMAE-MO-SHINDEIRU::%location of event-block%} to location of event-block
+					set {bridge.arena.%{bridge.player.%uuid of player%.arena}%::NANI?!::%location of event-block%} to "%event-block%" parsed as item
+			else:
+				cancel event
+			
+function bridge_cage_timer(arena: text):	
+	set {_x.%{_arena}%} to 3
+	loop 4 times:
+		if {bridge.arena.%{_arena}%.status} is "INGAME":
+			{_x.%{_arena}%} = 3 or 2 or 1:
+				send {bridge.arena.%{_arena}%.ninjas::*} title "&e&lCAGES OPEN IN &a&l%{_x.%{_arena}%}% &e&lSECONDS" for 1 seconds
+			remove 1 from {_x.%{_arena}%} 
+			wait 1 seconds
+			{_x.%{_arena}%} = 0:
+				bridge_setcage({bridge.arena.%{_arena}%.spawn.blue}, "AIR")
+				bridge_setcage({bridge.arena.%{_arena}%.spawn.red}, "AIR")	
+				send {bridge.arena.%{_arena}%.ninjas::*} title "&3&lFIGHT!" for 1 seconds
+		else:
+			stop
+			
+function bridge_tag(p: player, do: text):
+	set {_uuid} to uuid of {_p}
+	if {_do} is "setteam":
+		if {bridge.player.%{_uuid}%.team} is "RED":
+			set {_team} to "&c&lRED"
+		if {bridge.player.%{_uuid}%.team} is "BLUE":
+			set {_team} to "&1&lBLUE"	
+		make console execute command "nte player %{_p}% prefix %{_team}% &7"
+	if {_do} is "clear":		
+		make console execute command "nte player %{_p}% clear"		
+		
+function bridge_setcage(loc: location, team: text):
+	if {_team} is "RED": 
+		set {_b} to red glass block
+
+	if {_team} is "BLUE": 
+		set {_b} to blue glass block
+		
+	if {_team} is "AIR": 
+		set {_b} to air	
+		
+	#BELOW
+	set block at block under {_loc} to {_b}
+	set block at block under north {_loc} to {_b}
+	set block at block under south {_loc} to {_b}
+	set block at block under east {_loc} to {_b}
+	set block at block under west {_loc} to {_b}  
+	set block at block under south east {_loc} to {_b}
+	set block at block under north east {_loc} to {_b}
+	set block at block under south west {_loc} to {_b}
+	set block at block under north west {_loc} to {_b}
+	#FRONT
+	set block at block above block 1 north 2 east {_loc} to {_b} #PARTE DO MEIO DA PEÇA
+	set block at block above block 1 west 3 east {_loc} to air #PARTE DO MEIO DA PEÇA
+	set block at block above block 1 south 2 east {_loc} to {_b} #PARTE DO MEIO DA PEÇA
+	set block at block 1 south 2 east {_loc} to {_b}
+	set block at block 1 north 2 east {_loc} to {_b}
+	set block at block 1 west 3 east {_loc} to {_b}
+	set block at block 2 above south 2 east {_loc} to {_b}
+	set block at block 2 above north 2 east {_loc} to {_b}
+	set block at block 2 above west 3 east {_loc} to {_b}
+	#BEHIND
+	set block at block above block 1 north 2 west {_loc} to {_b} #PARTE DO MEIO DA PEÇA
+	set block at block above block 1 west 1 west {_loc} to air #PARTE DO MEIO DA PEÇA
+	set block at block above block 1 south 2 west {_loc} to {_b} #PARTE DO MEIO DA PEÇA
+	set block at block 1 south 2 west {_loc} to {_b}
+	set block at block 1 north 2 west {_loc} to {_b}
+	set block at block 1 west 1 west {_loc} to {_b}
+	set block at block 2 above south 2 west {_loc} to {_b}
+	set block at block 2 above north 2 west {_loc} to {_b}
+	set block at block 2 above west 1 west {_loc} to {_b}
+	#LEFT
+	set block at block above block -1 west 2 north {_loc} to {_b} #PARTE DO MEIO DA PEÇA
+	set block at block above block 1 south 3 north {_loc} to air #PARTE DO MEIO DA PEÇA
+	set block at block above block 1 west 2 north {_loc} to {_b} #PARTE DO MEIO DA PEÇA
+	set block at block 1 south 3 north {_loc} to {_b}
+	set block at block 1 east 2 north {_loc} to {_b}
+	set block at block 1 west 2 north {_loc} to {_b}
+	set block at block 2 above block 1 south 3 north {_loc} to {_b}
+	set block at block 2 above block -1 west 2 north {_loc} to {_b}
+	set block at block 2 above block 1 west 2 north {_loc} to {_b}  
+	#RIGHT
+	set block at block above block -1 west 2 south {_loc} to {_b} #PARTE DO MEIO DA PEÇA
+	set block at block above block -1 south 3 south {_loc} to air #PARTE DO MEIO DA PEÇA
+	set block at block above block 1 west 2 south {_loc} to {_b} #PARTE DO MEIO DA PEÇA      
+	set block at block -1 south 3 south {_loc} to {_b}
+	set block at block 1 east 2 south {_loc} to {_b}
+	set block at block 1 west 2 south {_loc} to {_b}
+	set block at block 2 above block -1 south 3 south {_loc} to {_b}
+	set block at block 2 above block -1 west 2 south {_loc} to {_b}
+	set block at block 2 above block 1 west 2 south {_loc} to {_b}
+	#ABOVE
+	set block at block 3 above {_loc} to {_b}
+	set block at block 3 above north {_loc} to {_b}
+	set block at block 3 above south {_loc} to {_b}
+	set block at block 3 above east {_loc} to {_b}
+	set block at block 3 above west {_loc} to {_b}      
+	set block at block 3 above south east {_loc} to {_b}
+	set block at block 3 above north east {_loc} to {_b}
+	set block at block 3 above south west {_loc} to {_b}
+	set block at block 3 above north west {_loc} to {_b}
+	
+	
+	
+	
+function bridge_equip(p: player, team: text):
+	equip {_p} with all leather armor
+	set slot 0 of {_p} to iron_sword
+	set slot 1 of {_p} to bow
+	set slot 2 of {_p} to diamond_pickaxe of efficiency 2
+	set slot 5 of {_p} to 8 golden_apple
+	set slot 8 of {_p} to arrow
+	if {_team} is "RED":		
+		set {_p}'s helmet to air
+		dye {_p}'s chestplate red
+		dye {_p}'s boots red		
+		dye {_p}'s leggings red
+		set slot 3 of {_p} to 64 red clay		
+		set slot 4 of {_p} to 64 red clay			
+	if {_team} is "BLUE":	
+		set {_p}'s helmet to air
+		dye {_p}'s chestplate blue
+		dye {_p}'s boots blue		
+		dye {_p}'s leggings blue	
+		set slot 3 of {_p} to 64 blue clay	
+		set slot 4 of {_p} to 64 blue clay		
+
+on shoot:
+	if {bridge.player.%uuid of shooter%.state} is "in-game":		
+		if projectile is arrow:
+			set metadata value "GAME" of projectile to "bridge"
+		set {_x} to 3
+		loop {_x} times:
+			set shooter's level to {_x}
+			wait 1 seconds
+			remove 1 from {_x}
+			{_x} = 0:
+				if {bridge.player.%uuid of shooter%.state} is "in-game":	
+					give 1 arrow to shooter
+			
+			
+on projectile hit:
+	if metadata value "GAME" of projectile is "bridge":
+		delete projectile
+			
+	
+function bridge_start_countdown(arena: text):
+	set {bridge.arena.%{_arena}%.status} to "STARTING"
+	while {bridge.arena.%{_arena}%.seconds} > 0:
+		if size of {bridge.arena.%{_arena}%.ninjas::*} = 2:
+			wait 1 seconds
+			remove 1 from {bridge.arena.%{_arena}%.seconds}	
+			if {bridge.arena.%{_arena}%.seconds} = 1 or 2 or 3 or 4 or 5 or 10:
+				set {_x} to {THEBRIDGE::MESSAGES::STARTING-IN}
+				replace all "[seconds]" in {_x} with "%{bridge.arena.%{_arena}%.seconds}%"
+				send "%colored {THEBRIDGE::MESSAGES::PREFIX}% %colored {_x}%" to {bridge.arena.%{_arena}%.ninjas::*}			
+			if {bridge.arena.%{_arena}%.seconds} = 1:
+				set {bridge.arena.%{_arena}%.goals.red} to 0
+				set {bridge.arena.%{_arena}%.goals.blue} to 0				
+				bridge_setcage({bridge.arena.%{_arena}%.spawn.blue}, "BLUE")
+				bridge_setcage({bridge.arena.%{_arena}%.spawn.red}, "RED")		
+				teleport {bridge.arena.%{_arena}%.red} to {bridge.arena.%{_arena}%.spawn.red}
+				teleport {bridge.arena.%{_arena}%.blue} to {bridge.arena.%{_arena}%.spawn.blue}
+				bridge_equip({bridge.arena.%{_arena}%.red}, "RED")	
+				bridge_equip({bridge.arena.%{_arena}%.blue}, "BLUE")
+				bridge_tag({bridge.arena.%{_arena}%.red}, "setteam")
+				bridge_tag({bridge.arena.%{_arena}%.blue}, "setteam")				
+				set {bridge.arena.%{_arena}%.status} to "INGAME"	
+				bridge_cage_timer({_arena})	
+				stop	
+		else:
+			set {bridge.arena.%{_arena}%.status} to "WAITING"
+			set {bridge.arena.%{_arena}%.seconds} to 10
+			stop
+	
+function bridge_goal(p: player, arena: text):	
+	set {_uuid} to uuid of {_p}
+	add 1 to {bridge.arena.%{_arena}%.goals.%{bridge.player.%{_uuid}%.team}%}
+	add 1 to {bridge.stats.goals.%{_uuid}%}
+	if {bridge.player.%{_uuid}%.team} is "RED":
+		set {_team} to "&3&lRED"
+	if {bridge.player.%{_uuid}%.team} is "BLUE":
+		set {_team} to "&1&lBLUE"			
+	send "&a&l■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■" to {bridge.arena.%{_arena}%.ninjas::*}	
+	send " " to {bridge.arena.%{_arena}%.ninjas::*}	
+	send "                 &e%{_p}% &7(&a%{_p}'s health% &c&l❤&7) &escored! &7(&6%{bridge.arena.%{_arena}%.goals.%{bridge.player.%{_uuid}%.team}%}%&6th goal&7)" to {bridge.arena.%{_arena}%.ninjas::*}		
+	send "                               &c&l%{bridge.arena.%{_arena}%.goals.red}% &7- &1&l%{bridge.arena.%{_arena}%.goals.blue}%" to {bridge.arena.%{_arena}%.ninjas::*}	
+	send " " to {bridge.arena.%{_arena}%.ninjas::*}	
+	send " " to {bridge.arena.%{_arena}%.ninjas::*}	
+	send "&a&l■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■" to {bridge.arena.%{_arena}%.ninjas::*}	
+	teleport {bridge.arena.%{_arena}%.red} to {bridge.arena.%{_arena}%.spawn.red}
+	teleport {bridge.arena.%{_arena}%.blue} to {bridge.arena.%{_arena}%.spawn.blue}	
+	if {bridge.arena.%{_arena}%.goals.%{bridge.player.%{_uuid}%.team}%} is not 5:
+		bridge_setcage({bridge.arena.%{_arena}%.spawn.blue}, "BLUE")
+		bridge_setcage({bridge.arena.%{_arena}%.spawn.red}, "RED")		
+		bridge_cage_timer({_arena})
+	if {bridge.arena.%{_arena}%.goals.%{bridge.player.%{_uuid}%.team}%} is 5:
+		bridge_winner({_p}, {_arena})
+		
+	
+function bridge_winner(p: player, arena: text):
+	set {_uuid} to uuid of {_p}
+	if {bridge.player.%{_uuid}%.team} is "RED":
+		set {_team} to "&c&lRED"
+	if {bridge.player.%{_uuid}%.team} is "BLUE":
+		set {_team} to "&1&lBLUE"		
+	send "&a&l■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■" to {bridge.arena.%{_arena}%.ninjas::*}	
+	send " " to {bridge.arena.%{_arena}%.ninjas::*}	
+	send "                          &f&lTHE BRIDGE &a&l1v1" to {bridge.arena.%{_arena}%.ninjas::*}		
+	send " " to {bridge.arena.%{_arena}%.ninjas::*}	
+	send "                            %{_team}% &7&lWINS" to {bridge.arena.%{_arena}%.ninjas::*}	
+	send "                               &c&l%{bridge.arena.%{_arena}%.goals.red}% &7- &1&l%{bridge.arena.%{_arena}%.goals.blue}%" to {bridge.arena.%{_arena}%.ninjas::*}		
+	send " " to {bridge.arena.%{_arena}%.ninjas::*}	
+	send "&a&l■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■" to {bridge.arena.%{_arena}%.ninjas::*}		
+	add 1 to {bridge.stats.wins.%{_uuid}%}
+	loop 10 times:
+		if {bridge.player.%{_uuid}%.state} is "in-game":
+			launch trailing flickering star coloured purple and red fading to yellow at {_p}'s location timed 1
+			wait 10 ticks	
+				
+	bridge_resetarena({_arena})
+
+
+		
+function bridge_resetarena(arena: text):
+	loop {bridge.arena.%{_arena}%.ninjas::*}:
+		delete {bridge.player.%uuid of loop-value%.state}
+		delete {bridge.player.%uuid of loop-value%.arena}
+		bridge_clear_player(loop-value)
+		bridge_tag(loop-value, "clear")
+		delete stylish scoreboard "BR2-%loop-value%"
+		teleport loop-value to {bridge.lobby}
+	loop {bridge.arena.%{_arena}%.KILLMEPLS::*}:
+		set block at loop-value to air
+		delete {bridge.arena.%{_arena}%.KILLMEPLS::%loop-value%}
+		wait 1 tick
+	loop {bridge.arena.%{_arena}%::OMAE-MO-SHINDEIRU::*}:
+		set block at location of {bridge.arena.%{_arena}%::OMAE-MO-SHINDEIRU::%loop-index%} to {bridge.arena.%{_arena}%::NANI?!::%loop-index%}
+		delete {bridge.arena.%{_arena}%::OMAE-MO-SHINDEIRU::%loop-index%}
+		delete {bridge.arena.%{_arena}%::NANI?!::%loop-index%}
+		wait 1 ticks
+	delete {bridge.arena.%{_arena}%.ninjas::*}	
+	delete {bridge.arena.%{_arena}%.red}
+	delete {bridge.arena.%{_arena}%.blue}	
+	loop all entities in radius 500 around {bridge.arena.%{_arena}%.spawn.blue}:
+		clear loop-entity		
+	bridge_setcage({bridge.arena.%{_arena}%.spawn.blue}, "AIR")
+	bridge_setcage({bridge.arena.%{_arena}%.spawn.red}, "AIR")				
+	set {bridge.arena.%{_arena}%.goals.red} to 0
+	set {bridge.arena.%{_arena}%.goals.blue} to 0	
+	set {bridge.arena.%{_arena}%.seconds} to 10
+	set {bridge.arena.%{_arena}%.status} to "WAITING"
+		
+		
+						
+function bridge_clear_player(p: player):						
+	remove REGENERATION, SPEED, FIRE RESISTANCE, POISON, WEAKNESS, INCREASE DAMAGE, SLOW, WATER BREATHING, INVISIBILITY, DAMAGE RESISTANCE and ABSORPTION from {_p}
+	heal {_p}
+	extinguish {_p}
+	set {_p}'s food to 20	
+	clear {_p}'s level
+	clear {_p}'s inventory
+	set {_p}'s gamemode to survival
+	set {_p}'s flight mode to false						
+	delete metadata value "PORTAL" of {_p}	
+	delete metadata value "LAST-HIT" of {_p}
+			
+			
+			
+			
+
+every second:
+	loop all players:
+		if {bridge.arena.%{bridge.player.%uuid of loop-player%.arena}%.status} is "WAITING" or "STARTING":				
+			if stylish scoreboard "BR1-%loop-player%" does not exist:
+				create new stylish scoreboard named "BR1-%loop-player%"	
+				loop 10 times:
+					create a new id based score "BR1-%loop-player%Slot%loop-number%" with text "&%loop-number%" slot loop-number for stylish scoreboard "BR1-%loop-player%"	
+			set stylish scoreboard of loop-player to "BR1-%loop-player%"				
+			set title of stylish scoreboard "BR1-%loop-player%" to "&e&lTHE BRIDGE" 
+			set the text of id "BR1-%loop-player%Slot10" to "&7%now%" 
+			set the text of id "BR1-%loop-player%Slot9" to "&9&2"
+			set the text of id "BR1-%loop-player%Slot8" to "&8&fPlayers: &a%size of {bridge.arena.%{bridge.player.%uuid of loop-player%.arena}%.ninjas::*}%"				
+			set the text of id "BR1-%loop-player%Slot7" to "&7&2"				
+			set the text of id "BR1-%loop-player%Slot6" to "&6&fStarting in &a%{bridge.arena.%{bridge.player.%uuid of loop-player%.arena}%.seconds}%s" 
+			set the text of id "BR1-%loop-player%Slot5" to "&5&2"	
+			set the text of id "BR1-%loop-player%Slot4" to "&4&fMode: &e1v1"	
+			set the text of id "BR1-%loop-player%Slot3" to "&3&fMap: &a%{bridge.player.%uuid of loop-player%.arena}%"								
+			set the text of id "BR1-%loop-player%Slot2" to "&2&2"
+			set the text of id "BR1-%loop-player%Slot1" to "&1&e&lMC.SERVER.ORG"	
+
+		if {bridge.arena.%{bridge.player.%uuid of loop-player%.arena}%.status} is "INGAME":
+			if stylish scoreboard "BR2-%loop-player%" does not exist:
+				create new stylish scoreboard named "BR2-%loop-player%"	
+				loop 12 times:
+					create a new id based score "BR2-%loop-player%Slot%loop-number%" with text "&%loop-number%" slot loop-number for stylish scoreboard "BR2-%loop-player%"	
+			set stylish scoreboard of loop-player to "BR2-%loop-player%"				
+			set title of stylish scoreboard "BR2-%loop-player%" to "&e&lTHE BRIDGE" 
+			set the text of id "BR2-%loop-player%Slot12" to "&c&7%now%" 
+			set the text of id "BR2-%loop-player%Slot11" to "&d&2"
+			set the text of id "BR2-%loop-player%Slot10" to "&e&1&lBlue Team: &e%{bridge.arena.%{bridge.player.%uuid of loop-player%.arena}%.goals.blue}%&7/5" 		
+			set the text of id "BR2-%loop-player%Slot9" to "&9&c&lRed Team: &e%{bridge.arena.%{bridge.player.%uuid of loop-player%.arena}%.goals.red}%&7/5" 
+			set the text of id "BR2-%loop-player%Slot8" to "&8&2"
+			set the text of id "BR2-%loop-player%Slot7" to "&7&fKills: &a%{bridge.player.%uuid of loop-player%.kills}%"	
+			set the text of id "BR2-%loop-player%Slot6" to "&6&fGoals: &a%{bridge.arena.%{bridge.player.%uuid of loop-player%.arena}%.goals.%{bridge.player.%uuid of loop-player%.team}%}%"
+			set the text of id "BR2-%loop-player%Slot5" to "&5&2"
+			set the text of id "BR2-%loop-player%Slot4" to "&4&fMode: &e1v1"	
+			set the text of id "BR2-%loop-player%Slot3" to "&3&fMap: &a%{bridge.player.%uuid of loop-player%.arena}%"			
+			set the text of id "BR2-%loop-player%Slot2" to "&2&2"
+			set the text of id "BR2-%loop-player%Slot1" to "&1&e&lMC.SERVER.ORG"	
+				
+				
+				
+
+
+
+
+
+
+
+
+
+
+					
+					
+				
+				
+				
+				
+		
+				

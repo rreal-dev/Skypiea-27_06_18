@@ -1,0 +1,302 @@
+GadgetsMenu Particles:
+  '1':
+    Name: '&eWater Splash'
+    Material: 399
+    MaterialData: 0
+    Permission: gadgetsmenu.particle.watersplash
+    Effect: SPLASH
+    Lore:
+    - '&7Right-Click to select a'
+    - '&7custom Water Splash Particle.'
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '2':
+    Name: '&eDrip Water'
+    Material: 326
+    MaterialData: 0
+    Permission: gadgetsmenu.particle.dripwater
+    Effect: WATERDRIP
+    Lore:
+    - '&7Right-Click to select a'
+    - '&7custom Drip Water Particle.'
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '3':
+    Name: '&eDrip Lava'
+    Material: 327
+    MaterialData: 0
+    Permission: gadgetsmenu.particle.driplava
+    Effect: LAVADRIP
+    Lore:
+    - '&7Right-Click to select a'
+    - '&7custom Drip Lava Particle.'
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '4':
+    Name: '&eCrit'
+    Material: 272
+    MaterialData: 0
+    Permission: gadgetsmenu.particle.crit
+    Effect: CRIT
+    Lore:
+    - '&7Right-Click to select a'
+    - '&7custom Crit Particle.'
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '5':
+    Name: '&eMagic Crit'
+    Material: 373
+    MaterialData: 16428
+    Permission: gadgetsmenu.particle.magiccrit
+    Effect: MAGIC_CRIT
+    Lore:
+    - '&7Right-Click to select a'
+    - '&7custom Magic Crit Particle.'
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '6':
+    Name: '&eSpell'
+    Material: 130
+    MaterialData: 0
+    Permission: gadgetsmenu.particle.spell
+    Effect: SPELL
+    Lore:
+    - '&7Right-Click to select a'
+    - '&7custom Spell Particle.'
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '7':
+    Name: '&eInstant Spell'
+    Material: 370
+    MaterialData: 0
+    Permission: gadgetsmenu.particle.instantspell
+    Effect: INSTANT_SPELL
+    Lore:
+    - '&7Right-Click to select a'
+    - '&7custom Instant Spell Particle.'
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '8':
+    Name: '&eMob Spell'
+    Material: 384
+    MaterialData: 0
+    Permission: gadgetsmenu.particle.mobspell
+    Effect: POTION_SWIRL_TRANSPARENT
+    Lore:
+    - '&7Right-Click to select a'
+    - '&7custom Mob Spell Particle.'
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '9':
+    Name: '&eWitch Spell'
+    Material: 373
+    MaterialData: 8197
+    Permission: gadgetsmenu.particle.witchspell
+    Effect: WITCH_MAGIC
+    Lore:
+    - '&7Right-Click to select a'
+    - '&7custom Witch Spell Particle.'
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '10':
+    Name: '&eAngry Villager'
+    Material: 385
+    MaterialData: 0
+    Permission: gadgetsmenu.particle.angryvillager
+    Effect: VILLAGER_THUNDERCLOUD
+    Lore:
+    - '&7Right-Click to select a'
+    - '&7custom Angry Villager Particle.'
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '11':
+    Name: '&eHappy Villager'
+    Material: 388
+    MaterialData: 0
+    Permission: gadgetsmenu.particle.happyvillager
+    Effect: HAPPY_VILLAGER
+    Lore:
+    - '&7Right-Click to select a'
+    - '&7custom Happy Villager Particle.'
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '12':
+    Name: '&eTown Aura'
+    Material: 110
+    MaterialData: 0
+    Permission: gadgetsmenu.particle.townaura
+    Effect: VOID_FOG
+    Lore:
+    - '&7Right-Click to select a'
+    - '&7custom Town Aura Particle.'
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '13':
+    Name: '&eNote'
+    Material: 25
+    MaterialData: 0
+    Permission: gadgetsmenu.particle.note
+    Effect: NOTE
+    Lore:
+    - '&7Right-Click to select a'
+    - '&7custom Note Particle.'
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '14':
+    Name: '&ePortal'
+    Material: 368
+    MaterialData: 0
+    Permission: gadgetsmenu.particle.portal
+    Effect: PORTAL
+    Lore:
+    - '&7Right-Click to select a'
+    - '&7custom Portal Particle.'
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '15':
+    Name: '&eEnchantment Table'
+    Material: 116
+    MaterialData: 0
+    Permission: gadgetsmenu.particle.enchantment
+    Effect: FLYING_GLYPH
+    Lore:
+    - '&7Right-Click to select a'
+    - '&7custom Enchantment Table Particle.'
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '16':
+    Name: '&eFlame'
+    Material: 371
+    MaterialData: 0
+    Permission: gadgetsmenu.particle.flame
+    Effect: FLAME
+    Lore:
+    - '&7Right-Click to select a'
+    - '&7custom Flame Particle.'
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '17':
+    Name: '&eColour Dust'
+    Material: 331
+    MaterialData: 0
+    Permission: gadgetsmenu.particle.colourdust
+    Effect: COLOURED_DUST
+    Lore:
+    - '&7Right-Click to select a'
+    - '&7custom Colour Dust Particle.'
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '18':
+    Name: '&eHeart'
+    Material: 38
+    MaterialData: 0
+    Permission: gadgetsmenu.particle.heart
+    Effect: HEART
+    Lore:
+    - '&7Right-Click to select a.'
+    - '&7custom Heart Particle'
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '19':
+    Name: '&eFireworks Spark'
+    Material: 401
+    MaterialData: 0
+    Permission: gadgetsmenu.particle.cloud
+    Effect: FIREWORKS_SPARK
+    Lore:
+    - '&7Right-Click to select a'
+    - '&7custom Fireworks Spark Particle.'
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '20':
+    Name: '&eSmoke'
+    Material: 402
+    MaterialData: 0
+    Permission: gadgetsmenu.particle.smoke
+    Effect: PARTICLE_SMOKE
+    Lore:
+    - '&7Right-Click to select a'
+    - '&7custom Smoke Particle.'
+    Run Commands:
+      Allow: false
+      Commands: ''
+Reset Particle:
+  Name: '&3Reiniciar Particulas'
+  Material: 95
+  MaterialData: 14
+  Lore: ''
+  Play Sound:
+    Allow: true
+    Sound: NOTE_PLING
+  Run Commands:
+    Allow: false
+    Commands: ''
+Particles Features:
+  Slot 1:
+    Disabled: false
+    Name: '&eHalo'
+    Material: 377
+    MaterialData: 0
+    Lore:
+    - '&7Display the Halo {particlename} &7effect.'
+  Slot 2:
+    Disabled: false
+    Name: '&eRandom'
+    Material: 371
+    MaterialData: 0
+    Lore:
+    - '&7Display the Random {particlename} &7effect.'
+  Slot 3:
+    Disabled: false
+    Name: '&eFeet'
+    Material: 317
+    MaterialData: 0
+    Lore:
+    - '&7Display the Feet {particlename} &7effect.'
+  Slot 4:
+    Disabled: false
+    Name: '&eCircle'
+    Material: 138
+    MaterialData: 0
+    Lore:
+    - '&7Display the Circle {particlename} &7effect.'
+  Slot 5:
+    Disabled: false
+    Name: '&eStar'
+    Material: 384
+    MaterialData: 0
+    Lore:
+    - '&7Display the Star {particlename} &7effect.'
+  Slot 6:
+    Disabled: false
+    Name: '&eHelix'
+    Material: 378
+    MaterialData: 0
+    Lore:
+    - '&7Display the Helix {particlename} &7effect.'
+  Slot 7:
+    Disabled: false
+    Name: '&eWings'
+    Material: 288
+    MaterialData: 0
+    Lore:
+    - '&7Display the Wings {particlename} &7effect.'

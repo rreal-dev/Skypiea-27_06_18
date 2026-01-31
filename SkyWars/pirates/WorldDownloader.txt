@@ -1,0 +1,4 @@
+#
+#Wed Aug 20 17:09:27 CEST 2014
+LinkedWorlds=
+ServerName=pirates

@@ -1,0 +1,426 @@
+﻿#                ▄▄▄▄▄▄▄▄▄▄▄  ▄▄▄▄▄▄▄▄▄▄▄  ▄▄▄▄▄▄▄▄▄▄▄ 
+#               ▐░░░░░░░░░░░▌▐░░░░░░░░░░░▌▐░░░░░░░░░░░▌
+#               ▐░█▀▀▀▀▀▀▀▀▀ ▐░█▀▀▀▀▀▀▀▀▀ ▐░█▀▀▀▀▀▀▀█░▌
+#               ▐░▌          ▐░▌          ▐░▌       ▐░▌
+#               ▐░█▄▄▄▄▄▄▄▄▄ ▐░█▄▄▄▄▄▄▄▄▄ ▐░█▄▄▄▄▄▄▄█░▌
+#               ▐░░░░░░░░░░░▌▐░░░░░░░░░░░▌▐░░░░░░░░░░░▌
+#               ▐░█▀▀▀▀▀▀▀▀▀ ▐░█▀▀▀▀▀▀▀▀▀ ▐░█▀▀▀▀▀▀▀█░▌
+#               ▐░▌          ▐░▌          ▐░▌       ▐░▌
+#               ▐░▌          ▐░▌          ▐░▌       ▐░▌
+#               ▐░▌          ▐░▌          ▐░▌       ▐░▌
+#                ▀            ▀            ▀         ▀ 
+#                  
+#
+#
+#            ██████╗ ██╗   ██╗    ███████╗██╗██████╗ ███████╗███████╗     ██╗██╗  ██╗ ██████╗ ███╗   ██╗██╗   ██╗████████╗
+#            ██╔══██╗╚██╗ ██╔╝    ██╔════╝██║██╔══██╗██╔════╝██╔════╝     ██║██║  ██║██╔═══██╗████╗  ██║╚██╗ ██╔╝╚══██╔══╝
+#            ██████╔╝ ╚████╔╝     █████╗  ██║██████╔╝█████╗  █████╗       ██║███████║██║   ██║██╔██╗ ██║ ╚████╔╝    ██║   
+#            ██╔══██╗  ╚██╔╝      ██╔══╝  ██║██╔══██╗██╔══╝  ██╔══╝  ██   ██║██╔══██║██║   ██║██║╚██╗██║  ╚██╔╝     ██║   
+#            ██████╔╝   ██║       ██║     ██║██║  ██║███████╗███████╗╚█████╔╝██║  ██║╚██████╔╝██║ ╚████║   ██║      ██║   
+#            ╚═════╝    ╚═╝       ╚═╝     ╚═╝╚═╝  ╚═╝╚══════╝╚══════╝ ╚════╝ ╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═══╝   ╚═╝      ╚═╝   
+#
+#
+
+on load:
+	send "&9----------------- &6&lFFA &9-----------------" to console
+	send " " to console
+	send "   &6&lFFA &aPlugin made by &a&lFireeJhonYT" to console
+	send "                 &a&lENABLED" to console
+	send " " to console
+	send "&9----------------- &6&lFFA &9-----------------" to console
+
+on first join:
+	clear player's inventory
+	teleport player to {ffa.spawn}
+	give player an iron sword
+	give player a bow
+	give player a fishing rod
+	set slot 8 of player to 12 arrows
+	equip player with all iron armor
+	remove absorption from player
+	remove regeneration from player
+	heal player
+
+on join:
+	clear player's inventory
+	teleport player to {ffa.spawn}
+	give player an iron sword
+	give player a fishing rod
+	give player a bow
+	set slot 8 of player to 12 arrows
+	equip player with all iron armor
+	remove absorption from player
+	remove regeneration from player
+	heal player
+	
+on death of player:
+	clear drops
+	clear victim's inventory
+	drop golden apple at block 1 above block in front of victim
+	send attacker title "&c" with subtitle "&a    +1 kill" for 1 seconds
+	heal victim
+	wait 1 tick
+	teleport victim to {ffa.spect.spawn}
+	set victim's gamemode to spectator
+	send victim title "&cYou're dead!" with subtitle "&9Respawning..." for 2 seconds
+	wait 1 second
+	send victim title "&9Respawning in &63&9..." with subtitle "&c" for 1 seconds
+	wait 1 second
+	send victim title "&9Respawning in &62&9..." with subtitle "&c" for 1 seconds
+	wait 1 second
+	send victim title "&9Respawning in &61&9..." with subtitle "&c" for 1 seconds
+	wait 1 second
+	set victim's gamemode to survival
+	teleport victim to {ffa.spawn}
+	play raw sound "mob.guardian.death" at victim with pitch 1 volume 10
+	give player an iron sword
+	give player a fishing rod
+	give player a bow
+	set slot 8 of player to 12 arrows
+	equip player with all iron armor
+	apply potion of blindness to victim for 2 second
+	play smoke on victim's location
+
+every 5 seconds:	
+	loop all players:
+		invoke "FFA" from loop-player	
+	
+sub "FFA":
+	loop all players:
+		wipe loop-player sidebar
+		wait 1 ticks
+		set name of sidebar of loop-player to "&b&lFFA"
+		set score "&b&l&l&r   " in sidebar of loop-player to 8
+		set score "&fBajas&7: &b%{kills.%loop-player%}%" in sidebar of loop-player to 7
+		set score "&fMuertes&7: &b%{deaths.%loop-player%}%" in sidebar of loop-player to 6
+		# set score "&fRacha Max&7: &bN/A" in sidebar of loop-player to 7 // Not worked! DISABLED || SOON
+		# set score "&b&l&l&r   " in sidebar of loop-player to 6 // Not worked! DISABLED || SOON
+		# set score "&fRacha actual&7: &fN/A" in sidebar of loop-player to 5 // Not worked! DISABLED || SOON
+		set score "&b  " in sidebar of loop-player to 5
+		set score "&fRango&7: &b%{ffa.rank.%loop-player%}%" in sidebar of loop-player to 4
+		set score "&fOnline&7: &b%number of all players%" in sidebar of loop-player to 3
+		set score "&b&l&l&r   " in sidebar of loop-player to 2
+		set score "&fmc.spainmc.com" in sidebar of loop-player to 1
+		
+on death:
+	victim is a player
+	attacker is a player
+	add 1 to {kills.%attacker%}
+	add 1 to {deaths.%victim%}
+	heal attacker
+	if attacker is not "<none>":
+		set death message to "&6&lFFA &9%victim% &7ha sido asesinado por &9%attacker%&7."
+	send "&6&lFFA &7Te ha matado &9%attacker% &7con &c%attacker's health%❤&7." to victim
+	
+on first join:
+	set {kills.%player%} to 0
+	set {deaths.%player%} to 0
+
+command /stats [<text>]:
+	trigger:
+		send " "
+		send " "
+		send " "
+		send " "
+		send " "
+		send " "
+		send " "
+		send " "
+		send " "
+		send " "
+		send " "
+		send " "
+		send " "
+		send " "
+		send " "
+		send " "
+		send " "
+		send " "
+		send " "
+		send " "
+		send "&6&lSTATS &fEstadisticas de %{ffacolor.%player%}%%player%:" to player
+		send "&6&lSTATS &fRango&8: &e%{ffa.rank.%player%}%" to player
+		send "&6&lSTATS &fPosicion&8: &cSoon" to player
+		send "&6&lSTATS &fBajas&8: &e%{kills.%player%}%" to player
+		send "&6&lSTATS &fMuertes&8: &e%{deaths.%player%}%" to player
+		send "&6&lSTATS &fRatio (B/M)&8: &cSoon" to player
+		send "&6&lSTATS &fMaxima racha&8: &cSoon" to player
+	
+on respawn:
+	clear player's inventory
+	set player's gamemode to survival
+	teleport player to {ffa.spawn}
+	remove absorption from player
+	remove regeneration from player
+	
+on pick up of golden apple:
+	play raw sound "random.eat" at player with pitch 1 volume 10
+	play mobspawner flames on player's location
+	apply regeneration 2 to player for 10 seconds
+	apply absorption 2 to player for 30 seconds
+	wait 1 tick
+	remove all golden apple from player's inventory
+
+# // EVENTS //
+on place:
+    cancel event
+on drop:
+	cancel event
+on join:
+	set join message to ""
+	send "&7&m----------------------------------------------"
+	send "  &bTEAMING IN THE FFA SERVER IS NOT ALLOWED!"
+	send "    &7If you see teamers use&8: &c/report <name>"
+	send "&7&m----------------------------------------------"
+on quit:
+	set quit message to ""
+on lightning strike:
+	cancel event
+on explosion:
+	cancel event
+on break:
+    cancel event
+at 18:00:
+    set time to 12:00
+on weather change to rainy:
+    set weather to sunny
+on weather change to thundering:
+    set weather to sunny		
+on build:
+	cancel event
+on burn:
+	cancel event
+on projectile hit:
+	if projectile is arrow:
+		clear projectile	
+on weather change to rain or thunder:
+	cancel event
+On place of fire:
+	damage player's tool by 10
+on break:
+	cancel event
+on quit:
+	clear player's inventory
+on drop:
+	cancel event
+on hunger meter change:
+    cancel event
+
+on join:
+    if player has permission "ffa.owner":
+        make console execute command "setrank %player% Owner"
+		
+command /setrank [<player>] [<text>]:
+    permission: '*'
+    permission message: &fUnknown command. Type ''/help'' for help.
+    executable by: players and console
+    trigger:
+        if arg 1 is not set:
+            send "&cUse the command like this: /setrank <player> <rank>"
+        if arg 2 is not set:
+            send "&cUse the command like this: /setrank <player> <rank>"
+        if arg 2 is "Owner":
+            set tablist name of arg 1 to "&f%arg-1%"
+            set {ffacolor.%arg-1%} to "&f"
+            set {ffa.rank.%arg-1%} to "&f&lOWNER"
+            make console execute command "pex user %arg-1% group set Owner"
+            send "&aThe rank for &e%arg-1% &ahas upgraded to &f&lOWNER" to sender
+            send "&aYour rank has been upgraded to &f&lOWNER" to arg-1
+        if arg 2 is "Admin":
+            set tablist name of arg 1 to "&4%arg-1%"
+            set {ffacolor.%arg-1%} to "&4"
+            set {ffa.rank.%arg-1%} to "&4&lADMIN"
+            make console execute command "pex user %arg-1% group set Admin"
+            send "&aThe rank for &e%arg-1% &ahas upgraded to &4&lADMIN" to sender
+            send "&aYour rank has been upgraded to &4&lADMIN" to arg-1
+        if arg 2 is "Helper":
+            set tablist name of arg 1 to "&d%arg-1%"
+            set {ffacolor.%arg-1%} to "&d"
+            set {ffa.rank.%arg-1%} to "&d&lHELPER"
+            make console execute command "pex user %arg-1% group set Helper"
+            send "&aThe rank for &e%arg-1% &ahas upgraded to &d&lHELPER" to sender
+            send "&aYour rank has been upgraded to &d&lHELPER" to arg-1
+        if arg 2 is "Mod":
+            set tablist name of arg 1 to "&c%arg-1%"
+            set {ffacolor.%arg-1%} to "&c"
+            set {ffa.rank.%arg-1%} to "&c&lMOD"
+            make console execute command "pex user %arg-1% group set Mod"
+            send "&aThe rank for &e%arg-1% &ahas upgraded to &c&lMOD" to sender
+            send "&aYour rank has been upgraded to &c&lMOD" to arg-1
+        if arg 2 is "SrMod":
+            set tablist name of arg 1 to "&c%arg-1%"
+            set {ffacolor.%arg-1%} to "&c"
+            set {ffa.rank.%arg-1%} to "&c&lSR.MOD"
+            make console execute command "pex user %arg-1% group set SrMod"
+            send "&aThe rank for &e%arg-1% &ahas upgraded to &c&lSR.MOD" to sender
+            send "&aYour rank has been upgraded to &c&lSR.MOD" to arg-1
+        if arg 2 is "Silver":
+            set tablist name of arg 1 to "&7%arg-1%"
+            set {ffacolor.%arg-1%} to "&7"
+            set {ffa.rank.%arg-1%} to "&7&lSILVER"
+            make console execute command "pex user %arg-1% group set Silver"
+            send "&aThe rank for &e%arg-1% &ahas upgraded to &7&lSILVER" to sender
+            send "&aYour rank has been upgraded to &7&lSILVER" to arg-1
+        if arg 2 is "Fire":
+            set tablist name of arg 1 to "&6%arg-1%"
+            set {ffacolor.%arg-1%} to "&6"
+            set {ffa.rank.%arg-1%} to "&6&lFIRE"
+            make console execute command "pex user %arg-1% group set Fire"
+            send "&aThe rank for &e%arg-1% &ahas upgraded to &6&lFIRE" to sender
+            send "&aYour rank has been upgraded to &6&lFIRE" to arg-1
+        if arg 2 is "Aqua":
+            set tablist name of arg 1 to "&3%arg-1%"
+            set {ffacolor.%arg-1%} to "&3"
+            set {ffa.rank.%arg-1%} to "&3&lAQUA"
+            make console execute command "pex user %arg-1% group set Aqua"
+            send "&aThe rank for &e%arg-1% &ahas upgraded to &3&lAQUA" to sender
+            send "&aYour rank has been upgraded to &3&lAQUA" to arg-1
+        if arg 2 is "Default":
+            set tablist name of arg 1 to "&9%arg-1%"
+            set {ffacolor.%arg-1%} to "&9"
+            set {ffa.rank.%arg-1%} to "&9Default"
+            make console execute command "pex user %arg-1% group set Default"
+            send "&aThe rank for &e%arg-1% &ahas upgraded to &9Default" to sender
+            send "&aYour rank has been upgraded to &9Default" to arg-1
+# // RANKS //
+on chat:
+	if player has permission "ffa.owner":
+		cancel event
+		broadcast "&f&lOWNER%{ffacolor.%player%}% %player%&f: &7%colored message%"
+		stop
+	if player has permission "ffa.admin":
+		cancel event
+		broadcast "&4&lADMIN%{ffacolor.%player%}% %player%&f: &7%colored message%"
+		stop
+	if player has permission "ffa.helper":
+		cancel event
+		broadcast "&d&lHELPER%{ffacolor.%player%}% %player%&f: &7%colored message%"
+		stop
+	if player has permission "ffa.mod":
+		cancel event
+		broadcast "&c&lMOD%{ffacolor.%player%}% %player%&f: &7%colored message%"
+		stop
+	if player has permission "ffa.srmod":
+		cancel event
+		broadcast "&c&lSR.MOD%{ffacolor.%player%}% %player%&f: &7%colored message%"
+		stop
+	if player has permission "ffa.silver":
+		cancel event
+		broadcast "&7&lSILVER%{ffacolor.%player%}% %player%&f: &7%colored message%"
+		stop
+	if player has permission "ffa.fire":
+		cancel event
+		broadcast "&6&lFIRE%{ffacolor.%player%}% %player%&f: &7%colored message%"
+		stop
+	if player has permission "ffa.aqua":
+		cancel event
+		broadcast "&3&lAQUA%{ffacolor.%player%}% %player%&f: &7%colored message%"
+		stop
+	if player has permission "ffa.default":
+		cancel event
+		broadcast "&9%player%&7: &f%colored message%"
+		stop
+	else:
+		execute command "pex user %player% group set Default"
+
+on chat:
+	if player has permission "color.use":
+		replace all "&" with "§" in message
+	else:
+		cancel event
+		replace all "&" with "" in message
+		replace all "§" with "" in message
+
+# // SIGNS //
+on sign change:
+	if line 1 is "ffa":
+		if line 2 is "room-VIP":
+			if player has permission "ffa.admin":
+				set line 1 to "&a▼▼▼▼▼▼▼▼▼▼▼▼▼"
+				set line 2 to "&bGo to"
+				set line 3 to "&bVIP room"
+				set line 4 to "&a▲▲▲▲▲▲▲▲▲▲▲▲▲"
+				stop
+
+on rightclick on sign:
+	if line 1 of clicked block is "&a▼▼▼▼▼▼▼▼▼▼▼▼▼":
+		if line 2 of clicked block is "&bGo to":
+			if line 3 of clicked block is "&bVIP room":
+				if line 4 of clicked block is "&a▲▲▲▲▲▲▲▲▲▲▲▲▲":
+					#send "&6&lFFA &cEsta funcion es para &bDonor&c, compra un rango con &b/buy&c." to player
+					send "&cSoon in the next update // in maintenance // " to player
+					stop 
+					
+on leftclick on sign:
+	if line 1 of clicked block is "&a▼▼▼▼▼▼▼▼▼▼▼▼▼":
+		if line 2 of clicked block is "&bGo to":
+			if line 3 of clicked block is "&bVIP room":
+				if line 4 of clicked block is "&a▲▲▲▲▲▲▲▲▲▲▲▲▲":
+					#send "&6&lFFA &cEsta funcion es para &bDonor&c, compra un rango con &b/buy&c." to player
+					send "&cSoon in the next update // in maintenance // " to player
+					stop 
+	
+# //  COMMANDS //
+on command "/ffa":
+    cancel event
+    send "&aFFA has been created by FireeJhonYT"
+
+command /tell <player> <text>:
+	description: Whisper another player
+	usage: &cUse the command like this: /tell <player> <message>
+	aliases: /m, /msg
+	trigger:
+		set {chat.private.reply.%player%} to arg 1
+		set {chat.private.reply.%arg 1%} to player
+		send "&6To %arg 1%&f: %arg 2%" to player
+		send "&6From %player%&f: %arg 2%" to arg 1
+
+command /reply <text>:	
+	description: Reply command.
+	usage: &cUse the command like this: /r <message>
+	aliases: /r
+	trigger:
+		send "&6To %{chat.private.reply.%player%}%&f: %arg 1%" to player
+		send "&6From %player%&f: %arg 1%" to {chat.private.reply.%player%} 
+
+on command "/buy":
+    cancel event
+    send "&a&lSTORE:&r &aspainpvp.com/shop"
+
+	
+command /setspawn:
+	executable by: players
+	permission: ffa.admin
+	trigger:
+		set {ffa.spawn} to location of player
+		send "&aLobby has been set successfully!"
+		
+command /setspectspawn:
+	executable by: players
+	permission: ffa.admin
+	trigger:
+		set {ffa.spect.spawn} to location of player
+		send "&aSpect Spawn has been set successfully!"
+
+on command "/spawn":
+    cancel event
+    heal player
+    wait 1 tick
+    send player title "&6Teleporting to spawn..." with subtitle "&c" for 2 seconds
+    wait 2 second
+    send player title "&6Teleporting to spawn in &a3&6..." with subtitle "&c" for 1 seconds
+    wait 1 second
+    send player title "&6Teleporting to spawn in &a2&6..." with subtitle "&c" for 1 seconds
+    wait 1 second
+    send player title "&6Teleporting to spawn in &a1&6..." with subtitle "&c" for 1 seconds
+    wait 1 second
+    teleport player to {ffa.spawn}
+    play raw sound "mob.guardian.death" at player with pitch 1 volume 10
+    wait 1 ticks
+    clear player's inventory
+    give player an iron sword
+    give player a fishing rod
+    give player a bow
+    set slot 8 of player to 12 arrows
+    equip player with all iron armor
+    apply potion of blindness to player for 2 second

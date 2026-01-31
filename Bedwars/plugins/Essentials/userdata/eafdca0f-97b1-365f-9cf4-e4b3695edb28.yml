@@ -1,0 +1,29 @@
+lastAccountName: amir
+timestamps:
+  login: 1463665358871
+  logout: 1463665714666
+  lastteleport: 1463582018578
+ipAddress: 25.135.62.168
+afk: false
+logoutlocation:
+  world: world
+  x: -490.3240912654437
+  y: 11.0
+  z: 665.0503495480764
+  yaw: -354.95123
+  pitch: 11.54999
+lastlocation:
+  world: world
+  x: -432.1741755282339
+  y: 182.24918707874468
+  z: 554.4850697392045
+  yaw: -158.24988
+  pitch: 58.799976
+homes:
+  home:
+    world: world
+    x: -460.30000001192093
+    y: 8.0
+    z: 648.5658702845235
+    yaw: -9.750146
+    pitch: 37.649986

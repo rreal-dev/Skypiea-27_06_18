@@ -1,0 +1,27 @@
+Settings:
+  Prefix: '&a&l(&d&kii&a&lLlaves&d&kii&a&l) '
+  InventoryName: '&a&l(&d&kii&a&lLlaves&d&kii&a&l) '
+  InventorySize: 9
+  KnockBack: true
+  No-Teleporting-Msg: '&cUsted no puede teletransportarse lejos mientras que abre
+    una caja.'
+  NoCMDsWhileCrateOpened: '&cNo está permitido utilizar comandos al abrir Cajas.'
+  NoKeyMsg: '&cUsted debe tener una %Key% &cEn su mano para usar ese Crate.'
+  NoVirtualKeyMsg: '&cNecesitas una llave para abrir esa caja.'
+  AlreadyOpeningCrateMsg: '&cYa está abriendo una caja.'
+  QuickCrateInUse: '&cEsa caja ya está en uso. Espere a que se abra la caja.'
+  WorldDisabledMsg: '&cLo siento, pero las cajas están deshabilitadas en %World%.'
+  Reload: '&3Acaba de volver a cargar los archivos de configuración y datos.'
+  Not-Online: '&cEse jugador no está en línea en este momento.'
+  No-Permission: '&cNo tienes permiso para usar ese comando.!'
+  Crate-Already-Opened: '&cYa está abriendo una caja.'
+  Cant-Be-Virtual-Crate: '&cPor favor, dile a un administrador que CrateOnTheGo no
+    puede ser un Crate Virtual.'
+  QuadCrate:
+    ToCloseToAnotherPlayer: '&cUsted está cerca de un jugador que está abriendo su
+      Crate.'
+    NeedsMoreRoom: '&cNo hay suficiente espacio para abrirlo aquí.'
+    Timer: 300
+    Out-Of-Time: '&cUsted tomó 5 Minutos para abrir la caja para que se cerró.'
+  DisabledWorlds:
+  - world_nether

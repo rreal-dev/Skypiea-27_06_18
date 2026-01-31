@@ -1,0 +1,135 @@
+######################
+#+                  +#
+#   MENU SETTINGS    #
+#+                  +#
+######################
+
+
+menu-settings:
+  name: '&1&k::&6&lVanity&1&k::'
+  rows: 6
+  command: 'vanity'
+
+######################
+#+                  +#
+#       ITEMS        #
+#+                  +#
+######################
+
+
+Heads:
+  COMMAND: 'uc menu heads'
+  NAME: '&3&k::&2&lHats&3&k::'
+  LORE:
+    - '&7Change the hat that you wear!'
+  ID: 137
+  KEEP-OPEN: true
+  POSITION-X: 2
+  POSITION-Y: 2
+Particle-Effects:
+  COMMAND: 'uc menu Particle-Effects'
+  NAME: '&5&k::&e&lTrails&5&k::'
+  LORE:
+    - '&7Have awesome trails of particles'
+    - '&7follow you!'
+  ID: 37
+  KEEP-OPEN: true
+  POSITION-X: 4
+  POSITION-Y: 2
+Wardrobe:
+  COMMAND: 'wardrobe'
+  NAME: '&a&k::&5&lWardrobe&a&k::'
+  LORE:
+    - '&7Get equipped with the last costumes!'
+  ID: 299
+  KEEP-OPEN: true
+  POSITION-X: 6
+  POSITION-Y: 2
+Gadgets:
+  COMMAND: 'uc menu gadgets'
+  NAME: '&c&k::&b&lGadgets&c&k::'
+  LORE:
+    - '&7Play awesome effets and'
+    - '&7active special features!'
+  ID: 331
+  KEEP-OPEN: true
+  POSITION-X: 8
+  POSITION-Y: 2
+Cubelets:
+  COMMAND: 'warp cubelets'
+  NAME: '&9Cubelets: &c0'
+  LORE:
+    - '&dFind awesome items and'
+    - '&dfeatures within cubelets!'
+    - '&6Play games to find them.'
+    - '&7Coming soon!'
+  ID: skull:3
+  SKULL-OWNER: 'winwopanda2'
+  KEEP-OPEN: true
+  POSITION-X: 5
+  POSITION-Y: 3
+Pets:
+  COMMAND: 'uc menu Pets'
+  NAME: '&e&k::&d&lPets&e&k::'
+  LORE:
+    - '&7Choose your favorite pet!'
+  ID: 352
+  KEEP-OPEN: true
+  POSITION-X: 2
+  POSITION-Y: 4
+Mounts:
+  COMMAND: 'uc menu Mounts'
+  NAME: '&a&k::&9&lMounts&a&k::'
+  LORE:
+    - '&7Choose your mounts!'
+  ID: 329
+  KEEP-OPEN: true
+  POSITION-X: 4
+  POSITION-Y: 4
+Morphs:
+  COMMAND: 'uc menu Morphs'
+  NAME: '&9&k::&6&lMorphs&9&k::'
+  LORE:
+    - '&7Choose your favorite morph!'
+  ID: 397
+  DATA-VALUE: 3
+  KEEP-OPEN: true
+  POSITION-X: 6
+  POSITION-Y: 4
+Soon:
+  COMMAND: 'awesomechatcolor:awcc'
+  NAME: '&9&lCambiar el Color del chat impresionante!'
+  LORE:
+  ID: 351
+  KEEP-OPEN: true
+  POSITION-X: 8
+  POSITION-Y: 4
+Stats:
+  COMMAND: ''
+  NAME: '&6Total points: &a0'
+  LORE:
+    - '&5Earn points from'
+    - '&5playing games'
+  ID: 339
+  KEEP-OPEN: true
+  POSITION-X: 4
+  POSITION-Y: 6
+Close:
+  COMMAND: ''
+  NAME: '&9Close vanity menu'
+  LORE:
+    - '&7Close the vanity menu!'
+  ID: 340
+  POSITION-X: 5
+  POSITION-Y: 6
+Store:
+  COMMAND: 'store'
+  NAME: '&6Store: &2store.Cubecraft.net'
+  LORE:
+    - '&7Purchase epics ranks and'
+    - '&7cool looking miniatures!'
+    - '&6Click to get the store link'
+  ID: skull:3
+  SKULL-OWNER: 'winwopanda2'
+  POSITION-X: 6
+  POSITION-Y: 6

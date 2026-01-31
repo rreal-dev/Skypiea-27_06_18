@@ -1,0 +1,144 @@
+InventoryTitle: '&8Shop'
+FillItem:
+  Id: 160
+  subID: 15
+Shop:
+  DiamondSword:
+    name: '&bDiamond Sword'
+    ID: 276
+    subID: 0
+    amount: 1
+    slot: 10
+    prize: 45
+    lore:
+    - '&e45 Coins'
+  DiamondHelmet:
+    name: '&bDiamond Helmet'
+    ID: 310
+    subID: 0
+    amount: 1
+    slot: 12
+    prize: 25
+    lore:
+    - '&e25 Coins'
+  DiamondChestplate:
+    name: '&bDiamond Chestplate'
+    ID: 311
+    subID: 0
+    amount: 1
+    slot: 13
+    prize: 40
+    lore:
+    - '&e40 Coins'
+  DiamondLeggings:
+    name: '&bDiamond Leggings'
+    ID: 312
+    subID: 0
+    amount: 1
+    slot: 14
+    prize: 35
+    lore:
+    - '&e35 Coins'
+  DiamondBoots:
+    name: '&bDiamond Boots'
+    ID: 313
+    subID: 0
+    amount: 1
+    slot: 15
+    prize: 25
+    lore:
+    - '&e25 Coins'
+  Bow1:
+    name: '&6Bow - 1'
+    ID: 261
+    subID: 0
+    amount: 1
+    slot: 19
+    prize: 30
+    lore:
+    - '&e30 Coins'
+  Bow2:
+    name: '&6Bow - 2'
+    ID: 261
+    subID: 0
+    amount: 1
+    slot: 20
+    prize: 40
+    lore:
+    - '&e40 Coins'
+    enchantments:
+    - ARROW_DAMAGE:1
+  Bow3:
+    name: '&6Bow - 3'
+    ID: 261
+    subID: 0
+    amount: 1
+    slot: 21
+    prize: 50
+    lore:
+    - '&e50 Coins'
+    enchantments:
+    - ARROW_DAMAGE:2
+  Arrows:
+    name: '&6Arrows'
+    ID: 262
+    subID: 0
+    amount: 12
+    slot: 23
+    prize: 20
+    lore:
+    - '&e20 Coins'
+  GoldenApple:
+    name: '&3Golden Apple'
+    ID: 322
+    subID: 0
+    amount: 1
+    slot: 28
+    prize: 20
+    lore:
+    - '&e20 Coins'
+  InstantHealth1:
+    name: '&3Instant Health - 1'
+    ID: 373
+    subID: 16453
+    amount: 3
+    slot: 29
+    prize: 30
+    lore:
+    - '&e30 Coins'
+  InstantHealth2:
+    name: '&3Instant Health - 2'
+    ID: 373
+    subID: 16421
+    amount: 2
+    slot: 30
+    prize: 35
+    lore:
+    - '&e35 Coins'
+  InstantDamage1:
+    name: '&3Instant Damage - 1'
+    ID: 373
+    subID: 16460
+    amount: 3
+    slot: 31
+    prize: 40
+    lore:
+    - '&e40 Coins'
+  InstantDamage2:
+    name: '&3Instant Damage - 2'
+    ID: 373
+    subID: 16428
+    amount: 1
+    slot: 32
+    prize: 25
+    lore:
+    - '&e25 Coins'
+  Speed:
+    name: '&3Speed'
+    ID: 373
+    subID: 8194
+    amount: 1
+    slot: 33
+    prize: 25
+    lore:
+    - '&e25 Coins'

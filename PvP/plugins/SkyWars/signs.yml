@@ -1,0 +1,26 @@
+rotation: true
+change_block: true
+converted: true
+format:
+  game:
+  - '&lLucky Island'
+  - '%state%'
+  - '&nMap: %map%'
+  - '&8%players%/%maxplayers%'
+  searching:
+  - '&l----------'
+  - SEARCHING
+  - GAMES
+  - '&l----------'
+state:
+  waiting: '95:5'
+  starting: '95:4'
+  full: '95:10'
+  ingame: '95:14'
+  searching: '95:0'
+signs:
+- LobbyLI,3.0,14.0,-18.0,0.0,0.0;Western
+- LobbyLI,4.0,14.0,-18.0,0.0,0.0;Summer
+- LobbyLI,2.0,14.0,-18.0,0.0,0.0;Savannah
+- LobbyLI,1.0,14.0,-18.0,0.0,0.0;village
+- LobbyLI,5.0,14.0,-18.0,0.0,0.0;Bonsai

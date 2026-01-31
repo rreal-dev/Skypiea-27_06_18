@@ -1,0 +1,46 @@
+Groups:
+  Usuario:
+    Permission: nte.usuario
+    Prefix: '&8 '
+    Suffix: ''
+    SortPriority: 1
+  VIP:
+    Permission: nte.vip
+    Prefix: '&e&lVIP &f'
+    Suffix: ''
+    SortPriority: 1
+  Vip+:
+    Permission: nte.Vip+
+    Prefix: '&e&lVIP&e+ &f'
+    Suffix: ''
+    SortPriority: 1
+  elite:
+    Permission: nte.elite
+    Prefix: '&b&lELITE &F'
+    Suffix: ''
+    SortPriority: 1
+  YouTuber:
+    Permission: nte.youtuber
+    Prefix: '&4&lY&f&lT &6'
+    Suffix: ''
+    SortPriority: 1
+  Helper:
+    Permission: nte.helper
+    Prefix: '&3&LHELPER &F'
+    Suffix: ''
+    SortPriority: 1
+  Mod:
+    Permission: nte.mod
+    Prefix: '&5&lMOD &F'
+    Suffix: ''
+    SortPriority: 1
+  Admin:
+    Permission: nte.admin
+    Prefix: '&C&lADMIN &F'
+    Suffix: ''
+    SortPriority: 1
+  Owner:
+    Permission: nte.owner
+    Prefix: '&4&lOWNER &f'
+    Suffix: ''
+    SortPriority: 1

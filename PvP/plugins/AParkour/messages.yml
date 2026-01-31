@@ -1,0 +1,41 @@
+Commands:
+  NoPerms: '&cYou dont have permissions to use this command!'
+  ConfigRl: '&aConfiguration reloaded!'
+  SetSpawn: '&aYou set the Spawn Point!'
+  SetStart: '&aYou set the Start Point!'
+  SetEnd: '&aYou set the End Point!'
+  SetHologram: '&aYou set the Hologram Location!'
+  RemoveHologram: '&aYou removed the Hologram Location!'
+  NotInPk: '&cYou are not in Parkour!'
+Holograms:
+  BestTime:
+    Line1: '&a%player%''s parkour stats'
+    Line2: '&aBest time&7: &6%besttime%'
+    NoBestTime: N/A
+    Minutes: minutes,
+    Minute: minute,
+    Seconds: seconds
+Messages:
+  Started: '&aStarted parkour! Get to the end as quick as possible.'
+  Fly: '&cYou can not fly when you are in parkour.'
+  Return: '&6Returning to beginning of parkour...'
+Timer:
+  CurrentTime: '&e&lCurrent Time:'
+  BestTime: '&e&lBest Time:'
+  NoBestTime: '&6N/A'
+  Minutes: '&6minutes,'
+  Minute: '&6minute,'
+  Seconds: '&6seconds'
+  Separator: '&7-'
+  NumbersColor: '&6'
+EndMessage:
+  Normal:
+    MinutesAndSeconds: '&6You completed the parkour in &d%mins% minutes, %secs% seconds.'
+    MinuteAndSeconds: '&6You completed the parkour in &d%mins% minute, %secs% seconds.'
+    Seconds: '&6You completed the parkour in &d%secs% seconds.'
+  Record:
+    MinutesAndSeconds: '&6You record your previous best time! &7(&d%bestmins% minutes,
+      %bestsecs% seconds&7)'
+    MinuteAndSeconds: '&6You record your previous best time! &7(&d%bestmins% minute,
+      %bestsecs% seconds&7)'
+    Seconds: '&6You record your previous best time! &7(&d%bestsecs% seconds&7)'

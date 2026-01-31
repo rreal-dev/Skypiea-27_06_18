@@ -1,0 +1,343 @@
+Menu-Name:
+  1: '&a&l\u26a0&2&l Kits &a&l\u26a0'
+Rows: 4
+Command: 'kits'
+Open-Sound: mob.ultimate.curse
+Open-Sound-Pitch: 1
+Permission: vip.1
+Permission-Message: '&c&lerror &b&lTu no tienes permiso a estos kits.'
+Items:
+  Vip:
+    Slot: 12
+    Material: 341
+    Frame-Delay: 15
+    Name: '&7&kii&b&lKit Vip&7&kii'
+    Lore:
+      1:
+      - '&bDisponibilidad: &a%essentials_kit_is_available_vip%'
+      - '&bTiempo de espera: &a%essentials_kit_time_until_available_vip%'
+      - ''
+      - '&c&lSolo rango &a&n\u25a0&3&k&nii&a&lVip&3&k&nii&a&n\u25a0'
+      - ''
+      - '&b"Elije este kit dandole click"'
+    Commands:
+      Vip:
+        Click-Type: left
+        Shift-Click: false
+        Commands:
+        - 'kit Vip'
+        - 'message: &aSeleccionaste el kit Vip'
+        - console: title %player_name% title ["",{"text":"ii","bold":true,"obfuscated":true,"color":"dark_green"},{"text":"Seleccionaste","bold":true,"color":"green"},{"text":"ii","bold":true,"obfuscated":true,"color":"dark_green"}]'
+        - console: title %player_name% subtitle {"text":"Kit Vip","color":"green"}'
+  Elite:
+    Slot: 13
+    Material: 369
+    Frame-Delay: 15
+    Name: '&e&kii&6&lKit Elite&e&kii'
+    Lore:
+      1:
+      - '&bDisponibilidad: &a%essentials_kit_is_available_elite%'
+      - '&bTiempo de espera: &a%essentials_kit_time_until_available_elite%'
+      - ''
+      - '&c&lSolo rango &6\u26a1&e&kii&6&lElite&e&kii&6\u26a1'
+      - ''
+      - '&b"Elije este kit dandole click"'
+    Commands:
+      Elite:
+        Click-Type: left
+        Shift-Click: false
+        Commands:
+        - 'kit Elite'
+        - 'message: &aSeleccionaste el kit Elite'
+        - console: title %player_name% title ["",{"text":"ii","bold":true,"obfuscated":true,"color":"yellow"},{"text":"Seleccionaste","bold":true,"color":"gold"},{"text":"ii","bold":true,"obfuscated":true,"color":"yellow"}]'
+        - console: title %player_name% subtitle {"text":"Kit Elite","color":"gold"}'
+  ultimate:
+    Slot: 15
+    Material: 410
+    Frame-Delay: 15
+    Name: '&3&kii&b&lKit ultimate&3&kii'
+    Lore:
+      1:
+      - '&bDisponibilidad: &a%essentials_kit_is_available_ultimate%'
+      - '&bTiempo de espera: &a%essentials_kit_time_until_available_ultimate%'
+      - ''
+      - '&c&lSolo rango &b&l\u2693&3&kii&b&lultimate&3&kii&b&l\u2693'
+      - ''
+      - '&b"Elije este kit dandole click"'
+    Commands:
+      ultimate:
+        Click-Type: left
+        Shift-Click: false
+        Commands:
+        - 'kit ultimate'
+        - 'message: &aSeleccionaste el kit ultimate'
+        - console: title %player_name% title ["",{"text":"ii","obfuscated":true,"color":"dark_aqua"},{"text":"Seleccionaste","bold":true,"color":"aqua"},{"text":"ii","obfuscated":true,"color":"dark_aqua"}]'
+        - console: title %player_name% subtitle {"text":"Kit ultimate","color":"aqua"}'
+  Mega:
+    Slot: 16
+    Material: skull:1:1
+    Frame-Delay: 15
+    Name: '&0&kii&7&lKit Mega&0&kii'
+    Lore:
+      1:
+      - '&bDisponibilidad: &a%essentials_kit_is_available_mega%'
+      - '&bTiempo de espera: &a%essentials_kit_time_until_available_mega%'
+      - ''
+      - '&c&lSolo rango &f&l\u262f&f&0&kOO&7&lM&f&le&7&lg&f&la&0&kOO&f&l\u262f'
+      - ''
+      - '&b"Elije este kit dandole click"'
+    Commands:
+      Mega:
+        Click-Type: left
+        Shift-Click: false
+        Commands:
+        - 'kit Mega'
+        - 'message: &aSeleccionaste el kit Mega'
+        - console: title %player_name% title ["",{"text":"ii","obfuscated":true,"color":"black"},{"text":"Seleccionaste","bold":true,"color":"dark_gray"},{"text":"ii","obfuscated":true,"color":"black"}]'
+        - console: title %player_name% subtitle {"text":"Kit Mega","color":"dark_gray"}'
+  tienda:
+    Slot: 31
+    Material: 264
+    Frame-Delay: 15
+    Name: '&f&kiii&b&l&nTienda del servidor&f&kiii'
+    Lore:
+      1:
+      - '&6&l\u25b6 Compra rango'
+      2:
+      - '&b&l\u25b6 Compra rango'
+      3:
+      - '&e&l\u25b6 Compra rango'
+      4:
+      - '&9&l\u25b6 Compra rango'
+    Commands:
+      buy:
+        Click-Type: left
+        Shift-Click: false
+        Commands:
+        - 'BUY'
+  home:
+    Slot: 32
+    Material: 409
+    Frame-Delay: 15
+    Name: '&9&kii&B&lMenu SkyBlock&9&kii'
+    Lore:
+      1:
+      - '&b\u25c0 Regresa al menu principal'
+      2:
+      - '&3\u25c0 Regresa al menu principal'
+    Commands:
+      estadisticas:
+        Click-Type: left
+        Shift-Click: false
+        Commands:
+        - 'menu: menu'
+  slot1:
+    Slot: 1
+    Material:
+      1: stained_glass_pane:1:13
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+  slot2:
+    Slot: 2
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:13
+    Frame-Delay: 20
+    Name: '*'
+  slot3:
+    Slot: 3 
+    Material:
+      1: stained_glass_pane:1:13
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+  slot4:
+    Slot: 4
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:13
+    Frame-Delay: 20
+    Name: '*'
+  slot5:
+    Slot: 5 
+    Material:
+      1: stained_glass_pane:1:13
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+  slot6:
+    Slot: 6
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:13
+    Frame-Delay: 20
+    Name: '*'
+  slot7:
+    Slot: 7 
+    Material:
+      1: stained_glass_pane:1:13
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+  slot8:
+    Slot: 8
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:13
+    Frame-Delay: 20
+    Name: '*'
+  slot9:
+    Slot: 9 
+    Material:
+      1: stained_glass_pane:1:13
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+  slot10:
+    Slot: 10
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:13
+    Frame-Delay: 20
+    Name: '*'
+  slot11:
+    Slot: 11
+    Material:
+      1: stained_glass_pane:1:13
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+  slot14:
+    Slot: 14 
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:13
+    Frame-Delay: 20
+    Name: '*'
+  slot17:
+    Slot: 17
+    Material:
+      1: stained_glass_pane:1:13
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+  slot18:
+    Slot: 18
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:13
+    Frame-Delay: 20
+    Name: '*'
+  slot19:
+    Slot: 19
+    Material:
+      1: stained_glass_pane:1:13
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+  slot20:
+    Slot: 20 
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:13
+    Frame-Delay: 20
+    Name: '*'
+  slot21:
+    Slot: 21
+    Material:
+      1: stained_glass_pane:1:13
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+  slot22:
+    Slot: 22 
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:13
+    Frame-Delay: 20
+    Name: '*'
+  slot23:
+    Slot: 23
+    Material:
+      1: stained_glass_pane:1:13
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+  slot24:
+    Slot: 24 
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:13
+    Frame-Delay: 20
+    Name: '*'
+  slot25:
+    Slot: 25
+    Material:
+      1: stained_glass_pane:1:13
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+  slot26:
+    Slot: 26 
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:13
+    Frame-Delay: 20
+    Name: '*'
+  slot27:
+    Slot: 27
+    Material:
+      1: stained_glass_pane:1:13
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+  slot28:
+    Slot: 28 
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:13
+    Frame-Delay: 20
+    Name: '*'
+  slot29:
+    Slot: 29
+    Material:
+      1: stained_glass_pane:1:13
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+  slot30:
+    Slot: 30
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:13
+    Frame-Delay: 20
+    Name: '*'
+  slot33:
+    Slot: 33
+    Material:
+      1: stained_glass_pane:1:13
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+  slot34:
+    Slot: 34 
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:13
+    Frame-Delay: 20
+    Name: '*'
+  slot35:
+    Slot: 35
+    Material:
+      1: stained_glass_pane:1:13
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+  slot36:
+    Slot: 36 
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:13
+    Frame-Delay: 20
+    Name: '*'

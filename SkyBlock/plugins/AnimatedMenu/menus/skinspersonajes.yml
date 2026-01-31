@@ -1,0 +1,536 @@
+Menu-Name:
+  1: '&2&l&kii&a&lPersonajes&2&l&kii'
+Rows: 6
+Command: 'skinspersonajes'
+Open-Sound: mob.guardian.curse
+Open-Sound-Pitch: 1
+Items:
+  skin1:
+    Slot: 1
+    Material:
+      1: skull:1:3
+    skullowner: pikachubutler
+    Frame-Delay: 20
+    Name: '&eSkin Pikachu'
+    Lore:
+      - ''
+    commands:
+      - 'skin Pikachubutler'
+  skin2:
+    Slot: 2
+    Material:
+      1: skull:1:3
+    skullowner: charmander
+    Frame-Delay: 20
+    Name: '&6Skin Charmander'
+    Lore:
+      - ''
+    commands:
+      - 'skin Charmander'
+  skin3:
+    Slot: 3
+    Material: 
+      1: skull:1:3
+    skullowner: articuno
+    Frame-Delay: 20
+    Name: '&bSkin Articuno'
+    Lore:
+      - ''
+    commands:
+      - 'skin Articuno'
+  skin4:
+    Slot: 4
+    Material:
+      1: skull:1:3
+    skullowner: mewto
+    Frame-Delay: 20
+    Name: 'Skin Mewto'
+    Lore:
+      - ''
+    commands:
+      - 'skin Mewto' 
+  skin5:
+    Slot: 5
+    Material:
+      1: skull:1:3
+    skullowner: firefrisk
+    Frame-Delay: 20
+    Name: '&cSkin Arcanine'
+    Lore:
+      - ''
+    commands:
+      - 'skin Firefrisk' 
+  skin6:
+    Slot: 6
+    Material:
+      1: skull:1:3
+    skullowner: hojp
+    Frame-Delay: 20
+    Name: '&cSkin Magicarp'
+    Lore:
+      - ''
+    commands:
+      - 'skin hojp' 
+  skin7:
+    Slot: 7
+    Material: 
+      1: skull:1:3
+    skullowner: mercer444
+    Frame-Delay: 20
+    Name: '&9Skin Lucario'
+    Lore:
+      - ''
+    commands:
+      - 'skin Mercer444'
+  skin8:
+    Slot: 8
+    Material: 
+      1: skull:1:3
+    skullowner: wizard0817
+    Frame-Delay: 20
+    Name: '&4Skin Entei'
+    Lore:
+      - ''
+    commands:
+      - 'skin wizard0817' 
+  skin9:
+    Slot: 9
+    Material:
+      1: skull:1:3
+    skullowner: absol
+    Frame-Delay: 20
+    Name: 'Skin Absol'
+    Lore:
+      - ''
+    commands:
+      - 'skin Absol'
+  skin10:
+    Slot: 10
+    Material:
+      1: skull:1:3
+    skullowner: jott
+    Frame-Delay: 20
+    Name: 'Skin Wailmer'
+    Lore:
+      - ''
+    commands:
+      - 'skin Jott'
+  skin11:
+    Slot: 11
+    Material:
+      1: skull:1:3
+    skullowner: mmmaik
+    Frame-Delay: 20
+    Name: '&cSkin Slowbro'
+    Lore:
+      - ''
+    commands:
+      - 'skin mmmaik'
+  skin12:
+    Slot: 12
+    Material:
+      1: skull:1:3
+    skullowner: playerjoseph
+    Frame-Delay: 20
+    Name: '&6Skin Blaziken'
+    Lore:
+      - ''
+    commands:
+      - 'skin PlayerJoseph'
+  skin16:
+    Slot: 16
+    Material: 
+      1: skull:1:3
+    skullowner: geno
+    Frame-Delay: 20
+    Name: '&3Skin Snorlax'
+    Lore:
+      - ''
+    commands:
+      - 'skin Geno'
+  skin17:
+    Slot: 17
+    Material: 
+      1: skull:1:3
+    skullowner: pokemon
+    Frame-Delay: 20
+    Name: '&4Skin Ash'
+    Lore:
+      - ''  
+    commands:
+      - 'skin Pokemon'
+  skin18:
+    Slot: 18
+    Material:
+      1: skull:1:3
+    skullowner: konghd
+    Frame-Delay: 20
+    Name: '&8Skin Donkey Kong'
+    Lore:
+      - ''
+    commands:
+      - 'skin kongHD'
+  skin19:
+    Slot: 19
+    Material:
+      1: skull:1:3
+    skullowner: mario
+    Frame-Delay: 20
+    Name: '&4Skin Mario'
+    Lore:
+      - ''
+    commands:
+      - 'skin Mario' 
+  skin21:
+    Slot: 21
+    Material:
+      1: skull:1:3
+    skullowner: yoshi
+    Frame-Delay: 20
+    Name: '&2Skin Yoshi'
+    Lore:
+      - ''
+    commands:
+      - 'skin Yoshi'
+  skin23:
+    Slot: 23
+    Material: 
+      1: skull:1:3
+    skullowner: bowser
+    Frame-Delay: 20
+    Name: '&0Skin Bowser'
+    Lore:
+      - ''
+    commands:
+      - 'skin Bowser'
+  skin24:
+    Slot: 24
+    Material: 
+      1: skull:1:3
+    skullowner: zwatkins15
+    Frame-Delay: 20
+    Name: 'Skin New StormTrooper'
+    Lore:
+      - ''
+    commands:
+      - 'skin zwatkins15'
+  skin25:
+    Slot: 25
+    Material:
+      1: skull:1:3
+    skullowner: darth_vader_one
+    Frame-Delay: 20
+    Name: '&0Skin Darth Vader'
+    Lore:
+      - ''
+    commands:
+      - 'skin Darth_Vader_One'
+  skin26:
+    Slot: 26
+    Material:
+      1: skull:1:3
+    skullowner: bobafett
+    Frame-Delay: 20
+    Name: '&2Skin BobaFett'
+    Lore:
+      - ''
+    commands:
+      - 'skin BobaFett'
+  skin27:
+    Slot: 27
+    Material:
+      1: skull:1:3
+    skullowner: stormtrooper
+    Frame-Delay: 20
+    Name: 'Skin StormTrooper'
+    Lore:
+      - ''
+    commands:
+      - 'skin Stormtrooper'
+  skin28:
+    Slot: 28
+    Material:
+      1: skull:1:3
+    skullowner: jarjarbinks
+    Frame-Delay: 20
+    Name: '&4Skin LordSith'
+    Lore:
+      - ''
+    commands:
+      - 'skin JarJarBinks'
+  skin29:
+    Slot: 29
+    Material: 
+      1: skull:1:3
+    skullowner: hansolo
+    Frame-Delay: 20
+    Name: '&8Skin Han Solo'
+    Lore:
+      - ''
+    commands:
+      - 'skin HanSolo'
+  skin30:
+    Slot: 30
+    Material: 
+      1: skull:1:3
+    skullowner: jabbathehutt
+    Frame-Delay: 20
+    Name: '&8Skin JabbaTheHut'
+    Lore:
+      - ''
+    commands:
+      - 'skin JabbaTheHutt'
+  skin31:
+    Slot: 31
+    Material:
+      1: skull:1:3
+    skullowner: sonichogspeed
+    Frame-Delay: 20
+    Name: '&9Skin Sonic'
+    Lore:
+      - ''
+    commands:
+      - 'skin SonicHogSpeed'  
+  skin32:
+    Slot: 32
+    Material: 
+      1: skull:1:3
+    skullowner: jscherry
+    Frame-Delay: 20
+    Name: '&2Skin Halo'
+    Lore:
+      - ''
+    commands:
+      - 'skin jsCherry' 
+  skin34:
+    Slot: 34
+    Material:
+      1: skull:1:3
+    skullowner: the_marionette_
+    Frame-Delay: 20
+    Name: '&0Skin Saw'
+    Lore:
+      - ''
+    commands:
+      - 'skin The_Marionette_'
+  skin35:
+    Slot: 35
+    Material: 
+      1: skull:1:3
+    skullowner: leesin
+    Frame-Delay: 20
+    Name: '&4Skin LeeSin'
+    Lore:
+      - ''
+    commands:
+      - 'skin LeeSin'
+  skin36:
+    Slot: 36
+    Material: 
+      1: skull:1:3
+    skullowner: teemo
+    Frame-Delay: 20
+    Name: '&2Skin Teemo'
+    Lore:
+      - ''
+    commands:
+      - 'skin Teemo'
+  skin37:
+    Slot: 37
+    Material:
+      1: skull:1:3
+    skullowner: katarina
+    Frame-Delay: 20
+    Name: '&cSkin Katarina'
+    Lore:
+      - ''
+    commands:
+      - 'skin Katarina'
+  skin38:
+    Slot: 38
+    Material: 
+      1: skull:1:3
+    skullowner: mega________man
+    Frame-Delay: 20
+    Name: '&1Skin Megaman'
+    Lore:
+      - ''
+    commands:
+      - 'skin mega________man'
+  skin40:
+    Slot: 40
+    Material: 
+      1: skull:1:3
+    skullowner: sulleyy
+    Frame-Delay: 20
+    Name: '&1Skin Sulleyvan'
+    Lore:
+      - ''
+    commands:
+      - 'skin Sulleyy'
+  skin41:
+    Slot: 41
+    Material:
+      1: skull:1:3
+    skullowner: avatar
+    Frame-Delay: 20
+    Name: 'Skin Avatar'
+    Lore:
+      - ''
+    commands:
+      - 'skin Avatar'
+  skin42:
+    Slot: 42
+    Material: 
+      1: skull:1:3
+    skullowner: murica
+    Frame-Delay: 20
+    Name: '&1Skin Capitan America'
+    Lore:
+      - ''
+    commands:
+      - 'skin MURICA'
+  skin43:
+    Slot: 43
+    Material: 
+      1: skull:1:3
+    skullowner: shrek
+    Frame-Delay: 20
+    Name: '&2Skin Shrek'
+    Lore:
+      - ''
+    commands:
+      - 'skin Shrek'
+  skin44:
+    Slot: 44
+    Material: 
+      1: skull:1:3
+    skullowner: finn
+    Frame-Delay: 20
+    Name: 'Skin Fin'
+    Lore:
+      - ''
+    commands:
+      - 'skin Finn'
+  skin45:
+    Slot: 45
+    Material: 
+      1: skull:1:3
+    skullowner: spiderman
+    Frame-Delay: 20
+    Name: '&4Skin Spiderman'
+    Lore:
+      - ''
+    commands:
+      - 'skin Spiderman'
+  skin46:
+    Slot: 39
+    Material: 
+      1: skull:1:3
+    skullowner: ciastek
+    Frame-Delay: 20
+    Name: '&8Skin Gengibre'
+    Lore:
+      - ''
+    commands:
+      - 'skin Ciastek'
+  skin47:
+    Slot: 33
+    Material: 
+      1: skull:1:3
+    skullowner: mostik
+    Frame-Delay: 20
+    Name: '&cSkin Doctor Zoydberg'
+    Lore:
+      - ''
+    commands:
+      - 'skin MosTik'
+  skin50:
+    Slot: 22
+    Material: 
+      1: skull:1:3
+    skullowner: olaf__
+    Frame-Delay: 20
+    Name: 'Skin Olaf'
+    Lore:
+      - ''
+    commands:
+      - 'skin Olaf__'
+  skin52: 
+    Slot: 15
+    Material: 
+      1: skull:1:3
+    skullowner: iron_man
+    Frame-Delay: 20
+    Name: '&4Skin Iron Man'
+    Lore:
+      - ''
+    commands:
+      - 'skin iron_man'      
+  skin53:
+    Slot: 20
+    Material: 
+      1: skull:1:3
+    skullowner: lucas17
+    Frame-Delay: 20
+    Name: '&6Skin Wolverine'
+    Lore:
+      - ''
+    Commands:
+      - 'skin Lucas17'
+  skin55:
+    Slot: 14
+    Material: 
+      1: skull:1:3
+    skullowner: anon
+    Frame-Delay: 20
+    Name: '&0Skin Anonimous'
+    Lore:
+      - ''
+    Commands:
+      - 'skin anon'
+  skin56:
+    Slot: 13
+    Material: 
+      1: skull:1:3
+    skullowner: toad
+    Frame-Delay: 20
+    Name: '&4Skin Toad'
+    Lore:
+      - ''
+    Commands:
+      - 'skin toad'
+  skin58:
+    Slot: 49
+    Material: 262
+    Frame-Delay: 20
+    Name: '&3&kii&bPagina anterior&3&kii'
+    Lore:
+      - ''
+    Commands:
+      - 'skinsstaff'
+  skin57:
+    Slot: 51
+    Material: 262
+    Frame-Delay: 20
+    Name: '&3&kii&bPagina siguiente&3&kii'
+    Lore:
+      - ''
+    Commands:
+      - 'skinsbasicos'
+  home:
+    Slot: 50
+    Material: 409
+    Frame-Delay: 15
+    Name: '&9&kii&B&lMenu skins&9&kii'
+    Lore:
+      1:
+      - '&b\u25c0 Regresa al menu skins'
+      2:
+      - '&3\u25c0 Regresa al menu skins'
+    Commands:
+      estadisticas:
+        Click-Type: left
+        Shift-Click: false
+        Commands:
+        - 'skins'

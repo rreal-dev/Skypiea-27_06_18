@@ -1,0 +1,305 @@
+# ======================================================
+# 
+# DailyBonus Version: 2.2.1.8 build: 1 Cracked by: T0R
+# 
+# ======================================================
+# 
+# Rewards File
+# 
+# This is the rewards file where you will define what rewards a player
+# will receive for each consecutive day joined. The maximum amount of displayed rewards
+# allowed is 54 and if there is less than the highest reward will be applied to
+# the remaining amount of slots
+# 
+# ======================================================
+# 
+# Example Reward
+# 
+# rewards:
+#   <reward identifier>:
+#     value: 0
+#     default_lore:
+#     - <line of lore>
+#     received_lore:
+#     - <line of lore>
+#     actions:
+#     - <actions>
+# 
+# Rewards Index:
+# 
+# <rewards number> | The reward identifier, each must be different
+# value: 0 | The amount of consecutive days required to get this reward (0 = lowest)
+# default_lore: - <line of lore> | The reward lore to be displayed on the item
+# received_lore: - <line of lore> | The reward lore to be displayed if the player has recived this reward
+# actions: - <actions> | The actions to be executed once the player reaches this reward
+# permission_actions: - <actions> | The actions if the player has the permission: 'dailybonus.premium'
+# 
+# ======================================================
+# 
+# Valid Actions:
+# 
+# ** Please note that all actions are case-sensitive **
+# 
+# [Chance=<percent>] [<action>] - Chance out of 100% that this action will be performed
+# [Delay=<time>] [<action>] - Delays the action to be performed after the delay period in seconds
+# [PlayerCommand] <command> - Executes the command as a player
+# [ConsoleCommand] <command> - Executes the command as the console
+# [OperatorCommand] <command> - Executes the command as the console
+# [Broadcast] <message> - Broadcasts the following message to the server
+# [Message] <message> - Sends the following message to the player
+# [JSONBroadcast] <message> - Sends the following json message to the server
+# [JSONMessage] <message> - Sends the following json to the player
+# [Sound] <sound value> - Plays the sound for the player
+# [VaultGive] <amount> - Adds the amount to the players Vault economy balance
+# [VaultTake] <amount> - Take the amount from the players Vault economy balance
+# [Teleport] <world name;x;y;z> - Teleports the player to the specified coordinates
+# [Teleport] <world name;x;y;z;yaw;pitch> - Teleports the player to the specified coordinates
+# [TitleBroadcast] <title> - Displays the title for the server
+# [TitleBroadcast] <title>;<subtitle> - Displays the title & subtitle for the server
+# [Title] <title> - Displays the title for the player
+# [Title] <title>;<subtitle> - Displays the title & subtitle for the player
+# [ActionBarBroadcast] <message> - Displays the message in the actionbar for the server
+# [ActionBar] <message> - Displays the message in the actionbar for the player
+# [Bungee] <server> - Sends the player to the specified bungee server
+# 
+# ======================================================
+
+rewards:
+  '0':
+    value: 0
+    default_item: COAL_BLOCK;%amount%;0
+    default_name: '&cReward #%amount%'
+    default_glow: false
+    default_lore:
+    - '&7Come back every day to'
+    - '&7receive even better rewards!'
+    - ''
+    - '&e&lReward:'
+    - '&f- $5000'
+    received_item: EMERALD_BLOCK;%amount%;0
+    received_name: '&aReward #%amount%'
+    received_glow: false
+    received_lore:
+    - '&7Keep up the streak to receive'
+    - '&7even better rewards!'
+    - ''
+    - '&a&lCompleted!'
+    pending_item: GOLD_BLOCK;%amount%;0
+    pending_name: '&eReward #%amount%'
+    pending_glow: true
+    pending_lore:
+    - '&7Come back tomorrow to receive'
+    - '&7this reward!'
+    - ''
+    - '&e&lReward:'
+    - '&f- $5000'
+    actions:
+    - '[Message] &aYou have received a daily bonus of $5000!'
+    - '[VaultGive] 5000'
+    permission_actions:
+    - '[Message] &aYou have received a daily bonus of $10000!'
+    - '[VaultGive] 10000'
+  '1':
+    value: 1
+    default_item: COAL_BLOCK;%amount%;0
+    default_name: '&cReward #%amount%'
+    default_glow: false
+    default_lore:
+    - '&7Come back every day to'
+    - '&7receive even better rewards!'
+    - ''
+    - '&e&lReward:'
+    - '&f- $10000'
+    received_item: EMERALD_BLOCK;%amount%;0
+    received_name: '&aReward #%amount%'
+    received_glow: false
+    received_lore:
+    - '&7Keep up the streak to receive'
+    - '&7even better rewards!'
+    - ''
+    - '&a&lCompleted!'
+    pending_item: GOLD_BLOCK;%amount%;0
+    pending_name: '&eReward #%amount%'
+    pending_glow: true
+    pending_lore:
+    - '&7Come back tomorrow to receive'
+    - '&7this reward!'
+    - ''
+    - '&e&lReward:'
+    - '&f- $10000'
+    actions:
+    - '[Message] &aYou have received a daily bonus of $10000!'
+    - '[VaultGive] 10000'
+    permission_actions:
+    - '[Message] &aYou have received a daily bonus of $20000!'
+    - '[VaultGive] 20000'
+  '2':
+    value: 2
+    default_item: COAL_BLOCK;%amount%;0
+    default_name: '&cReward #%amount%'
+    default_glow: false
+    default_lore:
+    - '&7Come back every day to'
+    - '&7receive even better rewards!'
+    - ''
+    - '&e&lReward:'
+    - '&f- $25000'
+    received_item: EMERALD_BLOCK;%amount%;0
+    received_name: '&aReward #%amount%'
+    received_glow: false
+    received_lore:
+    - '&7Keep up the streak to receive'
+    - '&7even better rewards!'
+    - ''
+    - '&a&lCompleted!'
+    pending_item: GOLD_BLOCK;%amount%;0
+    pending_name: '&eReward #%amount%'
+    pending_glow: true
+    pending_lore:
+    - '&7Come back tomorrow to receive'
+    - '&7this reward!'
+    - ''
+    - '&e&lReward:'
+    - '&f- $25000'
+    actions:
+    - '[Message] &aYou have received a daily bonus of $25000!'
+    - '[VaultGive] 25000'
+    permission_actions:
+    - '[Message] &aYou have received a daily bonus of $50000!'
+    - '[VaultGive] 50000'
+  '3':
+    value: 3
+    default_item: COAL_BLOCK;%amount%;0
+    default_name: '&cReward #%amount%'
+    default_glow: false
+    default_lore:
+    - '&7Come back every day to'
+    - '&7receive even better rewards!'
+    - ''
+    - '&e&lReward:'
+    - '&f- $50000'
+    received_item: EMERALD_BLOCK;%amount%;0
+    received_name: '&aReward #%amount%'
+    received_glow: false
+    received_lore:
+    - '&7Keep up the streak to receive'
+    - '&7even better rewards!'
+    - ''
+    - '&a&lCompleted!'
+    pending_item: GOLD_BLOCK;%amount%;0
+    pending_name: '&eReward #%amount%'
+    pending_glow: true
+    pending_lore:
+    - '&7Come back tomorrow to receive'
+    - '&7this reward!'
+    - ''
+    - '&e&lReward:'
+    - '&f- $50000'
+    actions:
+    - '[Message] &aYou have received a daily bonus of $50000!'
+    - '[VaultGive] 50000'
+    permission_actions:
+    - '[Message] &aYou have received a daily bonus of $100000!'
+    - '[VaultGive] 100000'
+  '4':
+    value: 4
+    default_item: COAL_BLOCK;%amount%;0
+    default_name: '&cReward #%amount%'
+    default_glow: false
+    default_lore:
+    - '&7Come back every day to'
+    - '&7receive even better rewards!'
+    - ''
+    - '&e&lReward:'
+    - '&f- $75000'
+    received_item: EMERALD_BLOCK;%amount%;0
+    received_name: '&aReward #%amount%'
+    received_glow: false
+    received_lore:
+    - '&7Keep up the streak to receive'
+    - '&7even better rewards!'
+    - ''
+    - '&a&lCompleted!'
+    pending_item: GOLD_BLOCK;%amount%;0
+    pending_name: '&eReward #%amount%'
+    pending_glow: true
+    pending_lore:
+    - '&7Come back tomorrow to receive'
+    - '&7this reward!'
+    - ''
+    - '&e&lReward:'
+    - '&f- $75000'
+    actions:
+    - '[Message] &aYou have received a daily bonus of $75000!'
+    - '[VaultGive] 75000'
+    permission_actions:
+    - '[Message] &aYou have received a daily bonus of $150000!'
+    - '[VaultGive] 150000'
+  '5':
+    value: 5
+    default_item: COAL_BLOCK;%amount%;0
+    default_name: '&cReward #%amount%'
+    default_glow: false
+    default_lore:
+    - '&7Come back every day to'
+    - '&7receive even better rewards!'
+    - ''
+    - '&e&lReward:'
+    - '&f- $100000'
+    received_item: EMERALD_BLOCK;%amount%;0
+    received_name: '&aReward #%amount%'
+    received_glow: false
+    received_lore:
+    - '&7Keep up the streak to receive'
+    - '&7even better rewards!'
+    - ''
+    - '&a&lCompleted!'
+    pending_item: GOLD_BLOCK;%amount%;0
+    pending_name: '&eReward #%amount%'
+    pending_glow: true
+    pending_lore:
+    - '&7Come back tomorrow to receive'
+    - '&7this reward!'
+    - ''
+    - '&e&lReward:'
+    - '&f- $100000'
+    actions:
+    - '[Message] &aYou have received a daily bonus of $100000!'
+    - '[VaultGive] 100000'
+    permission_actions:
+    - '[Message] &aYou have received a daily bonus of $200000!'
+    - '[VaultGive] 200000'
+  '6':
+    value: 6
+    default_item: COAL_BLOCK;%amount%;0
+    default_name: '&cReward #%amount%'
+    default_glow: false
+    default_lore:
+    - '&7Come back every day to'
+    - '&7receive even better rewards!'
+    - ''
+    - '&e&lReward:'
+    - '&f- $250000'
+    received_item: EMERALD_BLOCK;%amount%;0
+    received_name: '&aReward #%amount%'
+    received_glow: false
+    received_lore:
+    - '&7Keep up the streak to receive'
+    - '&7even better rewards!'
+    - ''
+    - '&a&lCompleted!'
+    pending_item: GOLD_BLOCK;%amount%;0
+    pending_name: '&eReward #%amount%'
+    pending_glow: true
+    pending_lore:
+    - '&7Come back tomorrow to receive'
+    - '&7this reward!'
+    - ''
+    - '&e&lReward:'
+    - '&f- $250000'
+    actions:
+    - '[Message] &aYou have received a daily bonus of $250000!'
+    - '[VaultGive] 250000'
+    permission_actions:
+    - '[Message] &aYou have received a daily bonus of $500000!'
+    - '[VaultGive] 500000'

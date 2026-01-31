@@ -1,0 +1,130 @@
+Name: TheSky
+MaxPlayersPerTeam: 3
+Teams: 4
+MinPlayers: 2
+Countdown: 60
+Generators: 24
+Lobby: -96.57657275634642;128.0;238.84003472245595;90.0;-341.3206;TheSky
+Center: 0.673587868791059;116.0;0.0749999880790711;79.11262;-355.58527;TheSky
+Time: 6000
+GameCountdown: 10
+FullCountdown: 5
+OldMode: false
+Team:
+  '1':
+    Spawn: -72.22025178697217;130.3595208070532;0.5171526408464437;89.85;-351.91504;TheSky
+    Villager: -76.48342961824758;113.0;-3.604298158826138;0.468568;-1.6421509;TheSky
+    Egg: -73.54065564624804;114.0;0.5512416183220591;27.749975;-200.4873;TheSky
+    Respawn: -68.51073749459904;113.0;0.44324213533493706;7.4999933;-275.11438;TheSky
+  '2':
+    Spawn: 0.39741968738926425;128.63636288614433;-72.73705190335797;89.55002;-180.23987;TheSky
+    Villager: 4.662378093123245;113.0;-74.54582233431515;-1.7999833;-270.0896;TheSky
+    Egg: 0.5235202742805697;114.0;-74.64169617720846;16.949974;-357.98853;TheSky
+    Respawn: 0.4282297768364506;113.0;-68.29000212865304;5.8500094;-180.83972;TheSky
+  '3':
+    Spawn: 72.23669406883211;129.64870362714646;0.7942750117558361;88.19998;269.99002;TheSky
+    Villager: 76.50098071911327;113.0;4.486574819232083;3.8999865;180.29004;TheSky
+    Egg: 74.65538201736739;114.0;0.3709209130665338;11.70001;89.25903;TheSky
+    Respawn: 69.5690091129571;113.0;0.47643691618474643;8.699989;-91.64098;TheSky
+  '4':
+    Spawn: 0.45763638507963195;130.52302979662855;72.68883735828996;88.64999;-1.2147217;TheSky
+    Villager: -3.491110350937277;113.0;76.4049995364157;-1.0499974;-90.46362;TheSky
+    Egg: 0.5569860267477056;114.0;75.57544976663877;18.178816;-180.76526;TheSky
+    Respawn: 0.4565119064940795;113.0;69.35145055492727;4.0788713;-0.0146484375;TheSky
+Generator:
+  '1':
+    Type: iron
+    Loc: 73.0;114.0;-5.0;0.0;0.0;TheSky
+    DefLevel: 1
+  '2':
+    Type: iron
+    Loc: 73.0;114.0;5.0;0.0;0.0;TheSky
+    DefLevel: 0
+  '3':
+    Type: diamond
+    Loc: -2.0;114.0;-81.0;0.0;0.0;TheSky
+    DefLevel: 0
+  '4':
+    Type: gold
+    Loc: 2.0;114.0;-81.0;0.0;0.0;TheSky
+    DefLevel: 1
+  '5':
+    Type: diamond
+    Loc: 2.0;114.0;81.0;0.0;0.0;TheSky
+    DefLevel: 0
+  '6':
+    Type: gold
+    Loc: -2.0;114.0;81.0;0.0;0.0;TheSky
+    DefLevel: 1
+  '7':
+    Type: iron
+    Loc: -74.0;114.0;5.0;0.0;0.0;TheSky
+    DefLevel: 0
+  '8':
+    Type: iron
+    Loc: -74.0;114.0;-5.0;0.0;0.0;TheSky
+    DefLevel: 1
+  '9':
+    Type: iron
+    Loc: -5.0;114.0;-73.0;0.0;0.0;TheSky
+    DefLevel: 1
+  '10':
+    Type: iron
+    Loc: 5.0;114.0;-73.0;0.0;0.0;TheSky
+    DefLevel: 0
+  '11':
+    Type: iron
+    Loc: -5.0;114.0;73.0;0.0;0.0;TheSky
+    DefLevel: 1
+  '12':
+    Type: iron
+    Loc: 5.0;114.0;73.0;0.0;0.0;TheSky
+    DefLevel: 0
+  '13':
+    Type: iron
+    Loc: 0.0;114.0;-1.0;0.0;0.0;TheSky
+    DefLevel: 3
+  '14':
+    Type: iron
+    Loc: 0.0;114.0;1.0;0.0;0.0;TheSky
+    DefLevel: 3
+  '15':
+    Type: diamond
+    Loc: -1.0;114.0;0.0;0.0;0.0;TheSky
+    DefLevel: 2
+  '16':
+    Type: diamond
+    Loc: 1.0;114.0;0.0;0.0;0.0;TheSky
+    DefLevel: 2
+  '17':
+    Type: diamond
+    Loc: -81.0;114.0;2.0;0.0;0.0;TheSky
+    DefLevel: 0
+  '18':
+    Type: gold
+    Loc: -81.0;114.0;-2.0;0.0;0.0;TheSky
+    DefLevel: 1
+  '19':
+    Type: gold
+    Loc: 81.0;114.0;2.0;0.0;0.0;TheSky
+    DefLevel: 1
+  '20':
+    Type: diamond
+    Loc: 81.0;114.0;-2.0;0.0;0.0;TheSky
+    DefLevel: 0
+  '21':
+    Type: gold
+    Loc: 6.0;113.0;6.0;0.0;0.0;TheSky
+    DefLevel: 2
+  '22':
+    Type: gold
+    Loc: -6.0;113.0;-6.0;0.0;0.0;TheSky
+    DefLevel: 2
+  '23':
+    Type: diamond
+    Loc: 6.0;113.0;-6.0;0.0;0.0;TheSky
+    DefLevel: 2
+  '24':
+    Type: diamond
+    Loc: -6.0;113.0;6.0;0.0;0.0;TheSky
+    DefLevel: 2

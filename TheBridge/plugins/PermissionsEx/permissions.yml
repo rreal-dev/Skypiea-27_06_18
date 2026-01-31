@@ -1,0 +1,81 @@
+groups:
+  USER:
+    options:
+      default: 'true'
+      prefix: '&8USER &7'
+    permissions:
+    - essentials.msg
+    worlds:
+      world:
+        permissions:
+        - ultracosmetics.openmenu
+        - ultracosmetics.command.menu
+        - ultracosmetics.gadgets.*
+        - ultracosmetics.pets.*
+        - ultracosmetics.suits.*
+        - ultracosmetics.emotes.*
+        inheritance:
+        - USER
+    inheritance: []
+  VIP:
+    options:
+      default: 'false'
+      prefix: '&3&lVIP &7'
+    permissions:
+    - essentials.msg.color
+    - essentials.nick
+    - ultracosmetics.mounts.*
+    - ultracosmetics.hats.*
+    - ultracosmetics.particleeffects.*
+    worlds:
+      skypvp:
+        permissions:
+        - essentials.kit.Recruit
+        - essentials.kits.Recruit
+        inheritance:
+        - USER
+    inheritance:
+    - USER
+  MOD:
+    options:
+      default: 'false'
+      prefix: '&6&lMOD &7'
+    permissions:
+    - server.staff
+    - essentials.ban
+    - essentials.tempban
+    - essentials.mute
+    - essentials.tempute
+    - essentials.kick
+    - essentials.banip
+    - essentials.vanish
+    inheritance:
+    - USER
+  ADMIN:
+    options:
+      default: 'false'
+      prefix: '&9ADMIN &7'
+    permissions:
+    - server.staff
+    - essentials.ban
+    - essentials.tempban
+    - essentials.mute
+    - essentials.tempute
+    - essentials.kick
+    - essentials.banip
+    - essentials.vanish
+    inheritance:
+    - USER
+  Owner:
+    options:
+      default: 'false'
+      prefix: '&4OWNER &7'
+    permissions:
+    - '*'
+    inheritance:
+    - USER
+schema-version: 2
+users:
+  8d77f1fa-7ce7-3e3e-a037-6a0e7b2a7903:
+    options:
+      name: vatikin

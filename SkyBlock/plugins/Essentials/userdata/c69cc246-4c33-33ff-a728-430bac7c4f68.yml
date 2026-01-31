@@ -1,0 +1,23 @@
+geolocation: Spain
+lastAccountName: ElTuerkas_OL
+timestamps:
+  login: 1529111316190
+  lastteleport: 1529111320754
+  logout: 1529111635804
+  kits:
+    vip: 1529111420535
+ipAddress: 79.155.228.123
+lastlocation:
+  world: pvp
+  x: -0.8919089584141945
+  y: 183.0
+  z: 3.9221970011389358
+  yaw: -223.91064
+  pitch: 14.289275
+logoutlocation:
+  world: Lobby
+  x: 118.45693499014669
+  y: 136.0
+  z: 13.145107749911803
+  yaw: 2.9632206
+  pitch: 14.999982

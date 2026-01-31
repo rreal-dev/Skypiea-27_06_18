@@ -1,0 +1,15 @@
+signs:
+  PvP,989,18,4:
+    redstone: false
+    owner: xX_AlezSwagYT_Xx
+    text:
+    - /rewards
+    active: true
+    cooldowns: {}
+  PvP,975,18,4:
+    redstone: false
+    owner: xX_AlezSwagYT_Xx
+    text:
+    - /rewards
+    active: true
+    cooldowns: {}

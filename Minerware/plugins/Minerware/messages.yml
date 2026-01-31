@@ -1,0 +1,222 @@
+avoid-hot-potato-lost:
+- "&c&l\xa1Has perdido el juego!"
+- ' '
+- '&b&l&m--------------'
+- "&e\xa1Evite las papas calientes!"
+- "&cPerdiste porque ten\xedas la papa en tu inventario."
+- '&b&l&m--------------'
+avoid-hot-potato-success:
+- "&c&l\xa1Has obtenido la victoria!"
+- ' '
+- '&b&l&m--------------'
+- "&e\xa1Evite las papas calientes!"
+- '&aNo tienes la papa en tu inventario.'
+- '&b&l&m--------------'
+kockback-everyone-lost:
+- "&c&l\xa1Has perdido el juego!"
+- ' '
+- '&b&l&m--------------'
+- "&e\xa1Empuja a todo los jugadores!"
+- "&aTe ca\xedste de la pizarra."
+- '&b&l&m--------------'
+kockback-everyone-success:
+- "&c&l\xa1Has obtenido la victoria!"
+- ' '
+- '&b&l&m--------------'
+- "&e\xa1Empuja a todo los jugadores!"
+- "&cNo te ca\xedste de la pizarra."
+- '&b&l&m--------------'
+keep-moving-lost:
+- "&c&l\xa1Has perdido el juego!"
+- ' '
+- '&b&l&m--------------'
+- "&e\xa1Sigue moviendote!"
+- '&cTe has dejado de mover.'
+- '&b&l&m--------------'
+keep-moving-success:
+- "&c&l\xa1Has obtenido la victoria!"
+- ' '
+- '&b&l&m--------------'
+- "&e\xa1Sigue moviendote!"
+- '&aTu eres un Usain Bolt.'
+- '&b&l&m--------------'
+hatch-eggs-lost:
+- "&c&l\xa1Has perdido el juego!"
+- ' '
+- '&b&l&m--------------'
+- "&e\xa1Huevos de escotillas!"
+- "&cTu no eclosion\xf3 suficientes huevos."
+- '&b&l&m--------------'
+hatch-eggs-success:
+- "&c&l\xa1Has obtenido la victoria!"
+- ' '
+- '&b&l&m--------------'
+- "&e\xa1Huevos de escotillas!"
+- "&e\xa1&c<player> &eincub\xf3 &6<amount> &ehuevos."
+- '&aEchas huevos suficientes'
+- '&b&l&m--------------'
+jump-in-void-lost:
+- "&c&l\xa1Has perdido el juego!"
+- ' '
+- '&b&l&m--------------'
+- "&e\xa1Saltar en vac\xedo!"
+- "&cNo ca\xedste en el vac\xedo."
+- '&b&l&m--------------'
+jump-in-void-success:
+- "&c&l\xa1Has obtenido la victoria!"
+- ' '
+- '&b&l&m--------------'
+- "&e\xa1Saltar en vac\xedo!"
+- "&aHas caido al vac\xedo."
+- '&b&l&m--------------'
+build-craftingtable-lost:
+- "&c&l\xa1Has perdido el juego!"
+- ' '
+- '&b&l&m--------------'
+- "&e\xa1Construir mesa de crafteo!"
+- "&cHas construido la elaboraci\xf3n."
+- '&b&l&m--------------'
+build-craftingtable-success:
+- "&c&l\xa1Has obtenido la victoria!"
+- ' '
+- '&b&l&m--------------'
+- "&e\xa1Construir mesa de crafteo!"
+- "&cHas construido la elaboraci\xf3n."
+- '&b&l&m--------------'
+ride-cow-lost:
+- "&c&l\xa1Has perdido el juego!"
+- ' '
+- '&b&l&m--------------'
+- "&e\xa1Montar en una vaca!"
+- '&cNo montaste en una vaca.'
+- '&b&l&m--------------'
+ride-cow-success:
+- "&c&l\xa1Has obtenido la victoria!"
+- ' '
+- '&b&l&m--------------'
+- "&e\xa1Montar en una vaca!"
+- '&aMontaste en una vaca.'
+- '&b&l&m--------------'
+avoid-tnt-lost:
+- "&c&l\xa1Has perdido el juego!"
+- ' '
+- '&b&l&m--------------'
+- "&e\xa1Evite las Explosiones TNT!"
+- '&cTu has conseguido soplado lejos por TNT.'
+- '&b&l&m--------------'
+avoid-tnt-success:
+- "&c&l\xa1Has obtenido la victoria!"
+- ' '
+- '&b&l&m--------------'
+- "&e\xa1Evite las Explosiones TNT!"
+- "&aSobreviviste a los ca\xf1ones TNT."
+- '&b&l&m--------------'
+milk-cow-lost:
+- "&c&l\xa1Has perdido el juego!"
+- ' '
+- '&b&l&m--------------'
+- "&e\xa1Vaca lechera!"
+- '&cNo la leche de la vaca.'
+- '&b&l&m--------------'
+milk-cow-success:
+- "&c&l\xa1Has obtenido la victoria!"
+- ' '
+- '&b&l&m--------------'
+- "&e\xa1Vaca lechera!"
+- "&cHas ganado orde\xf1ado la vaca."
+- '&b&l&m--------------'
+get-on-a-platform-lost:
+- "&c&l\xa1Has perdido el juego!"
+- ' '
+- '&b&l&m--------------'
+- "&e\xa1Obtener en una plataforma!"
+- "&cEso fue demasiado r\xe1pido para ti."
+- '&b&l&m--------------'
+get-on-a-platform-success:
+- "&c&l\xa1Has obtenido la victoria!"
+- ' '
+- '&b&l&m--------------'
+- "&e\xa1Obtener en una plataforma!"
+- "&c\xa1Fuiste r\xe1pido!"
+- '&b&l&m--------------'
+pvp-lost:
+- "&c&l\xa1Has perdido el juego!"
+- ' '
+- '&b&l&m--------------'
+- "&e\xa1PvP!"
+- "&cHas perdido est\xe1 ronda."
+- '&b&l&m--------------'
+pvp-success:
+- "&c&l\xa1Has obtenido la victoria!"
+- ' '
+- '&b&l&m--------------'
+- "&e\xa1PvP!"
+- '&cSobreviviste en el infierno.'
+- '&b&l&m--------------'
+build-a-snowman-lost:
+- "&c&l\xa1Has perdido el juego!"
+- ' '
+- '&b&l&m--------------'
+- "&e\xa1Construir un mu\xf1eco de nieve!"
+- "&cHas perdido est\xe1 ronda."
+- '&b&l&m--------------'
+build-a-snowman-success:
+- "&c&l\xa1Has obtenido la victoria!"
+- ' '
+- '&b&l&m--------------'
+- "&e\xa1Construir un mu\xf1eco de nieve!"
+- '&cHas ganado esta ronda.'
+- '&b&l&m--------------'
+stay-sneak-lost:
+- "&c&l\xa1Has perdido el juego!"
+- ' '
+- '&b&l&m--------------'
+- "&e\xa1Qu\xe9date a hurtadillas!"
+- '&cHas dejado de escabullirte.'
+- '&b&l&m--------------'
+stay-sneak-success:
+- "&c&l\xa1Has obtenido la victoria!"
+- ' '
+- '&b&l&m--------------'
+- "&e\xa1Qu\xe9date a hurtadillas!"
+- '&aEres realmente un ninja.'
+- '&b&l&m--------------'
+eat-cake-lost:
+- "&c&l\xa1Has perdido el juego!"
+- ' '
+- '&b&l&m--------------'
+- "&e\xa1Come las tortas!"
+- '&aNo comiste el pastel.'
+- '&b&l&m--------------'
+eat-cake-success:
+- "&c&l\xa1Has obtenido la victoria!"
+- ' '
+- '&b&l&m--------------'
+- "&e\xa1Come las tortas!"
+- '&aTe comiste el pastel.'
+- '&b&l&m--------------'
+craft-item-lost:
+- "&c&l\xa1Has perdido el juego!"
+- ' '
+- '&b&l&m--------------'
+- "&e\xa1Craftear item!"
+- '&aNo has elaborado el elemento correcto.'
+- '&b&l&m--------------'
+craft-item-success:
+- "&c&l\xa1Has obtenido la victoria!"
+- ' '
+- '&b&l&m--------------'
+- "&e\xa1Craftear item!"
+- '&aHa creado el elemento correcto.'
+- '&b&l&m--------------'
+top:
+- '&8&l&m------------------------------------'
+- '&a&l        TOP 3 LOS MEJORES'
+- ''
+- '&b   1st &9<topOneName> &7- &b<topOnePoints> &7- &3(puntos)'
+- '&b   2st &9<topTwoName> &7- &b<topTwoPoints> &7- &3(puntos)'
+- '&b   3st &9<topThreeName> &7- &b<topThreePoints> &7- &3(puntos)'
+- ''
+- '&c    Juego. &lTERMINADO! &eGracias por jugar!'
+- ''
+- '&8&l&m------------------------------------'

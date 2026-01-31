@@ -1,0 +1,20 @@
+lastAccountName: FuriousStefan
+timestamps:
+  login: 1488626124842
+  logout: 1488626316002
+  lastteleport: 1488626225534
+ipAddress: 127.0.0.1
+lastlocation:
+  world: LobbyLI
+  x: -15.987494117216904
+  y: 12.0
+  z: -2.5238006655269647
+  yaw: -108.000015
+  pitch: -22.800009
+logoutlocation:
+  world: LobbyLI
+  x: 10.29404425092056
+  y: 12.0
+  z: -5.688477093177207
+  yaw: -275.2503
+  pitch: -6.900011

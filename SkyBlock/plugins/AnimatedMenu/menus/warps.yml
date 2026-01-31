@@ -1,0 +1,479 @@
+﻿Menu-Name:
+  1: '&e&kii&6&lZonas&e&kii'
+  2: '&6&kii&e&lZonas&6&kii'
+Menu-Type: 'Chest'
+Rows: 5
+Command: 'warps'
+Open-Sound: mob.guardian.curse
+Open-Sound-Pitch: 1
+Items:
+  lobby:
+    Slot: 14
+    Material:
+      1: 399
+    Frame-Delay: 20
+    Name: '&6&kiii&3&l\u2666Lobby principal\u2666&6&kii'
+    Lore:
+      1: 
+      - '&e&l- &e&nNuestro vestibulo de entrada'
+      2: 
+      - '&6&l- &6&nNuestro vestibulo de entrada'
+    Commands:
+      lobby:
+        Click-Type: left
+        Shift-Click: false
+        Commands:
+        - 'spawn'
+  mercado:
+    Slot: 22
+    Material: 266
+    Frame-Delay: 20
+    Name: '&f&kiii&b&l&n\u26a1Mercado\u26a1&f&kii'
+    Lore:
+      1: 
+      - '&6&l- &a&nTienda de bloques y articulos de skyblock'
+      - '&6&l- &b&nCompra bloques para construir un refugio'
+      2: 
+      - '&6&l- &b&nTienda de bloques y articulos de skyblock'
+      - '&6&l- &a&nCompra bloques para construir un refugio'
+    Commands:
+      mercado:
+        Click-Type: left
+        Shift-Click: false
+        Commands:
+        - 'warp mercado'
+  skyblock:
+    Slot: 23
+    Material:
+      1: 2
+    Frame-Delay: 20
+    Name: '&6&kiii&a&l&n\u2b27Skyblock\u2b27&6&kii'
+    Lore:
+      1: 
+      - '&a&l- &a&nHub de skyblock'
+      - '&a&l- &a&kii&e&nInfo tiendas y mas!&a&kii'
+      2: 
+      - '&a&l- &a&nHub de skyblock'
+      - '&e&l- &a&kii&aInfo tiendas y mas!&a&kii'
+    Commands:
+      skyblock:
+        Click-Type: left
+        Shift-Click: false
+        Commands:
+        - 'warp skyblock'
+  Tutorial:
+    Slot: 24
+    Material:
+      1: 386
+    Frame-Delay: 20
+    Name: '&d&kiii&b&l&n\u2691Tutorial\u2691&d&kii'
+    Lore:
+      1: 
+      - '&d&l- &bAprende comandos del servidor'
+      2: 
+      - '&b&l- &dAprende comandos del servidor'
+    Commands:
+      tutorial:
+        Click-Type: left
+        Shift-Click: false
+        Commands:
+        - 'warp tutorial'
+  end:
+    Slot: 32
+    Material:
+      1: 341
+    Frame-Delay: 20
+    Name: '&5&l&kiii&d&lEnd&5&l&kiii'
+    Lore:
+      1: 
+      - '&0&l- &5&lExplora el mundo del fin'
+      - '&5&l- &c&lSolo &a■&3&ki&a&lVip&3&ki&a■'
+      2: 
+      - '&0&l- &5&lExplora el mundo del fin'
+      - '&5&l- &c&lSolo &6⚡&e&kii&6&lElite&e&kii&6⚡'
+      3: 
+      - '&0&l- &5&lExplora el mundo del fin'
+      - '&5&l- &c&lSolo &b&l⚓&3&kii&b&lUltimate&3&kii&b&l⚓'
+      4: 
+      - '&0&l- &5&lExplora el mundo del fin'
+      - '&5&l- &c&lSolo &f&l☪&0&kO&7&lMega&0&kO&f&l☪'
+    Commands:
+      end:
+        Click-Type: left
+        Shift-Click: false
+        Commands:
+        - 'warp end'
+  pvp:
+    Slot: 33
+    Material:
+      1: 276
+    Frame-Delay: 20
+    Name: '&8&l&kiii&c&l&n\u2622Pvp\u2622✡&8&l&kii'
+    Lore:
+      1: 
+      - '&c&l- &cTodos vs todos'
+      2: 
+      - '&c&l- &cPierdes tus cosas si mueres :c'
+    Commands:
+      pvp:
+        Click-Type: left
+        Shift-Click: false
+        Commands:
+        - 'warp pvp'
+  home:
+    Slot: 37
+    Material: 409
+    Name: '&9&kii&B&lMenu Skyblock&9&kii'
+    Lore:
+      1:
+      - '&b\u25c0 Regresa al menu principal'
+      2:
+      - '&3\u25c0 Regresa al menu principal'
+    Commands:
+      home:
+        Click-Type: left
+        Shift-Click: false
+        Commands:
+        - 'menu: menu'
+  slot1:
+    Slot: 1
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:7
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot2:
+    Slot: 2
+    Material:
+      1: stained_glass_pane:1:7
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot3:
+    Slot: 3
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:7
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot4:
+    Slot: 4
+    Material:
+      1: stained_glass_pane:1:7
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot5:
+    Slot: 5
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:7
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot6:
+    Slot: 6
+    Material:
+      1: stained_glass_pane:1:7
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot7:
+    Slot: 7
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:7
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot8:
+    Slot: 8
+    Material:
+      1: stained_glass_pane:1:7
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot9:
+    Slot: 9
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:7
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot10:
+    Slot: 10
+    Material:
+      1: stained_glass_pane:1:7
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot11:
+    Slot: 11
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:7
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot12:
+    Slot: 12
+    Material:
+      1: stained_glass_pane:1:7
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot13:
+    Slot: 13
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:7
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot15:
+    Slot: 15
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:7
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot16:
+    Slot: 16
+    Material:
+      1: stained_glass_pane:1:7
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot17:
+    Slot: 17
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:7
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot18:
+    Slot: 18
+    Material:
+      1: stained_glass_pane:1:7
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot19:
+    Slot: 19
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:7
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot20:
+    Slot: 20
+    Material:
+      1: stained_glass_pane:1:7
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot21:
+    Slot: 21
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:7
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot25:
+    Slot: 25
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:7
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot26:
+    Slot: 26
+    Material:
+      1: stained_glass_pane:1:7
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot27:
+    Slot: 27
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:7
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot28:
+    Slot: 28
+    Material:
+      1: stained_glass_pane:1:7
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot29:
+    Slot: 29
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:7
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot30:
+    Slot: 30
+    Material:
+      1: stained_glass_pane:1:7
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot31:
+    Slot: 31
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:7
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot34:
+    Slot: 34
+    Material:
+      1: stained_glass_pane:1:7
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot35:
+    Slot: 35
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:7
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot36:
+    Slot: 36
+    Material:
+      1: stained_glass_pane:1:7
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot38:
+    Slot: 38
+    Material:
+      1: stained_glass_pane:1:7
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot39:
+    Slot: 39
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:7
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot40:
+    Slot: 40
+    Material:
+      1: stained_glass_pane:1:7
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot41:
+    Slot: 41
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:7
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot42:
+    Slot: 42
+    Material:
+      1: stained_glass_pane:1:7
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot43:
+    Slot: 43
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:7
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot44:
+    Slot: 44
+    Material:
+      1: stained_glass_pane:1:7
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot45:
+    Slot: 45
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:7
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''

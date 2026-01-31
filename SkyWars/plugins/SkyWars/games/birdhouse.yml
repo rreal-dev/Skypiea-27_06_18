@@ -1,0 +1,28 @@
+name: birdhouse
+min_players: 2
+max_players: 16
+spectator_spawn: birdhouse,39002.5,63.1297801733392,27.5,0,-269.31516
+spawnpoints:
+- birdhouse,38944.5,47.0,27.5,0,-91.86325
+- birdhouse,38949.5,47.0,53.5,0,-108.00717
+- birdhouse,38958.5,47.0,67.5,0,-138.754
+- birdhouse,38977.5,47.0,81.5,0,-162.21918
+- birdhouse,39003.5,47.0,86.5,0,-178.08696
+- birdhouse,39029.5,47.0,81.5,0,-200.0718
+- birdhouse,39048.5,47.0,67.5,0,-220.88394
+- birdhouse,39057.5,47.0,53.5,0,-254.64323
+- birdhouse,39062.5,47.0,27.5,0,-282.8603
+- birdhouse,39057.5,47.0,1.5,0,-304.3622
+- birdhouse,39048.5,47.0,-12.5,0,33.943375
+- birdhouse,39029.5,47.0,-26.5,0,27.136362
+- birdhouse,39003.5,47.0,-31.5,0,6.094351
+- birdhouse,38977.5,47.0,-26.5,0,-32.655205
+- birdhouse,38958.5,47.0,-12.5,0,-39.2093
+- birdhouse,38949.5,47.0,1.5,0,-83.179115
+countdown:
+  starting: 30
+  starting_message: 90,60,30,10,9,8,7,6,5,4,3,2,1
+  starting_full: 10
+  end: 10
+options:
+  abilities: true

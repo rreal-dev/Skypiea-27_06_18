@@ -1,0 +1,85 @@
+############################################
+# +---------------------------------------+#
+# |         Config Revision 16            |#
+# +---------------------------------------+#
+############################################
+
+VOTE:
+    type: ROULETTEKEYCRATE
+    displayName: '&bVote Crate'
+    displayItem: 'chest 1 %cratename%'
+    preview:
+        enabled: true
+        rows: 4
+    buy:
+        enabled: false
+        cost: 0
+    message:
+        onOpen: '%prefix%You have opened &eVote Crate&7.'
+        broadcast: ''
+    key:
+        item: 'TRIPWIRE_HOOK'
+        enchantment: '300:1'
+        name: '&eVOTE key.'
+    effect:
+        onOpenEffects: 'firework, BAT_TAKEOFF'
+        dormantEffects: 'happyVillager'
+        dormantRoulette: 'WOOD_CLICK'
+        onRouletteEnd: 'BAT_TAKEOFF'
+    reward:
+        minimumRewards: 1
+        maximumRewards: 1
+        rewards:
+            - 'cmd:(/give %player% 322:1 128), chance:(8), display:(322:1 128 &a128_Golden_Apples! &b%chance%)'
+            - 'cmd:(/give %player% 322:1 64), chance:(8), display:(322:1 64 &a64_Golden_Apples! &b%chance%)'
+            - 'cmd:(/give %player% 322:1 16), chance:(8), display:(322:1 16 &a16_Golden_Apples! &b%chance%)'
+            - 'cmd:(/give %player% 322:1 32), chance:(8), display:(322:1 32 &a32_Golden_Apples! &b%chance%)'
+            - 'cmd:(/give %player% 306 1), chance:(10), display:(306 1 &b%chance%)'
+            - 'cmd:(/give %player% 307 1), chance:(10), display:(307 1 &b%chance%)'
+            - 'cmd:(/give %player% 308 1), chance:(10), display:(308 1 &b%chance%)'
+            - 'cmd:(/give %player% 309 1), chance:(10), display:(309 1 &b%chance%)'
+            - 'cmd:(/give %player% 310 1), chance:(7), display:(310 1 &b%chance%)'
+            - 'cmd:(/give %player% 311 1), chance:(7), display:(311 1 &b%chance%)'
+            - 'cmd:(/give %player% 312 1), chance:(7), display:(312 1 &b%chance%)'
+            - 'cmd:(/give %player% 313 1), chance:(7), display:(313 1 &b%chance%)'
+            - 'cmd:(/give %player% 267 1), chance:(10), display:(267 1 &b%chance%)'
+            - 'cmd:(/give %player% 276 1), chance:(12), display:(276 1 &b%chance%)'
+            - 'cmd:(/give %player% 175 64), chance:(20), display:(175 64 &b%chance%)'
+            - 'cmd:(/give %player% 175 128), chance:(20), display:(175 64 2Stack &b%chance%)'            
+            - 'cmd:(/eco give %player% 100), chance:(5), display:(paper 10 &b$100 &b%chance%)'
+            - 'cmd:(/eco give %player% 150), chance:(5), display:(paper 15 &b$150 &b%chance%)'
+            - 'cmd:(/give %player% 384 200), chance:(20), display:(384 64 3Stacks &b%chance%)'
+            - 'cmd:(/give %player% 340 64), chance:(15), display:(340 64 &b%chance%)'            
+
+NORMAL:
+    type: ROULETTEKEYCRATE
+    displayName: '&b&lNormal Crate'
+    displayItem: 'chest 1 %cratename%'
+    preview:
+        enabled: true
+        rows: 4
+    buy:
+        enabled: false
+        cost: 0
+    message:
+        onOpen: '%prefix%You have opened &eNormal Crate&7.'
+        broadcast: ''
+    key:
+        item: 'TRIPWIRE_HOOK'
+        enchantment: '300:1'
+        name: '&eNormal key.'
+    effect:
+        onOpenEffects: 'firework, BAT_TAKEOFF'
+        dormantEffects: 'happyVillager'
+        dormantRoulette: 'WOOD_CLICK'
+        onRouletteEnd: 'BAT_TAKEOFF'
+    reward:
+        minimumRewards: 1
+        maximumRewards: 1
+        rewards:
+            - 'cmd:(/eco give %player% 1500), chance:(5), display:(paper 15 &b$1500 &b%chance%)'
+            - 'cmd:(/eco give %player% 5000), chance:(5), display:(paper 5 &b$15000 &b%chance%)' 
+            - 'cmd:(/eco give %player% 3000), chance:(5), display:(paper 3 &b$3000 &b%chance%)' 
+            - 'cmd:(/eco give %player% 2000), chance:(5), display:(paper 2 &b$2000 &b%chance%)' 
+            - 'cmd:(/eco give %player% 7000), chance:(5), display:(paper 7 &b$7000 &b%chance%)' 
+            - 'cmd:(/eco give %player% 15000), chance:(3), display:(paper 15 &b$15000 &b%chance%)'          

@@ -1,0 +1,16 @@
+Players:
+  b5ccebaa-0623-4370-af73-0ec985dfa3b0:
+    Name: sgtcazeyt
+    Prefix: '&b'
+    Suffix: '&c'
+    SortPriority: -1
+  3716427e-76ac-4df4-a50a-706618a70f0c:
+    Name: Cory
+    Prefix: '&b'
+    Suffix: '&c'
+    SortPriority: 3
+  3d37de07-713b-3e6e-9c81-7deb57b2c40c:
+    Name: Kurama92
+    Prefix: '&7[&e2&7] &7'
+    Suffix: ''
+    SortPriority: -1

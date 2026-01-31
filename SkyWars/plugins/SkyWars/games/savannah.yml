@@ -1,0 +1,24 @@
+name: savannah
+min_players: 2
+max_players: 12
+spawnpoints:
+- savannah,958.5,22.0,75.5,0,16.588802
+- savannah,971.5,23.0,66.5,0,-50.3808
+- savannah,999.5,24.0,60.5,0,-100.147194
+- savannah,1018.5,23.0,63.5,0,-68.812805
+- savannah,1030.5,23.0,78.5,0,-48.53761
+- savannah,1041.5,23.0,103.5,0,156.672
+- savannah,1039.5,23.0,124.5,0,179.40488
+- savannah,1020.5,23.0,140.5,0,80.48649
+- savannah,999.5,24.0,152.5,0,116.736084
+- savannah,973.5,23.0,135.5,0,127.1809
+- savannah,957.5,24.0,127.5,0,183.09134
+- savannah,954.5,23.0,104.5,0,177.56177
+spectator_spawn: savannah,997.5,23.624410205783967,103.5,0,266.03564
+countdown:
+  starting: 30
+  starting_message: 90,60,30,10,9,8,7,6,5,4,3,2,1
+  starting_full: 10
+  end: 10
+options:
+  abilities: true

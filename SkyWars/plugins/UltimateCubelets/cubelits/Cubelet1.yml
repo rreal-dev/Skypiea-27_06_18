@@ -1,0 +1,15 @@
+tiers:
+  '1':
+    name: "Mantenimiento"
+    color: "&c"
+    chance: 45
+rewards:
+  Mantenimiento:
+    display:
+      item: barrier
+      name: "Mantenimiento"
+      enchanted: false
+    general:
+      tier: 1
+      commands:
+      - "msg %player_name &cEn Mantenimiento..."

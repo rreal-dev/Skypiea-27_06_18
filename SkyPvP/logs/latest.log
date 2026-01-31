@@ -1,0 +1,213 @@
+[19:36:59] [Server thread/INFO]: Starting minecraft server version 1.8.8
+[19:36:59] [Server thread/INFO]: Loading properties
+[19:36:59] [Server thread/INFO]: Default game type: SURVIVAL
+[19:36:59] [Server thread/INFO]: This server is running CraftBukkit version git-Spigot-db6de12-18fbb24 (MC: 1.8.8) (Implementing API version 1.8.8-R0.1-SNAPSHOT)
+[19:36:59] [Server thread/INFO]: Debug logging is disabled
+[19:36:59] [Server thread/INFO]: Using 4 threads for Netty based IO
+[19:37:00] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[19:37:00] [Server thread/INFO]: Generating keypair
+[19:37:00] [Server thread/INFO]: Starting Minecraft server on 192.168.1.40:25578
+[19:37:00] [Server thread/INFO]: Using default channel type
+[19:37:02] [Server thread/INFO]: Set PluginClassLoader as parallel capable
+[19:37:03] [Server thread/INFO]: [WorldEdit] Loading WorldEdit v6.1.7-SNAPSHOT;3662-a8d04c2
+[19:37:03] [Server thread/INFO]: [Skript] Loading Skript v2.2-dev27
+[19:37:03] [Server thread/INFO]: [Essentials] Loading Essentials vTeamCity
+[19:37:03] [Server thread/INFO]: [Blood] Loading Blood v5.0
+[19:37:03] [Server thread/INFO]: [AnimatedFrames] Loading AnimatedFrames v4.5.0-SNAPSHOT
+[19:37:03] [Server thread/INFO]: [SkQuery] Loading SkQuery v3.5.9-Lime
+[19:37:03] [Server thread/INFO]: [NametagEdit] Loading NametagEdit v4.1.0
+[19:37:03] [Server thread/INFO]: [Multiverse-Core] Loading Multiverse-Core v2.5.0-b727
+[19:37:03] [Server thread/INFO]: [WorldGuard] Loading WorldGuard v6.1.3-SNAPSHOT;c904242
+[19:37:03] [Server thread/INFO]: [SkinsRestorer] Loading SkinsRestorer v13.3
+[19:37:03] [Server thread/INFO]: [EssentialsChat] Loading EssentialsChat vTeamCity
+[19:37:03] [Server thread/INFO]: [PermissionsEx] Loading PermissionsEx v1.23.4
+[19:37:03] [Server thread/WARN]: [PermissionsEx] This server is in offline mode. Unless this server is configured to integrate with a supported proxy (see http://dft.ba/-8ous), UUIDs *may not be stable*!
+[19:37:03] [Server thread/INFO]: [ViaVersion] Loading ViaVersion v1.3.0
+[19:37:03] [Server thread/INFO]: [ViaVersion] ViaVersion 1.3.0 is now loaded, injecting!
+[19:37:04] [Server thread/INFO]: [Vault] Loading Vault v1.5.6-b49
+[19:37:04] [Server thread/INFO]: [BountyHunters] Loading BountyHunters v1.4.4
+[19:37:04] [Server thread/INFO]: [ProtocolLib] Loading ProtocolLib v4.3.0
+[19:37:04] [Server thread/INFO]: [Citizens] Loading Citizens v2.0.16-SNAPSHOT (build 1267)
+[19:37:04] [Server thread/INFO]: [AdvancedAchievements] Loading AdvancedAchievements v5.6.5
+[19:37:04] [Server thread/INFO]: [CrazyAuctions] Loading CrazyAuctions v1.2.4
+[19:37:04] [Server thread/INFO]: [CombatLogX] Loading CombatLogX v5.1.1 Release
+[19:37:04] [Server thread/INFO]: [HolographicDisplays] Loading HolographicDisplays v2.2.6
+[19:37:04] [Server thread/INFO]: [CrateReloaded] Loading CrateReloaded v1.2.8.1
+[19:37:04] [Server thread/INFO]: [HideAndCustomPlugins] Loading HideAndCustomPlugins v1.8
+[19:37:04] [Server thread/INFO]: [Skellett] Loading Skellett v1.9.6b
+[19:37:04] [Server thread/INFO]: [skRayFall] Loading skRayFall v1.9.10
+[19:37:04] [Server thread/INFO]: [TuSKe] Loading TuSKe v1.8.1
+[19:37:04] [Server thread/INFO]: [Vault] Enabling Vault v1.5.6-b49
+[19:37:04] [Server thread/INFO]: [Vault] [Economy] Essentials Economy found: Waiting
+[19:37:04] [Server thread/INFO]: [Vault] [Permission] PermissionsEx found: Waiting
+[19:37:04] [Server thread/INFO]: [Vault] [Permission] SuperPermissions loaded as backup permission system.
+[19:37:04] [Server thread/INFO]: [Vault] [Chat] PermissionsEx found: Waiting
+[19:37:04] [Server thread/INFO]: [Vault] Enabled Version 1.5.6-b49
+[19:37:04] [Server thread/INFO]: [ProtocolLib] Enabling ProtocolLib v4.3.0
+[19:37:04] [Server thread/INFO]: [ProtocolLib] Started structure compiler thread.
+[19:37:04] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[19:37:04] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[19:37:04] [Server thread/WARN]: Whilst this makes it possible to use BungeeCord, unless access to your server is properly restricted, it also opens up the ability for hackers to connect with any username they choose.
+[19:37:04] [Server thread/WARN]: Please see http://www.spigotmc.org/wiki/firewall-guide/ for further information.
+[19:37:04] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[19:37:04] [Server thread/INFO]: **** Beginning UUID conversion, this may take A LONG time ****
+[19:37:04] [Server thread/INFO]: Preparing level "world"
+[19:37:05] [Server thread/INFO]: Preparing start region for level 0 (Seed: 0)
+[19:37:05] [Server thread/INFO]: [WorldEdit] Enabling WorldEdit v6.1.7-SNAPSHOT;3662-a8d04c2
+[19:37:06] [Server thread/INFO]: WEPIF: Using the Bukkit Permissions API.
+[19:37:06] [Server thread/INFO]: [WorldEdit] Using com.sk89q.worldedit.bukkit.adapter.impl.Spigot_v1_8_R3 as the Bukkit adapter
+[19:37:06] [Server thread/INFO]: [Skript] Enabling Skript v2.2-dev27
+[19:37:17] [Server thread/INFO]: [Skript] Loaded a total of 689111 english aliases
+[19:37:17] [Server thread/INFO]: [Skript]  ~ created by & © Peter Güttinger aka Njol ~
+[19:37:17] [Server thread/INFO]: [Essentials] Enabling Essentials vTeamCity
+[19:37:17] [Server thread/INFO]: Bukkit version format changed. Version not checked.
+[19:37:17] [Server thread/INFO]: git-Spigot-db6de12-18fbb24 (MC: 1.8.8)
+[19:37:17] [Server thread/INFO]: 1.8.8-R0.1-SNAPSHOT
+[19:37:17] [Server thread/INFO]: Using locale es_ES
+[19:37:17] [Server thread/INFO]: Using locale es_ES
+[19:37:17] [Server thread/INFO]: [Vault][Economy] Essentials Economy hooked.
+[19:37:17] [Server thread/INFO]: Essentials: Using config file enhanced permissions.
+[19:37:17] [Server thread/INFO]: Permissions listed in as player-commands will be given to all users.
+[19:37:17] [Server thread/INFO]: [Blood] Enabling Blood v5.0
+[19:37:17] [Server thread/INFO]: [Blood] Commands, Configuration and Listeners has been registred!
+[19:37:17] [Server thread/INFO]: [AnimatedFrames] Enabling AnimatedFrames v4.5.0-SNAPSHOT
+[19:37:17] [Server thread/WARN]: [AnimatedFrames] **************************************************
+[19:37:17] [Server thread/WARN]: [AnimatedFrames]   
+[19:37:17] [Server thread/WARN]: [AnimatedFrames]          This plugin depends on MapManager        
+[19:37:17] [Server thread/WARN]: [AnimatedFrames]              https://r.spiget.org/19198            
+[19:37:17] [Server thread/WARN]: [AnimatedFrames]   
+[19:37:17] [Server thread/WARN]: [AnimatedFrames] **************************************************
+[19:37:17] [Server thread/INFO]: [AnimatedFrames] Disabling AnimatedFrames v4.5.0-SNAPSHOT
+[19:37:17] [Server thread/INFO]: [SkQuery] Enabling SkQuery v3.5.9-Lime
+[19:37:17] [Server thread/INFO]: [skQuery] Snooping enabled from com.w00tmast3r.skquery.SkQuery
+[19:37:17] [Server thread/INFO]: [skQuery] Locating classes from SkQuery...
+[19:37:18] [Server thread/INFO]: [skQuery] Finished snooping of SkQuery with 138 classes.
+[19:37:18] [Server thread/INFO]: [skQuery] Beginning to process a total of 138 from SkQuery
+[19:37:18] [Server thread/INFO]: [skQuery] Out of 138 classes, 135 classes were loaded from SkQuery
+[19:37:18] [Server thread/INFO]: [NametagEdit] Enabling NametagEdit v4.1.0
+[19:37:18] [Server thread/INFO]: [NametagEdit] Found PermissionsEx! Hooking in.
+[19:37:18] [Server thread/INFO]: [Multiverse-Core] Enabling Multiverse-Core v2.5.0-b727
+[19:37:19] [Server thread/INFO]: [Multiverse-Core] 1 - World(s) loaded.
+[19:37:19] [Server thread/INFO]: [Multiverse-Core] Version 2.5.0-b727 (API v20) Enabled - By Rigby, fernferret, lithium3141, main-- and dumptruckman
+[19:37:19] [Server thread/INFO]: [WorldGuard] Enabling WorldGuard v6.1.3-SNAPSHOT;c904242
+[19:37:19] [Server thread/INFO]: [WorldGuard] (world) TNT ignition is PERMITTED.
+[19:37:19] [Server thread/INFO]: [WorldGuard] (world) Lighters are PERMITTED.
+[19:37:19] [Server thread/INFO]: [WorldGuard] (world) Lava fire is blocked.
+[19:37:19] [Server thread/INFO]: [WorldGuard] (world) Fire spread is UNRESTRICTED.
+[19:37:19] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world'
+[19:37:19] [Server thread/INFO]: [WorldGuard] Loading region data...
+[19:37:19] [Server thread/INFO]: [SkinsRestorer] Enabling SkinsRestorer v13.3
+[19:37:19] [Server thread/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [0;32;1mDetected Minecraft [0;33;1mv1_8_R3[0;32;1m, using [0;33;1mUniversalSkinFactory[0;32;1m.[m
+[19:37:19] [Server thread/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [0;32;1mDetected [0;33;1mMultiverse-Core[0;32;1m! Using it for dimensions.[m
+[19:37:19] [Server thread/INFO]: [EssentialsChat] Enabling EssentialsChat vTeamCity
+[19:37:19] [Server thread/INFO]: [PermissionsEx] Enabling PermissionsEx v1.23.4
+[19:37:19] [Server thread/INFO]: [PermissionsEx] Initializing file backend
+[19:37:19] [Server thread/INFO]: [PermissionsEx] Permissions file successfully reloaded
+[19:37:19] [Server thread/INFO]: WEPIF: PermissionsEx detected! Using PermissionsEx for permissions.
+[19:37:19] [Server thread/INFO]: [Vault][Permission] PermissionsEx hooked.
+[19:37:19] [Server thread/INFO]: [Vault][Chat] PermissionsEx_Chat hooked.
+[19:37:19] [Server thread/INFO]: Essentials: Using PermissionsEx based permissions.
+[19:37:19] [Server thread/INFO]: [ViaVersion] Enabling ViaVersion v1.3.0
+[19:37:19] [Server thread/INFO]: [BountyHunters] Enabling BountyHunters v1.4.4
+[19:37:19] [Server thread/INFO]: [BountyHunters] [0;30;1mDetected Server Version: v1_8_R3[m
+[19:37:20] [Server thread/INFO]: [Citizens] Enabling Citizens v2.0.16-SNAPSHOT (build 1267)
+[19:37:20] [Server thread/INFO]: [AdvancedAchievements] Enabling AdvancedAchievements v5.6.5
+[19:37:20] [Server thread/INFO]: [AdvancedAchievements] Loading and backing up config.yml file...
+[19:37:20] [Server thread/INFO]: [AdvancedAchievements] Loading and backing up lang.yml file...
+[19:37:20] [Server thread/INFO]: [AdvancedAchievements] Loading and backing up gui.yml file...
+[19:37:20] [Server thread/WARN]: [AdvancedAchievements] Overriding configuration: disabling Breeding category.
+[19:37:20] [Server thread/WARN]: [AdvancedAchievements] The breeding event is not available in your server version, please add Breeding to the DisabledCategories list in config.yml.
+[19:37:20] [Server thread/INFO]: [AdvancedAchievements] Initialising command modules...
+[19:37:20] [Server thread/INFO]: [AdvancedAchievements] Registering event listeners...
+[19:37:21] [Server thread/INFO]: [AdvancedAchievements] Setting up custom tab completers...
+[19:37:21] [Server thread/INFO]: [AdvancedAchievements] Setting up GUIs for the list command...
+[19:37:21] [Server thread/INFO]: [AdvancedAchievements] Initialising database...
+[19:37:21] [Server thread/INFO]: [AdvancedAchievements] Launching scheduled tasks...
+[19:37:21] [Server thread/INFO]: [AdvancedAchievements] Loaded 37 achievements in 37 categories.
+[19:37:21] [Server thread/INFO]: [AdvancedAchievements] 10 disabled categories: [PetMasterReceive, DistanceLlama, DistancePig, Breaks, HoePlowings, Breeding, DistanceGliding, Kills, PetMasterGive, Places]
+[19:37:21] [Server thread/INFO]: [AdvancedAchievements] Registering permissions...
+[19:37:21] [Server thread/INFO]: [AdvancedAchievements] Plugin has finished loading and is ready to run! Took 834ms.
+[19:37:21] [Server thread/INFO]: [CrazyAuctions] Enabling CrazyAuctions v1.2.4
+[19:37:21] [Server thread/INFO]: [CombatLogX] Enabling CombatLogX v5.1.1 Release
+[19:37:21] [Server thread/INFO]: [HolographicDisplays] Enabling HolographicDisplays v2.2.6
+[19:37:22] [Server thread/INFO]: [HolographicDisplays] Found ProtocolLib, using new version.
+[19:37:22] [Server thread/INFO]: [HolographicDisplays] Enabled player relative placeholders with ProtocolLib.
+[19:37:22] [Server thread/INFO]: [CrateReloaded] Enabling CrateReloaded v1.2.8.1
+[19:37:22] [Server thread/INFO]: [CrateReloaded] v1_8_R3
+[19:37:22] [Server thread/INFO]: [HideAndCustomPlugins] Enabling HideAndCustomPlugins v1.8
+[19:37:22] [Server thread/INFO]: [HideAndCustomPlugins] Version: 1.8 Metrics started: http://mcstats.org/plugin/HideAndCustomPlugins
+[19:37:22] [Server thread/INFO]: [HideAndCustomPlugins] Version: 1.8 Successfully reloaded config.yml
+[19:37:22] [Server thread/INFO]: [HideAndCustomPlugins] Version: 1.8 Plugin has been activated successfully.
+[19:37:22] [Server thread/INFO]: [Skellett] Enabling Skellett v1.9.6b
+[19:37:24] [Server thread/INFO]: [0;30;1m[[0;32;1mSkellett[0;30;1m] [0;33;1mRegistered [0;32;1m7 [0;33;1mEffects, [0;32;1m1[0;33;1m Conditions, [0;32;1m6[0;33;1m Expressions and [0;32;1m3[0;33;1m Events[m
+[19:37:24] [Server thread/INFO]: [0;30;1m[[0;32;1mSkellett[0;30;1m] [0;33;1m[0;31;1mFailed to check for an update on spigot[m
+[19:37:24] [Server thread/INFO]: [0;30;1m[[0;32;1mSkellett[0;30;1m] [0;33;1m[0;32;1mHas been enabled![m
+[19:37:24] [Server thread/INFO]: [skRayFall] Enabling skRayFall v1.9.10
+[19:37:24] [Server thread/INFO]: [skRayFall] Yay! You are running skRayFall 1.9.10!
+[19:37:24] [Server thread/INFO]: [skRayFall] Nathan and Lewis <3 you.
+[19:37:24] [Server thread/INFO]: [skRayFall] Cooking Bacon...
+[19:37:24] [Server thread/INFO]: [skRayFall] Getting more bacon for the army of citizens...
+[19:37:24] [Server thread/INFO]: [skRayFall] Got bacon for the EffectLib partical ninjas!
+[19:37:24] [Server thread/INFO]: [skRayFall] No Votifier Found! *Checks oven for finished bacon*
+[19:37:24] [Server thread/INFO]: [skRayFall] Bacon holograms found
+[19:37:24] [Server thread/INFO]: [skRayFall] Client Side bacon holograms enabled
+[19:37:24] [Server thread/INFO]: [skRayFall] Enabling general 1.8 - 1.12 bacon!
+[19:37:24] [Server thread/INFO]: [skRayFall] Getting the extra special 1.8.4 - 1.8.8 bacon!
+[19:37:24] [Server thread/INFO]: [skRayFall] Bacon is ready!
+[19:37:24] [Server thread/INFO]: [TuSKe] Enabling TuSKe v1.8.1
+[19:37:25] [Server thread/INFO]: [TuSKe]  
+[19:37:25] [Server thread/INFO]: [TuSKe]  A special thanks for donators:
+[19:37:25] [Server thread/INFO]: [TuSKe]  @X0Freak - 46$
+[19:37:25] [Server thread/INFO]: [TuSKe]  
+[19:37:25] [Server thread/INFO]: [TuSKe] Loaded 8 events, 12 conditions, 20 effects, 61 expressions and 0 types. Have fun!
+[19:37:25] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[19:37:25] [Server thread/INFO]: Done (20,880s)! For help, type "help" or "?"
+[19:37:25] [Server thread/INFO]: [ViaVersion] ViaVersion detected server version: 1.8.x(47)
+[19:37:25] [Server thread/INFO]: [Skript] Loading variables...
+[19:37:25] [Server thread/INFO]: [Skript] Loaded 14 variables in 0.0 seconds
+[19:37:26] [Craft Scheduler Thread - 5/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [0;32;1m----------------------------------------------[m
+[19:37:26] [Craft Scheduler Thread - 5/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [0;32;1m    +===============+[m
+[19:37:26] [Craft Scheduler Thread - 5/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [0;32;1m    | SkinsRestorer |[m
+[19:37:26] [Craft Scheduler Thread - 5/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [0;32;1m    |---------------|[m
+[19:37:26] [Craft Scheduler Thread - 5/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [0;32;1m    |  [0;33;1mBungee Mode[0;32;1m  |[m
+[19:37:26] [Craft Scheduler Thread - 5/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [0;32;1m    +===============+[m
+[19:37:26] [Craft Scheduler Thread - 5/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [0;32;1m----------------------------------------------[m
+[19:37:26] [Craft Scheduler Thread - 5/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [0;36;1m    Current version: [0;32;1m13.3[m
+[19:37:26] [Craft Scheduler Thread - 5/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [0;32;1m    This is the latest version![m
+[19:37:26] [Craft Scheduler Thread - 5/INFO]: [0;33;1m[[0;32;22mSkinsRestorer[0;33;1m] [0;32;1m----------------------------------------------[m
+[19:37:27] [Server thread/INFO]: [Skript] All scripts loaded without errors.
+[19:37:27] [Server thread/INFO]: [Skript] Loaded 1 script with a total of 6 triggers and 5 commands in 1.53 seconds
+[19:37:27] [Server thread/INFO]: [Skript] Finished loading.
+[19:37:27] [Server thread/INFO]: [0;31;22m[21mCombatLog[0;30;1m: [0;37;22mLoading expansion 'Citizens Compatibility v1.0.1'[m
+[19:37:27] [Server thread/INFO]: [0;31;22m[21mCombatLog[0;30;1m: [0;37;22mLoading expansion 'WorldGuard Compatability v1.0.0'[m
+[19:37:28] [Craft Scheduler Thread - 9/INFO]: [m
+[19:37:28] [Server thread/INFO]: [0;31;22m[21mCombatLog[0;30;1m: [0;37;22mLoading expansion 'NotCombatLogX v5.0.0 Release'[m
+[19:37:28] [Server thread/INFO]: [0;31;22m[21mCombatLog[0;30;1m: [0;37;22mLoaded 3 expansions[m
+[19:37:28] [Server thread/INFO]: [0;31;22m[21mCombatLog[0;30;1m: [0;37;22m[0;32;22mEnabled[m
+[19:37:28] [Server thread/INFO]: [Citizens] Cargando a 2 NPCs.
+[19:37:28] [Craft Scheduler Thread - 9/INFO]: [Vault] Checking for Updates ... 
+[19:37:28] [Craft Scheduler Thread - 9/INFO]: [Vault] No new version available
+[19:37:39] [Server thread/WARN]: [HideAndCustomPlugins] A new update is available! (1.8.1) current: 1.8
+[19:37:39] [Server thread/WARN]: [HideAndCustomPlugins] You can get it at: http://dev.bukkit.org/bukkit-plugins/hideandcustomplugins/
+[19:42:26] [Thread-16/INFO]: UUID of player ElTuerkas_OL is b42a1449-42f2-4d89-b8c3-a050dd128dd5
+[19:42:27] [Server thread/WARN]: Using offline mode UUID file for player ElTuerkas_OL as it is the only copy we can find.
+[19:42:27] [Server thread/INFO]: ElTuerkas_OL[/127.0.0.1:50405] logged in with entity id 153 at ([world]-17.55206636430341, 42.0, -152.9606594807223)
+[19:42:27] [Craft Scheduler Thread - 0/INFO]: [Essentials] Found new UUID for ElTuerkas_OL. Replacing c69cc246-4c33-33ff-a728-430bac7c4f68 with b42a1449-42f2-4d89-b8c3-a050dd128dd5
+[19:42:27] [pool-9-thread-1/INFO]: §8» Creating empty config: C:\Users\raulr\Desktop\SERVIDORES BUENOS\? Skypiea ? 18_05_18\? SkyPvP ?\plugins\Essentials\userdata\b42a1449-42f2-4d89-b8c3-a050dd128dd5.yml
+[19:42:32] [Server thread/INFO]: [AdvancedAchievements] Player ElTuerkas_OL received the achievement: connect_1 (THANKS)
+[19:42:50] [Server thread/INFO]: [Blood] Any fireworks shooted!
+[19:42:50] [Server thread/INFO]: [Blood] Any lightning effect registred.
+[19:42:50] [Server thread/INFO]: [AdvancedAchievements] Player ElTuerkas_OL received the achievement: deaths_1 (Rest in Peace)
+[19:42:50] [Server thread/INFO]: » ElTuerkas_OL died
+[19:42:58] [Server thread/WARN]: ElTuerkas_OL moved wrongly!
+[19:42:59] [Server thread/WARN]: ElTuerkas_OL moved wrongly!
+[19:43:01] [Server thread/WARN]: ElTuerkas_OL was kicked for floating too long!
+[19:43:01] [Server thread/INFO]: ElTuerkas_OL lost connection: Flying is not enabled on this server
+[19:43:01] [Server thread/INFO]: »  ElTuerkas_OL has left
+[19:43:01] [Server thread/WARN]: handleDisconnection() called twice
+[19:43:08] [Thread-17/INFO]: UUID of player ElTuerkas_OL is b42a1449-42f2-4d89-b8c3-a050dd128dd5
+[19:43:08] [Server thread/INFO]: ElTuerkas_OL[/127.0.0.1:50541] logged in with entity id 2410 at ([world]-5.846822720084337, 151.39812742751838, -193.9706623607723)
+[19:43:35] [Server thread/INFO]: [AdvancedAchievements] Player ElTuerkas_OL received the achievement: eatenitems_1 (First Snack)
+[19:43:54] [Server thread/INFO]: ElTuerkas_OL lost connection: Disconnected
+[19:43:54] [Server thread/INFO]: »  ElTuerkas_OL has left
+[19:53:03] [Craft Scheduler Thread - 26/INFO]: [m

@@ -1,0 +1,343 @@
+#
+# The following variables can be used in most messages that involve a punishment:
+#
+# Punishment specific variables
+# $id - The ID of the punishment in the database.
+# $type - Type of punishment - ban, mute, warn, kick.
+# $reason - the reason for the punishment
+# $executor - the moderator's name, or their display name (/nick) if this is enabled in the configuration
+# $executorUUID - the moderator's UUID
+# $permanent - whether this punishment is permanent
+# $ipban - whether this is an IP-ban
+# $silent - whether this punishment was executed silently (-s)
+# $active - whether this punishment is active
+#
+# Punished player specific variables
+# $playerDisplayName - player display name. If display names are not enabled in the configuration or if the player's display name is not available in the message's context, the player's regular name will be used instead.
+# $playerName - player name, only available in certain contexts
+# $playerUUID - UUID of punished player
+# $playerIP - IP of punished player
+# $geoip - Country of affected player, requires GeoIP to be enabled in the configuration, won't work with imported bans
+#
+# Servers
+# These variables represent a server.
+# If the plugin is installed on Spigot, a server is represented by the "server_name" option in config.yml.
+# If the plugin is installed on BungeeCord, a server is represented by their name in the "servers" section in the proxy's config.yml.
+# $serverScope - the scope of the punishment (the server(s) it will affect)
+# $serverOrigin - the origin of the punishment (the server/subserver it was placed on)
+#
+# Dates
+# Example format: "2017-02-03", depends on time_format
+# $dateStart - date the punishment was placed
+# $dateEnd - date the punishment will expire, "forever" if permanent
+#
+# Durations
+# Example format: "20 days, 5 hours, 2 minutes". If permanent, "forever", if expired, "expired" (both are configurable).
+# $duration - time until expiry
+# $originalDuration - the full duration of the punishment.
+# $timeSince - time since placement
+#
+# Placeholders
+# These variables represent messages in this configuration (messages.yml)
+# $base - banned_message_base
+# $appealMessage - banned_message_appeal_message
+#
+# Global variables
+# $activeBans, $activeMutes, $activeWarnings - total number of global active punishments
+# $totalBans, $totalMutes, $totalWarnings - total number of global punishments (including inactive ones)
+#
+# Any message can be disabled by setting it to "". Empty messages will not be sent by the plugin.
+time_format: yyyy-MM-dd
+history_time_format: yyyy-MM-dd
+banned_message_base: |
+  &cYour account has been suspended from the SERVER NAME.
+
+  &cAppeal on "LINK HERE"
+
+  Banned on: &7$dateStart
+  &cBanned by: &7$executor
+  &cReason: &6$reason&f
+banned_message: |-
+  $base
+  &cExpires: &e$duration
+  $appealMessage
+banned_message_permanent: |-
+  $base
+  &cExpires: &eNever
+  $appealMessage
+banned_message_appeal_message: '&cAppeal at: &7TS OR FORO'
+banned_message_geoip_blacklist: |-
+  &cYou are banned from this server!&f
+
+  Your location is blacklisted:  $geoip
+default_ban_reason: Unfair Advantage
+default_mute_reason: Spamming
+permission_error: '&cYou do not have permissions to execute this command.'
+muted: '&cYou are still muted for another &6($duration remaining)&c.'
+muted_permanent: '&cYou are permanently muted!'
+notify:
+  banned_player_join: '&c$player tried to join, but is currently banned for &7$duration&c.'
+  banned_geoip_blacklist: '&c$player&f tried to join, but is blacklisted ($geoip)!'
+error_no_reason_provided: '&cYou must provide a reason for this punishment.'
+error_no_sql_connection: '&cLiteBans is not connected to a database!'
+internal_error: '&cAn internal error occurred while attempting to perform this command.'
+duration_limit_error: '&cMaximum duration allowed for you &7$duration&c.'
+warned_join: '&cYou have new warnings:'
+warned_join_entry: |-
+  &4 - Warned by &c$executor&4: &c$reason
+     &4(&c$timeSince ago&4)
+command:
+  ban:
+    usage: '&cUsage: /ban [-s] <playerName> [time spec] [reason]'
+    unban_usage: '&cUsage: /unban <playerName>'
+    example: '&cExample of Usage: /ban <playerName> 7d [reason]'
+    silent_prefix: '&7[Silent] '
+    broadcast_ban: |-
+      &c&m-----------------------------------------
+      &e$bannedPlayer &cwas permanently banned by &e$executor.
+      &c&m-----------------------------------------
+    broadcast_tempban: |-
+      &c&m-----------------------------------------
+      &e$bannedPlayer &cwas temporally banned by &e$executor.
+      &c&m-----------------------------------------
+    broadcast_ip_ban: |-
+      &c&m-----------------------------------------
+      &e$bannedPlayer &cwas blacklisted by &e$executor.
+      &c&m-----------------------------------------
+    broadcast_temp_ip_ban: |-
+      &c&m-----------------------------------------
+      &e$bannedPlayer &cwas Temporally IP Banned by &e$executor.
+      &c&m-----------------------------------------
+    broadcast_ip_ban_hidden: '&c[IP Hidden]'
+    broadcast_unban: |-
+      &c&m-----------------------------------------
+      &e$bannedPlayer &cwas unbanned by &e$executor.
+      &c&m-----------------------------------------
+    previous_ban_removed: '&cPreviously ban for &e$bannedPlayer &cwas modified.'
+    previous_ban_existing: '&e$bannedPlayer &cis already banned, and you do not have
+      permissions to replace existing bans.'
+    unban_queue: '&cIf they try to reconnect, they will be unbanned.'
+    error_no_spec: '&cNo valid time specification detected!'
+    unban_fail: '&cTarget is not banned.'
+    exempt: '&cYou can not do this with an Staff Member.'
+    broadcast_unmute: |-
+      &c&m-----------------------------------------
+      &e$bannedPlayer &cwas unmuted by &e$executor.
+      &c&m-----------------------------------------
+    no_override: '&cPlayer is already banned!'
+    response: ''
+  mute:
+    usage: '&cUsage: /mute [-s] <player> [time spec] [reason]'
+    unmute_usage: '&cUsage: /unmute <player>'
+    example: '&cExample: /mute Player 7d [reason]'
+    broadcast: "&c&m-----------------------------------------\n&e$mutedPlayer &cwas\
+      \ permanently muted by &e$executor.\n&c&m----------------------------------------- "
+    broadcast_tempmute: "&c&m-----------------------------------------\n&e$mutedPlayer\
+      \ &cwas temporally muted by &e$executor.\n&c&m----------------------------------------- "
+    message: |-
+      &cYou have been muted by &e$executor &cfor &e$reason.
+      &cThis punishment will expire in &e$duration&c.
+    message_permanent: |-
+      &cYou have been permanently muted by &e$executor &cfor &e$reason.
+      &cThis punishment will not expire. Please appeal on &eAPPEAL LINK&c.
+    unmute_fail: '&cTarget is not muted!'
+    previous_mute_removed: '&cPrevious mute for $mutedPlayer was modified.'
+    previous_mute_existing: '&e$mutedPlayer &cis already muted, and you do not have
+      permissions to replace existing mutes.'
+    exempt: '&cYou can''t mute $player!'
+    notification: '&e$mutedPlayer &ctried to speak, but is muted.'
+    error_not_enabled: '&cMuting is not enabled in the configuration!'
+    broadcast_ip_mute: "&c&m-----------------------------------------\n&e$mutedPlayer\
+      \ &c&cwas permanently IP muted by &e$executor.\n&c&m----------------------------------------- "
+    broadcast_temp_ip_mute: "&c&m-----------------------------------------\n&a$mutedIP\
+      \ was temporally IP muted by $executor.\n&c&m-----------------------------------------\
+      \     "
+    no_override: '&cPlayer is already muted!'
+    response: ''
+  warn:
+    usage: '&cUsage: /warn [-s] <playerName> <reason>'
+    unwarn_usage: '&cUsage: /unwarn <playerName>'
+    example: ''
+    broadcast: '&a$warnedPlayer was warned by $executor.'
+    message: |-
+      &cYou have been warned by &e$executor &cfor &e$reason.
+      &cThis warning will expire in &e$duration&c.
+    list_entry: ' \- &cWarned by &e$executor: ''&e$reason&f'''
+    unwarn_response: '&aLast warning removed for $player.'
+    unwarn_fail: '&cTarget has no warnings!'
+    exempt: '&cYou can''t warn $player!'
+    cooldown: '&cYou need to wait &e$seconds seconds &cbefore $player can be warned
+      again.'
+    response: ''
+  history:
+    usage: '&c/history <player> [entries=10]'
+    start: '&aHistory for $target (Limit: $limit):'
+    ban_entry: |-
+      &a -- [&f$timeSince ago&a] --&f
+      &f $name was &cbanned &fby $executor: '&a$reason&f'
+    mute_entry: |-
+      &a -- [&f$timeSince ago&a] --&f
+      &f $name was &7muted &fby $executor: '&a$reason&f'
+    warn_entry: |-
+      &a -- [&f$timeSince ago&a] --&f
+      &f $name was &6warned &fby $executor: '&a$reason&f'
+    kick_entry: |-
+      &a -- [&f$timeSince ago&a] --&f
+      &f $name was &ekicked &fby $executor: '&a$reason&f'
+    active_suffix: '&f [&cActive&f]'
+    active_suffix_temp: |-
+      &f [&cActive&f]
+      &fExpires in $duration.
+    error_no_history: '&cNo history found.'
+    unban_entry: '&4* $name &cwas &unbanned by &e$executor.'
+    unmute_entry: '&4* $name &cwas &unmuted by &e$executor.'
+    expired_suffix: '&f [&8Expired&f]'
+  warnings:
+    usage: '&cUsage: /warnings <player>'
+    start: '&6Active warnings for &f$target&6.'
+  prunehistory:
+    usage: '&cUsage: /prunehistory <playerName> <duration>'
+    message: '&aHistory pruned.'
+  staffhistory:
+    usage: '&cUsage: /staffhistory <playerName> <maxEntries>'
+    start: '&aStaff history for $target (Limit: $limit):'
+  staffrollback:
+    usage: '&cUsage: /staffrollback <playerName> <duration>'
+    message: '&aRollback completed! $amount Total entries have been removed from this
+      player.'
+  banlist:
+    start: '&f=== &aPage &6$page&a out of &6$total&f ==='
+  iphistory:
+    usage: '&cUsage: /iphistory <playerName> <maxEntries>'
+    start: '&6Login history for &f$target&6. &7(Limit: $limit)'
+    entry: '&f$name: &a$ip &6[&7$date&6]'
+    error_no_history: '&cNo history found for this player.'
+  dupeip:
+    usage: '&cUsage: /dupeip <playerName>'
+    start: '&6Scanning possible altings of &f$name&6. &6[&aOnline&6] [&7Offline&6]
+      [&cBanned&6]'
+    start_no_ip: '&6Scanning possible altings of &f$name&6. &6[&aOnline&6] [&7Offline&6]
+      [&cBanned&6]'
+    separator: '&6, '
+    online: '&a'
+    offline: '&7'
+    banned: '&c'
+    muted: '&6'
+    multiple_addresses: '[$num addresses]'
+  ipreport:
+    start: '&6Scanning possible altings of &7$num &6players. [&aOnline&6] [&7Offline&6]
+      [&cBanned&6]'
+    entry: '&f$player&7: $result'
+  checkban:
+    usage: '&cUsage: /checkban <playerName>'
+    no_ban: '&cTarget is not banned.'
+    banned: |-
+      &7&m-----------------------------------------------------
+      &6Displaying &f$target &6Punishment details.
+        &6Banned by: &f$executor &7(Blacklisted: &c$ipban&7)
+        &6Reason: &c$reason&a
+        &6Banned on: &7$dateStart
+        &6Banned until: &7$dateEnd &7($duration)
+      &7&m-----------------------------------------------------
+  lastuuid:
+    usage: '&cUsage: /lastuuid <playerName|Address>'
+    message: '&6Last UUID for &f$name &6is &c$uuid&6.'
+  geoip:
+    usage: '&cUsage: /geoip <playerName|Address>'
+    message: '&a$target&f is from: &a$result'
+    error_disabled: '&cGeoIP support is not enabled in the configuration!'
+    error_unavailable: '&cGeoIP support is currently unavailable, has it been downloaded
+      yet?'
+    error_not_found: '&cGeoIP information for $target not found.'
+  lockdown:
+    usage: '&c/lockdown <reason> | /lockdown end'
+    message: '&cServer lockdown activated (reason: "$reason&c")'
+    stopped: '&aLockdown has been deactivated.'
+    kick_message: |-
+      Server lockdown active, try again later.
+      Reason: $reason
+    error_not_active: '&cLockdown is not active!'
+    kick_message_global: |-
+      Network lockdown active, try again later.
+      Reason: $reason
+  kick:
+    usage: '&cUsage: /kick <playerName> <reason>'
+    no_match: '&cTarget not found.'
+    message: |-
+      &cYou have been kicked from the server.
+      &7&o$reason
+    message_no_reason: '&cYou have been kicked from the server.'
+    response: '&c$player has been kicked from the server.'
+    broadcast: '&a$player was kicked by $executor.'
+    broadcast_no_reason: '&a$player was kicked by $executor.'
+    exempt: '&cYou can not do this with an Staff Member.'
+    kick_requested: '&6Player $player is not online on this server. Cross-server kick
+      has been requested.'
+  togglechat:
+    toggle_off: '&aChat has been toggled off.'
+    toggle_on: '&aChat has been toggled on.'
+  clearchat:
+    broadcast: '&aChat has been cleared by $executor.'
+  mutechat:
+    response: '&cServer chat is currently disabled!'
+    broadcast_disabled: '&cServer chat has been disabled by $executor.'
+    broadcast_enabled: '&aServer chat has been enabled by $executor.'
+  litebans:
+    reload_success: '&aLiteBans reloaded successfully.'
+    reload_fail_connect: '&aLiteBans reloaded. &cFailed to connect to database.'
+    add_history_usage: '&c/litebans addhistory <name> <UUID> <IP>'
+    add_history: '&aHistory added.'
+    fix_history: '&aFixing history for table $table...'
+    fix_history_result: '&aAdded $amount entries.'
+    import_usage: '&c/litebans import start'
+    import_start: '&aImporting from $db, this might take a while...'
+    import_finish: '&aImport finished successfully. $bans bans imported, $ipbans IP-bans.'
+    import_finish_litebans: '&aImport finished successfully. Added $amount entries
+      to the database.'
+    import_fail: '&cImport failed. Check console.'
+    import_unsupported: '&cImporting from ''$name'' is not supported yet!'
+    sqlexec_success: '&aSQL query executed successfully.'
+    sqlexec_failure: '&cFailed to execute.'
+    reload_fail: '&cReload failed.'
+    reload_fail_config: |-
+      &c[LiteBans] &4config.yml is not valid and could not be loaded, the default configuration will be used.
+      &cPlease check the server console for more information.
+    reload_fail_messages: |-
+      &c[LiteBans] &4messages.yml is not valid and could not be loaded, default messages will be used.
+      &cPlease check the server console for more information.
+    fix_history_offline_uuids: '&c$amount UUIDs were not fetched from Mojang since
+      they are offline-mode UUIDs.'
+  checkmute:
+    usage: '&c/checkmute <player>'
+    no_mute: '&cTarget is not muted!'
+    muted: |-
+      &aTarget &f[&a$target&f]&a is muted:
+      &aMuted by: $executor
+      &aReason: $reason&r
+      &aMuted on: $dateStart
+      &aMuted until: $dateEnd ($duration)
+      &aMuted on server &6$serverOrigin&a, server scope: &6$serverScope
+      &aIP mute: $ipban, silent: $silent, permanent: $permanent
+duration:
+  expired: expired
+  forever: forever
+  year: year
+  years: years
+  month: month
+  months: months
+  week: week
+  weeks: weeks
+  day: day
+  days: days
+  hour: hour
+  hours: hours
+  minute: minute
+  minutes: minutes
+  second: second
+  seconds: seconds
+error_no_uuid_found: '&cPlayer does not exist.'
+strings:
+  global: global
+  'null': undefined
+  'true': 'yes'
+  'false': 'no'

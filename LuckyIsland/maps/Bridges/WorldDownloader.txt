@@ -1,0 +1,4 @@
+#Estes opciones son de solo un mundo de un servidor con multiworld.
+#Sat Sep 02 19:24:38 CDT 2017
+WorldName=Bridges
+LastSaved=1504398278248

@@ -1,0 +1,45 @@
+# GUIReporter by MisterSanglad and adrien2431
+# Config version: 2.0.0
+# Thanks for use my plugin !
+
+# %t = player who cheat | %p = player who report the hacker | %r = reason | %s = cooldown
+MsgConfirm: '&aGracias por reportar un mienbro del staff lo revisara'
+MsgNotif: '&7[&cReport&7] &cEl jugador&e %t &cfue reportado por el player &a%p &cpor&e %r&c!'
+MsgInvalidArg: '&7[&cReport&7] &c/report <player>'
+MsgYourself: '&7[&cReport&7] &cNo te puedes reportar a ti mismo'
+MsgUnknowPlayer: '&7[&cReport&7] &cEste nombre no existe o no esta registrado'
+MsgCooldown: '&7[&cReport&7] &cPorFavor espera %s segundos para el proximo report!'
+
+# Time in seconds
+Cooldown: 5
+
+# Items
+items:
+  - KillAura:
+    name: "&4KillAura"
+    lore: "&cGolpes sin parar \n&7Una vez reportado espera 5 minutos \n&7para el proximo reporte"
+    item: "276:0"
+  - Fly:
+    name: "&bFly"
+    lore: "&cVolar en partidas \n&7Una vez reportado espera 5 minutos \n&7para el proximo reporte"
+    item: "313:0"
+  - AntiKnockback:
+    name: "&eAntiKnockback"
+    lore: "&cNo puede caerse cuando lo tumbas? \n&7Una vez reportado espera 5 minutos \n&7para el proximo reporte"
+    item: "369:0"
+  - Griefing:
+    name: "&2Griefing"
+    lore: "&cEsta destruyendo el lobby o otra cosa? \n&7Una vez reportado espera 5 minutos \n&7para el proximo reporte"
+    item: "46:0"
+  - Spam:
+    name: "&dSpam"
+    lore: "&cEsta pasando ip o haciendo spam? \n&7Una vez reportado espera 5 minutos \n&7para el proximo reporte"
+    item: "339:0"
+  - Insultos:
+    name: "&aInsultos"
+    lore: "&cEsta insultando? \n&7Una vez reportado espera 5 minutos \n&7para el proximo reporte"
+    item: "331:0"
+  - Otro:
+    name: "&fOtros"
+    lore: "&cUsa otro cliente de hack u otra cosa que no sabes? \n&7Una vez reportado espera 5 minutos \n&7para el proximo reporte"
+    item: "343:0"

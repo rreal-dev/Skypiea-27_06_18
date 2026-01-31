@@ -1,0 +1,33 @@
+armorstand-protection: true
+select-enabled: '&e[ASC] &7Armorstand selection &a[Enabled]!'
+select-disabled: '&e[ASC] &7Armorstand selection &c[Disabled]!'
+error: '&e[ASC] &cPlease select an armorstand first!'
+no-perm: '&e[ASC] &cYou don''t have permission to use this armorstand!'
+already-exits: '&e[ASC] &cThis armorstand is already created!'
+created: '&e[ASC] &aArmorStand created!'
+removed: '&e[ASC] &aArmorStand removed!'
+not-exits: '&e[ASC] &cNot exits!'
+command-added: '&e[ASC] &aCommand added!'
+selected-armorstand: '&e[ASC] &aArmorstand Selected!'
+cooldown: 3
+armor-list:
+- Skywars:1011:66:2
+- Skywars:1012:67:18
+Skywars:1011:66:2:
+  permission: 'null'
+  type: player
+  rightclick:
+    commands:
+    - Maps
+  leftclick:
+    commands:
+    - sw join
+Skywars:1012:67:18:
+  permission: 'null'
+  type: player
+  rightclick:
+    commands:
+    - Maps
+  leftclick:
+    commands:
+    - sw join

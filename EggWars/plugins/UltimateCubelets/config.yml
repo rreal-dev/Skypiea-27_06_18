@@ -1,0 +1,41 @@
+# Cublets Configuration
+
+spawn-hologram:
+  enabled: true
+  default: "&a&lClick to open a Cubelet"
+  line:
+    '1': "&6%player_name found: &a&l%reward"
+    '2': "&9Rarity: &e%rarity"
+permission-per-cubelit: true
+firework:
+  type: burst
+  color:
+    '1': orange
+    '2': yellow
+sounds:
+  end: level_up
+messages:
+  prefix: "&6Cubelets &8>>&7"
+  announce:
+    enabled: false
+    message: "&6&l%player_name is opening a Cubelets"
+  error:
+    no-permission: "%prefix You do not have permission to do that"
+    command-syntax: "%prefix Try /cubelit <player> <cubelit> <amount>"
+    unknown-player: "%prefix Player &e%name &7can not be found"
+    location-exists: "%prefix Cubelets is already set to this location"
+    location-not-exists: "%prefix Cubelets is not set to this location"
+    name-already-exists: "%prefix Cubelets with that name already exists"
+    name-not-exists: "%prefix Cubelets with that name doaes not exists"
+    already-in-setup: "%prefix You are already in setupmode. Type &ecancel &7to cancel"
+    already-in-use: "%prefix There can only be opened one Cubelets at the time"
+    no-cubelits: "%prefix You do not have the required amount of Cubelets to open this one"
+    no-permission-open: "%prefix You do not have permission to open this Cubelets"
+  succes:
+    setup-name: "%prefix Please type a name for this Cubelet. Type &ecancel &7to cancel"
+    setup-cancelled: "%prefix Cubelets setup cancelled"
+    location-set: "%prefix Cubelets &e%name &7has been set"
+    location-removed: "%prefix Cubelets &e%name &7has been removed"
+    cubelit-send: "%prefix Cubelets has been send to &e%name"
+    cubelit-rechieved: "%prefix You found %amount Cubelets(s) for the Cubelets &e%name"
+    plugin-reloaded: "%prefix Cubelets Data has been reloaded succesfully"

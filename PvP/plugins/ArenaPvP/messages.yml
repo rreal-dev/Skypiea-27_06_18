@@ -1,0 +1,69 @@
+party-help:
+- '&6===================================================='
+- '&bComandos Party:'
+- '&b/party help - &aAyuda con los comandos para la party.'
+- '&b/party invite <username> - &aInvitar a un jugador a tu party.'
+- '&b/party accept <username> - &aAceptar una invitacion de party.'
+- '&b/party list - &aMuestra a todos los unidos en tu party.'
+- '&b/party leave - &aSalir de la party en la que estas.'
+- '&b/party kick <username> - &aKickear a un jugador de tu party.'
+- '&6===================================================='
+arenapvp-command:
+- '&6===================================================='
+- '&bComandos:'
+- '&b/arenapvp create <arena> - &aCrear una arena.'
+- '&b/arenapvp ranked - &aAbrir inventario ranked.'
+- '&b/arenapvp unranked - &aAbrir inventario unranked.'
+- '&b/arenapvp setEditing - &aPon la locacion para editar kit.'
+- '&b/arenapvp setGlobalSpawn - &aPon la locacion para el spawn.'
+- '&b/arenapvp kitedit - &aAbrir el inventario para editar kit.'
+- '&b/arenapvp delete <arenaName> - &aBorrar una arena.'
+- '&6===================================================='
+uhcmeetup-command:
+- '&6===================================================='
+- '&bComandos:'
+- '&b/uhcmeetup create <arena> - &aCrear una arena.'
+- '&b/uhcmeetup arenas - &aAbrir inventario de arenas.'
+- '&b/uhcmeetup addKit - &aAÃ±ade un kit.'
+- '&6===================================================='
+arena-start:
+- '&aComenzando duelo, Kit <kit>'
+- '&4AVISO! &3Tu no puedes hacer skybase segun el'
+- '&3reglamento (ArenaPvP Regla 6)'
+- '&aDuelo comenzando <opponents> con kit: <kit>'
+my-elo-format:
+- '&bTu elo'
+- ' '
+- '&a Tus estadisticas  '
+- '&a<kit> &7- &a<elo>'
+player-elo-format:
+- '&a<kit> &7- &a<elo>'
+lore-partyfights:
+- '&9Dividir tu fiesta en dos'
+- '&9y luchar en una arena.'
+lore-partyffa:
+- '&9Tener un FFA entre todos'
+- '&9los miembros de tu party'
+accept-duel-lore:
+- '&eHas click en el item para aceptar'
+- '&ela peticion de duelo.'
+deny-duel-lore:
+- '&eHas click en el item para rechazar'
+- '&ela peticion de duelo.'
+turn-off-duel-requests-lore:
+- '&eHas click en el item para rechazar'
+- '&ela peticion de duelo.'
+- '&ey no aceptar otras'
+- '&epeticiones de duelo'
+toggle-duel-requests-lore:
+- ' '
+- '&eActualmente: &a<mode>'
+toggle-party-invites:
+- ' '
+- '&eActualmente: &a<mode>'
+toggle-sidebar:
+- ' '
+- '&eActualmente: &a<mode>'
+toggle-duel-request-type:
+- ' '
+- '&eActualmente: &a<mode>'

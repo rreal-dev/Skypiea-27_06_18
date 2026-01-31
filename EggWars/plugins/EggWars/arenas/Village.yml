@@ -1,0 +1,178 @@
+Name: Village
+MaxPlayersPerTeam: 4
+Teams: 4
+MinPlayers: 2
+Countdown: 60
+Generators: 36
+Lobby: 297.44686617969654;122.0;-38.62242778406757;90.0;3.7607727;Village
+Center: 3.5;151.0;0.5;89.24999;91.35015;Village
+Time: 0
+GameCountdown: 10
+FullCountdown: 5
+OldMode: false
+Team:
+  '1':
+    Spawn: 62.5;120.0;0.5;90.0;269.40067;Village
+    Villager: 72.69999998807906;100.0;0.45051843766608723;-0.60005033;93.00073;Village
+    Egg: 68.3339823564937;105.0;0.37029825827769297;78.74999;272.55048;Village
+    Respawn: 62.5;100.0;0.5;2.0999882;271.20062;Village
+  '2':
+    Spawn: 0.5;120.0;62.5;90.0;1.3501282;Village
+    Villager: 0.5066316317871911;100.0;72.69999998807906;4.199982;182.55048;Village
+    Egg: 0.5551709776398517;105.0;68.46003672142042;87.74998;1.6503601;Village
+    Respawn: 0.5964286317250416;100.0;64.9821675499218;1.9499773;0.45025635;Village
+  '3':
+    Spawn: -62.5;120.0;0.5;84.899956;88.5002;Village
+    Villager: -71.69999998807907;100.0;0.633267004407595;2.3999572;271.64978;Village
+    Egg: -67.66973711910325;105.0;0.47597257324378006;89.85;90.30026;Village
+    Respawn: -71.37819188411225;100.0;0.538126333799337;6.449888;271.9504;Village
+  '4':
+    Spawn: 0.5;120.0;-61.5;85.349976;181.94975;Village
+    Villager: 0.4947634387710798;100.0;-71.69431845028885;4.049948;1.9498901;Village
+    Egg: 0.5;105.0;-67.5;88.79999;176.70036;Village
+    Respawn: 0.5209835025798384;100.0;-63.86652733469086;6.599959;179.24985;Village
+Generator:
+  '1':
+    Type: diamond
+    Loc: 7.0;101.0;0.0;0.0;0.0;Village
+    DefLevel: 2
+  '2':
+    Type: diamond
+    Loc: 2.0;101.0;6.0;0.0;0.0;Village
+    DefLevel: 2
+  '3':
+    Type: gold
+    Loc: 12.0;101.0;1.0;0.0;0.0;Village
+    DefLevel: 2
+  '4':
+    Type: diamond
+    Loc: -69.0;101.0;-2.0;0.0;0.0;Village
+    DefLevel: 0
+  '5':
+    Type: diamond
+    Loc: 69.0;101.0;2.0;0.0;0.0;Village
+    DefLevel: 0
+  '6':
+    Type: gold
+    Loc: -69.0;101.0;2.0;0.0;0.0;Village
+    DefLevel: 0
+  '7':
+    Type: gold
+    Loc: 69.0;101.0;-2.0;0.0;0.0;Village
+    DefLevel: 0
+  '8':
+    Type: iron
+    Loc: 0.0;100.0;-36.0;0.0;0.0;Village
+    DefLevel: 1
+  '9':
+    Type: gold
+    Loc: 2.0;100.0;-36.0;0.0;0.0;Village
+    DefLevel: 1
+  '10':
+    Type: iron
+    Loc: -15.0;101.0;68.0;0.0;0.0;Village
+    DefLevel: 1
+  '11':
+    Type: iron
+    Loc: -15.0;101.0;-68.0;0.0;0.0;Village
+    DefLevel: 1
+  '12':
+    Type: iron
+    Loc: 15.0;101.0;68.0;0.0;0.0;Village
+    DefLevel: 1
+  '13':
+    Type: iron
+    Loc: 15.0;101.0;-68.0;0.0;0.0;Village
+    DefLevel: 1
+  '14':
+    Type: diamond
+    Loc: 1.0;101.0;-6.0;0.0;0.0;Village
+    DefLevel: 2
+  '15':
+    Type: gold
+    Loc: 2.0;101.0;69.0;0.0;0.0;Village
+    DefLevel: 0
+  '16':
+    Type: gold
+    Loc: -2.0;101.0;-69.0;0.0;0.0;Village
+    DefLevel: 0
+  '17':
+    Type: diamond
+    Loc: -2.0;101.0;69.0;0.0;0.0;Village
+    DefLevel: 0
+  '18':
+    Type: diamond
+    Loc: 2.0;101.0;-69.0;0.0;0.0;Village
+    DefLevel: 0
+  '19':
+    Type: gold
+    Loc: 2.0;101.0;-11.0;0.0;0.0;Village
+    DefLevel: 2
+  '20':
+    Type: diamond
+    Loc: -4.0;101.0;0.0;0.0;0.0;Village
+    DefLevel: 1
+  '21':
+    Type: gold
+    Loc: 1.0;100.0;36.0;0.0;0.0;Village
+    DefLevel: 2
+  '22':
+    Type: iron
+    Loc: 9.0;101.0;-4.0;0.0;0.0;Village
+    DefLevel: 3
+  '23':
+    Type: iron
+    Loc: 37.0;100.0;2.0;0.0;0.0;Village
+    DefLevel: 1
+  '24':
+    Type: gold
+    Loc: 37.0;100.0;0.0;0.0;0.0;Village
+    DefLevel: 2
+  '25':
+    Type: gold
+    Loc: -1.0;101.0;11.0;0.0;0.0;Village
+    DefLevel: 2
+  '26':
+    Type: iron
+    Loc: 68.0;101.0;15.0;0.0;0.0;Village
+    DefLevel: 1
+  '27':
+    Type: iron
+    Loc: 68.0;101.0;-15.0;0.0;0.0;Village
+    DefLevel: 1
+  '28':
+    Type: iron
+    Loc: -68.0;101.0;15.0;0.0;0.0;Village
+    DefLevel: 1
+  '29':
+    Type: iron
+    Loc: -68.0;101.0;-15.0;0.0;0.0;Village
+    DefLevel: 1
+  '30':
+    Type: iron
+    Loc: -35.0;100.0;2.0;0.0;0.0;Village
+    DefLevel: 1
+  '31':
+    Type: gold
+    Loc: -35.0;100.0;0.0;0.0;0.0;Village
+    DefLevel: 2
+  '32':
+    Type: iron
+    Loc: 3.0;100.0;36.0;0.0;0.0;Village
+    DefLevel: 2
+  '33':
+    Type: iron
+    Loc: -8.0;101.0;-3.0;0.0;0.0;Village
+    DefLevel: 3
+  '34':
+    Type: iron
+    Loc: 9.0;101.0;5.0;0.0;0.0;Village
+    DefLevel: 3
+  '35':
+    Type: gold
+    Loc: -11.0;101.0;-1.0;0.0;0.0;Village
+    DefLevel: 2
+  '36':
+    Type: iron
+    Loc: -8.0;101.0;4.0;0.0;0.0;Village
+    DefLevel: 3

@@ -1,0 +1,278 @@
+prefix: '&C&lEggWars &8| &7'
+gameplay:
+  onJoin:
+    arenaFull: '&7Esta arena esta llena!'
+    arenaIngame: '&7Arena en juego. Intenta probar con otra.'
+  lobby:
+    playerJoin: '&b{0} &ese ha unido al juego &e(&c{1}&e/&c{2}&e)'
+    countdown: '&7La partida comienza en &8[&a{0} s&8]'
+    starting: '&7Comenzando partida...'
+    gameCountdown: '&7La partida comienza en &8[&a{0} s&8]'
+    notEnoughPlayers: '&7No hay suficientes jugadores! Conteo cancelado!'
+  ingame:
+    started: '&7Buena suerte!'
+    teamEliminated: '&7El team {0} &7ha sido eliminado!'
+    eggRemoved: '&7El huevo del team {0} &7ha sido eliminado!'
+    teamEggRemoved: '&cTu huevo ha sido destruido!'
+    cantBreak: '&7Solo se puede romper bloques colocados durante el juego'
+    nameTagFormat: '{1} '
+    teamInfo: '&eTe has unido al equipo &a{0}&e!'
+    chatFormat: '&8█ &c&lGLOBAL &e{1} &8| &7{2}'
+    teamChatFormat: '&8█ &9&lEQUIPO &e{1} &8| &7{2}'
+    finishChatFormat: '&8█ &e{1} &8| &7{2}'
+    lobbyChatFormat: '&8█ &e{0} &8| &7{1}'
+    spectChatFormat: '&8█ &7&lSPECT &e{0} &8| &7{1}'
+    respawning: '&eRespawneando en &a{0} &esegundos...'
+    cantBreakTeam: '&cNo puedes romper este bloque porque hay un jugador del equipo
+      encima!'
+    compassActionBar: '&7Objetivo: {0} &2- &eJugador: {1} &2- &eDistancia: &b{2}'
+    specialItemCooldown: '&cPor favor, &7{0} &esegundos para utilizar una partida
+      especial de nuevo!'
+    specialItemCooldownS: '&cPor favor, &71 &esegundos para utilizar una partida especial
+      de nuevo!'
+  deaths:
+    leftGame: '&b{0} &eha abandonado el juego.'
+    kill: '&c{0} &eha muerto por &a{1}&7!'
+    death: '&a{0} &7ha muerto!'
+    eliminated: '&a{0} ha sido eliminado!'
+    gameOverTitle: '&c&lHAS MUERTO!'
+    gameOverSubtitle: '&f&lAhora eres espectador!'
+  gameEnd:
+    win: '&eEl equipo &a{0} &eha ganado!'
+  addCoins: '&e+{0} puntos!'
+  scoreboard:
+    lobby:
+      name: '&eEggWars'
+      data: |-
+        &f
+        &5Jugadores: &a{0}/{2}
+        &f
+        &5Mapa: &a{3}
+        &f
+        &eplay.cubecraft.net
+    ingame:
+      name: '&c&lEggWars'
+      eggAlive: '&a&l✓  {0}'
+      eggRemoved: '&c&l✗  {0}'
+      belowInfo: |-
+        &f
+        &8&m------------------
+        &eplay.cubecraft.net
+    finish:
+      name: '&eEggWars'
+      data: |-
+        &f
+        &5Mapa: &a{3}
+        &f
+        &5Ganador: &a{0}
+        &f
+        &8&m------------------
+        &e&lplay.cubecraft.net
+commands:
+  error:
+    noPerm: '&7No tienes permisos!'
+    playerCommand: '&7Este comando solo para los jugadores!'
+    arenaAlreadyExists: '&cEsta arena ya existe!'
+    arenaNoExist: '&cEsta arena no existe!'
+    bungeeMode: '&cNo disponible en modo bungee!'
+    noSetup: '&cArena no configurada!'
+    noTeamsToDelete: '&cNo equipos para eliminar'
+    invalidWorld: '&cTienes que estar en el mundo de la arena!'
+    teamNoExist: '&cEl equipo &7{0} &cno existe!'
+    invalidNumber: '&cNumero invalido!'
+    invalidType: '&ctipo no valido!'
+    needEditMode: '&cLa arena debe estar en el modo de edicion!'
+    setupMode: '&cEsta arena esta en modo edicion!'
+    notInArena: '&cNo estas jugando en ninguna arena!'
+    inArena: '&cNo puedes hacer eso cuando estas en una partida!'
+    noArenas: '&cNo hay ninguna arena para unirse!'
+    inArenaCmd: '&cNo se puede ejecutar este comando mientras se encuentra en una
+      arena!'
+  globalChat:
+    enabled: '&aHas activado el chat global!'
+    disabled: '&aHas desactivado el chat global!'
+  forceStart:
+    started: '&eLa arena &a{0} &eha comenzado!'
+    notEnoughPlayers: '&cNo hay suficientes jugadores para empezar!'
+    use: '&9Comandos> &e/Ew ForceStart [Map]'
+  setup:
+    help: |-
+      &6&m----------&r&6[&aEggWars&6]&m----------
+      &aComandos de configuración:
+      &9 /ews tpArena <Arena name> &2- &7Te teletransporta al lobby de una arena.
+      &9 /ews setMainLobby &2- &7Coloca el lobby principal del server.
+      &9 /ews createArena <Name> &2- &7Crea una arena.
+      &9 /ews removeArena <Arena name> &2- &7Elimina una arena.
+      &9 /ews toggleEditMode <Arena name> &2- &7Activar / desactivar el modo edición.
+      &9 /ews addTeam <Arena name> &2- &7Añade un equipo.
+      &9 /ews removeTeam <Arena name> &2- &7Elimina el último equipo creado.
+      &9 /ews setLobby <Arena name> &2- &7Coloca el lobby de la arena.
+      &9 /ews setCenter <Arena name> &2- &7Coloca el centro de la arena.
+      &9 /ews setTeamEgg <Arena name> <Team number> &2- &7Coloca el huevo de un equipo.
+      &9 /ews setTeamSpawn <Arena name> <Team number> &2- &7Coloca el spawn de un equipo.
+      &9 /ews setTeamRespawn <Arena name> <Team number> &2- &7Coloca el respawn de un equipo.
+      &9 /ews setTeamVillager <Arena name> <Team number> &2- &7Coloca el aldeano de un equipo.
+      &9 /ews setCountdown <Arena name> <Number> &2- &7Coloca la cuenta atras de una arena.
+      &9 /ews setGameCountdown <Arena name> <Number> &2- &7Coloca la cuenta atras de las cápsulas.
+      &9 /ews setFullCountdown <Arena name> <Number> &2- &7Coloca la cuenta atras de una arena cuando esta está llena.
+      &9 /ews setMaxPlayersPerTeam <Arena name> <Number> &2- &7Coloca el número máximo de jugadores por equipo.
+      &9 /ews setTime <Arena name> <Number> &2- &7Coloca el tiempo de la arena.
+      &9 /ews setMinPlayers <Arena name> <Number> &2- &7Coloca el número mínimo de jugadores.
+      &9 /ews teamList <Arena name> &2- &7Muestra los equipos de una arena.
+      &9 /ews cloneArena <Arena name> <New name>&2- &7Clona una arena.
+    setMainLobby: '&aLobby principal colocado!'
+    createArena: '&aLa arena {0} ha sido creada!'
+    removeArena: '&aLa arena {0} ha sido eliminada!'
+    preparingArena: '&aPreparando la arena {0}...'
+    saveArena: '&aLa arena {0} ha sido guardada!'
+    savingArena: '&aGuardando la arena {0}...'
+    editMode: '&aAhora la arena {0} está en modo edición!'
+    addTeam: '&aEl equipo {0} ha sido añadido!'
+    removeTeam: '&aEl equipo {0} ha sido eliminado!'
+    setLobby: '&aHas colocado el lobby de la arena {0}!'
+    setCenter: '&aHas colocado el centro de la arena {0}!'
+    setTeamEgg: '&aHas colocado el huevo del equipo {0}!'
+    setTeamVillager: '&aHas colocado el aldeano del equipo {0}!'
+    setTeamSpawn: '&aHas colocado el spawn del equipo {0}!'
+    setTeamRespawn: '&aHas colocoado el respawn del equipo {0}!'
+    setCountdown: '&aHas colocado el countdown de la arena {0}!'
+    setGameCountdown: '&aHas colocado el countdown de las cápsulas de la arena {0}!'
+    setMaxPlayersPerTeam: Has colocado el Número de jugadores por equipo de la arena &a{0}!
+    setMinPlayers: '&aHas colocado el Número de jugadores mínimo de la arena {0}!'
+    setTime: '&aHas colocado el tiempo de la arena {0}!'
+    teamListTeleport: '&2[Teletransporte]'
+    setBungeeLobby: '&aEl lobby del modo bungee ha sido colocado! (&e{0}&a)'
+    toDo:
+      toDo: '&aCosas por hacer:'
+      setLobby: '&3Colocar el lobby. (&2/ews setLobby {0}&3)'
+      addTeams: '&3Añadir por lo menos 2 equipos. (&2/ews addTeam {0}&3)'
+      setCenter: '&3Colocar el centro de la arena. (&2/ews setCenter {0}&3)'
+      setTeamEgg: '&3Colocar el huevo del equipo {0}. (&2/ews setTeamEgg {1} {0}&3)'
+      setTeamSpawn: '&3Colocar el spawn del equipo {0}. (&2/ews setTeamSpawn {1} {0}&3)'
+      setTeamRespawn: '&3Colocar el respawn del equipo {0}. (&2/ews setTeamRespawn
+        {1} {0}&3)'
+      setTeamVillager: '&3Colocar el aldeano del equipo {0}. (&2/ews setTeamVillager
+        {1} {0}&3)'
+      setCountdown: '&3Colocar el tiempo de espera. (&2/ews setCountdown {0} <Número>&3)'
+      setMinPlayers: '&3Colocar el mínimo de jugadores. (&2/ews setMinPlayers {0}
+        <Número>&3)'
+      setMaxPlayersPerTeam: '&3Colocar el máximo de jugadores por equipo. (&2/ews
+        setMaxPlayersPerTeam {0} <Número>&3)'
+      setGameCountdown: '&3Colocar el tiempo de espera en las cápsulas. (&2/ews setGameCountdown
+        {0} <Número>&3)'
+      save: '&dGuarda la arena con el comando &e/ews toggleEditMode {0}&d!'
+      setFullCountdown: '&3Colocar el tiempo de espera cuando la arena esté llena.
+        (&2/ews setFullCountdown {0} <Número>&3)'
+    setFullCountdown: '&aHas colocado el tiempo de espera cuando la arena {0} esté
+      llena!'
+    setOldMode: '&aNow this arena is in old mode! (Mc 1.8)'
+    setNewMode: '&aNow this arena is in new mode! (Mc 1.9)'
+  helpv2: |-
+    &c&m---------------------------------------
+    &9Comandos>
+    &e /ew join <Nombre de la arena> &2- &7Entrar a una arena.
+    &e /ew leave &2- &7Dejar una arena'
+    &e /ew lobby &2- &7Ir al lobby.
+    &e /ew forceStart &2- &7Forzar una arena a empezar.
+  reload:
+    help: |-
+      &c&m---------------------------------------
+      &9Comandos> &e/ewreload <kits:messages:config:teams:items:all>
+    reloaded: '&eLa configuracion ha sido re-cargada correctamente!'
+mobs:
+  villager: '&6&lTienda del Aldeano'
+team:
+  '1': '&4Rojo'
+  '2': '&6Naranja'
+  '3': '&2Verde'
+  '4': '&eAmarillo'
+  '5': '&dRosa'
+  '6': '&1Azul'
+  '8': '&0Negro'
+  '7': '&aLima'
+  '9': '&6oro'
+  '10': '&7Gris'
+  '11': '&fBlanco'
+  '12': '&bAgua'
+  '13': '&cMagma'
+  '14': '&3Cian'
+  '15': '&8Gris oscuro'
+  '16': '&aA&br&cc&do&ei&2r&5i&4s'
+  '17': '&4&mRojo'
+  '18': '&1&mAzul'
+  '19': '&2&mVerde'
+  '20': '&e&mAmarillo'
+  '21': '&e&mMorado'
+  '22': '&d&mRosa'
+  '23': '&a&mLima'
+  '24': '&6&mOro'
+  '25': '&7&mGris'
+inventory:
+  generator:
+    infoItem: '&9Informacion del generador'
+    infoLore: |-
+      &aTipo: &7{0}
+      &aNivel &7{1}
+      &aSe genera cada &7{2}&a segundos
+    infoLoreBroken: '&cGenerador roto!'
+    upgradeItem: '&6Mejorar generador'
+    upgradeLore: |-
+      &7Mejorar a nivel:&9 {0}
+      &7Se necesita: &9{1}
+    cantUpgrade: '&cNivel maximo alcanzado!'
+    invName: '&6Maximo del generador'
+    reqDiamond: '&7{0} &bdiamantes'
+    reqGold: '&7{0} &6lingotes de oro'
+    reqIron: '&7{0} &7lingotes de hierro'
+    noItems: '&cNo tienes tantos materiales!'
+  teams:
+    menuName: '&6&lSelector de equipos'
+    teamFull: '&cEquipo lleno!'
+    teamJoin: '&aHas entrado al equipo {0}!'
+    itemName: '&a&lSeleccionar un Equipo'
+    itemLore: '&7Click derecho para ver los equipos!'
+    alreadyInTeam: '&cYa estas en este equipo!'
+  leave:
+    itemLore: '&7Click derecho para salir!'
+    itemName: '&c&lVolver al lobby'
+sign:
+  genLine1: '&lGenerador'
+  genLine2: '{TYPE}'
+  genLine3: '{LEVEL}'
+  genLine4: '&7Click derecho'
+  genLevel: Nivel {0}
+  genBroken: Roto
+  genAdded: '&aGenerador anadido!'
+  genRemoved: '&cGenerador eliminado!'
+  genDiamond: '&bDiamante'
+  genIron: '&7Hierro'
+  genGold: '&6Oro'
+  line1: '&0&lEggWars'
+  line2: '{STATUS}'
+  line3: '&l&n{ARENA}'
+  line4: '&8{PLAYERS}/{MAXPLAYERS}'
+  added: '&aCartel añadido!'
+  removed: '&cCartel eliminado!'
+  arenaRemoved: '&4ARENA ELIMINADA'
+kits:
+  itemName: '&a&lSeleccionar Kit'
+  itemLore: '&7Click derecho para ver los kits!'
+  menuName: '&6Selector de kits'
+  noMoney: '&cNo tienes tantos puntos!'
+  kitBuy: '&aKit comprado: &9{0}'
+  kitSelected: '&aKit seleccionado: &9{0}'
+  price: '&aPrecio: &9{0}'
+  noPerm: '&cNo tienes permisos para hacer esto!'
+status:
+  setting: '&cApagado'
+  lobby: '&2Esperando'
+  starting: '&eIniciando'
+  ingame: '&4En Juego'
+  finish: '&6Reiniciando'
+  full: '&5Lleno'
+holograms:
+  created: '&aHologram &e{0} &acreated!'
+  remove: '&aThe hologram &e{0} &ahas been removed!'
+  moved: '&aThe hologram &e{0} &ahas been moved!'
+  list: '&5&l----- &6Hologram list &5&l-----'
+  teleport: '&2&l[Teleport]'

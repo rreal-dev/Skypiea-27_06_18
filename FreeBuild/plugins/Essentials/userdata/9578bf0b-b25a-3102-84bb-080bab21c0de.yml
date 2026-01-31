@@ -1,0 +1,28 @@
+lastAccountName: Paumc26
+timestamps:
+  login: 1529245508749
+  lastteleport: 1529248637014
+  logout: 1529249041881
+ipAddress: 62.42.26.15
+lastlocation:
+  world: world
+  x: -448.5
+  y: 4.0
+  z: 218.5
+  yaw: 356.22552
+  pitch: -49.92918
+logoutlocation:
+  world: Survival
+  x: -269.13779820443693
+  y: 69.0
+  z: 89.69999998807907
+  yaw: 124.18878
+  pitch: 16.25868
+homes:
+  home:
+    world: Survival
+    x: -273.2814449792492
+    y: 107.0
+    z: 75.60641055673642
+    yaw: 207.31549
+    pitch: 22.991438

@@ -1,0 +1,4 @@
+#Estes opciones son de solo un mundo de un servidor con multiworld.
+#Sat Sep 02 19:09:38 CDT 2017
+WorldName=Ruins
+LastSaved=1504397378489

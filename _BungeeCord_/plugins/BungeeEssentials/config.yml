@@ -1,0 +1,61 @@
+enable:
+- alert
+- announcement
+- announce
+- bc
+- broadcast
+- autoredirect
+- commandspy
+- fastrelog
+- friend
+- hide
+- hoverlist
+- joinannounce
+- lookup
+- mute
+- send
+- sendall
+- spy
+- staffchat
+- chat
+- find
+- ignore
+- join
+- list
+- message
+- msggroup
+- slap
+- aliases
+- server
+#- betaupdates
+- fulllog
+- log
+- rules
+- rules-chat
+- spam
+- spam-chat
+- spam-command
+- updater
+commands:
+  alert:
+  - alert
+  - broadcast
+  - announce
+  - bc
+  commandspy:
+  - commandspy
+  - cspy
+  reload:
+  - gssreload
+capspam:
+  enabled: true
+  percent: 50 #Will make all lowercase if at least 50% of letters are capitalized.
+database:
+  format: sqlite #If you want to use MySQL, fill replace with "mysql" and uncomment and fill in the following:
+  # host: 127.0.0.1
+  # port: 3306
+  # username: user
+  # password: pass
+  # database: bungeecord
+  # prefix: BE_
+  # convert: true

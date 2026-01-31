@@ -1,0 +1,166 @@
+#AwesomeChatColor by ELTuerkas777
+#
+#GuiName, change the Name of the GUI
+GuiName: "&5Seleccionar el color"
+#Type of blocks in GUI
+#1=WOOL. 2=STAINED_GLASS. 3=STAINED_GLASS_PANE. 4=STAINED_CLAY 5=CARPET 6=LEATHERS
+type: 2
+prefix: '&8[&cChat&8] '
+#Message to change color.
+successfull: '&eColor Colocado Correctamente!'
+#Message to change format.
+formatchanged: '&eFormateo Colocado Correctamente'
+#Message when rainbow is enabled and activate a format.
+errorrainbow: '&cError Color rainbow activado desactivelo para activar otros colores o formato.'
+#Message to clear all
+cleared: '&eHas quitado todos los colores y formato!'
+#Message when a player is offline.
+offline: '&cJugador no conectado.'
+colorerror: '&cColor no elegido'
+usage: '&cError ese comando no existe'
+help: '&cHelp Commands'
+#Message when use /awcc list
+listmessage: '&cColor list:'
+reload: '&aPlugin recargado.'
+firstselect: '&cPrimero, seleccione un color.'
+needcolor: '&cEste jugador primero necesita un color.'
+noneclear: '&cNo tienes colores y / o efectos.'
+permission: '&cNo tienes permiso'
+sounds: true
+#Change text of blocks.
+wool:
+# This is the block
+  dred:
+#   Title of the block
+    title: '&4Rojo oscuro'
+#   Lore of the block
+    lore:
+    - '&7Red es Rojo oscuro'
+    - '&aHaga clic para cambiar este color.'
+#   You can add more lines.
+#    - 'This is other line'
+#    - 'This is other :D'
+    slot: 0
+  black:
+    title: '&6Negro'
+    lore:
+    - '&7Black es Negro'
+    - '&aHaga clic para cambiar este color.'
+    slot: 2
+  dark_blue:
+    title: '&1Azul Oscuro'
+    lore:
+    - '&7Dark Blue es Azul Oscuro '
+    - '&aHaga clic para cambiar este color.'
+    slot: 4
+  blue:
+    title: '&9Azul'
+    lore:
+    - '&7Blue es Azul'
+    - '&aHaga clic para cambiar este color.'
+    slot: 6
+  cyan:
+    title: '&bCian'
+    lore:
+    - '&7Cyan is Cian'
+    - '&aHaga clic para cambiar este color.'
+    slot: 8
+  gray:
+    title: '&7Gris'
+    lore:
+    - '&7Gray es Gris'
+    - '&aHaga clic para cambiar este color.'
+    slot: 10
+  green:
+    title: '&2Verde'
+    lore:
+    - '&7Green es Verde'
+    - '&aHaga clic para cambiar este color.'
+    slot: 12
+  lime:
+    title: '&aLima'
+    lore:
+    - '&7Lime, Lima'
+    - '&aHaga clic para cambiar este color.'
+    slot: 14
+  magenta:
+    title: '&5Magenta'
+    lore:
+    - '&7Magenta es Magenta'
+    - '&aHaga clic para cambiar este color.'
+    slot: 16
+  orange:
+    title: '&6Naranja'
+    lore:
+    - '&7Orange es naranja'
+    - '&aHaga clic para cambiar este color.'
+    slot: 18
+  pink:
+    title: '&dRosado'
+    lore:
+    - '&7Pink es Rosado!'
+    - '&aHaga clic para cambiar este color.'
+    slot: 20
+  red:
+    title: '&cRojo'
+    lore:
+    - '&7Red es rojo'
+    - '&aHaga clic para cambiar este color.'
+    slot: 22
+  silver:
+    title: '&8Plateado'
+    lore:
+    - '&7Silver es plateado'
+    - '&aHaga clic para cambiar este color.'
+    slot: 24
+  white:
+    title: '&fBlanco'
+    lore:
+    - '&7White es blanco!'
+    - '&aHaga clic para cambiar este color.'
+    slot: 26
+  yellow:
+    title: '&eAmarillo'
+    lore:
+    - '&7Yellow, Amarillo en español.'
+    - '&aHaga clic para cambiar este color.'
+    slot: 31
+  rainbow:
+    title: '&eR&ba&ci&bn&6B&9o&fw'
+    lore:
+    - '&7AWESOME!'
+    - 'Este color no es compatible con los formatos.'
+    - '&aHaga clic para cambiar este color.'
+    slot: 13
+#Formats
+format:
+  bold:
+    title: '&7&lBOLD'
+    lore:
+    - '&aHello&7/&a&lHello'
+    - '&aHaga clic para agregar el tipo.'
+    slot: 37
+  strike:
+    title: '&7&mSTRIKE'
+    lore:
+    - '&aHello&7/&a&mHello'
+    - '&aHaga clic para agregar el tipo.'
+    slot: 39
+  unline:
+    title: '&7&nUNDERLINE'
+    lore:
+    - '&aHello&7/&a&nHello'
+    - '&aHaga clic para agregar el tipo.'
+    slot: 41
+  italic:
+    title: '&7&oITALIC'
+    lore:
+    - '&aHello&7/&a&oHello'
+    - '&aHaga clic para agregar el tipo.'
+    slot: 43
+  cleartnt:
+    title: '&cLimpiar color'
+    lore:
+    - '&7Limpiar color.'
+    - '&aHaga clic para borrar efectos.'
+    slot: 49

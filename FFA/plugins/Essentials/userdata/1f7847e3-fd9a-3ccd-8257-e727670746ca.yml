@@ -1,0 +1,21 @@
+timestamps:
+  lastteleport: 1527792954367
+  login: 1527792954411
+  logout: 1527795103102
+lastlocation:
+  world: Halloween
+  x: 1998.8281793173903
+  y: 46.0
+  z: -4.8285029887379
+  yaw: 176.30225
+  pitch: 11.224086
+lastAccountName: OB_Stevecrak
+ipAddress: 192.168.1.40
+logoutlocation:
+  world: Halloween
+  x: 2023.6040415589546
+  y: 50.0
+  z: -46.69999998807908
+  yaw: -175.4338
+  pitch: -51.922176
+money: '5000.0'

@@ -1,0 +1,12 @@
+API:
+  api-mode: false
+Messages:
+  die: '&cYou died! Good journey to the spawn!'
+  config-reload: '&aConfiguration reloaded!'
+  no-permission: '&cYou don''t have permissions for this!'
+Sounds:
+  play-die-sound: true
+Fireworks:
+  enable-die-firework: false
+Lightning:
+  lightning-effect: false

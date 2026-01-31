@@ -1,0 +1,777 @@
+Rewards:
+  1:
+    # The slot in the menu
+    slot: 11
+    # permission to get the reward
+    permission: 'deliveryman.vip'
+    # Types: normal // votifier (Only if you have activated votifier option in Config.yml) 
+    type: normal
+    cooldown:
+      #Types: cooldown // one_time
+      type: cooldown
+      #Cooldown on seconds (Only if type is cooldown) 
+      time: 2000
+    # Only If cooldown type is 'cooldown'
+    # <days> / <hours> / <mins> / <secs>
+    # You can use color codes
+    cooldown_format:
+      until_days: '<days>d, <hours>h, <mins>m, <secs>s'
+      until_hours: '<hours>h, <mins>m, <secs>s'
+      until_minutes: '<mins>m, <secs>s'
+      until_seconds: '<secs>s'
+    states:
+      claimable:
+        item_id: 342
+        item_subid: 0
+        item_amount: 1
+        item_name: '&eRecompensa &a&lVIP'
+        item_lore:
+        - ''
+        - '&7Este premio incluye:'
+        - '&d- &b5.000 Gemas'
+        - ''
+        - '&eClick para Reclamar!'
+        message: '&a&lCaboby &8&l| &b¡Recompensa cobrada exitosamente! ¡Has ganado &a5.000 Gemas&b!'
+        # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+        sound: LEVEL_UP
+        sound_speed: 1.0
+        # <player> = name of player
+        claim_commands:
+        - 'sw coins add 5000 <player>'
+      cooldown:
+        item_id: 351
+        item_subid: 1
+        item_amount: 1
+        item_name: '&eRecompensa &a&lVIP'
+        #<cooldown> = cooldown format (see it up here) ONLY IF COOLDOWN TYPE IS 'COOLDOWN'
+        item_lore:
+        - ''
+        - '&7Ya has reclamado esta'
+        - '&7recompensa, vuelve más tarde!'
+        - ''
+        - '&7Disponible en: &c<cooldown>'
+        message: '&a&lCaboby &8&l| &c¡Recomensa ya reclamada! Vuelve en &d<cooldown>'
+        # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+        sound: ANVIL_LAND
+        sound_speed: 1.0
+      no_permission:
+        item_id: 351
+        item_subid: 1
+        item_amount: 1
+        item_name: '&eRecompensa &a&lVIP'
+        item_lore:
+        - ''
+        - '&7Este premio incluye:'
+        - '&d- &b5.000 Gemas'
+        - ''
+        - '&cRequiere rango &a&lVIP'
+        message: '&c¡Requiere rango &a&lVIP &8&l| &ehttp://tienda.hisocraft.net'
+        # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+        sound: ANVIL_LAND
+        sound_speed: 1.0
+  2:
+    # The slot in the menu
+    slot: 12
+    # permission to get the reward
+    permission: 'deliveryman.elite'
+    # Types: normal // votifier (Only if you have activated votifier option in Config.yml) 
+    type: normal
+    cooldown:
+      #Types: cooldown // one_time
+      type: cooldown
+      #Cooldown on seconds (Only if type is cooldown) 
+      time: 3000
+    # Only If cooldown type is 'cooldown'
+    # <days> / <hours> / <mins> / <secs>
+    # You can use color codes
+    cooldown_format:
+      until_days: '<days>d, <hours>h, <mins>m, <secs>s'
+      until_hours: '<hours>h, <mins>m, <secs>s'
+      until_minutes: '<mins>m, <secs>s'
+      until_seconds: '<secs>s'
+    states:
+      claimable:
+        item_id: 342
+        item_subid: 0
+        item_amount: 1
+        item_name: '&eReompensa &b&lELITE'
+        item_lore:
+        - ''
+        - '&7Este premio incluye:'
+        - '&d- &b35.000 Gemas'
+        - ''
+        - '&eClick para Reclamar!'
+        message: '&a&lCaboby &8&l| &b¡Recompensa cobrada exitosamente! ¡Has ganado &a35.000 Gemas&b!'
+        # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+        sound: LEVEL_UP
+        sound_speed: 1.0
+        # <player> = name of player
+        claim_commands:
+        - 'sw coins add 35000 <player>'
+      cooldown:
+        item_id: 351
+        item_subid: 1
+        item_amount: 1
+        item_name: '&eReompensa &b&lELITE'
+        #<cooldown> = cooldown format (see it up here) ONLY IF COOLDOWN TYPE IS 'COOLDOWN'
+        item_lore:
+        - ''
+        - '&7Ya has reclamado esta'
+        - '&7recompensa, vuelve más tarde!'
+        - ''
+        - '&7Disponible en: &c<cooldown>'
+        message: '&a&lCaboby &8&l| &c¡Recomensa ya reclamada! Vuelve en &d<cooldown>'
+        # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+        sound: ANVIL_LAND
+        sound_speed: 1.0
+      no_permission:
+        item_id: 351
+        item_subid: 1
+        item_amount: 1
+        item_name: '&eRecompensa &b&lELITE'
+        item_lore:
+        - ''
+        - '&7Este premio incluye:'
+        - '&d- &b35.000 Gemas'
+        - ''
+        - '&cRequiere rango &b&lELITE'
+        message: '&c¡Requiere rango &b&lELITE &8&l| &ehttp://tienda.hisocraft.net'
+        # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+        sound: ANVIL_LAND
+        sound_speed: 1.0
+  3:
+    # The slot in the menu
+    slot: 13
+    # permission to get the reward
+    permission: 'deliveryman.ultra'
+    # Types: normal // votifier (Only if you have activated votifier option in Config.yml) 
+    type: normal
+    cooldown:
+      #Types: cooldown // one_time
+      type: cooldown
+      #Cooldown on seconds (Only if type is cooldown) 
+      time: 4000
+    # Only If cooldown type is 'cooldown'
+    # <days> / <hours> / <mins> / <secs>
+    # You can use color codes
+    cooldown_format:
+      until_days: '<days>d, <hours>h, <mins>m, <secs>s'
+      until_hours: '<hours>h, <mins>m, <secs>s'
+      until_minutes: '<mins>m, <secs>s'
+      until_seconds: '<secs>s'
+    states:
+      claimable:
+        item_id: 342
+        item_subid: 0
+        item_amount: 1
+        item_name: '&eRecompensa &d&lULTRA'
+        item_lore:
+        - ''
+        - '&7Este premio incluye:'
+        - '&d- &b50.000 Gemas'
+        - ''
+        - '&eClick para Reclamar!'
+        message: '&a&lCaboby &8&l| &b¡Recompensa cobrada exitosamente! ¡Has ganado &a50.000 Gemas&b!'
+        # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+        sound: LEVEL_UP
+        sound_speed: 1.0
+        # <player> = name of player
+        claim_commands:
+        - 'sw coins add 50000 <player>'
+      cooldown:
+        item_id: 351
+        item_subid: 1
+        item_amount: 1
+        item_name: '&eRecompensa &d&lULTRA'
+        #<cooldown> = cooldown format (see it up here) ONLY IF COOLDOWN TYPE IS 'COOLDOWN'
+        item_lore:
+        - ''
+        - '&7Ya has reclamado esta'
+        - '&7recompensa, vuelve más tarde!'
+        - ''
+        - '&7Disponible en: &c<cooldown>'
+        message: '&a&lCaboby &8&l| &c¡Recomensa ya reclamada! Vuelve en &d<cooldown>'
+        # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+        sound: ANVIL_LAND
+        sound_speed: 1.0
+      no_permission:
+        item_id: 351
+        item_subid: 1
+        item_amount: 1
+        item_name: '&eRecompensa &d&lULTRA'
+        item_lore:
+        - ''
+        - '&7Este premio incluye:'
+        - '&d- &b50.000 Gemas'
+        - ''
+        - '&cRequiere rango &b&lELITE'
+        message: '&c¡Requiere rango &d&lULTRA &8&l| &ehttp://tienda.hisocraft.net'
+        # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+        sound: ANVIL_LAND
+        sound_speed: 1.0
+  4:
+    # The slot in the menu
+    slot: 14
+    # permission to get the reward
+    permission: 'deliveryman.legend'
+    # Types: normal // votifier (Only if you have activated votifier option in Config.yml) 
+    type: normal
+    cooldown:
+      #Types: cooldown // one_time
+      type: cooldown
+      #Cooldown on seconds (Only if type is cooldown) 
+      time: 5000
+    # Only If cooldown type is 'cooldown'
+    # <days> / <hours> / <mins> / <secs>
+    # You can use color codes
+    cooldown_format:
+      until_days: '<days>d, <hours>h, <mins>m, <secs>s'
+      until_hours: '<hours>h, <mins>m, <secs>s'
+      until_minutes: '<mins>m, <secs>s'
+      until_seconds: '<secs>s'
+    states:
+      claimable:
+        item_id: 342
+        item_subid: 0
+        item_amount: 1
+        item_name: '&eRecompensa &6&lLEGEND'
+        item_lore:
+        - ''
+        - '&7Este premio incluye:'
+        - '&d- &b65.000 Gemas'
+        - ''
+        - '&eClick para Reclamar!'
+        message: '&a&lCaboby &8&l| &b¡Recompensa cobrada exitosamente! ¡Has ganado &a65.000 Gemas&b!'
+        # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+        sound: LEVEL_UP
+        sound_speed: 1.0
+        # <player> = name of player
+        claim_commands:
+        - 'sw coins add 65000 <player>'
+      cooldown:
+        item_id: 351
+        item_subid: 1
+        item_amount: 1
+        item_name: '&eRecompensa &6&lLEGEND'
+        #<cooldown> = cooldown format (see it up here) ONLY IF COOLDOWN TYPE IS 'COOLDOWN'
+        item_lore:
+        - ''
+        - '&7Ya has reclamado esta'
+        - '&7recompensa, vuelve más tarde!'
+        - ''
+        - '&7Disponible en: &c<cooldown>'
+        message: '&a&lCaboby &8&l| &c¡Recomensa ya reclamada! Vuelve en &d<cooldown>'
+        # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+        sound: ANVIL_LAND
+        sound_speed: 1.0
+      no_permission:
+        item_id: 351
+        item_subid: 1
+        item_amount: 1
+        item_name: '&eRecompensa &6&lLEGEND'
+        item_lore:
+        - ''
+        - '&7Este premio incluye:'
+        - '&d- &b65.000 Gemas'
+        - ''
+        - '&cRequiere rango &6&lLEGEND'
+        message: '&c¡Requiere rango &6&lLEGEND &8&l| &ehttp://tienda.hisocraft.net'
+        # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+        sound: ANVIL_LAND
+        sound_speed: 1.0
+  5:
+    # The slot in the menu
+    slot: 15
+    # permission to get the reward
+    permission: 'deliveryman.epic'
+    # Types: normal // votifier (Only if you have activated votifier option in Config.yml) 
+    type: normal
+    cooldown:
+      #Types: cooldown // one_time
+      type: cooldown
+      #Cooldown on seconds (Only if type is cooldown) 
+      time: 6000
+    # Only If cooldown type is 'cooldown'
+    # <days> / <hours> / <mins> / <secs>
+    # You can use color codes
+    cooldown_format:
+      until_days: '<days>d, <hours>h, <mins>m, <secs>s'
+      until_hours: '<hours>h, <mins>m, <secs>s'
+      until_minutes: '<mins>m, <secs>s'
+      until_seconds: '<secs>s'
+    states:
+      claimable:
+        item_id: 342
+        item_subid: 0
+        item_amount: 1
+        item_name: '&eRecompensa &3&lEPIC'
+        item_lore:
+        - ''
+        - '&7Este premio incluye:'
+        - '&d- &b80.000 Gemas'
+        - ''
+        - '&eClick para Reclamar!'
+        message: '&a&lCaboby &8&l| &b¡Recompensa cobrada exitosamente! ¡Has ganado &a80.000 Gemas&b!'
+        # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+        sound: LEVEL_UP
+        sound_speed: 1.0
+        # <player> = name of player
+        claim_commands:
+        - 'sw coins add 80000 <player>'
+      cooldown:
+        item_id: 351
+        item_subid: 1
+        item_amount: 1
+        item_name: '&eRecompensa &3&lEPIC'
+        #<cooldown> = cooldown format (see it up here) ONLY IF COOLDOWN TYPE IS 'COOLDOWN'
+        item_lore:
+        - ''
+        - '&7Ya has reclamado esta'
+        - '&7recompensa, vuelve más tarde!'
+        - ''
+        - '&7Disponible en: &c<cooldown>'
+        message: '&a&lCaboby &8&l| &c¡Recomensa ya reclamada! Vuelve en &d<cooldown>'
+        # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+        sound: ANVIL_LAND
+        sound_speed: 1.0
+      no_permission:
+        item_id: 351
+        item_subid: 1
+        item_amount: 1
+        item_name: '&eRecompensa &3&lEPIC'
+        item_lore:
+        - ''
+        - '&7Este premio incluye:'
+        - '&d- &b80.000 Gemas'
+        - ''
+        - '&cRequiere rango &3&lEPIC'
+        message: '&c¡Requiere rango &3&lEPIC &8&l| &ehttp://tienda.hisocraft.net'
+        # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+        sound: ANVIL_LAND
+        sound_speed: 1.0
+  6:
+    # The slot in the menu
+    slot: 30
+    # permission to get the reward
+    permission: 'deliveryman.diara'
+    # Types: normal // votifier (Only if you have activated votifier option in Config.yml) 
+    type: normal
+    cooldown:
+      #Types: cooldown // one_time
+      type: cooldown
+      #Cooldown on seconds (Only if type is cooldown) 
+      time: 6000
+    # Only If cooldown type is 'cooldown'
+    # <days> / <hours> / <mins> / <secs>
+    # You can use color codes
+    cooldown_format:
+      until_days: '<days>d, <hours>h, <mins>m, <secs>s'
+      until_hours: '<hours>h, <mins>m, <secs>s'
+      until_minutes: '<mins>m, <secs>s'
+      until_seconds: '<secs>s'
+    states:
+      claimable:
+        item_id: 342
+        item_subid: 0
+        item_amount: 1
+        item_name: '&aRecompensa Diaria'
+        item_lore:
+        - ''
+        - '&7Este premio incluye:'
+        - '&d- &b100 Gemas'
+        - ''
+        - '&eClick para Reclamar!'
+        message: '&a&lCaboby &8&l| &b¡Recompensa cobrada exitosamente! ¡Has ganado &a100 Gemas&b!'
+        # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+        sound: LEVEL_UP
+        sound_speed: 1.0
+        # <player> = name of player
+        claim_commands:
+        - 'sw coins add 100 <player>'
+      cooldown:
+        item_id: 328
+        item_subid: 0
+        item_amount: 1
+        item_name: '&aRecompensa Diaria'
+        #<cooldown> = cooldown format (see it up here) ONLY IF COOLDOWN TYPE IS 'COOLDOWN'
+        item_lore:
+        - ''
+        - '&7Ya has reclamado esta'
+        - '&7recompensa, vuelve más tarde!'
+        - ''
+        - '&7Disponible en: &c<cooldown>'
+        message: '&a&lCaboby &8&l| &c¡Recomensa ya reclamada! Vuelve en &d<cooldown>'
+        # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+        sound: ANVIL_LAND
+        sound_speed: 1.0
+      no_permission:
+        item_id: 351
+        item_subid: 1
+        item_amount: 1
+        item_name: '&aRecompensa Diaria'
+        item_lore:
+        - ''
+        - '&7Este premio incluye:'
+        - '&d- &b100 Gemas'
+        - ''
+        - '&cNo tienes permisos!'
+        message: '&a&lCaboby &8&l| &c¡No tienes permisos para reclamar esta recompensa!'
+        # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+        sound: ANVIL_LAND
+        sound_speed: 1.0
+  7:
+    # The slot in the menu
+    slot: 31
+    # permission to get the reward
+    permission: 'deliveryman.caboby'
+    # Types: normal // votifier (Only if you have activated votifier option in Config.yml) 
+    type: normal
+    cooldown:
+      type: one_time
+    states:
+      claimable:
+        item_id: 342
+        item_subid: 0
+        item_amount: 1
+        item_name: '&a¡Conoce a Caboby!'
+        item_lore:
+        - ''
+        - '&rBienvenido a mi negocios'
+        - '&rdisfruta mi dinerros!!!'
+        - ''
+        - '&7Este premio incluye:'
+        - '&d- &b600 Gemas'
+        - ''
+        - '&eClick para Reclamar!'
+        message: '&a&lCaboby &8&l| &b¡Recompensa cobrada exitosamente! ¡Has ganado &a600 Gemas&b!'
+        # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+        sound: LEVEL_UP
+        sound_speed: 1.0
+        # <player> = name of player
+        claim_commands:
+        - 'sw coins add 600 <player>'
+      cooldown:
+        item_id: 328
+        item_subid: 0
+        item_amount: 1
+        item_name: '&c¡Conoce a Caboby!'
+        #<cooldown> = cooldown format (see it up here) ONLY IF COOLDOWN TYPE IS 'COOLDOWN'
+        item_lore:
+        - ''
+        - '&7Ya has reclamado esta'
+        - '&7esta recompensa única!'
+        message: '&a&lCaboby &8&l| &c¡Ya has reclamado esta recompensa única!'
+        # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+        sound: ANVIL_LAND
+        sound_speed: 1.0
+      no_permission:
+        item_id: 351
+        item_subid: 1
+        item_amount: 1
+        item_name: '&e¡Conoce a Caboby!'
+        item_lore:
+        - ''
+        - '&7Este premio incluye:'
+        - '&d- &b600 Gemas'
+        - ''
+        - '&cNo tienes permisos!'
+        message: '&a&lCaboby &8&l| &c¡No tienes permisos para reclamar esta recompensa!'
+        # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+        sound: ANVIL_LAND
+        sound_speed: 1.0
+  8:
+    # The slot in the menu
+    slot: 32
+    # permission to get the reward
+    permission: 'deliveryman.cabobyestafador'
+    # Types: normal // votifier (Only if you have activated votifier option in Config.yml) 
+    type: normal
+    cooldown:
+      type: one_time
+    states:
+      claimable:
+        item_id: 342
+        item_subid: 0
+        item_amount: 1
+        item_name: '&a¿Confías en Caboby?'
+        item_lore:
+        - ''
+        - '&rTe darre muchos dinerros, ¿o no? :v'
+        - ''
+        - '&7Este premio incluye:'
+        - '&d- &b999999 Gemas'
+        - ''
+        - '&eClick para Reclamar!'
+        message: '&a&lCaboby &8&l|  &b¡Te estafe, solo te dare 300 Gemas! :v'
+        # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+        sound: LEVEL_UP
+        sound_speed: 1.0
+        # <player> = name of player
+        claim_commands:
+        - 'sw coins add 300 <player>'
+      cooldown:
+        item_id: 328
+        item_subid: 0
+        item_amount: 1
+        item_name: '&c¿Confías en Caboby?'
+        #<cooldown> = cooldown format (see it up here) ONLY IF COOLDOWN TYPE IS 'COOLDOWN'
+        item_lore:
+        - ''
+        - '&7Ya has reclamado esta'
+        - '&7esta recompensa única!'
+        message: '&a&lCaboby &8&l| &c¡Ya has reclamado esta recompensa única!'
+        # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+        sound: ANVIL_LAND
+        sound_speed: 1.0
+      no_permission:
+        item_id: 351
+        item_subid: 1
+        item_amount: 1
+        item_name: '&e¡Conoce a Caboby!'
+        item_lore:
+        - ''
+        - '&7Este premio incluye:'
+        - '&d- &b300 Gemas'
+        - ''
+        - '&cNo tienes permisos!'
+        message: '&a&lCaboby &8&l| &c¡No tienes permisos para reclamar esta recompensa!'
+        # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+        sound: ANVIL_LAND
+        sound_speed: 1.0
+  9:
+    # The slot in the menu
+    slot: 39
+    # permission to get the reward
+    permission: 'deliveryman.mcserversorg'
+    # Types: normal // votifier (Only if you have activated votifier option in Config.yml) 
+    type: votifier
+    # Only if type is votifier
+    # Votifier service to listen (Ussually is the web url Ex: MinecraftServers.org)
+    votifier_service: 'ibj.io'
+    votifier_recived_message: '&a&lCaboby &8&l| &b¡Gracias por votar! ¡Has ganado &a1500 Gemas&b!'
+    votifier_recived_sound: LEVEL_UP
+    votifier_recived_sound_speed: 1.0
+    # <player> = name of player
+    votifier_recived_commands:
+      - 'sw coins add 600 <player>'
+    cooldown:
+      #Types: cooldown // one_time
+      type: cooldown
+      #Cooldown on seconds (Only if type is cooldown) 
+      time: 6000
+    # Only If cooldown type is 'cooldown'
+    # <days> / <hours> / <mins> / <secs>
+    # You can use color codes
+    cooldown_format:
+      until_days: '<days>d, <hours>h, <mins>m, <secs>s'
+      until_hours: '<hours>h, <mins>m, <secs>s'
+      until_minutes: '<mins>m, <secs>s'
+      until_seconds: '<secs>s'
+    states:
+      claimable:
+        item_id: 342
+        item_subid: 0
+        item_amount: 1
+        item_name: '&aVoto #1'
+        item_lore:
+        - ''
+        - '&7Vota en MinecraftServers.org'
+        - ''
+        - '&7Este premio incluye:'
+        - '&d- &b1500 Gemas'
+        - ''
+        - '&eClick para Votar!'
+        message: '&a&lCaboby &8&l| &bVota aqui: &dhttps://goo.gl/W2KtNl'
+        # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+        sound: CLICK
+        sound_speed: 1.0
+      cooldown:
+        item_id: 328
+        item_subid: 0
+        item_amount: 1
+        item_name: '&cVote #1'
+        #<cooldown> = cooldown format (see it up here) ONLY IF COOLDOWN TYPE IS 'COOLDOWN'
+        item_lore:
+        - '&7¡Ya has votado hoy,'
+        - '&7vuelve más tarde!'
+        - ''
+        - '&7Disponible en: &c<cooldown>'
+        message: '&a&lCaboby &8&l| &c¡Recompensa ya reclamada! Vuelve en &d<cooldown>'
+        # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+        sound: ANVIL_LAND
+        sound_speed: 1.0
+      no_permission:
+        item_id: 351
+        item_subid: 1
+        item_amount: 1
+        item_name: '&cVote #1'
+        item_lore:
+        - ''
+        - '&7Vota en MinecraftServers.org'
+        - ''
+        - '&7Este premio incluye:'
+        - '&d- &b1500 Gemas'
+        - ''
+        - '&cNo tienes Permisos'
+        message: '&a&lCaboby &8&l| &c¡No tienes permisos para reclamar esta recompensa!'
+        # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+        sound: ANVIL_LAND
+        sound_speed: 1.0
+  10:
+    # The slot in the menu
+    slot: 40
+    # permission to get the reward
+    permission: 'deliveryman.40servidoresmc.es'
+    # Types: normal // votifier (Only if you have activated votifier option in Config.yml) 
+    type: votifier
+    # Only if type is votifier
+    # Votifier service to listen (Ussually is the web url Ex: MinecraftServers.org)
+    votifier_service: 'ibj.io'
+    votifier_recived_message: '&a&lCaboby &8&l| &b¡Gracias por votar! ¡Has ganado &a1500 Gemas&b!'
+    votifier_recived_sound: LEVEL_UP
+    votifier_recived_sound_speed: 1.0
+    # <player> = name of player
+    votifier_recived_commands:
+      - 'sw coins add 1500 <player>'
+    cooldown:
+      #Types: cooldown // one_time
+      type: cooldown
+      #Cooldown on seconds (Only if type is cooldown) 
+      time: 6000
+    # Only If cooldown type is 'cooldown'
+    # <days> / <hours> / <mins> / <secs>
+    # You can use color codes
+    cooldown_format:
+      until_days: '<days>d, <hours>h, <mins>m, <secs>s'
+      until_hours: '<hours>h, <mins>m, <secs>s'
+      until_minutes: '<mins>m, <secs>s'
+      until_seconds: '<secs>s'
+    states:
+      claimable:
+        item_id: 342
+        item_subid: 0
+        item_amount: 1
+        item_name: '&aVoto #2'
+        item_lore:
+        - ''
+        - '&7Vota en 40servidoresmc.es'
+        - ''
+        - '&7Este premio incluye:'
+        - '&d- &b1500 Gemas'
+        - ''
+        - '&eClick para Votar!'
+        message: '&a&lCaboby &8&l| &bVota aqui: &dhttps://goo.gl/KMbQUY'
+        # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+        sound: CLICK
+        sound_speed: 1.0
+      cooldown:
+        item_id: 328
+        item_subid: 0
+        item_amount: 1
+        item_name: '&cVote #2'
+        #<cooldown> = cooldown format (see it up here) ONLY IF COOLDOWN TYPE IS 'COOLDOWN'
+        item_lore:
+        - '&7¡Ya has votado hoy,'
+        - '&7vuelve más tarde!'
+        - ''
+        - '&7Disponible en: &c<cooldown>'
+        message: '&a&lCaboby &8&l| &c¡Recompensa ya reclamada! Vuelve en &d<cooldown>'
+        # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+        sound: ANVIL_LAND
+        sound_speed: 1.0
+      no_permission:
+        item_id: 351
+        item_subid: 1
+        item_amount: 1
+        item_name: '&cVote #2'
+        item_lore:
+        - ''
+        - '&7Vota en MinecraftServers.org'
+        - ''
+        - '&7Este premio incluye:'
+        - '&d- &b1500 Gemas'
+        - ''
+        - '&cNo tienes Permisos'
+        message: '&a&lCaboby &8&l| &c¡No tienes permisos para reclamar esta recompensa!'
+        # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+        sound: ANVIL_LAND
+        sound_speed: 1.0
+  11:
+    # The slot in the menu
+    slot: 41
+    # permission to get the reward
+    permission: 'deliveryman.minecraftmp'
+    # Types: normal // votifier (Only if you have activated votifier option in Config.yml) 
+    type: votifier
+    # Only if type is votifier
+    # Votifier service to listen (Ussually is the web url Ex: MinecraftServers.org)
+    votifier_service: 'ibj.io'
+    votifier_recived_message: '&a&lCaboby &8&l| &b¡Gracias por votar! ¡Has ganado &a1500 Gemas&b!'
+    votifier_recived_sound: LEVEL_UP
+    votifier_recived_sound_speed: 1.0
+    # <player> = name of player
+    votifier_recived_commands:
+      - 'sw coins add 1500 <player>'
+    cooldown:
+      #Types: cooldown // one_time
+      type: cooldown
+      #Cooldown on seconds (Only if type is cooldown) 
+      time: 6000
+    # Only If cooldown type is 'cooldown'
+    # <days> / <hours> / <mins> / <secs>
+    # You can use color codes
+    cooldown_format:
+      until_days: '<days>d, <hours>h, <mins>m, <secs>s'
+      until_hours: '<hours>h, <mins>m, <secs>s'
+      until_minutes: '<mins>m, <secs>s'
+      until_seconds: '<secs>s'
+    states:
+      claimable:
+        item_id: 342
+        item_subid: 0
+        item_amount: 1
+        item_name: '&aVoto #3'
+        item_lore:
+        - ''
+        - '&7Vota en minecraft-mp.com'
+        - ''
+        - '&7Este premio incluye:'
+        - '&d- &b1500 Gemas'
+        - ''
+        - '&eClick para Votar!'
+        message: '&a&lCaboby &8&l| &bVota aqui: &dhttps://goo.gl/0kxg7C'
+        # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+        sound: CLICK
+        sound_speed: 1.0
+      cooldown:
+        item_id: 328
+        item_subid: 0
+        item_amount: 1
+        item_name: '&cVote #3'
+        #<cooldown> = cooldown format (see it up here) ONLY IF COOLDOWN TYPE IS 'COOLDOWN'
+        item_lore:
+        - '&7¡Ya has votado hoy,'
+        - '&7vuelve más tarde!'
+        - ''
+        - '&7Disponible en: &c<cooldown>'
+        message: '&a&lCaboby &8&l| &c¡Recompensa ya reclamada! Vuelve en &d<cooldown>'
+        # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+        sound: ANVIL_LAND
+        sound_speed: 1.0
+      no_permission:
+        item_id: 351
+        item_subid: 1
+        item_amount: 1
+        item_name: '&cVote #3'
+        item_lore:
+        - ''
+        - '&7Vota en minecraft-mp.com'
+        - ''
+        - '&7Este premio incluye:'
+        - '&d- &b1500 Gemas'
+        - ''
+        - '&cNo tienes Permisos'
+        message: '&a&lCaboby &8&l| &c¡No tienes permisos para reclamar esta recompensa!'
+        # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+        sound: ANVIL_LAND
+        sound_speed: 1.0

@@ -1,0 +1,48 @@
+caja2:
+  location: islas, 233.683, 114.075, -249.522
+  lines:
+  - '&a&l(&d&kii&a&lLlaves&d&kii&a&l)'
+  - '&a» Click derecho para abrir «'
+caja1:
+  location: islas, 203.568, 115.075, -253.417
+  lines:
+  - '&a&l(&d&kii&a&lLlaves&d&kii&a&l)'
+  - '&a» Click derecho para abrir «'
+caja3:
+  location: Lobby, 118.447, 138.075, 28.383
+  lines:
+  - '&a&l(&d&kii&a&lLlaves&d&kii&a&l)'
+  - '&a» Click derecho para abrir «'
+caja4:
+  location: Lobby, 56.422, 127.075, 87.523
+  lines:
+  - '&a&l(&d&kii&a&lLlaves&d&kii&a&l)'
+  - '&a» Click derecho para abrir «'
+tutorial1:
+  location: Lobby, 181.520, 128.200, 74.548
+  lines:
+  - '&d&kii&a&lGenerador de piedra&d&kii'
+  - '&aCrear tu generador es el primer paso para iniciar tu skyblock'
+  - '&aen este servidor tu generador dara ores preciosos'
+tutorial2:
+  location: Lobby, 180.455, 128.200, 81.297
+  lines:
+  - '&e&kii&6&lComandos basicos&e&kii'
+  - '&eaprende a usar los comandos basicos para tu isla'
+tutorial4:
+  location: Lobby, 184.386, 128.700, 83.469
+  lines:
+  - '&bEste comando te permitira cambiar el bioma de tu isla'
+tutorial3:
+  location: Lobby, 176.581, 128.700, 83.463
+  lines:
+  - '&bEste comando te regresara a tu isla'
+tutorial5:
+  location: Lobby, 177.978, 128.700, 88.356
+  lines:
+  - '&bEste comando te permitira ver los retos'
+  - '&bcada reto te dara una &6&l⚠&8&kii&6&lLlave basica&8&kii&6&l⚠'
+tutorial6:
+  location: Lobby, 183.522, 128.700, 88.584
+  lines:
+  - '&bEste comando te permitira invitar a un amigo a tu isla'

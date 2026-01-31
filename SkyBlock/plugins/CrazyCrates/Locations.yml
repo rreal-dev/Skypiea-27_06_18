@@ -1,0 +1,31 @@
+Locations:
+  skyblock:
+    Crate: Basic
+    World: islas
+    X: 203
+    Y: 113
+    Z: -254
+  lobby:
+    Crate: Basic
+    World: Lobby
+    X: 118
+    Y: 136
+    Z: 28
+  lobby2:
+    Crate: Basic
+    World: Lobby
+    X: 56
+    Y: 125
+    Z: 87
+  skyblock2:
+    Crate: Basic
+    World: islas
+    X: 233
+    Y: 112
+    Z: -250
+  minijuegos:
+    Crate: Basic
+    World: Skywars
+    X: 623
+    Y: 25
+    Z: 1160

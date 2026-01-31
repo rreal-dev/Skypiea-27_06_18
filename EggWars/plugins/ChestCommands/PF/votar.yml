@@ -1,0 +1,270 @@
+######################
+#+                  +#
+#   MENU SETTINGS    #
+#+                  +#
+######################
+
+
+menu-settings:
+  name: 'Votar por el clima del Spawn'
+  rows: 6
+  command: 'clima'
+
+######################
+#+                  +#
+#       ITEMS        #
+#+                  +#
+######################
+
+
+Cristal:
+  COMMAND: 'op: voting rain'
+  NAME: 'Lluvia'
+  LORE:
+  ID: 326
+  KEEP-OPEN: true
+  POSITION-X: 2
+  POSITION-Y: 3
+
+Cristal1:
+  COMMAND: 'op: voting sun'
+  NAME: 'Sin lluvia'
+  LORE:
+  ID: 325
+  KEEP-OPEN: true
+  POSITION-X: 4
+  POSITION-Y: 3
+
+Cristal3:
+  COMMAND: 'op: voting day'
+  NAME: '&eDe dia &l[**]'
+  LORE:
+  ID: wool:4
+  KEEP-OPEN: true
+  POSITION-X: 6
+  POSITION-Y: 3
+
+Cristal4:
+  COMMAND: 'op: voting night'
+  NAME: '&5De Noche &l[++]'
+  LORE:
+  ID: wool:15
+  KEEP-OPEN: true
+  POSITION-X: 8
+  POSITION-Y: 3
+
+perfil:
+  COMMAND: 'op: perfil'
+  NAME: '&ePerfil'
+  LORE:
+    - '&7Ver &aperfil&7 estadisticas y mas'
+  ID: skull:3
+  SKULL-OWNER: commandblock
+  KEEP-OPEN: true
+  POSITION-X: 4
+  POSITION-Y: 6
+
+page:
+  NAME: '&eTienda'
+  LORE:
+    - '&7Click para entrar a la tienda'
+  ID: skull:3
+  SKULL-OWNER: chest
+  KEEP-OPEN: true
+  POSITION-X: 6
+  POSITION-Y: 6
+
+close:
+  COMMAND: 'op: menu'
+  NAME: '&cvolver atras'
+  LORE:
+  ID: 355
+  KEEP-OPEN: true
+  POSITION-X: 5
+  POSITION-Y: 6
+
+2:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 2
+  POSITION-Y: 6
+3:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 3
+  POSITION-Y: 6
+
+6:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 7
+  POSITION-Y: 6
+7:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 8
+  POSITION-Y: 6
+10:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 1
+  POSITION-Y: 1
+12:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 2
+  POSITION-Y: 1
+13:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 3
+  POSITION-Y: 1
+14:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 4
+  POSITION-Y: 1
+15:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 5
+  POSITION-Y: 1
+16:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 6
+  POSITION-Y: 1
+17:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 7
+  POSITION-Y: 1
+18:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 8
+  POSITION-Y: 1
+19:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 9
+  POSITION-Y: 1
+a:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 1
+  POSITION-Y: 2
+b:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 1
+  POSITION-Y: 3
+c:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 1
+  POSITION-Y: 4
+d:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 9
+  POSITION-Y: 2
+e:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 9
+  POSITION-Y: 3
+f:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 9
+  POSITION-Y: 4
+as:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 1
+  POSITION-Y: 5
+cf:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 9
+  POSITION-Y: 5
+c2f:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 9
+  POSITION-Y: 6
+cassssdf:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 1
+  POSITION-Y: 6

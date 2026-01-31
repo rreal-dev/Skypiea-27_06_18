@@ -1,0 +1,22 @@
+timestamps:
+  lastteleport: 1529080859642
+  login: 1529080859687
+  logout: 1529081277475
+lastlocation:
+  world: Halloween
+  x: 2001.3695163880377
+  y: 50.67819455093217
+  z: -5.295519961641898
+  yaw: -2.8963137
+  pitch: 52.104664
+lastAccountName: vatikin
+ipAddress: 192.168.1.40
+nickname: vatikin
+logoutlocation:
+  world: Halloween
+  x: 1997.2818831169564
+  y: 47.01287468787498
+  z: -7.00998353183874
+  yaw: 150.85757
+  pitch: 36.77735
+afk: false

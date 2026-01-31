@@ -1,0 +1,511 @@
+[19:37:44] [Server thread/INFO]: Starting minecraft server version 1.8.8
+[19:37:44] [Server thread/INFO]: Loading properties
+[19:37:44] [Server thread/INFO]: Default game type: SURVIVAL
+[19:37:45] [Server thread/INFO]: This server is running CraftBukkit version git-Spigot-db6de12-07c3001 (MC: 1.8.8) (Implementing API version 1.8.8-R0.1-SNAPSHOT)
+[19:37:46] [Server thread/INFO]: Debug logging is disabled
+[19:37:46] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[19:37:46] [Server thread/INFO]: Using 4 threads for Netty based IO
+[19:37:46] [Server thread/INFO]: Generating keypair
+[19:37:47] [Server thread/INFO]: Starting Minecraft server on 192.168.1.40:25576
+[19:37:47] [Server thread/INFO]: Using default channel type
+[19:37:49] [Server thread/ERROR]: Ambiguous plugin name `BannerBoard' for files `plugins\BannerBoard-1.9.8.1.jar' and `plugins\BannerBoard-1.9.4.jar' in `plugins'
+[19:37:49] [Server thread/ERROR]: Could not load 'plugins\BungeeSuitePortals.jar' in folder 'plugins'
+org.bukkit.plugin.InvalidDescriptionException: Invalid plugin.yml
+	at org.bukkit.plugin.java.JavaPluginLoader.getPluginDescription(JavaPluginLoader.java:154) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	at org.bukkit.plugin.SimplePluginManager.loadPlugins(SimplePluginManager.java:133) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at org.bukkit.craftbukkit.v1_8_R3.CraftServer.loadPlugins(CraftServer.java:292) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at net.minecraft.server.v1_8_R3.DedicatedServer.init(DedicatedServer.java:198) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at net.minecraft.server.v1_8_R3.MinecraftServer.run(MinecraftServer.java:525) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at java.lang.Thread.run(Unknown Source) [?:1.8.0_171]
+Caused by: java.io.FileNotFoundException: Jar does not contain plugin.yml
+	... 6 more
+[19:37:50] [Server thread/ERROR]: Could not load 'plugins\CommandSigns.jar' in folder 'plugins'
+org.bukkit.plugin.InvalidDescriptionException: Invalid plugin.yml
+	at org.bukkit.plugin.java.JavaPluginLoader.getPluginDescription(JavaPluginLoader.java:162) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	at org.bukkit.plugin.SimplePluginManager.loadPlugins(SimplePluginManager.java:133) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at org.bukkit.craftbukkit.v1_8_R3.CraftServer.loadPlugins(CraftServer.java:292) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at net.minecraft.server.v1_8_R3.DedicatedServer.init(DedicatedServer.java:198) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at net.minecraft.server.v1_8_R3.MinecraftServer.run(MinecraftServer.java:525) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at java.lang.Thread.run(Unknown Source) [?:1.8.0_171]
+Caused by: java.util.zip.ZipException: zip file is empty
+	at java.util.zip.ZipFile.open(Native Method) ~[?:1.8.0_171]
+	at java.util.zip.ZipFile.<init>(Unknown Source) ~[?:1.8.0_171]
+	at java.util.zip.ZipFile.<init>(Unknown Source) ~[?:1.8.0_171]
+	at java.util.jar.JarFile.<init>(Unknown Source) ~[?:1.8.0_171]
+	at java.util.jar.JarFile.<init>(Unknown Source) ~[?:1.8.0_171]
+	at org.bukkit.plugin.java.JavaPluginLoader.getPluginDescription(JavaPluginLoader.java:150) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	... 5 more
+[19:37:52] [Server thread/ERROR]: Could not load 'plugins\LaggRemover-0.1.9.jar' in folder 'plugins'
+org.bukkit.plugin.InvalidDescriptionException: Invalid plugin.yml
+	at org.bukkit.plugin.java.JavaPluginLoader.getPluginDescription(JavaPluginLoader.java:162) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	at org.bukkit.plugin.SimplePluginManager.loadPlugins(SimplePluginManager.java:133) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at org.bukkit.craftbukkit.v1_8_R3.CraftServer.loadPlugins(CraftServer.java:292) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at net.minecraft.server.v1_8_R3.DedicatedServer.init(DedicatedServer.java:198) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at net.minecraft.server.v1_8_R3.MinecraftServer.run(MinecraftServer.java:525) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at java.lang.Thread.run(Unknown Source) [?:1.8.0_171]
+Caused by: java.util.zip.ZipException: error in opening zip file
+	at java.util.zip.ZipFile.open(Native Method) ~[?:1.8.0_171]
+	at java.util.zip.ZipFile.<init>(Unknown Source) ~[?:1.8.0_171]
+	at java.util.zip.ZipFile.<init>(Unknown Source) ~[?:1.8.0_171]
+	at java.util.jar.JarFile.<init>(Unknown Source) ~[?:1.8.0_171]
+	at java.util.jar.JarFile.<init>(Unknown Source) ~[?:1.8.0_171]
+	at org.bukkit.plugin.java.JavaPluginLoader.getPluginDescription(JavaPluginLoader.java:150) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	... 5 more
+[19:37:54] [Server thread/INFO]: Set PluginClassLoader as parallel capable
+[19:37:55] [Server thread/INFO]: [BannerBoard] [INFO] Successfully registered BannerBoard placeholder %name% for plugin BannerBoard...[m
+[19:37:55] [Server thread/INFO]: [BannerBoard] [INFO] Successfully registered BannerBoard placeholder %BannerBoard:name% for plugin BannerBoard...[m
+[19:37:55] [Server thread/INFO]: [BannerBoard] [INFO] Successfully registered BannerBoard placeholder %uuid% for plugin BannerBoard...[m
+[19:37:55] [Server thread/INFO]: [BannerBoard] [INFO] Successfully registered BannerBoard placeholder %BannerBoard:uuid% for plugin BannerBoard...[m
+[19:37:55] [Server thread/INFO]: [BannerBoard] [INFO] Successfully registered BannerBoard custom renderer COLOR for plugin BannerBoard...[m
+[19:37:55] [Server thread/INFO]: [BannerBoard] [INFO] Successfully registered BannerBoard custom renderer BannerBoard:COLOR for plugin BannerBoard...[m
+[19:37:55] [Server thread/INFO]: [BannerBoard] [INFO] Successfully registered BannerBoard custom renderer IMAGE for plugin BannerBoard...[m
+[19:37:55] [Server thread/INFO]: [BannerBoard] [INFO] Successfully registered BannerBoard custom renderer BannerBoard:IMAGE for plugin BannerBoard...[m
+[19:37:55] [Server thread/INFO]: [BannerBoard] [INFO] Successfully registered BannerBoard custom renderer TEXT for plugin BannerBoard...[m
+[19:37:55] [Server thread/INFO]: [BannerBoard] [INFO] Successfully registered BannerBoard custom renderer BannerBoard:TEXT for plugin BannerBoard...[m
+[19:37:55] [Server thread/INFO]: [BannerBoard] [INFO] Successfully registered BannerBoard custom renderer SKIN for plugin BannerBoard...[m
+[19:37:55] [Server thread/INFO]: [BannerBoard] [INFO] Successfully registered BannerBoard custom renderer BannerBoard:SKIN for plugin BannerBoard...[m
+[19:37:55] [Server thread/INFO]: [BannerBoard] [INFO] Successfully registered BannerBoard custom renderer LIVEIMG for plugin BannerBoard...[m
+[19:37:55] [Server thread/INFO]: [BannerBoard] [INFO] Successfully registered BannerBoard custom renderer BannerBoard:LIVEIMG for plugin BannerBoard...[m
+[19:37:55] [Server thread/INFO]: [BannerBoard] [INFO] Successfully registered BannerBoard custom renderer URLIMG for plugin BannerBoard...[m
+[19:37:55] [Server thread/INFO]: [BannerBoard] [INFO] Successfully registered BannerBoard custom renderer BannerBoard:URLIMG for plugin BannerBoard...[m
+[19:37:55] [Server thread/INFO]: [BannerBoard] [INFO] Successfully registered BannerBoard custom renderer INTERACT for plugin BannerBoard...[m
+[19:37:55] [Server thread/INFO]: [BannerBoard] [INFO] Successfully registered BannerBoard custom renderer BannerBoard:INTERACT for plugin BannerBoard...[m
+[19:37:56] [Server thread/ERROR]: Could not load 'plugins\BungeeSuite.jar' in folder 'plugins'
+org.bukkit.plugin.InvalidPluginException: java.lang.NoClassDefFoundError: net/md_5/bungee/api/plugin/Plugin
+	at org.bukkit.plugin.java.JavaPluginLoader.loadPlugin(JavaPluginLoader.java:135) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	at org.bukkit.plugin.SimplePluginManager.loadPlugin(SimplePluginManager.java:329) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	at org.bukkit.plugin.SimplePluginManager.loadPlugins(SimplePluginManager.java:251) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at org.bukkit.craftbukkit.v1_8_R3.CraftServer.loadPlugins(CraftServer.java:292) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at net.minecraft.server.v1_8_R3.DedicatedServer.init(DedicatedServer.java:198) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at net.minecraft.server.v1_8_R3.MinecraftServer.run(MinecraftServer.java:525) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at java.lang.Thread.run(Unknown Source) [?:1.8.0_171]
+Caused by: java.lang.NoClassDefFoundError: net/md_5/bungee/api/plugin/Plugin
+	at java.lang.ClassLoader.defineClass1(Native Method) ~[?:1.8.0_171]
+	at java.lang.ClassLoader.defineClass(Unknown Source) ~[?:1.8.0_171]
+	at java.security.SecureClassLoader.defineClass(Unknown Source) ~[?:1.8.0_171]
+	at java.net.URLClassLoader.defineClass(Unknown Source) ~[?:1.8.0_171]
+	at java.net.URLClassLoader.access$100(Unknown Source) ~[?:1.8.0_171]
+	at java.net.URLClassLoader$1.run(Unknown Source) ~[?:1.8.0_171]
+	at java.net.URLClassLoader$1.run(Unknown Source) ~[?:1.8.0_171]
+	at java.security.AccessController.doPrivileged(Native Method) ~[?:1.8.0_171]
+	at java.net.URLClassLoader.findClass(Unknown Source) ~[?:1.8.0_171]
+	at org.bukkit.plugin.java.PluginClassLoader.findClass(PluginClassLoader.java:101) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	at org.bukkit.plugin.java.PluginClassLoader.findClass(PluginClassLoader.java:86) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	at java.lang.ClassLoader.loadClass(Unknown Source) ~[?:1.8.0_171]
+	at java.lang.ClassLoader.loadClass(Unknown Source) ~[?:1.8.0_171]
+	at java.lang.Class.forName0(Native Method) ~[?:1.8.0_171]
+	at java.lang.Class.forName(Unknown Source) ~[?:1.8.0_171]
+	at org.bukkit.plugin.java.PluginClassLoader.<init>(PluginClassLoader.java:64) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	at org.bukkit.plugin.java.JavaPluginLoader.loadPlugin(JavaPluginLoader.java:131) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	... 6 more
+Caused by: java.lang.ClassNotFoundException: net.md_5.bungee.api.plugin.Plugin
+	at java.net.URLClassLoader.findClass(Unknown Source) ~[?:1.8.0_171]
+	at org.bukkit.plugin.java.PluginClassLoader.findClass(PluginClassLoader.java:101) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	at org.bukkit.plugin.java.PluginClassLoader.findClass(PluginClassLoader.java:86) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	at java.lang.ClassLoader.loadClass(Unknown Source) ~[?:1.8.0_171]
+	at java.lang.ClassLoader.loadClass(Unknown Source) ~[?:1.8.0_171]
+	at java.lang.ClassLoader.defineClass1(Native Method) ~[?:1.8.0_171]
+	at java.lang.ClassLoader.defineClass(Unknown Source) ~[?:1.8.0_171]
+	at java.security.SecureClassLoader.defineClass(Unknown Source) ~[?:1.8.0_171]
+	at java.net.URLClassLoader.defineClass(Unknown Source) ~[?:1.8.0_171]
+	at java.net.URLClassLoader.access$100(Unknown Source) ~[?:1.8.0_171]
+	at java.net.URLClassLoader$1.run(Unknown Source) ~[?:1.8.0_171]
+	at java.net.URLClassLoader$1.run(Unknown Source) ~[?:1.8.0_171]
+	at java.security.AccessController.doPrivileged(Native Method) ~[?:1.8.0_171]
+	at java.net.URLClassLoader.findClass(Unknown Source) ~[?:1.8.0_171]
+	at org.bukkit.plugin.java.PluginClassLoader.findClass(PluginClassLoader.java:101) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	at org.bukkit.plugin.java.PluginClassLoader.findClass(PluginClassLoader.java:86) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	at java.lang.ClassLoader.loadClass(Unknown Source) ~[?:1.8.0_171]
+	at java.lang.ClassLoader.loadClass(Unknown Source) ~[?:1.8.0_171]
+	at java.lang.Class.forName0(Native Method) ~[?:1.8.0_171]
+	at java.lang.Class.forName(Unknown Source) ~[?:1.8.0_171]
+	at org.bukkit.plugin.java.PluginClassLoader.<init>(PluginClassLoader.java:64) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	at org.bukkit.plugin.java.JavaPluginLoader.loadPlugin(JavaPluginLoader.java:131) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	... 6 more
+[19:37:56] [Server thread/INFO]: [WorldEdit] Loading WorldEdit v6.1;no_git_id
+[19:37:56] [Server thread/INFO]: [TabPrefix] Loading TabPrefix v5.6.3
+[19:37:56] [Server thread/INFO]: [JoinCommands] Loading JoinCommands v4.0.0
+[19:37:56] [Server thread/INFO]: [Essentials] Loading Essentials vTeamCity
+[19:37:56] [Server thread/INFO]: [AntiLag] Loading AntiLag v2.0
+[19:37:56] [Server thread/INFO]: [PlaceholderAPI] Loading PlaceholderAPI v2.5.1
+[19:37:56] [Server thread/INFO]: [PlaceholderAPI] This server is running Spigot
+[19:37:56] [Server thread/INFO]: [PlaceholderAPI] Detected NMS version: v1_8_R3
+[19:37:56] [Server thread/INFO]: [AwesomeChatColor] Loading AwesomeChatColor v3.0
+[19:37:56] [Server thread/INFO]: [AnimatedFrames] Loading AnimatedFrames v4.5.0-SNAPSHOT
+[19:37:56] [Server thread/INFO]: [Lobby] Loading Lobby v1.0
+[19:37:56] [Server thread/INFO]: [BannerBoard] Loading BannerBoard v1.9.8.1
+[19:37:56] [Server thread/INFO]: [Wardrobe] Loading Wardrobe v1.8
+[19:37:56] [Server thread/INFO]: [Settings] Loading Settings v1.1
+[19:37:56] [Server thread/INFO]: [Multiverse-Core] Loading Multiverse-Core v2.5-b717
+[19:37:56] [Server thread/INFO]: [WorldGuard] Loading WorldGuard v6.1
+[19:37:56] [Server thread/INFO]: [AdvancedPortals] Loading AdvancedPortals v0.0.35
+[19:37:56] [Server thread/INFO]: [BungeePortals] Loading BungeePortals v1.2
+[19:37:56] [Server thread/INFO]: [Friends3_0] Loading Friends3_0 v3.0.2.5
+[19:37:56] [Server thread/INFO]: [BungeeSuite] Loading Teleports v0.50b-19
+[19:37:56] [Server thread/INFO]: [EssentialsChat] Loading EssentialsChat vTeamCity
+[19:37:56] [Server thread/INFO]: [PermissionsEx] Loading PermissionsEx v1.23.4
+[19:37:56] [Server thread/WARN]: [PermissionsEx] This server is in offline mode. Unless this server is configured to integrate with a supported proxy (see http://dft.ba/-8ous), UUIDs *may not be stable*!
+[19:37:56] [Server thread/INFO]: [Pumkin-Hunt] Loading Pumkin-Hunt v1.0
+[19:37:56] [Server thread/INFO]: [Achievements] Loading Achievements v1.0.4
+[19:37:56] [Server thread/INFO]: [CustomHelp] Loading CustomHelp v0.3
+[19:37:56] [Server thread/INFO]: [ViaVersion] Loading ViaVersion v1.3.0
+[19:37:56] [Server thread/INFO]: [ViaVersion] ViaVersion 1.3.0 is now loaded, injecting!
+[19:37:57] [Server thread/INFO]: [CustomJoinItems] Loading CustomJoinItems v1.5.2
+[19:37:57] [Server thread/INFO]: [Vault] Loading Vault v1.5.6-b49
+[19:37:57] [Server thread/INFO]: [DailyRewards] Loading DailyRewards v1.2.9
+[19:37:57] [Server thread/INFO]: [EssentialsSpawn] Loading EssentialsSpawn v2.0.1-b434
+[19:37:57] [Server thread/INFO]: [MyCommand] Loading MyCommand v5.3.4
+[19:37:57] [Server thread/INFO]: [UltraCosmetics] Loading UltraCosmetics v2.0.6
+[19:37:57] [Server thread/INFO]: [VortexJumpLite] Loading VortexJumpLite v1.1.0
+[19:37:57] [Server thread/INFO]: [DailyBonus] Loading DailyBonus v2.2.1.8
+[19:37:57] [Server thread/INFO]: [Holograms] Loading Holograms v2.3.0-SNAPSHOT
+[19:37:57] [Server thread/INFO]: [ProtocolLib] Loading ProtocolLib v3.6.4
+[19:37:57] [Server thread/WARN]: [ProtocolLib] Version (MC: 1.8.8) has not yet been tested! Proceed with caution.
+[19:37:57] [Server thread/INFO]: [ChestCommands] Loading ChestCommands v3.1.4
+[19:37:57] [Server thread/INFO]: [HologramsPlaceholders] Loading HologramsPlaceholders v2.1.0-SNAPSHOT
+[19:37:57] [Server thread/INFO]: [HolographicDisplays] Loading HolographicDisplays v2.2.6
+[19:37:57] [Server thread/INFO]: [AParkour] Loading AParkour v2.7
+[19:37:57] [Server thread/INFO]: [Vault] Enabling Vault v1.5.6-b49
+[19:37:57] [Server thread/INFO]: [Vault] [Economy] Essentials Economy found: Waiting
+[19:37:57] [Server thread/INFO]: [Vault] [Permission] PermissionsEx found: Waiting
+[19:37:57] [Server thread/INFO]: [Vault] [Permission] SuperPermissions loaded as backup permission system.
+[19:37:57] [Server thread/INFO]: [Vault] [Chat] PermissionsEx found: Waiting
+[19:37:57] [Server thread/INFO]: [Vault] Enabled Version 1.5.6-b49
+[19:37:57] [Server thread/INFO]: [ProtocolLib] Enabling ProtocolLib v3.6.4
+[19:37:57] [Server thread/INFO]: [ProtocolLib] Started structure compiler thread.
+[19:37:58] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[19:37:58] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[19:37:58] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[19:37:58] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[19:37:58] [Server thread/INFO]: **** Beginning UUID conversion, this may take A LONG time ****
+[19:37:58] [Server thread/INFO]: Preparing level "Lobby"
+[19:37:58] [Server thread/INFO]: -------- World Settings For [Lobby] --------
+[19:37:58] [Server thread/INFO]: Item Merge Radius: 2.5
+[19:37:58] [Server thread/INFO]: Item Despawn Rate: 6000
+[19:37:58] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[19:37:58] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[19:37:58] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[19:37:58] [Server thread/INFO]: View Distance: 10
+[19:37:58] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[19:37:58] [Server thread/INFO]: Clear tick list: false
+[19:37:58] [Server thread/INFO]: Experience Merge Radius: 3.0
+[19:37:58] [Server thread/INFO]: Mob Spawn Range: 4
+[19:37:58] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[19:37:58] [Server thread/INFO]: Cane Growth Modifier: 100%
+[19:37:58] [Server thread/INFO]: Melon Growth Modifier: 100%
+[19:37:58] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[19:37:58] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[19:37:58] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[19:37:58] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[19:37:58] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[19:37:58] [Server thread/INFO]: Anti X-Ray: true
+[19:37:58] [Server thread/INFO]: 	Engine Mode: 1
+[19:37:58] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[19:37:58] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[19:37:58] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[19:37:58] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[19:37:58] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[19:37:58] [Server thread/INFO]: Structure Info Saving: true
+[19:37:58] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[19:37:58] [Server thread/INFO]: Sending up to 10 chunks per packet
+[19:37:58] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[19:37:58] [Server thread/INFO]: Random Lighting Updates: false
+[19:37:58] [Server thread/INFO]: Max TNT Explosions: 100
+[19:37:58] [Server thread/INFO]: Max Entity Collisions: 8
+[19:37:58] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[19:37:58] [Server thread/INFO]: Preparing start region for level 0 (Seed: 82365687)
+[19:37:59] [Server thread/INFO]: Preparing spawn area: 24%
+[19:37:59] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID aa1f5d07-fae2-4bbe-8a2b-7aaf8e9a52f4
+[19:37:59] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID a7c37059-d442-42b7-a8b4-1c8d3fb5ab3b
+[19:37:59] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 24e7966f-518d-4089-b40e-1bdc2e836c85
+[19:37:59] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 24e7966f-518d-4089-b40e-1bdc2e836c85
+[19:37:59] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID e90f84b1-e3cc-41af-be13-058730a17fe5
+[19:37:59] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 20047e36-1cc8-4cbf-ac66-67cb6bd6cca8
+[19:37:59] [Server thread/WARN]: Tried to add entity Cow that already exists with UUID f032ab5d-033d-4f95-a783-d93192e82c7f
+[19:37:59] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 78d9443d-9c0b-4453-8d48-dc1f3a24c20f
+[19:37:59] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 87d67fd6-0201-4545-b4ff-e5de64ffd840
+[19:37:59] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 20047e36-1cc8-4cbf-ac66-67cb6bd6cca8
+[19:37:59] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 87d67fd6-0201-4545-b4ff-e5de64ffd840
+[19:37:59] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 9c4cd7b6-308e-47c8-afbb-95c568913659
+[19:37:59] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 9c4cd7b6-308e-47c8-afbb-95c568913659
+[19:37:59] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 9c4cd7b6-308e-47c8-afbb-95c568913659
+[19:37:59] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 1dba4e67-3550-4195-96c0-3c007f28d0e0
+[19:37:59] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 910f7a00-0f44-401d-ba8c-03f64dfe69df
+[19:37:59] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID ae46a071-15f1-46a8-8867-01af5a7a4e15
+[19:37:59] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID ae46a071-15f1-46a8-8867-01af5a7a4e15
+[19:37:59] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 78d9443d-9c0b-4453-8d48-dc1f3a24c20f
+[19:37:59] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 9c4cd7b6-308e-47c8-afbb-95c568913659
+[19:37:59] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 27a97ae2-dcde-498a-a237-ae4a92ce6eaa
+[19:38:00] [Server thread/WARN]: Tried to add entity Chicken that already exists with UUID 3ff3f54c-65c3-40df-9030-c6530f0054dc
+[19:38:00] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 5264011e-bbe8-40ad-89f1-914a2c4e29a4
+[19:38:00] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID fa84c583-a1de-44bb-af7c-add5b30c5ad0
+[19:38:00] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 9ac300d2-10e6-4316-89a5-04abf662196c
+[19:38:00] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 5b3bd933-cb60-4510-ad92-455b6a0f89d6
+[19:38:00] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 3268d539-e516-4574-a184-1e21bff4bfcd
+[19:38:00] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 18975e35-8298-49a0-afc9-5d31714a61a4
+[19:38:00] [Server thread/INFO]: Preparing spawn area: 78%
+[19:38:00] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 9ac300d2-10e6-4316-89a5-04abf662196c
+[19:38:00] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID fdec2931-2121-45e8-bad8-83a0fdc6b49e
+[19:38:00] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID c8d7d596-2105-4ed8-9830-47d8e1a91668
+[19:38:00] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 42fcac6e-92f1-4fb1-aeb7-18e92d06de2d
+[19:38:01] [Server thread/INFO]: [WorldEdit] Enabling WorldEdit v6.1;no_git_id
+[19:38:02] [Server thread/INFO]: WEPIF: Using the Bukkit Permissions API.
+[19:38:02] [Server thread/INFO]: [WorldEdit] Using com.sk89q.worldedit.bukkit.adapter.impl.Spigot_v1_8_R3 as the Bukkit adapter
+[19:38:02] [Server thread/INFO]: [TabPrefix] Enabling TabPrefix v5.6.3
+[19:38:02] [Server thread/INFO]: TabPrefixVersion 5.6.3 Has Been Enabled
+[19:38:02] [Server thread/INFO]: [TabPrefix] Config Loaded
+[19:38:02] [Server thread/INFO]: [TabPrefix] -----------------------
+[19:38:02] [Server thread/INFO]: [TabPrefix]      
+[19:38:02] [Server thread/INFO]: [TabPrefix] TabPrefixes Loaded!
+[19:38:02] [Server thread/INFO]: [TabPrefix]      
+[19:38:02] [Server thread/INFO]: [TabPrefix] -----------------------
+[19:38:02] [Server thread/INFO]: [TabPrefix] v5.6.3 'by UnthinkableRedstone' Enabled
+[19:38:02] [Server thread/INFO]: [JoinCommands] Enabling JoinCommands v4.0.0
+[19:38:02] [Server thread/INFO]: JoinCommands v 4.0.0 - Do not forget to change the config.yml before using.
+[19:38:02] [Server thread/INFO]: [Essentials] Enabling Essentials vTeamCity
+[19:38:02] [Server thread/WARN]: §4Version mismatch! Please update EssentialsSpawn to the same version.
+[19:38:02] [Server thread/INFO]: Bukkit version format changed. Version not checked.
+[19:38:02] [Server thread/INFO]: git-Spigot-db6de12-07c3001 (MC: 1.8.8)
+[19:38:02] [Server thread/INFO]: 1.8.8-R0.1-SNAPSHOT
+[19:38:02] [Server thread/INFO]: Using locale es_ES
+[19:38:03] [Server thread/INFO]: Using locale es_ES
+[19:38:03] [Server thread/INFO]: [Vault][Economy] Essentials Economy hooked.
+[19:38:03] [Server thread/INFO]: Essentials: Using config file enhanced permissions.
+[19:38:03] [Server thread/INFO]: Permissions listed in as player-commands will be given to all users.
+[19:38:03] [Server thread/INFO]: [AntiLag] Enabling AntiLag v2.0
+[19:38:03] [Server thread/INFO]: [PlaceholderAPI] Enabling PlaceholderAPI v2.5.1
+[19:38:03] [Server thread/INFO]: [PlaceholderAPI] Placeholder expansion registration initializing...
+[19:38:03] [Server thread/INFO]: [PlaceholderAPI] Fetching available expansion list from extendedclip.com...
+[19:38:03] [Server thread/INFO]: [PlaceholderAPI] Fetching available injector list from extendedclip.com...
+[19:38:03] [Server thread/INFO]: [AwesomeChatColor] Enabling AwesomeChatColor v3.0
+[19:38:03] [Server thread/INFO]: [0;32;22m----------------------------[m
+[19:38:03] [Server thread/INFO]: [0;32;1mAwesomeChatColor by [0;31;22mRoyendero[m
+[19:38:03] [Server thread/INFO]: [0;32;22m----------------------------[m
+[19:38:03] [Server thread/WARN]: [AwesomeChatColor] Default system encoding may have misread config.yml from plugin jar
+[19:38:03] [Server thread/INFO]: [AnimatedFrames] Enabling AnimatedFrames v4.5.0-SNAPSHOT
+[19:38:03] [Server thread/WARN]: [AnimatedFrames] **************************************************
+[19:38:03] [Server thread/WARN]: [AnimatedFrames]   
+[19:38:03] [Server thread/WARN]: [AnimatedFrames]          This plugin depends on MapManager        
+[19:38:03] [Server thread/WARN]: [AnimatedFrames]              https://r.spiget.org/19198            
+[19:38:03] [Server thread/WARN]: [AnimatedFrames]   
+[19:38:03] [Server thread/WARN]: [AnimatedFrames] **************************************************
+[19:38:03] [Server thread/INFO]: [AnimatedFrames] Disabling AnimatedFrames v4.5.0-SNAPSHOT
+[19:38:03] [Server thread/INFO]: [Lobby] Enabling Lobby v1.0
+[19:38:03] [Server thread/INFO]: [BannerBoard] Enabling BannerBoard v1.9.8.1
+[19:38:03] [Server thread/INFO]: [Wardrobe] Enabling Wardrobe v1.8
+[19:38:03] [Server thread/INFO]: [Wardrobe] -------------------
+[19:38:03] [Server thread/INFO]: [Wardrobe] [Armario] Activado!
+[19:38:03] [Server thread/INFO]: [Wardrobe] -------------------
+[19:38:03] [Server thread/WARN]: [Wardrobe] Default system encoding may have misread config.yml from plugin jar
+[19:38:03] [Server thread/WARN]: [Wardrobe] Default system encoding may have misread config.yml from plugin jar
+[19:38:04] [Server thread/INFO]: [Settings] Enabling Settings v1.1
+[19:38:04] [Server thread/INFO]: [Settings] LobbySettings Enable without error!
+[19:38:04] [Server thread/WARN]: [Settings] Default system encoding may have misread config.yml from plugin jar
+[19:38:04] [Server thread/INFO]: [Multiverse-Core] Enabling Multiverse-Core v2.5-b717
+[19:38:04] [Server thread/INFO]: [Multiverse-Core] 1 - World(s) loaded.
+[19:38:04] [Server thread/INFO]: [Multiverse-Core] Version 2.5-b717 (API v20) Enabled - By Rigby, fernferret, lithium3141 and main--
+[19:38:04] [Server thread/INFO]: [WorldGuard] Enabling WorldGuard v6.1
+[19:38:05] [Server thread/INFO]: [WorldGuard] (Lobby) TNT ignition is PERMITTED.
+[19:38:05] [Server thread/INFO]: [WorldGuard] (Lobby) Lighters are PERMITTED.
+[19:38:05] [Server thread/INFO]: [WorldGuard] (Lobby) Lava fire is blocked.
+[19:38:05] [Server thread/INFO]: [WorldGuard] (Lobby) Fire spread is UNRESTRICTED.
+[19:38:05] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'Lobby'
+[19:38:05] [Server thread/INFO]: [WorldGuard] Loading region data...
+[19:38:05] [Server thread/INFO]: [AdvancedPortals] Enabling AdvancedPortals v0.0.35
+[19:38:05] [Server thread/INFO]: [AdvancedPortals] Old version detected, changing chat method
+[19:38:05] [Server thread/INFO]: [AdvancedPortals] Using old effect name: PORTAL_TRAVEL
+[19:38:05] [Server thread/INFO]: [AdvancedPortals] Using old effect name: ENDERMAN_TELEPORT
+[19:38:05] [Server thread/INFO]: [AdvancedPortals] Using old effect name: EXPLODE
+[19:38:05] [Server thread/INFO]: [0;32;1mAdvanced portals have been successfully enabled![m
+[19:38:05] [Server thread/INFO]: [BungeePortals] Enabling BungeePortals v1.2
+[19:38:05] [Server thread/INFO]: [BungeePortals] Metrics initiated!
+[19:38:05] [Server thread/INFO]: [BungeePortals] Commands registered!
+[19:38:05] [Server thread/INFO]: [BungeePortals] Events registered!
+[19:38:05] [Server thread/INFO]: [BungeePortals] Plugin channel registered!
+[19:38:05] [Server thread/INFO]: [BungeePortals] Configuration file config.yml loaded!
+[19:38:05] [Server thread/INFO]: [BungeePortals] Configuration file portals.yml loaded!
+[19:38:05] [Server thread/INFO]: [BungeePortals] Portal data loaded! (1ms)
+[19:38:05] [Server thread/INFO]: [BungeePortals] Save task started!
+[19:38:05] [Server thread/INFO]: [BungeePortals] Version 1.2 has been enabled. (50ms)
+[19:38:05] [Server thread/INFO]: [Friends3_0] Enabling Friends3_0 v3.0.2.5
+[19:38:06] [Server thread/INFO]: [0;33;1mFriends [0;37;22m| [0;31;1mTo use BungeeMode you have to enable MySQL![m
+[19:38:06] [Server thread/INFO]: [0;33;1mFriends [0;37;22m| [0;31;1mPlease enable SQL in the MySQL.yml and restart your server![m
+[19:38:06] [Server thread/INFO]: [Friends3_0] Disabling Friends3_0 v3.0.2.5
+[19:38:06] [Server thread/INFO]: [BungeeSuite] Enabling Teleports v0.50b-19
+[19:38:06] [Server thread/INFO]: [EssentialsChat] Enabling EssentialsChat vTeamCity
+[19:38:06] [Server thread/INFO]: [PermissionsEx] Enabling PermissionsEx v1.23.4
+[19:38:06] [Server thread/INFO]: [PermissionsEx] Initializing file backend
+[19:38:06] [Server thread/INFO]: [PermissionsEx] Permissions file successfully reloaded
+[19:38:07] [Server thread/INFO]: WEPIF: PermissionsEx detected! Using PermissionsEx for permissions.
+[19:38:07] [Server thread/INFO]: [Vault][Permission] PermissionsEx hooked.
+[19:38:07] [Server thread/INFO]: [Vault][Chat] PermissionsEx_Chat hooked.
+[19:38:07] [Server thread/INFO]: Essentials: Using PermissionsEx based permissions.
+[19:38:07] [Server thread/INFO]: [Pumkin-Hunt] Enabling Pumkin-Hunt v1.0
+[19:38:07] [Server thread/INFO]: [Achievements] Enabling Achievements v1.0.4
+[19:38:07] [Server thread/INFO]: [0;32;1m[Achievements] Enable![m
+[19:38:07] [Server thread/INFO]: [CustomHelp] Enabling CustomHelp v0.3
+[19:38:07] [Server thread/INFO]: [ViaVersion] Enabling ViaVersion v1.3.0
+[19:38:07] [Server thread/INFO]: [CustomJoinItems] Enabling CustomJoinItems v1.5.2
+[19:38:07] [Server thread/INFO]: [DailyRewards] Enabling DailyRewards v1.2.9
+[19:38:07] [Server thread/INFO]: [EssentialsSpawn] Enabling EssentialsSpawn v2.0.1-b434
+[19:38:07] [Server thread/WARN]: La version no coincide! Por favor actualiza todos los jars de Essentials a la misma version.
+[19:38:07] [Server thread/INFO]: [MyCommand] Enabling MyCommand v5.3.4
+[19:38:07] [Server thread/INFO]: *-=-=-=-=-=-=-=-=-=-* MyCommand *-=-=-=-=-=-=-=-=-=-=-*
+[19:38:07] [Server thread/INFO]: | You are using an not fully supported server version. (v1_8_R3)
+[19:38:07] [Server thread/INFO]: | Vault  : Ok. Hooked on Vault 1.5.6-b49
+[19:38:08] [Server thread/INFO]: | Command file(s) found : 1
+[19:38:08] [Server thread/INFO]: | Config : Ready.
+[19:38:08] [Server thread/INFO]: | PlaceholderAPI: Hooked, Ok.
+[19:38:08] [Server thread/INFO]: | Custom commands loaded : 38
+[19:38:08] [Server thread/INFO]: | Version: 5.3.4
+[19:38:08] [Server thread/INFO]: | Author : emmerrei a.k.a Ivanpro
+[19:38:09] [Server thread/INFO]: | You are running the latest version of MyCommand.
+[19:38:09] [Server thread/INFO]: *-=-=-=-=-=-=-=-=-=-*   Done!   *-=-=-=-=-=-=-=-=-=-=-*
+[19:38:09] [Server thread/INFO]: [UltraCosmetics] Enabling UltraCosmetics v2.0.6
+[19:38:09] [Server thread/INFO]: UltraCosmetics -> -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+[19:38:09] [Server thread/INFO]: UltraCosmetics -> UltraCosmetics v2.0.6 is being loaded...
+[19:38:09] [Server thread/INFO]: UltraCosmetics -> 
+[19:38:09] [Server thread/INFO]: UltraCosmetics -> Thanks for having downloaded it!
+[19:38:09] [Server thread/INFO]: UltraCosmetics -> 
+[19:38:09] [Server thread/INFO]: UltraCosmetics -> Plugin by iSach.
+[19:38:09] [Server thread/INFO]: UltraCosmetics -> Link: http://bit.ly/UltraCosmetics
+[19:38:09] [Server thread/INFO]: UltraCosmetics -> 
+[19:38:09] [Server thread/INFO]: UltraCosmetics -> Loading configuration...
+[19:38:10] [Server thread/INFO]: UltraCosmetics -> Configuration loaded.
+[19:38:10] [Server thread/INFO]: UltraCosmetics -> 
+[19:38:10] [Server thread/INFO]: UltraCosmetics -> Registering Custom Entities...
+[19:38:10] [Server thread/INFO]: UltraCosmetics -> Custom Entities registered.
+[19:38:10] [Server thread/INFO]: UltraCosmetics -> 
+[19:38:10] [Server thread/INFO]: UltraCosmetics -> 
+[19:38:10] [Server thread/INFO]: UltraCosmetics -> Preparing Metrics data.
+[19:38:10] [Server thread/INFO]: UltraCosmetics -> Data sent to Metrics successfully.
+[19:38:10] [Server thread/INFO]: UltraCosmetics -> 
+[19:38:10] [Server thread/INFO]: UltraCosmetics -> 
+[19:38:10] [Server thread/INFO]: UltraCosmetics -> Registering Messages...
+[19:38:10] [Server thread/INFO]: UltraCosmetics -> Messages registered.
+[19:38:10] [Server thread/INFO]: UltraCosmetics -> 
+[19:38:10] [Server thread/INFO]: UltraCosmetics -> 
+[19:38:10] [Server thread/INFO]: UltraCosmetics -> Registering commands...
+[19:38:10] [Server thread/INFO]: UltraCosmetics ->   Registered subcommand 'gadgets'
+[19:38:10] [Server thread/INFO]: UltraCosmetics ->   Registered subcommand 'selfview'
+[19:38:10] [Server thread/INFO]: UltraCosmetics ->   Registered subcommand 'menu'
+[19:38:10] [Server thread/INFO]: UltraCosmetics ->   Registered subcommand 'give'
+[19:38:10] [Server thread/INFO]: UltraCosmetics ->   Registered subcommand 'toggle'
+[19:38:10] [Server thread/INFO]: UltraCosmetics ->   Registered subcommand 'clear'
+[19:38:10] [Server thread/INFO]: UltraCosmetics ->   Registered subcommand 'treasure'
+[19:38:10] [Server thread/INFO]: UltraCosmetics -> Registered command: '/ultracosmetics'.
+[19:38:10] [Server thread/INFO]: UltraCosmetics -> Registered command: '/uc'.
+[19:38:10] [Server thread/INFO]: UltraCosmetics -> Registered commands.
+[19:38:10] [Server thread/INFO]: UltraCosmetics -> 
+[19:38:10] [Server thread/INFO]: UltraCosmetics -> Registering Cosmetics...
+[19:38:12] [Server thread/INFO]: UltraCosmetics -> Gadgets Registered.
+[19:38:12] [Server thread/INFO]: UltraCosmetics -> 
+[19:38:12] [Server thread/INFO]: UltraCosmetics -> Morphs require Lib's Disguises!
+[19:38:12] [Server thread/INFO]: UltraCosmetics -> 
+[19:38:12] [Server thread/INFO]: UltraCosmetics -> Morphs are disabling..
+[19:38:12] [Server thread/INFO]: UltraCosmetics -> 
+[19:38:12] [Server thread/INFO]: UltraCosmetics -> 
+[19:38:12] [Server thread/INFO]: UltraCosmetics -> Registering listeners...
+[19:38:12] [Server thread/INFO]: UltraCosmetics -> Listeners registered.
+[19:38:12] [Server thread/INFO]: UltraCosmetics -> 
+[19:38:12] [Server thread/INFO]: UltraCosmetics -> 
+[19:38:12] [Server thread/INFO]: UltraCosmetics -> UltraCosmetics finished loading and is now enabled!
+[19:38:12] [Server thread/INFO]: UltraCosmetics -> -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+[19:38:12] [Server thread/ERROR]: Error occurred while enabling UltraCosmetics v2.0.6 (Is it up to date?)
+java.lang.NoClassDefFoundError: me/libraryaddict/disguise/disguisetypes/DisguiseType
+	at be.isach.ultracosmetics.cosmetics.morphs.MorphType.<clinit>(MorphType.java:21) ~[?:?]
+	at be.isach.ultracosmetics.util.GeneralUtil.printPermissions(GeneralUtil.java:74) ~[?:?]
+	at be.isach.ultracosmetics.Core.onEnable(Core.java:637) ~[?:?]
+	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:321) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	at org.bukkit.plugin.java.JavaPluginLoader.enablePlugin(JavaPluginLoader.java:340) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at org.bukkit.plugin.SimplePluginManager.enablePlugin(SimplePluginManager.java:405) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at org.bukkit.craftbukkit.v1_8_R3.CraftServer.loadPlugin(CraftServer.java:357) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at org.bukkit.craftbukkit.v1_8_R3.CraftServer.enablePlugins(CraftServer.java:317) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at net.minecraft.server.v1_8_R3.MinecraftServer.s(MinecraftServer.java:414) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at net.minecraft.server.v1_8_R3.MinecraftServer.k(MinecraftServer.java:378) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at net.minecraft.server.v1_8_R3.MinecraftServer.a(MinecraftServer.java:333) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at net.minecraft.server.v1_8_R3.DedicatedServer.init(DedicatedServer.java:263) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at net.minecraft.server.v1_8_R3.MinecraftServer.run(MinecraftServer.java:525) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at java.lang.Thread.run(Unknown Source) [?:1.8.0_171]
+Caused by: java.lang.ClassNotFoundException: me.libraryaddict.disguise.disguisetypes.DisguiseType
+	at java.net.URLClassLoader.findClass(Unknown Source) ~[?:1.8.0_171]
+	at org.bukkit.plugin.java.PluginClassLoader.findClass(PluginClassLoader.java:101) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	at org.bukkit.plugin.java.PluginClassLoader.findClass(PluginClassLoader.java:86) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	at java.lang.ClassLoader.loadClass(Unknown Source) ~[?:1.8.0_171]
+	at java.lang.ClassLoader.loadClass(Unknown Source) ~[?:1.8.0_171]
+	... 14 more
+[19:38:13] [Server thread/INFO]: [VortexJumpLite] Enabling VortexJumpLite v1.1.0
+[19:38:13] [Server thread/INFO]: [DailyBonus] Enabling DailyBonus v2.2.1.8
+[19:38:13] [Server thread/INFO]: [DailyBonus] DailyBonus has hooked into Vault
+[19:38:13] [Server thread/INFO]: [Holograms] Enabling Holograms v2.3.0-SNAPSHOT
+[19:38:13] [Server thread/INFO]: [Holograms] HologramEntityController set to: com.sainttx.holograms.nms.v1_8_R3.HologramEntityControllerImpl
+[19:38:13] [Server thread/INFO]: [ChestCommands] Enabling ChestCommands v3.1.4
+[19:38:14] [Server thread/INFO]: [HologramsPlaceholders] Enabling HologramsPlaceholders v2.1.0-SNAPSHOT
+[19:38:14] [Server thread/INFO]: [HolographicDisplays] Enabling HolographicDisplays v2.2.6
+[19:38:14] [Server thread/INFO]: [HolographicDisplays] Found ProtocolLib, using old version.
+[19:38:14] [Server thread/INFO]: [HolographicDisplays] Enabled player relative placeholders with ProtocolLib.
+[19:38:14] [Server thread/WARN]: [HolographicDisplays] Hologram 'b1' was in the world 'Cubecraft' but it wasn't loaded.
+[19:38:14] [Server thread/WARN]: [HolographicDisplays] Hologram 'b2' was in the world 'Cubecraft' but it wasn't loaded.
+[19:38:14] [Server thread/WARN]: [HolographicDisplays] Hologram 'cube' was in the world 'Cubecraft' but it wasn't loaded.
+[19:38:14] [Server thread/WARN]: [HolographicDisplays] Hologram 'cube2' was in the world 'Cubecraft' but it wasn't loaded.
+[19:38:14] [Server thread/WARN]: [HolographicDisplays] Hologram 'b' was in the world 'Halloween' but it wasn't loaded.
+[19:38:14] [Server thread/WARN]: [HolographicDisplays] Hologram 'b3' was in the world 'Halloween' but it wasn't loaded.
+[19:38:14] [Server thread/WARN]: [HolographicDisplays] Hologram 'cube3' was in the world 'Halloween' but it wasn't loaded.
+[19:38:14] [Server thread/WARN]: [HolographicDisplays] Hologram 'cube4' was in the world 'Halloween' but it wasn't loaded.
+[19:38:14] [Server thread/INFO]: [AParkour] Enabling AParkour v2.7
+[19:38:14] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[19:38:14] [Server thread/INFO]: Done (16,543s)! For help, type "help" or "?"
+[19:38:15] [Server thread/INFO]: [INFO] [BannerBoard] Loading images...[m
+[19:38:15] [Craft Scheduler Thread - 6/INFO]: [PlaceholderAPI] 4 placeholder injectors are available on the cloud.
+[19:38:15] [Craft Scheduler Thread - 6/INFO]: [PlaceholderAPI] 0 injectors you use have updates.
+[19:38:15] [Server thread/INFO]: [INFO] [BannerBoard] Succesfully loaded image CubeCraft.png.[m
+[19:38:15] [Server thread/INFO]: [INFO] [BannerBoard] Succesfully loaded image xd2.png.[m
+[19:38:15] [Server thread/INFO]: [INFO] [BannerBoard] Succesfully loaded 2 image(s).[m
+[19:38:15] [Server thread/INFO]: [INFO] [BannerBoard] Connecting to skinrender.com with key ***********EY_HERE...[m
+[19:38:15] [Server thread/INFO]: [ViaVersion] ViaVersion detected server version: 1.8.x(47)
+[19:38:17] [Craft Scheduler Thread - 21/INFO]: [Vault] Checking for Updates ... 
+[19:38:17] [Craft Scheduler Thread - 3/INFO]: [PlaceholderAPI] 118 placeholder expansions are available on the cloud.
+[19:38:17] [Craft Scheduler Thread - 3/INFO]: [PlaceholderAPI] 0 expansions you use have updates.
+[19:38:17] [Craft Scheduler Thread - 18/INFO]: [PlaceholderAPI] Failed to check for a update on spigot.
+[19:38:17] [Craft Scheduler Thread - 21/INFO]: [Vault] No new version available
+[19:39:40] [Thread-17/INFO]: UUID of player ElTuerkas_OL is c69cc246-4c33-33ff-a728-430bac7c4f68
+[19:39:40] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[19:39:41] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[19:39:41] [Server thread/INFO]: [0;31;1mYou must specify a player from the console.[m
+[19:39:41] [Server thread/INFO]: [WorldGuard] Enabled auto-god mode for ElTuerkas_OL
+[19:39:41] [Server thread/INFO]: File created!
+[19:39:41] [Server thread/INFO]: ElTuerkas_OL[/192.168.1.40:49892] logged in with entity id 255 at ([Lobby]338.5, 85.0, 141.5)
+[19:39:41] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID fdec2931-2121-45e8-bad8-83a0fdc6b49e
+[19:39:41] [Craft Scheduler Thread - 31/WARN]: Exception in thread "Craft Scheduler Thread - 31" 
+[19:39:41] [Craft Scheduler Thread - 31/WARN]: org.apache.commons.lang.UnhandledException: Plugin Essentials vTeamCity generated an exception while executing task 60
+	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:56)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.lang.Thread.run(Unknown Source)
+Caused by: java.lang.NoSuchMethodError: com.earth2me.essentials.ISettings.isSpawnOnJoin()Z
+	at com.earth2me.essentials.spawn.EssentialsSpawnPlayerListener.delayedJoin(EssentialsSpawnPlayerListener.java:75)
+	at com.earth2me.essentials.spawn.EssentialsSpawnPlayerListener$1.run(EssentialsSpawnPlayerListener.java:66)
+	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftTask.run(CraftTask.java:71)
+	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:53)
+	... 3 more
+
+[19:39:41] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID c8d7d596-2105-4ed8-9830-47d8e1a91668
+[19:39:57] [Server thread/INFO]: ElTuerkas_OL issued server command: /fly
+[19:40:07] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID fdec2931-2121-45e8-bad8-83a0fdc6b49e
+[19:40:07] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID c8d7d596-2105-4ed8-9830-47d8e1a91668
+[19:41:41] [Server thread/INFO]: [@: Set ElTuerkas_OL's spawn point to (591, 72, 704)]
+[19:42:24] [Server thread/INFO]: ElTuerkas_OL issued server command: /travel
+[19:42:27] [Server thread/INFO]: ElTuerkas_OL lost connection: Disconnected
+[19:42:27] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[19:42:27] [Server thread/INFO]: ElTuerkas_OL left the game.
+[19:47:02] [Server thread/INFO]: [0;33;22m[AntiLag] [m>[0;33;22m All dropped items will be removed in 10 seconds[m
+[19:47:03] [Server thread/INFO]: [0;33;22m[AntiLag] [m>[0;33;22m All dropped items will be removed in 9 seconds[m
+[19:47:04] [Server thread/INFO]: [0;33;22m[AntiLag] [m>[0;33;22m All dropped items will be removed in 8 seconds[m
+[19:47:05] [Server thread/INFO]: [0;33;22m[AntiLag] [m>[0;33;22m All dropped items will be removed in 7 seconds[m
+[19:47:06] [Server thread/INFO]: [0;33;22m[AntiLag] [m>[0;33;22m All dropped items will be removed in 6 seconds[m
+[19:47:07] [Server thread/INFO]: [0;33;22m[AntiLag] [m>[0;33;22m All dropped items will be removed in 5 seconds[m
+[19:47:08] [Server thread/INFO]: [0;33;22m[AntiLag] [m>[0;33;22m All dropped items will be removed in 4 seconds[m
+[19:47:09] [Server thread/INFO]: [0;33;22m[AntiLag] [m>[0;33;22m All dropped items will be removed in 3 seconds[m
+[19:47:10] [Server thread/INFO]: [0;33;22m[AntiLag] [m>[0;33;22m All dropped items will be removed in 2 seconds[m
+[19:47:11] [Server thread/INFO]: [0;33;22m[AntiLag] [m>[0;33;22m All dropped items will be removed in 1 seconds[m
+[19:47:12] [Server thread/INFO]: [0;33;22m[AntiLag] [m>[0;33;22m Removing...[m

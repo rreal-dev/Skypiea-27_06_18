@@ -1,0 +1,89 @@
+Distance: 10
+GadgetsMenu DiscoArmor:
+  Disco Helmet:
+    Name: '&eDisco Helmet'
+    Lore:
+    - '&7Right-Click to select Disco Helmet.'
+    Distance: 10
+    Run Commands:
+      Allow: false
+      Commands: ''
+  Disco Chestplate:
+    Name: '&eDisco Chestplate'
+    Lore:
+    - '&7Right-Click to select Disco Chestplate.'
+    Distance: 10
+    Run Commands:
+      Allow: false
+      Commands: ''
+  Disco Leggings:
+    Name: '&eDisco Leggings'
+    Lore:
+    - '&7Right-Click to select Disco Leggings.'
+    Distance: 10
+    Run Commands:
+      Allow: false
+      Commands: ''
+  Disco Boots:
+    Name: '&eDisco Boots'
+    Lore:
+    - '&7Right-Click to select Disco Boots.'
+    Distance: 10
+    Run Commands:
+      Allow: false
+      Commands: ''
+  Reset DiscoArmor:
+    Name: '&3Reiniciar Disco Armor'
+    Material: 95
+    MaterialData: 14
+    Lore: ''
+    Play Sound:
+      Allow: true
+      Sound: NOTE_PLING
+    Run Commands:
+      Allow: false
+      Commands: ''
+  Reset Disco Helmet:
+    Name: '&3Reiniciar Casco'
+    Material: 95
+    MaterialData: 14
+    Lore: ''
+    Play Sound:
+      Allow: true
+      Sound: NOTE_PLING
+    Run Commands:
+      Allow: false
+      Commands: ''
+  Reset Disco Chestplate:
+    Name: '&3Reiniciar Peto'
+    Material: 95
+    MaterialData: 14
+    Lore: ''
+    Play Sound:
+      Allow: true
+      Sound: NOTE_PLING
+    Run Commands:
+      Allow: false
+      Commands: ''
+  Reset Disco Leggings:
+    Name: '&3Reiniciar Pantalones'
+    Material: 95
+    MaterialData: 14
+    Lore: ''
+    Play Sound:
+      Allow: true
+      Sound: NOTE_PLING
+    Run Commands:
+      Allow: false
+      Commands: ''
+  Reset Disco Boots:
+    Name: '&3Reiniciar Botas'
+    Material: 95
+    MaterialData: 14
+    Lore: ''
+    Play Sound:
+      Allow: true
+      Sound: NOTE_PLING
+    Run Commands:
+      Allow: false
+      Commands: ''

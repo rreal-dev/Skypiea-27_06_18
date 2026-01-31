@@ -1,0 +1,120 @@
+######################
+#+                  +#
+#   MENU SETTINGS    #
+#+                  +#
+######################
+
+menu-settings:
+
+  # name - appears as the title - REQUIRED
+  name: 'EggWars - Shop'
+
+  # rows - the number of rows of the chest - REQUIRED
+  rows: 3
+
+  # command - OPTIONAL (you can remove this or set it to '')
+  command: 'kits'
+
+  # open-with-item - OPTIONAL (you can remove this or
+  # set the item-id/data-value to 0)
+  # In this case it will open with a book (right click)
+  open-with-item:
+    item-id: 340
+    left-click: false
+    right-click: true
+#   data-value: 0
+
+######################
+#+                  +#
+#       ITEMS        #
+#+                  +#
+######################
+
+
+1:
+  COMMAND: 'console: pex user {player} add eggwars.kit.16; tell: &7[&eMenu&7] &aKit tools comprado con exito'
+  NAME: '&aTools &e$500'
+  LORE:
+    - '&eContiene:'
+    - '&7- &ax1 Pico de piedra'
+  ID: 274
+  PRICE: 500
+  KEEP-OPEN: false
+  POSITION-X: 2
+  POSITION-Y: 2
+2:
+  COMMAND: 'console: pex user {player} add eggwars.kit.0; tell: &8[&eMenu&8] &aKit Spiderman comprado con exito'
+  NAME: '&aSpiderman &e$1000'
+  LORE:
+    - '&eContiene:'
+    - '&7- &ax5 Telaraña'
+  ID: 30
+  PRICE: 1000
+  KEEP-OPEN: false
+  POSITION-X: 3
+  POSITION-Y: 2
+3:
+  COMMAND: 'console: pex user {player} add eggwars.kit.1; tell: &8[&eMenu&8] &aKit Cavernicola comprado con exito'
+  NAME: '&aCavernicola &e$800'
+  LORE:
+    - '&eContiene:'
+    - '&7- &ax1 Garrote'
+    - '&7- &ax5 Carne de dinosauro'
+  ID: 424
+  PRICE: 800
+  KEEP-OPEN: false
+  POSITION-X: 4
+  POSITION-Y: 2
+4:
+  COMMAND: 'console: pex user {player} add eggwars.kit.2; tell: &8[&eMenu&8] &aKit Blaze comprado con exito'
+  NAME: '&aBlaze &e$1500'
+  LORE:
+    - '&eContiene:'
+    - '&7- &ax1 Armadura'
+    - '&7- &ax1 Botas de Oro'
+  ID: 385
+  PRICE: 1500
+  KEEP-OPEN: false
+  POSITION-X: 5
+  POSITION-Y: 2
+5:
+  COMMAND: 'console: pex user {player} add eggwars.kit.3; tell: &8[&eMenu&8] &aKit Constructor comprado con exito'
+  NAME: '&aConstructor &e$700'
+  LORE:
+    - '&eContiene:'
+    - '&ax20 Ladrillos'
+  ID: 45
+  PRICE: 700
+  KEEP-OPEN: false
+  POSITION-X: 6
+  POSITION-Y: 2
+6:
+  COMMAND: 'console: pex user {player} add eggwars.kit.4; tell: &8[&eMenu&8] &aKit Aldeano comprado con exito'
+  NAME: '&aAldeano &e$1500'
+  LORE:
+    - '&eContiene:'
+    - '&7- &ax1 Armadura de Cuero'
+    - '&7- &ax1 Espada de madera'
+  ID: 268
+  PRICE: 1500
+  KEEP-OPEN: false
+  POSITION-X: 7
+  POSITION-Y: 2
+7:
+  COMMAND: 'console: pex user {player} add eggwars.kit.13; tell: &8[&eMenu&8] &aKit Fisherman comprado con exito'
+  NAME: '&aFisherman &e$2000'
+  LORE:
+    - '&eContiene:'
+    - '&7- &ax1 Caña'
+  ID: 346
+  PRICE: 2000
+  KEEP-OPEN: false
+  POSITION-X: 8
+  POSITION-Y: 2
+volver:
+  COMMAND: 'swopcion'
+  NAME: '&a[arrow_left] &c&lVolver'
+  ID: bed
+  KEEP-OPEN: true
+  POSITION-X: 5
+  POSITION-Y: 1

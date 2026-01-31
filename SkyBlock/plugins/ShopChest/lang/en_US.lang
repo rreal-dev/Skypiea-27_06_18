@@ -1,0 +1,1159 @@
+# Set the message when a shop is created at the clicked chest.
+message.shop-created=&6Has creado un cofre-tienda.
+
+# Set the message when the clicked chest already is a shop.
+message.chest-already-shop=&cEste cofre es una tienda.
+
+# Set the message when there is a block above the clicked chest.
+message.chest-blocked=&cNo puede haber un bloque por encima del cofre.
+
+# Set the message when a player tries to place a chest next to a shop's chest
+# to create a double chest shop, but there is a block above the placed chest.
+message.double-chest-blocked=&cNo puede haber un bloque encima del cofre que vas a poner.
+
+# Set the message when the clicked shop is removed.
+message.shop-removed=&6Tienda removida.
+
+# Set the message when the clicked chest is not a shop.
+message.chest-no-shop=&cNo puedes ver la informacion de este cofre, no es un cofre-tienda.
+
+# Set the message when the player doesn't have enough money to create a shop
+# Usable Regex: %CREATION-PRICE%
+message.shop-create-not-enough-money=&cNo tienes suficiente dinero para hacer esta tiendas necesitas %CREATION-PRICE% Coins
+
+# Set the vendor message the player gets after entering '/shop info'.
+# Usable regex: %VENDOR%
+message.shopInfo.vendor=&6Vendedor: %VENDOR%
+
+# Set the product message the player gets after entering '/shop info'.
+# Usable regex: %AMOUNT%, %ITEMNAME%
+message.shopInfo.product=&6Producto:&e%AMOUNT% %ITEMNAME%
+
+# Set the in-stock message the player after entering '/shop info'.
+# Usable regex=%AMOUNT%
+message.shopInfo.stock=&6En Venta %AMOUNT%
+
+# Set the enchantments message the player gets after entering '/shop info' if the product is enchanted
+# Usable regex: %ENCHANTMENT%
+message.shopInfo.enchantments=&6Encantamientos %ENCHANTMENT%
+
+# Set the potion effect message the player gets after entering '/shop info' if the product has a potion effect
+# Usable regex: %POTION-EFFECT%, %EXTENDED%
+message.shopInfo.potion-effect=&6poción de %POTION-EFFECT% de %EXTENDED% segundos.
+
+# Set the music disc title message the player gets after entering '/shop info' if the product is a music disc
+# Usable regex: %MUSIC-TITLE%
+message.shopInfo.music-disc-title=&6Music Disco de musica %MUSIC-TITLE%.
+
+# If the product is a tipped arrow but it doesn't have an effect, this gets displayed instead of the arrow effect
+message.shopInfo.none=&7Ninguno
+
+# Set the price message the player gets after entering '/shop info'.
+# Usable regex: %BUY-PRICE%, %SELL-PRICE%
+message.shopInfo.price=&6Price: Comprar %BUY-PRICE% Vender %SELL-PRICE%
+
+# If the sell price or buy price is disabled, this message will be displayed instead of the price in the message above.
+message.shopInfo.disabled=&7No puedes comprar items en esta tienda.
+
+# Set the type message the player gets after entering '/shop info' ...
+# ... when the shop is normal.
+message.shopInfo.is-normal=&6Tipo: Normal
+
+# ... when the shop is an admin shop.
+message.shopInfo.is-admin=&6Tipo admin
+
+# If the potion effect it extended, %EXTENDED% will be replaced by this.
+# If not, this will be empty.
+message.shopInfo.extended=(Extendido)
+
+# Set the message when the player tries to create a shop with sell price and buy price set to 0
+message.buy-and-sell-disabled=&c No puedes crear una tienda que no tenga precio de compra y/o venta.
+
+# Set the message when the player successfully bought something.
+# Usable regex: %AMOUNT%, %ITEMNAME%, %BUY-PRICE%, %VENDOR%
+message.buy-success=&aHas comprado %AMOUNT% %ITEMNAME% por %BUY-PRICE% al jugador %VENDOR%
+
+# Set the message when the player successfully bought something from an admin shop.
+# Usable regex: %AMOUNT%, %ITEMNAME%, %BUY-PRICE%
+message.buy-success-admin=&aHas comprado %AMOUNT% %ITEMNAME% por %BUY-PRICE% al servidor.
+
+# Set the message when the player successfully sold something.
+# Usable regex: %AMOUNT%, %ITEMNAME%, %SELL-PRICE%, %VENDOR%
+message.sell-success=&aHas vendido %AMOUNT% %ITEMNAME% por %SELL-PRICE% al jugador %VENDOR%
+
+# Set the message when the player successfully sold something to an admin shop.
+# Usable regex: %AMOUNT%, %ITEMNAME%, %SELL-PRICE%
+message.sell-success-admin=&aHas Vendido %AMOUNT %ITEMNAME% por %SELL-PRICE% al servidor.
+
+# Set the message when a player bought something from the player's shop.
+# Usable regex: %AMOUNT%, %ITEMNAME%, %BUY-PRICE%, %PLAYER%
+message.someone-bought=&6El jugador %PLAYER% ha comprado %AMOUNT% %ITEMNAME% por %BUY-PRICE% en tu tienda
+
+# Set the message when a player sold something to the player's shop.
+# Usable regex: %AMOUNT%, %ITEMNAME%, %SELL-PRICE%, %PLAYER%
+message.someone-sold=&6El jugador %PLAYER% ha comprado %AMOUNT% %ITEMNAME%  por %SELL-PRICE% Coins.
+
+# Set the message when the inventory is full when the player is buying something.
+message.not-enough-inventory-space=&cNo tienes espacio en el inventario para comprar este objeto.
+
+# Set the message when the shop's inventory is full when the player is selling something.
+message.chest-not-enough-inventory-space=&cEl cofre-tienda esta lleno, no puedes vender mas.
+
+# Set the message when the player doesn't have enough money to buy something.
+message.not-enough-money=&cNo tienes suficiente dinero.
+
+# Set the message when the player doesn't have enough items to sell.
+message.not-enough-items=&cNo tienes este objeto, y no lo puedes vender.
+
+# Set the message when the vendor doesn't have enough money to buy something from the player
+# Usable regex: %PLAYER%
+message.vendor-not-enough-money=&c El jugador %PLAYER% no tiene suficiente dinero para comprarte este objeto.
+
+# Set the message when the shop is out of stock.
+message.out-of-stock=&cTienda fuera de servicio.
+
+# Set the message when an error occurred.
+# Usable regex: %ERROR%
+message.error-occurred=&cHa ocurrido el error %ERROR% porfavor reportalo a un administrador.
+
+# Set the message when the arguments <AMOUNT>, <BUY-PRICE> and/or <SELL-PRICE> of '/shop create' are not a number.
+message.amount-and-price-not-number=&cNo has puesto el comando bien.
+
+# Set the message when the argument <AMOUNT> is zero
+message.amount-is-zero=&cLa cantidad del item debe ser mayor a 0.
+
+# Set the message when the config value "allow-decimals-in-prices" is set to false
+# and a player enters a price with decimals
+message.prices-contain-decimals=&cLos precios no deben de tener numeros decimales.
+
+# Set the message when the player doesn't hold an item in the hand.
+message.no-item-in-hand=&cNo tienes un item en la mano.
+
+# Set the message when the player must click a chest to create a shop.
+message.click-chest-to-create-shop=&aClickea un cofre para hacerlo un cofre-tienda.
+
+# Set the message when the player must click a shop to remove it.
+message.click-chest-to-remove-shop=&aClickea un cofre-tienda para hacerlo un cofre normal.
+
+# Set the message when the player must click a shop to retrieve information.
+message.click-chest-for-info=&aClickea la un cofre-tienda para ver la informacion
+
+# Set the message when the player opened a shop.
+# Usable regex: %VENDOR%
+message.opened-shop=&aHas abierto la tienda de %VENDOR%.
+
+# Set the message when the player tries to break a shop.
+message.cannot-break-shop=&cNo puedes romper un cofre-tienda.
+
+# Set the message when the player tries to sell a broken item.
+message.cannot-sell-broken-item=&cNo puedes vender un item roto.
+
+# Set the message when the entered buy price is below the minimum price.
+# Usable regex: %MIN-PRICE%
+message.buy-price-too-low=&cEl precio de compra debe de ser mayor a %MIN-PRICE%.
+
+# Set the message when the entered sell price is below the minimum price.
+# Usable regex: %MIN-PRICE%
+message.sell-price-too-low=&cEl precio de venta debe de ser mayor a %MIN-PRICE%.
+
+# Set the message when buying is disabled at the shop.
+message.buying-disabled=&cComprar está desactivado en este cofre-tienda.
+
+# Set the message when selling is disabled at the shop.
+message.selling-disabled=&cVender está desactivado en este cofre-tienda.
+
+# Set the message when reloading is done.
+# Usable regex: %AMOUNT% (Amount of shops)
+message.reloaded-shops=&a%AMOUNT% Tiendas fueron recargadas perfectamente.
+
+# Set the message when the player's shop limit is reached.
+# Usable regex: %LIMIT%
+message.shop-limit-reached=&cHaz alcanzado el limite de tiendas creadas, tu limite es %LIMIT%
+
+# Set the message that shows the player how many shop slots of his shop limit he has occupied.
+# Usable regex: %LIMIT%, %AMOUNT% (Amount of shops)
+message.occupied-shop-slots=&6 tienes &4%AMOUNT% de %LIMIT% slots de tiendas creados.
+
+# Set the message when the player tries to create a shop with an item which is listed in the blacklist.
+message.cannot-sell-item=&cNo puedes crear una tienda con este objeto.
+
+# Set the message when an update is available.
+# Usable regex: %VERSION%
+message.update.update-available=&f&lLa versión %VERSION% del plugin shopchest está disponible.
+
+# Set the message you get when hovering over the available message.
+message.update.click-to-download=Clickea este mensaje para descargar.
+
+# Set the message when no update is available.
+message.update.no-update=&6&lNo hay actualizaciones disponibles.
+
+# Set the message when the update checker is started.
+message.update.checking=&6&lViendo actualizaciones...
+
+# Set the message when an error occurs while checking for updates.
+message.update.error=&c&lError al buscar actualizaciones.
+
+# Set the text in the first row of the shop's hologram
+# Usable regex: %ITEMNAME%, %AMOUNT%
+message.hologram.format= %AMOUNT% %ITEMNAME%
+
+# Set the text in the second row of the shop's hologram when the player can buy and sell an item.
+# Usable regex: %BUY-PRICE%, %SELL-PRICE%
+message.hologram.buy-and-sell=Comprar %BUY-PRICE% | Vender %SELL-PRICE%
+
+# Set the text in the second row of the shop's hologram when the player can only buy an item.
+# Usable regex: %BUY-PRICE%
+message.hologram.only-buy=Comprar %BUY-PRICE%
+
+# Set the text in the second row of the shop's hologram when the player can only sell an item.
+# Usable regex: %SELL-PRICE%
+message.hologram.only-sell=Vender %SELL-PRICE%
+
+# Set the message when a not permitted player tries to create a shop.
+message.noPermission.create=&cNo tienes el permiso de crear una tienda.
+
+# Set the message when a not permitted player tries to create an admin shop.
+message.noPermission.create-admin=&cNo tienes el permiso de crear una tienda de admins.
+
+# Set the message when a not permitted player tries to create a shop on a protected chest.
+message.noPermission.create-protected=&cNo tienes permiso para crear una tienda en este lugar.
+
+# Set the message when a not permitted player tries to open another player's shop.
+message.noPermission.open-others=&cNo puedes abrir este cofre-tienda.
+
+# Set the message when a not permitted player tries to buy something.
+message.noPermission.buy=&cNo puedes comprar este objeto.
+
+# Set the message when a not permitted player tries to sell something.
+message.noPermission.sell=&cNo puedes vender este objeto.
+
+# Set the message when a player tries to buy something in a WorldGuard region that denied shop use.
+message.noPermission.worldguard-buy=&cNo tienes permiso para comprar algo en este lugar.
+
+# Set the message when a player tries to sell something in a WorldGuard region that denied shop use.
+message.noPermission.worldguard-sell=&cNo tienes permiso para vender algo en este lugar
+
+# Set the message when a not permitted player tries to remove another player's shop.
+message.noPermission.remove-others=&cNo tienes permiso para remover el cofre-tienda de un jugador.
+
+# Set the message when a not permitted player tries to reload the shops.
+message.noPermission.reload=&cNo tienes permiso para recargar la tienda de otro jugador.
+
+# Set the message when a not permitted player tries to check for updates.
+message.noPermission.update=&cNo tienes permiso para ver las nuevas actualizaciones.
+
+# Set the message when a not permitted player tries to change configuration values.
+message.noPermission.config=&cNo tienes permiso para ver los valores de configuración.
+
+# Set the message when a not permitted player tries to extend another player's shop's chest.
+message.noPermission.extend-others=&cNo puedes crear un cofre-tienda doble.
+
+# Set the message when a not permitted player tries to extend a chest into a protected region (e.g. WorldGuard/Towny).
+message.noPermission.extend-protected=&cNo tienes permiso para extender un cofre-tienda hacia este lugar.
+
+# Set the command description message for '/shop create' when you type '/shop'.
+message.commandDescription.create=Para crear un cofre-tienda.
+
+# Set the command description message for '/shop remove' when you type '/shop'.
+message.commandDescription.remove=Para remover un cofre-tienda.
+
+# Set the command description message for '/shop info' when you type '/shop'.
+message.commandDescription.info=Para ver la informacion de un cofre-tienda.
+
+# Set the command description message for '/shop reload' when you type '/shop'.
+message.commandDescription.reload=Para recargar tiendas.
+
+# Set the command description message for '/shop update' when you type '/shop'.
+message.commandDescription.update=Para ver las actualizaciones.
+
+# Set the command description message for '/shop limits' when you type '/shop'.
+message.commandDescription.limits=Para ver los limites de cofre-tiendas.
+
+# Set the command description message for '/shop config' when you type '/shop'.
+message.commandDescription.config=Para cambiar los valores de configuración.
+
+# Set the message a player gets after setting a configuration value per command
+# Usable regex: %PROPERTY%, %VALUE%
+message.config.set=&6Has cambiado &a%PROPERTY% &6a &a%VALUE%&6.
+
+# Set the message a player gets after adding a value to a list in the configuration per command
+# Usable regex: %PROPERTY%, %VALUE%
+message.config.added=&6Has añadido &a%VALUE% &6a &a%PROPERTY%&6.
+
+# Set the message a player gets after removing a value from a list in the configuration per command
+# Usable regex: %PROPERTY%, %VALUE%
+message.config.removed=&6Has removido &a%VALUE% &6a &a%PROPERTY%&6.
+
+# Effect names that will be displayed in the place of %POTION-EFFECT%
+effect.none=Sin efectos
+effect.moveSpeed=Velocidad
+effect.moveSlowdown=Lentitud
+effect.digSpeed=Rapidez al minar
+effect.digSlowDown=Fatiga al minar
+effect.damageBoost=Fuerza
+effect.heal=Vida instantanea
+effect.harm=daño instantaneo
+effect.jump=Salto
+effect.confusion=Nausea
+effect.regeneration=Regeneración
+effect.resistance=Resistencia
+effect.fireResistance=Resistencia contra el fuego
+effect.waterBreathing=Respiración acuatica
+effect.invisibility=Invisibilidad
+effect.blindness=Ceguera
+effect.nightVision=Visión nocturna
+effect.hunger=Hambre
+effect.weakness=Debilidad
+effect.poison=Veneno
+effect.wither=Wither
+effect.healthBoost=Vida extra
+effect.absorption=Absorpción
+effect.saturation=Saturación
+effect.glowing=Brillo
+effect.luck=suerte
+effect.unluck=Mala suerte
+effect.levitation=Levitación
+
+# Item names of a tipped arrow
+tipped_arrow.effect.empty=Flecha sin crafteo
+tipped_arrow.effect.water=Flecha de agua
+tipped_arrow.effect.mundane=Flecha mundana
+tipped_arrow.effect.thick=Flecha gruesa
+tipped_arrow.effect.awkward=Flecha torpe
+tipped_arrow.effect.night_vision=Flecha con visión nocturna
+tipped_arrow.effect.invisibility=Flecha de invisibilidad
+tipped_arrow.effect.leaping=Flecha de salto
+tipped_arrow.effect.fire_resistance=Flecha de resistencia contra el fuego
+tipped_arrow.effect.swiftness=Flecha de velocidad
+tipped_arrow.effect.slowness=Flecha de lentitud
+tipped_arrow.effect.water=Flecha de agua
+tipped_arrow.effect.water_breathing=Flecha de respiracion acuatica
+tipped_arrow.effect.healing=Flecha con efecto de curación instantanea
+tipped_arrow.effect.harming=Flecha con efecto  de daño istantaneo
+tipped_arrow.effect.poison=flecha con efecto de veneno
+tipped_arrow.effect.regeneration=Flecha con con efecto de regeneración
+tipped_arrow.effect.strength=Flecha con con efecto de fuerza
+tipped_arrow.effect.weakness=Fuerza con efecto de debilidad
+tipped_arrow.effect.levitation=Flecha con efecto de levitación
+tipped_arrow.effect.luck=Flecha con efecto de suerte
+
+# Item names of a normal potion
+potion.effect.empty=Poción
+potion.effect.water=Botellas con agua
+potion.effect.mundane=Poción mundana
+potion.effect.thick=Poción pesada
+potion.effect.awkward=Poción torpe
+potion.effect.night_vision=Poción de visión nocturna
+potion.effect.invisibility=Poción de invisibilidad
+potion.effect.leaping=Poción de salto
+potion.effect.fire_resistance=Poción de resistencia contra el fuego
+potion.effect.swiftness=Poción de velocidad
+potion.effect.slowness=Poción de lentitud
+potion.effect.water_breathing=Poción de respiracion acuatica
+potion.effect.healing=Poción de curación instantanea
+potion.effect.harming=Poción de daño instantaneo
+potion.effect.poison=Poción de veneno
+potion.effect.regeneration=poción de regeneración
+potion.effect.strength=Poción de fuerza
+potion.effect.weakness=Poción de debilidad
+potion.effect.levitation=Poción de levitación
+potion.effect.luck=Poción de suerte
+
+# Item names of a splash potion
+splash_potion.effect.empty=Poción splash sin crafteo
+splash_potion.effect.water=Poción splash de agua
+splash_potion.effect.mundane=Poción splash mundana
+splash_potion.effect.thick=Poción splash gruesa
+splash_potion.effect.awkward=Poción splash torpe
+splash_potion.effect.night_vision=Poción splash de visión nocturna
+splash_potion.effect.invisibility=Poción splash de invisibilidad
+splash_potion.effect.leaping=Poción splash de salto
+splash_potion.effect.fire_resistance=Poción splash de resistencia contra el fuego
+splash_potion.effect.swiftness=Poción splash de velocidad
+splash_potion.effect.slowness=Poción splash de lentitud
+splash_potion.effect.water_breathing=Poción splash de respiración acuatica
+splash_potion.effect.healing=Poción splash de curación instantanea
+splash_potion.effect.harming=Poción splash de daño instantaneo
+splash_potion.effect.poison=Poción splash de veneno
+splash_potion.effect.regeneration=Poción splash de regeneración
+splash_potion.effect.strength=Poción splash de fuerza
+splash_potion.effect.weakness=Poción splash de debilidad
+splash_potion.effect.levitation=Poción splash de levitacion
+splash_potion.effect.luck=Splash Potion splash de suerte
+
+# Item names of a lingering potion
+lingering_potion.effect.empty=Poción sin crafteo persistente
+lingering_potion.effect.water=Botella con agua persistente 
+lingering_potion.effect.mundane=Poción mundana persistente
+lingering_potion.effect.thick=Poción gruesa persistente
+lingering_potion.effect.awkward=Poción torpe persistente
+lingering_potion.effect.night_vision=Poción de visión nocturna persistente
+lingering_potion.effect.invisibility=Poción de invisibilidad persistente
+lingering_potion.effect.leaping=Poción de salto persistente
+lingering_potion.effect.fire_resistance=Poción de resistencia contra el fuego persistente
+lingering_potion.effect.swiftness=Poción de velocidad persistente
+lingering_potion.effect.slowness=Poción de lentitud persistente
+lingering_potion.effect.water_breathing=Poción de Respiración acuatica resistente
+lingering_potion.effect.healing=Poción de curación instantanea resistente
+lingering_potion.effect.harming=Poción de daño instantaneo resistente
+lingering_potion.effect.poison=Poción de veneno resistente
+lingering_potion.effect.regeneration=Poción de regeneracion persistente
+lingering_potion.effect.strength=Poción de fuerza resistente
+lingering_potion.effect.weakness=Poción de debilidad resistente
+lingering_potion.effect.levitation=Poción de levitación resistente
+lingering_potion.effect.luck=Poción de fuerte resistente
+
+# Enchantment name that will be displayed instead of %ENCHANTMENT%
+enchantment.damage.all=Agudeza
+enchantment.damage.undead=Golpeo
+enchantment.damage.arthropods=Perdición de los antropodos
+enchantment.knockback=Empuje
+enchantment.fire=Aspecto de fuego
+enchantment.protect.all=Protección
+enchantment.protect.fire=Protección contra el fuego
+enchantment.protect.fall=Caida de pluma
+enchantment.protect.explosion=Protección contra explociones
+enchantment.protect.projectile=Protección contra proyectiles
+enchantment.oxygen=Respiración
+enchantment.waterWorker=Infinidad acuatica
+enchantment.waterWalker=Agilidad acuatica
+enchantment.frostWalker=Paso helado
+enchantment.digging=Eficiencia
+enchantment.untouching=Toque de seda
+enchantment.durability=Irrompibilidad
+enchantment.lootBonus=Suerte
+enchantment.lootBonusDigger=Fortuna
+enchantment.lootBonusFishing=Suerte marina
+enchantment.fishingSpeed=Señuelo
+enchantment.arrowDamage=Poder
+enchantment.arrowFire=Fuego
+enchantment.arrowKnockback=Punch
+enchantment.arrowInfinite=Infinidad
+enchantment.thorns=Espinas
+enchantment.mending=Reparación
+enchantment.binding_curse=Maldición de unión
+enchantment.vanishing_curse=Maldición de desaparición
+enchantment.level.1=I
+enchantment.level.2=II
+enchantment.level.3=III
+enchantment.level.4=IV
+enchantment.level.5=V
+enchantment.level.6=VI
+enchantment.level.7=VII
+enchantment.level.8=VIII
+enchantment.level.9=IX
+enchantment.level.10=X
+
+# If the product is a spawn egg, this will be displayed after 'item.monsterPlacer.name'
+entity.Creeper.name=Creeper
+entity.Skeleton.name=Squeleto
+entity.WitherSkeleton.name=Esqueleto wither
+entity.Stray.name=Esqueleto Glacial
+entity.Spider.name=Araña
+entity.Giant.name=Gigante
+entity.Zombie.name=Zombie
+entity.Husk.name=Momia
+entity.Slime.name=Slime
+entity.Ghast.name=Ghast
+entity.PigZombie.name=Hombre cerdo-zombie
+entity.Enderman.name=Enderman
+entity.Endermite.name=Endermite
+entity.Silverfish.name=Lepisma
+entity.CaveSpider.name=Araña de cueva
+entity.Blaze.name=Blaze
+entity.LavaSlime.name=Cubo de magma
+entity.MushroomCow.name=Vacaceta
+entity.Villager.name=Aldeano
+entity.ZombieVillager.name=Aldeano Zombie
+entity.SnowMan.name=Golem de nieve
+entity.Witch.name=Bruja
+entity.Guardian.name=Guardián
+entity.ElderGuardian.name=Guardián jefe
+entity.Shulker.name=Shulker
+entity.PolarBear.name=Oso polar
+entity.EvocationIllager.name=Invocador
+entity.Vex.name=Alma
+entity.VindicationIllager.name=Defensor
+entity.Pig.name=Cerdo
+entity.Sheep.name=Oveja
+entity.Cow.name=Vaca
+entity.Chicken.name=Gallina
+entity.Squid.name=Calamar
+entity.Wolf.name=Lobo
+entity.Ozelot.name=Ocelote
+entity.Cat.name=Gato
+entity.Bat.name=Murcielago
+entity.Horse.name=Caballo
+entity.Donkey.name=Burro
+entity.Mule.name=Mula
+entity.SkeletonHorse.name=Caballo esuqeleto
+entity.ZombieHorse.name=Caballo zombie
+entity.Rabbit.name=Conejo
+entity.KillerBunny.name=Conejo asesino
+entity.Llama.name=Llama
+
+# Item names that will be displayed in the hologram
+item.nameTag.name=Etiqueta
+item.leash.name=Correa
+item.shovelIron.name=Pala de hierro
+item.pickaxeIron.name=Pico de hierro
+item.hatchetIron.name=Hacha de hierro
+item.flintAndSteel.name=Mechero
+item.apple.name=Manzana
+item.cookie.name=Galleta
+item.bow.name=Arco
+item.arrow.name=Flecha
+item.spectral_arrow.name=Flecha espectral
+item.tipped_arrow.name=Flecha salpicante
+item.coal.name=Carbon
+item.charcoal.name=Carbon vegetal
+item.diamond.name=Diamante
+item.emerald.name=Esmeralda
+item.ingotIron.name=Lingote de hierro
+item.ingotGold.name=Lingote de oro
+item.swordIron.name=Espada de hierro
+item.swordWood.name=Espada de madera
+item.shovelWood.name=Pala de madera
+item.pickaxeWood.name=Pico de madera
+item.hatchetWood.name=Hacha de madera
+item.swordStone.name=Espada de piedra
+item.shovelStone.name=Pala de piedra
+item.pickaxeStone.name=Pico de piedra
+item.hatchetStone.name=Hacha de piedra
+item.swordDiamond.name=Espada de diamante
+item.shovelDiamond.name=Pala de diamante
+item.pickaxeDiamond.name=Pico de diamante
+item.hatchetDiamond.name=Hacha de diamante
+item.stick.name=Palo
+item.bowl.name=Cuenco
+item.mushroomStew.name=Caldo de champiñones
+item.swordGold.name=Espada de oro
+item.shovelGold.name=Pala de oro
+item.pickaxeGold.name=Pico de oro
+item.hatchetGold.name=Hacha de oro
+item.string.name=Cuerda
+item.feather.name=Cuero
+item.sulphur.name=Pólvora
+item.hoeWood.name=Azada de madera
+item.hoeStone.name=Azada de piedra
+item.hoeIron.name=Azada de hierro
+item.hoeDiamond.name=Azada de diamante
+item.hoeGold.name=Azada de oro
+item.seeds.name=Semilla
+item.seeds_pumpkin.name=Semillas de calavaza
+item.seeds_melon.name=Semillas de melon
+item.melon.name=Melon
+item.wheat.name=Trigo
+item.bread.name=Pan
+item.helmetCloth.name=Casco de cuero
+item.chestplateCloth.name=Tunica de cuero
+item.leggingsCloth.name=Pantalones de cuero
+item.bootsCloth.name=Botas de cuero
+item.helmetChain.name=Casco de cota de malla
+item.chestplateChain.name=Pechera de cota de malla
+item.leggingsChain.name=Perneras de cota de malla
+item.bootsChain.name=Botas de cota de malla
+item.helmetIron.name=Casco de hierro
+item.chestplateIron.name=Pechera de hierro
+item.leggingsIron.name=Perneras de hierro
+item.bootsIron.name=Botas de hierro
+item.helmetDiamond.name=Casco de diamante
+item.chestplateDiamond.name=Pechera de diamante
+item.leggingsDiamond.name=Perneras de diamante
+item.bootsDiamond.name=Botas de diamante
+item.helmetGold.name=Casco de oro
+item.chestplateGold.name=Pechera de oro
+item.leggingsGold.name=Perneras de oro
+item.bootsGold.name=Botas de oro
+item.flint.name=Pedernal
+item.porkchopRaw.name=Chuleta cruda
+item.porkchopCooked.name=Chuleta cocinada
+item.chickenRaw.name=Pollo crudo
+item.chickenCooked.name=Pollo cocinado
+item.muttonRaw.name=Cordero crudo
+item.muttonCooked.name=Cordero cocinado
+item.rabbitRaw.name=Conejo crudo
+item.rabbitCooked.name=Conejo cocinado
+item.rabbitStew.name=sopa de conejo
+item.rabbitFoot.name=Pata de conejo
+item.rabbitHide.name=piel de conejo
+item.beefRaw.name=Bistec crudo
+item.beefCooked.name=Bistec cocinado
+item.painting.name=Cuadro
+item.frame.name=Marco para objetos
+item.appleGold.name=Manzana de roo
+item.sign.name=Letrero
+item.doorOak.name=Puerta de madera de roble
+item.doorSpruce.name=Puerta de madera de pino
+item.doorBirch.name=Puerta de madera de abedul
+item.doorJungle.name=Puerta de madera de jungla
+item.doorAcacia.name=Puerta de madera de Acacia
+item.doorDarkOak.name=Puerta de madera de roble oscuro
+item.bucket.name=Cubeta
+item.bucketWater.name=Cubeta de agua
+item.bucketLava.name=Cubeta de lava
+item.minecart.name=Carrito de mina
+item.saddle.name=Montura
+item.doorIron.name=Puerta de hierro
+item.redstone.name=Redstone
+item.snowball.name=Bola de nieve
+item.boat.oak.name=Barco de madera de tronco
+item.boat.spruce.name=Barco de madera de pino
+item.boat.birch.name=Barco de madera de acacia
+item.boat.jungle.name=Barco de madera de jungla
+item.boat.acacia.name=Barco de madera de acacia
+item.boat.dark_oak.name=Barco de madera de roble oscuro
+item.leather.name=Cuero
+item.milk.name=Leche
+item.brick.name=Ladrillo
+item.clay.name=Arcilla
+item.reeds.name=Caña de azucar
+item.paper.name=Papel
+item.book.name=Libro
+item.slimeball.name=Bola de slime
+item.minecartChest.name=Carrito de mina con cofre
+item.minecartFurnace.name=Carrito de mina con horno
+item.minecartTnt.name=Carrito de mina con tnt
+item.minecartHopper.name=Carrito de mina con  tolva
+item.minecartCommandBlock.name=Que dices no puedes comprar esto pendejo ):v
+item.egg.name=Huevo
+item.compass.name=Brujula
+item.fishingRod.name=Caña de pescar
+item.clock.name=Reloj
+item.yellowDust.name=Polvo de piedra luminosa
+item.fish.cod.raw.name=Pescado crudo
+item.fish.salmon.raw.name=Salmón crudo
+item.fish.pufferfish.raw.name=Pez globo
+item.fish.clownfish.raw.name=Pez pallaso
+item.fish.cod.cooked.name=Pescado cocido
+item.fish.salmon.cooked.name=Salmón cocido
+item.record.name=Disco de musica
+item.record.13.desc=C418 - 13
+item.record.cat.desc=C418 - cat
+item.record.blocks.desc=C418 - blocks
+item.record.chirp.desc=C418 - chirp
+item.record.far.desc=C418 - far
+item.record.mall.desc=C418 - mall
+item.record.mellohi.desc=C418 - mellohi
+item.record.stal.desc=C418 - stal
+item.record.strad.desc=C418 - strad
+item.record.ward.desc=C418 - ward
+item.record.11.desc=C418 - 11
+item.record.wait.desc=C418 - wait
+item.bone.name=Hueso
+item.dyePowder.black.name=Saco de tinta
+item.dyePowder.red.name=Tinte rojo
+item.dyePowder.green.name=Tinte verde
+item.dyePowder.brown.name=Cacao
+item.dyePowder.blue.name=Lapis Lazuli
+item.dyePowder.purple.name=Tinte purpura
+item.dyePowder.cyan.name=Tinte cian
+item.dyePowder.silver.name=Tinte gris claro
+item.dyePowder.gray.name=Tinte gris
+item.dyePowder.pink.name=Tinte rosa
+item.dyePowder.lime.name=Tinte lima
+item.dyePowder.yellow.name=Tinte amarillo
+item.dyePowder.lightBlue.name=Tinte celeste
+item.dyePowder.magenta.name=Tinte magenta
+item.dyePowder.orange.name=Tinte maranja
+item.dyePowder.white.name=polvo de hueso
+item.sugar.name=Azucar
+item.cake.name=Pastel
+item.bed.name=Cama
+item.diode.name=Repetidor de redstone
+item.comparator.name=Comparador de redstone
+item.map.name=Mapa
+item.leaves.name=Hojas
+item.shears.name=Cizallas
+item.rottenFlesh.name=Carne de zombie
+item.enderPearl.name=Perla de ender
+item.blazeRod.name=Vara de blaze
+item.ghastTear.name=Lagrima de ghast
+item.netherStalkSeeds.name=Verrugas avisales
+item.potion.name=Poción
+item.end_crystal.name=Cristal del end
+item.goldNugget.name=Pepita de oro
+item.glassBottle.name=Botella de cristal
+item.spiderEye.name=Ojo de araña
+item.fermentedSpiderEye.name=Ojo de araña fermentado
+item.blazePowder.name=Polvo de vara de blaze
+item.magmaCream.name=Crema de magma
+item.cauldron.name=Calderón
+item.brewingStand.name=Estante para pociones
+item.eyeOfEnder.name=Ojo de enderman
+item.speckledMelon.name=Melón dorado
+item.monsterPlacer.name=Spawner de 
+item.expBottle.name=Botella de experiencia
+item.fireball.name=Carga ignea
+item.writingBook.name=Libro y pluma
+item.writtenBook.name=Libro escríto
+item.flowerPot.name=Maceta
+item.emptyMap.name=Mapa vacio
+item.carrots.name=Zanahoria
+item.carrotGolden.name=Zanahoria de oro
+item.potato.name=Patata
+item.potatoBaked.name=Patata cocida
+item.potatoPoisonous.name=Patata venenosa
+item.skull.skeleton.name=Calavera de esqueleto
+item.skull.wither.name=Calavera de wither
+item.skull.zombie.name=Cabeza de zombi
+item.skull.char.name=Cabeza
+item.skull.player.name=%s
+item.skull.creeper.name=Craneo de creeper
+item.skull.dragon.name=Craneo
+item.carrotOnAStick.name=Caña de pescar con zanahoria
+item.netherStar.name=&f&lEstrella del nether
+item.pumpkinPie.name=Pastel de calabaza
+item.enchantedBook.name=Libro encantado
+item.fireworks.name=Fuegos artificiales
+item.fireworks.flight=Duración de vuelo:
+item.fireworksCharge.name=Carga de fuegos artificiales
+item.fireworksCharge.black=Negro
+item.fireworksCharge.red=Rojo
+item.fireworksCharge.green=Verde
+item.fireworksCharge.brown=Marrón
+item.fireworksCharge.blue=Azul
+item.fireworksCharge.purple=Purpura
+item.fireworksCharge.cyan=Cian
+item.fireworksCharge.silver=Gris claro
+item.fireworksCharge.gray=Gris
+item.fireworksCharge.pink=Rosa
+item.fireworksCharge.lime=Lima
+item.fireworksCharge.yellow=Amarillo
+item.fireworksCharge.lightBlue=Celeste
+item.fireworksCharge.magenta=Magenta
+item.fireworksCharge.orange=Naranja
+item.fireworksCharge.white=Blanco
+item.fireworksCharge.customColor=Customizado
+item.fireworksCharge.fadeTo=descolorarse hacia
+item.fireworksCharge.flicker=Twinkle
+item.fireworksCharge.trail=centelleo
+item.fireworksCharge.type.0=Bola pequeña
+item.fireworksCharge.type.1=Bola grande
+item.fireworksCharge.type.2=Figura de estrella
+item.fireworksCharge.type.3=Creeper
+item.fireworksCharge.type.4=Ráfaga
+item.fireworksCharge.type=Figura desconocida
+item.netherbrick.name=Ladrillo del nether
+item.netherquartz.name=Cuarzo
+item.armorStand.name=Estandarte de armadura
+item.horsearmormetal.name=Armadura para caballo de hierro
+item.horsearmorgold.name=Armadura para caballos de oro
+item.horsearmordiamond.name=Armadura para caballos de diamante
+item.prismarineShard.name=Fragmento de prismarina
+item.prismarineCrystals.name=Cristal de prismarina
+item.chorusFruit.name=Fruta coral
+item.chorusFruitPopped.name=Fruta coral azada
+item.beetroot.name=Remolacha
+item.beetroot_seeds.name=Semillas de remolacha
+item.beetroot_soup.name=Sopa de remolacha
+item.dragon_breath.name=Aliento de dragon
+item.elytra.name=Elytra
+item.shield.name=Escudo
+item.shield.black.name=Escudo negro
+item.shield.red.name=Escudo rojo
+item.shield.green.name=Escudo verde
+item.shield.brown.name=Escudo marrón
+item.shield.blue.name=Escudo azul
+item.shield.purple.name=Escudo purpura
+item.shield.cyan.name=Escudo cian
+item.shield.silver.name=Escudo gris claro
+item.shield.gray.name=Escudo gris
+item.shield.pink.name=Escudo rosa
+item.shield.lime.name=Escudo lima
+item.shield.yellow.name=Escudo amarillo
+item.shield.lightBlue.name=Escudo celeste
+item.shield.magenta.name=Escudo Magenta
+item.shield.orange.name=Escudo naranja
+item.shield.white.name=Escudo blanco
+item.banner.black.name=Bandera negra
+item.banner.red.name=Bandera roja
+item.banner.green.name=Bandera verde
+item.banner.brown.name=Bandera marrón
+item.banner.blue.name=Bandera azul
+item.banner.purple.name=Bandera purpura
+item.banner.cyan.name=Bandera cian
+item.banner.silver.name=Bandera gris claro
+item.banner.gray.name=Bandera gris
+item.banner.pink.name=Bandera rosa
+item.banner.lime.name=Bandera lima
+item.banner.yellow.name=Bandera amarilla
+item.banner.lightBlue.name=Bandera celeste
+item.banner.magenta.name=Bandera magenta
+item.banner.orange.name=Bandera naranja
+item.banner.white.name=Bandera blanca
+item.totem.name=Totem de inmortalidad
+item.shulkerShell.name=escudo de Shulker
+
+# Block names that will be displayed in the hologram
+tile.barrier.name=Barrier
+tile.stone.stone.name=Piedra
+tile.stone.granite.name=Granito
+tile.stone.graniteSmooth.name=Granito pulido
+tile.stone.diorite.name=Diorita
+tile.stone.dioriteSmooth.name=Diorita pulida
+tile.stone.andesite.name=Andesita
+tile.stone.andesiteSmooth.name=Andesita pulida
+tile.hayBlock.name=Paca de heno
+tile.grass.name=Cesped
+tile.dirt.name=Tierra
+tile.dirt.default.name=Tierra
+tile.dirt.coarse.name=Tierra infértil
+tile.dirt.podzol.name=Podzol
+tile.stonebrick.name=Roca
+tile.wood.name=Madera de roble
+tile.wood.oak.name=Madera de roble
+tile.wood.spruce.name=Madera de pino
+tile.wood.birch.name=Madera de abedul
+tile.wood.jungle.name=Madera de jungla
+tile.wood.acacia.name=Madera de acacia
+tile.wood.big_oak.name=Madera de roble oscuro
+tile.sapling.oak.name=Brote de arbol de roble
+tile.sapling.spruce.name=Brote de arbol de pino
+tile.sapling.birch.name=Brote de arbol de abedul
+tile.sapling.jungle.name=Brote de arbol de jungla
+tile.sapling.acacia.name=Brote de arbol de acacia
+tile.sapling.big_oak.name=Brote de arbol de roble oscuro
+tile.deadbush.name=Arbusto seco
+tile.bedrock.name=Piedra madre
+tile.water.name=Agua
+tile.lava.name=Lava
+tile.sand.name=Arena
+tile.sand.default.name=arena
+tile.sand.red.name=Arena roja
+tile.sandStone.name=Arenisca
+tile.sandStone.default.name=Arenisca
+tile.sandStone.chiseled.name=Arenisca grabada
+tile.sandStone.smooth.name=Arenisca suave
+tile.redSandStone.name=Arenisca roja
+tile.redSandStone.default.name=Arenisca roja
+tile.redSandStone.chiseled.name=Arenisca roja grabada
+tile.redSandStone.smooth.name=Arenisca roja suave
+tile.gravel.name=Grava
+tile.oreGold.name=Mineral de oro
+tile.oreIron.name=Mineral de hierro
+tile.oreCoal.name=Mineral de carbon
+tile.log.name=Tronco de arbol de roble
+tile.log.oak.name=Tronco de arbol de roble
+tile.log.spruce.name=Tronco de arbol de pino
+tile.log.birch.name=Tronco de arbol de abedul
+tile.log.jungle.name=Tronco de arbol de jungle
+tile.log.acacia.name=Tronco de arbol de acacia
+tile.log.big_oak.name=Tronco de arbol de roble oscuro
+tile.leaves.name=Hojas
+tile.leaves.oak.name=Hojas de arbol de roble
+tile.leaves.spruce.name=Hojas de arbol de pino
+tile.leaves.birch.name=Hojas de arbol de abedul
+tile.leaves.jungle.name=Hojas de arbol de jungla
+tile.leaves.acacia.name=Hojas de arbol de acacia
+tile.leaves.big_oak.name=Hojas de arbol de roble oscuro
+tile.tallgrass.name=Hierba
+tile.tallgrass.shrub.name=Shrub
+tile.tallgrass.grass.name=Pasto
+tile.tallgrass.fern.name=Helecho
+tile.sponge.dry.name=Esponga
+tile.sponge.wet.name=Esponga mojada
+tile.glass.name=Cristal
+tile.stainedGlass.name=Cristal pintado
+tile.stainedGlass.black.name=Cristal negro
+tile.stainedGlass.red.name=Cristal rojo
+tile.stainedGlass.green.name=Cristal verde
+tile.stainedGlass.brown.name=Cristal marrón
+tile.stainedGlass.blue.name=Cristal azul
+tile.stainedGlass.purple.name=Cristal purpura
+tile.stainedGlass.cyan.name=Cristal cian
+tile.stainedGlass.silver.name=Cristal gris claro
+tile.stainedGlass.gray.name=Cristal gris
+tile.stainedGlass.pink.name=Cristal rosa
+tile.stainedGlass.lime.name=Cristal lima
+tile.stainedGlass.yellow.name=Cristal amarillo
+tile.stainedGlass.lightBlue.name=Cristal celeste
+tile.stainedGlass.magenta.name=Cristal magenta
+tile.stainedGlass.orange.name=Cristal naranja
+tile.stainedGlass.white.name=Cristal blanco
+tile.thinStainedGlass.name=Panel de cristal pintado
+tile.thinStainedGlass.black.name=Panel de cristal negro
+tile.thinStainedGlass.red.name=Panel de cristal rojo
+tile.thinStainedGlass.green.name=Panel de cristal verde
+tile.thinStainedGlass.brown.name=Panel de cristal marrón
+tile.thinStainedGlass.blue.name=Panel de cristal azul
+tile.thinStainedGlass.purple.name=Panel de cristal purpura
+tile.thinStainedGlass.cyan.name=Panel de cristal cian
+tile.thinStainedGlass.silver.name=Panel de cristal gris claro
+tile.thinStainedGlass.gray.name=Panel de cristal gris
+tile.thinStainedGlass.pink.name=Panel de cristal rosa
+tile.thinStainedGlass.lime.name=Panel de cristal lima
+tile.thinStainedGlass.yellow.name=Panel de cristal amarillo
+tile.thinStainedGlass.lightBlue.name=Panel de cristal celeste
+tile.thinStainedGlass.magenta.name=Panel de cristal magenta
+tile.thinStainedGlass.orange.name=Panel de cristal naranja
+tile.thinStainedGlass.white.name=Panel de cristal blanco
+tile.thinGlass.name=Panel de cristal
+tile.cloth.name=Lana
+tile.flower1.name=Flor
+tile.flower1.dandelion.name=Flor de león
+tile.flower2.name=Flow
+tile.flower2.poppy.name=Amapola
+tile.flower2.blueOrchid.name=Orchidea azul
+tile.flower2.allium.name=Allium
+tile.flower2.houstonia.name=Rubiácea
+tile.flower2.tulipRed.name=Tulipán rojo
+tile.flower2.tulipOrange.name=Tulipán naranja
+tile.flower2.tulipWhite.name=Tulipán blanco
+tile.flower2.tulipPink.name=Tulipán rosa
+tile.flower2.oxeyeDaisy.name=Margarita
+tile.doublePlant.name=Planta
+tile.doublePlant.sunflower.name=Girasol
+tile.doublePlant.syringa.name=Lila
+tile.doublePlant.grass.name=Hierba alta
+tile.doublePlant.fern.name=Helecho alto
+tile.doublePlant.rose.name=Rosal
+tile.doublePlant.paeonia.name=Peonía
+tile.mushroom.name=Champiñon
+tile.blockGold.name=Bloque de oro
+tile.blockIron.name=Bloque de  hierro
+tile.stoneSlab.name=Losa de piedra
+tile.stoneSlab.stone.name=Losa de piedra
+tile.stoneSlab.sand.name=Losa de arenisca
+tile.stoneSlab.wood.name=Losa de madera
+tile.stoneSlab.cobble.name=Losa de roca
+tile.stoneSlab.brick.name=Losa de ladrillos
+tile.stoneSlab.smoothStoneBrick.name=Ladrillos de piedra lisos
+tile.stoneSlab.netherBrick.name=Losa de ladrillos del nether
+tile.stoneSlab.quartz.name=Losa de cuarzo
+tile.stoneSlab2.red_sandstone.name=Losa de arenisca roja
+tile.woodSlab.name=Losa de madera de roble
+tile.woodSlab.oak.name=Losa de madera de roble
+tile.woodSlab.spruce.name=Losa de madera de pino
+tile.woodSlab.birch.name=Losa de madera de abedul
+tile.woodSlab.jungle.name=Losa de madera de jungla
+tile.woodSlab.acacia.name=Losa de madera de acacia
+tile.woodSlab.big_oak.name=Losa de madera de roble oscuro
+tile.brick.name=Ladrillos
+tile.tnt.name=Dinamita
+tile.bookshelf.name=Librerias
+tile.stoneMoss.name=Piedra muscosa
+tile.obsidian.name=Obsidiana
+tile.torch.name=Antorcha
+tile.fire.name=Fuego
+tile.mobSpawner.name=Generador de monstruos
+tile.stairsWood.name=Escaleras de madera de roble
+tile.stairsWoodSpruce.name=Escaleras de madera de pino
+tile.stairsWoodBirch.name=Escaleras de madera de abedul
+tile.stairsWoodJungle.name=Escaleras de madera de jungla
+tile.stairsWoodAcacia.name=Escaleras de madera de acacia
+tile.stairsWoodDarkOak.name=Escaleras de madera de roble oscuro
+tile.chest.name=Cofre
+tile.chestTrap.name=Cofre trampa
+tile.redstoneDust.name=Redstone 
+tile.oreDiamond.name=Mineral de diamante
+tile.blockCoal.name=Bloque de carbón
+tile.blockDiamond.name=Bloque de diamante
+tile.workbench.name=Mesa de crafteo
+tile.crops.name=Trigo
+tile.farmland.name=Tierra de cultivo
+tile.furnace.name=Horno
+tile.sign.name=Cartel
+tile.doorWood.name=Puerta de madera
+tile.ladder.name=Escaleras
+tile.rail.name=Rail
+tile.goldenRail.name=Rail propulsor
+tile.activatorRail.name=Rail activador
+tile.detectorRail.name=Rail detector
+tile.stairsStone.name=Escaleras de piedra
+tile.stairsSandStone.name=Escaleras de arenisca
+tile.stairsRedSandStone.name=Escaleras de arenisca roja
+tile.lever.name=Palanca
+tile.pressurePlateStone.name=Placa de presión de piedra
+tile.pressurePlateWood.name=Placa de presión de madera
+tile.weightedPlate_light.name=Placa de presión ligera
+tile.weightedPlate_heavy.name=Placa de presión pesada
+tile.doorIron.name=Puerta de hierro
+tile.oreRedstone.name=Mineral de redstone
+tile.notGate.name=Antorcha de redstone
+tile.button.name=Boton
+tile.snow.name=Nieve
+tile.woolCarpet.name=Alfombra
+tile.woolCarpet.black.name=Alfombra negra
+tile.woolCarpet.red.name=Alfombra roja
+tile.woolCarpet.green.name=Alfombra verde
+tile.woolCarpet.brown.name=Alfombra marrón
+tile.woolCarpet.blue.name=Alfombra azul
+tile.woolCarpet.purple.name=Alfombra purpura
+tile.woolCarpet.cyan.name=Alfombra cian
+tile.woolCarpet.silver.name=Alfombra gris claro
+tile.woolCarpet.gray.name=Alfombra gris
+tile.woolCarpet.pink.name=Alfombra rosa
+tile.woolCarpet.lime.name=Alfombra lima
+tile.woolCarpet.yellow.name=Alfombra amarilla
+tile.woolCarpet.lightBlue.name=Alfombra celeste
+tile.woolCarpet.magenta.name=Alfombra magenta
+tile.woolCarpet.orange.name=Alfombra naranja
+tile.woolCarpet.white.name=Alfombra blanca
+tile.ice.name=Hielo
+tile.frostedIce.name=Hielo
+tile.icePacked.name=Hielo comprimido
+tile.cactus.name=Cactus
+tile.clay.name=Arcilla
+tile.clayHardenedStained.name=Arcilla endurecida
+tile.clayHardenedStained.black.name=Arcilla endurecida negra
+tile.clayHardenedStained.red.name=Arcilla endurecida roja
+tile.clayHardenedStained.green.name=Arcilla endurecida verde
+tile.clayHardenedStained.brown.name=Arcilla endurecida marrón
+tile.clayHardenedStained.blue.name=Arcilla endurecida azul
+tile.clayHardenedStained.purple.name=Arcilla endurecida purpura
+tile.clayHardenedStained.cyan.name=Arcilla endurecida cian
+tile.clayHardenedStained.silver.name=Arcilla endurecida gris clara
+tile.clayHardenedStained.gray.name=Arcilla endurecida gris
+tile.clayHardenedStained.pink.name=Arcilla endurecida rosa
+tile.clayHardenedStained.lime.name=Arcilla endurecida lima
+tile.clayHardenedStained.yellow.name=Arcilla endurecida amarilla
+tile.clayHardenedStained.lightBlue.name=Arcilla endurecida celeste
+tile.clayHardenedStained.magenta.name=Arcilla endurecida magenta
+tile.clayHardenedStained.orange.name=Arcilla endurecida naranja
+tile.clayHardenedStained.white.name=Arcilla endurecida blanca
+tile.clayHardened.name=Arcilla endurecida
+tile.reeds.name=caña de azucar
+tile.jukebox.name=Toca discos
+tile.fence.name=Valla de madera de roble
+tile.spruceFence.name=Valla de madera de pino
+tile.birchFence.name=Valla de madera de abedul
+tile.jungleFence.name=Valla de madera de jungla
+tile.darkOakFence.name=Valla de madera de roble oscuro
+tile.acaciaFence.name=Valla de madera de acacia
+tile.fenceGate.name=Puerta-valla de madera de roble
+tile.spruceFenceGate.name=Puerta-valla de madera de pino
+tile.birchFenceGate.name=Puerta-valla de madera de abedul
+tile.jungleFenceGate.name=Puerta-valla de madera de jungla
+tile.darkOakFenceGate.name=Puerta-valla de madera de roble oscuro
+tile.acaciaFenceGate.name=Puerta-valla de madera de acacia
+tile.pumpkinStem.name=Pumpkin Stem
+tile.pumpkin.name=Calavaza
+tile.litpumpkin.name=Linterna de jack
+tile.hellrock.name=Piedra del infierno
+tile.hellsand.name=Arena de almas
+tile.lightgem.name=Piedra luminosa
+tile.portal.name=Portal
+tile.cloth.black.name=Lana negra
+tile.cloth.red.name=Lana roja
+tile.cloth.green.name=Lana verde
+tile.cloth.brown.name=Lana marrón
+tile.cloth.blue.name=Lana azul
+tile.cloth.purple.name=Lana purpura
+tile.cloth.cyan.name=Lana cian
+tile.cloth.silver.name=Lana gris claro
+tile.cloth.gray.name=Lana gris
+tile.cloth.pink.name=Lana rosa
+tile.cloth.lime.name=Lana lima
+tile.cloth.yellow.name=Lana amarilla
+tile.cloth.lightBlue.name=Lana celeste
+tile.cloth.magenta.name=Lana magenta
+tile.cloth.orange.name=Lana naranja
+tile.cloth.white.name=Lana blanca
+tile.oreLapis.name=Mineral de Lapis Lazuli
+tile.blockLapis.name=Bloque de lapis Lazuli
+tile.dispenser.name=Dispensador
+tile.dropper.name=Soltaodr
+tile.musicBlock.name=Bloque de notas
+tile.cake.name=Tarta
+tile.bed.name=Cama
+tile.lockedchest.name=Cofre bloqueado
+tile.trapdoor.name=Trampilla
+tile.ironTrapdoor.name=Trampilla de hierro
+tile.web.name=Tela de araña
+tile.stonebricksmooth.name=Ladrillos de piedra
+tile.stonebricksmooth.default.name=Ladrillos de piedra
+tile.stonebricksmooth.mossy.name=Ladrillos de piedra musgosa
+tile.stonebricksmooth.cracked.name=Ladrillos de piedra rota
+tile.stonebricksmooth.chiseled.name=Ladrillos de piedra cincelados
+tile.monsterStoneEgg.name=Monstruo de piedra
+tile.monsterStoneEgg.stone.name=Monstruo de piedra
+tile.monsterStoneEgg.cobble.name=Monstruo de piedra
+tile.monsterStoneEgg.brick.name=Monstruo de piedra
+tile.monsterStoneEgg.mossybrick.name=Monstruo de piedra
+tile.monsterStoneEgg.crackedbrick.name=Monstruo de piedra
+tile.monsterStoneEgg.chiseledbrick.name=Monstruo de piedra
+tile.pistonBase.name=Pistón
+tile.pistonStickyBase.name=Pistón pegajoso
+tile.fenceIron.name=Barras de hierro
+tile.melon.name=Melón
+tile.stairsBrick.name=Escaleras de ladrillos
+tile.stairsStoneBrickSmooth.name=Escaleras de ladrillos de piedra
+tile.vine.name=Enredaderas
+tile.netherBrick.name=Ladrillo del nether
+tile.netherFence.name=Valla del nether
+tile.stairsNetherBrick.name=Escalera de ladrillos del nether
+tile.netherStalk.name=Verrugas avisales
+tile.cauldron.name=Caldero
+tile.enchantmentTable.name=Mesa de encantamientos
+tile.anvil.name=Yunque
+tile.anvil.intact.name=Yunque
+tile.anvil.slightlyDamaged.name=Yunque ligeramente dañado
+tile.anvil.veryDamaged.name=Yunque muy dañado
+tile.whiteStone.name=Piedra del end
+tile.endPortalFrame.name=Portal del end
+tile.mycel.name=Micelio
+tile.waterlily.name=Nenúar
+tile.dragonEgg.name=Huevo del dragon
+tile.redstoneLight.name=Lampara de redstone
+tile.cocoa.name=Cacai
+tile.enderChest.name=Cofre del end
+tile.oreEmerald.name=Mineral de esmeralda
+tile.blockEmerald.name=Bloque de esmeralda
+tile.blockRedstone.name=Bloque de resdtone
+tile.tripWire.name=Gancho de hilo
+tile.tripWireSource.name=Gancho de hilo
+tile.commandBlock.name=Bloque de comandos
+tile.repeatingCommandBlock.name=Bloque de comandos repetidor
+tile.chainCommandBlock.name=Bloques de comandos en cadena
+tile.beacon.name=Faro magico
+tile.cobbleWall.normal.name=Muro de piedra
+tile.cobbleWall.mossy.name=Muro de piedra musgoso
+tile.carrots.name=Zanahorias
+tile.potatoes.name=Patatas
+tile.daylightDetector.name=Sensor de luz diurna
+tile.netherquartz.name=Mineral de cuarzo
+tile.hopper.name=Soltador
+tile.quartzBlock.name=Bloque de cuarzo
+tile.quartzBlock.default.name=Bloque de cuarzo 
+tile.quartzBlock.chiseled.name=Bloque de cuarzo sincelado
+tile.quartzBlock.lines.name=Pilar de cuarzo
+tile.stairsQuartz.name=Escaleras de cuarzo
+tile.slime.name=Bloque de slime
+tile.prismarine.rough.name=Prismarina
+tile.prismarine.bricks.name=Ladrillos de prismarina
+tile.prismarine.dark.name=Prismarina oscura
+tile.seaLantern.name=Linterna del oceano
+tile.endRod.name=Vara del end
+tile.chorusPlant.name=Planta de coral
+tile.chorusFlower.name=Flor de coral
+tile.purpurBlock.name=Bloque de purpur
+tile.purpurPillar.name=Pilar de purpur
+tile.stairsPurpur.name=Escaleras de purpur
+tile.purpurSlab.name=Losa de purpur
+tile.endBricks.name=Ladrillos del end
+tile.beetroots.name=Remolacha
+tile.grassPath.name=Sendero de pasto
+tile.magma.name=Bloque de magma
+tile.netherWartBlock.name=Bloque de verrugas avisales
+tile.redNetherBrick.name=Bloque de ladrillos del nether
+tile.boneBlock.name=Bloque de hueso
+tile.observer.name=Observador
+tile.shulkerBoxWhite.name=Caja de shulker blanca
+tile.shulkerBoxOrange.name=Caja de shulker naranja
+tile.shulkerBoxMagenta.name=Caja de shulker magenta
+tile.shulkerBoxLightBlue.name=Caja de shulker azul claro
+tile.shulkerBoxYellow.name=Caja de shulker amarillo
+tile.shulkerBoxLime.name=Caja de shulker lima
+tile.shulkerBoxPink.name=Caja de shulker rosa
+tile.shulkerBoxGray.name=Caja de shulker gris
+tile.shulkerBoxSilver.name=Caja de shulker gris claro
+tile.shulkerBoxCyan.name=Caja de shulker cian
+tile.shulkerBoxPurple.name=Caja de shulker purpura
+tile.shulkerBoxBlue.name=Caja de shulker azul
+tile.shulkerBoxBrown.name=Caja de shulker marrón
+tile.shulkerBoxGreen.name=Caja de shulker verde
+tile.shulkerBoxRed.name=Caja de shulker roja
+tile.shulkerBoxBlack.name=Caja de shulker negra
+tile.structureVoid.name=Bloque de vacío
+tile.structureBlock.name=Bloque de estructura

@@ -1,0 +1,30 @@
+timestamps:
+  lastteleport: 1529775581009
+  login: 1529775581277
+  logout: 1529775745271
+lastlocation:
+  world: Lobby
+  x: 337.13554757894406
+  y: 81.45375358805556
+  z: 615.9409999510665
+  yaw: -3.7728367
+  pitch: -20.137882
+lastAccountName: ElTuerkas_OL
+ipAddress: 192.168.1.40
+logoutlocation:
+  world: Lobby
+  x: 864.7229289041117
+  y: 73.64641272397462
+  z: 801.2393958408801
+  yaw: -135.34354
+  pitch: 6.5286355
+afk: false
+money: '70000.0'
+homes:
+  home:
+    world: Lobby
+    x: 1158.9751794570855
+    y: 64.0
+    z: 839.426098677551
+    yaw: -180.05595
+    pitch: 5.4566703

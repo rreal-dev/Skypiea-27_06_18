@@ -1,0 +1,29 @@
+#=======================================
+# NoPluginPlus v1.2.0 by ChikenGamer
+#            Thanks to:
+#      libraryaddict & sgtcaze
+#       For the original code.         
+#=======================================
+# Usage:
+# &a-f/0-9 - Replaces with color codes
+#=======================================
+
+# Chek if the plugin has new update:
+Check_update: true
+
+# You can choose to disable command protection here:
+Plugin_Block: true
+Help_Block: false
+Version_Block: true
+Help_Block: true
+About_Block: true
+Question_Block: true
+
+# You can change the messages here:
+No_Access_Plugins: '&fPlugins (3): &aElmacanonmoreno&f,&a Lagosarias&f, &aQuesoBadotas'
+No_Access_Version: '&a&lServidor configurado por Luisomar0361 &c&lVersion 1.0'
+No_Access_Help: '&b&lUsa &e&l/ayuda &b&lPara ver todos los comandos'
+No_Access_About: '&aA donde vaquero?'
+No_Access_Question: '&fPlugins (3): &aElmacanonmoreno&f,&a Lagosarias&f, &aQuesoBadotas'
+Noperm: '&c&lNo tienes permiso wee :C'
+Prefix: ''

@@ -1,0 +1,205 @@
+Name: Colores2
+MaxPlayersPerTeam: 3
+Teams: 4
+MinPlayers: 2
+Countdown: 5
+Generators: 43
+Lobby: -329.2695082118427;124.0;-42.475652551272944;5.100004;270.25854;Colores
+Center: 1.4513461737015623;166.0;2.455144293985388;84.74997;-269.55032;Colores
+Time: 0
+GameCountdown: 5
+FullCountdown: 5
+Team:
+  '1':
+    Spawn: 97.5;133.0;3.5;88.94999;177.59985;Colores
+    Villager: 103.67861669453833;113.0;-3.4185210355463247;7.3499;93.599304;Colores
+    Egg: 96.45352687923537;114.0;-12.415182269356388;87.89998;1.9500083;Colores
+    Respawn: 97.52231394429691;113.0;3.313860738961265;11.549971;181.64989;Colores
+  '2':
+    Spawn: 3.5;133.0;-96.5;87.44998;-272.55035;Colores
+    Villager: -3.307709215636972;113.0;-102.69999998807907;-3.2999825;2.8494458;Colores
+    Egg: -12.671726876876864;114.0;-95.61937637704683;82.5;-87.74997;Colores
+    Respawn: 3.5363515584321026;113.0;-96.51055531222062;14.699984;-269.25015;Colores
+  '3':
+    Spawn: -2.5;133.0;97.5;82.80003;269.3994;Colores
+    Villager: 4.4579132831862855;113.0;103.69999998807907;5.1000285;184.1993;Colores
+    Egg: 13.253775057124805;114.0;96.55039001716665;87.60003;90.74943;Colores
+    Respawn: -2.251616135381499;113.0;97.541786784437;21.750034;-88.95053;Colores
+  '4':
+    Spawn: -96.5;133.0;-2.5;80.99996;-1.3504028;Colores
+    Villager: -102.69999998807907;113.0;4.41740422643672;7.9499755;-87.90051;Colores
+    Egg: -95.52206624748479;114.0;13.21992154998468;89.99998;-181.20026;Colores
+    Respawn: -96.61211809683488;113.0;-2.1801781267220925;2.7000508;-358.9506;Colores
+Generator:
+  '1':
+    Type: diamond
+    Loc: 7.0;120.0;-104.0;0.0;0.0;Colores
+    DefLevel: 0
+  '2':
+    Type: diamond
+    Loc: -7.0;120.0;104.0;0.0;0.0;Colores
+    DefLevel: 0
+  '3':
+    Type: iron
+    Loc: 11.0;114.0;-1.0;0.0;0.0;Colores
+    DefLevel: 3
+  '4':
+    Type: gold
+    Loc: -46.0;109.0;13.0;0.0;0.0;Colores
+    DefLevel: 1
+  '5':
+    Type: iron
+    Loc: -2.0;114.0;-97.0;0.0;0.0;Colores
+    DefLevel: 1
+  '6':
+    Type: iron
+    Loc: 2.0;114.0;97.0;0.0;0.0;Colores
+    DefLevel: 1
+  '7':
+    Type: gold
+    Loc: -101.0;114.0;0.0;0.0;0.0;Colores
+    DefLevel: 0
+  '8':
+    Type: gold
+    Loc: 101.0;114.0;0.0;0.0;0.0;Colores
+    DefLevel: 0
+  '9':
+    Type: gold
+    Loc: -62.0;115.0;-13.0;0.0;0.0;Colores
+    DefLevel: 2
+  '10':
+    Type: gold
+    Loc: 62.0;115.0;13.0;0.0;0.0;Colores
+    DefLevel: 2
+  '11':
+    Type: gold
+    Loc: -5.0;114.0;11.0;0.0;0.0;Colores
+    DefLevel: 2
+  '12':
+    Type: gold
+    Loc: 10.0;114.0;-10.0;0.0;0.0;Colores
+    DefLevel: 2
+  '13':
+    Type: diamond
+    Loc: -104.0;120.0;-7.0;0.0;0.0;Colores
+    DefLevel: 0
+  '14':
+    Type: diamond
+    Loc: 104.0;120.0;7.0;0.0;0.0;Colores
+    DefLevel: 0
+  '15':
+    Type: iron
+    Loc: 3.0;114.0;-15.0;0.0;0.0;Colores
+    DefLevel: 1
+  '16':
+    Type: gold
+    Loc: -13.0;115.0;62.0;0.0;0.0;Colores
+    DefLevel: 2
+  '17':
+    Type: gold
+    Loc: -10.0;108.0;-39.0;0.0;0.0;Colores
+    DefLevel: 2
+  '18':
+    Type: iron
+    Loc: 1.0;114.0;16.0;0.0;0.0;Colores
+    DefLevel: 1
+  '19':
+    Type: iron
+    Loc: -16.0;114.0;-1.0;0.0;0.0;Colores
+    DefLevel: 3
+  '20':
+    Type: iron
+    Loc: -92.0;114.0;6.0;0.0;0.0;Colores
+    DefLevel: 1
+  '21':
+    Type: iron
+    Loc: 92.0;114.0;-6.0;0.0;0.0;Colores
+    DefLevel: 1
+  '22':
+    Type: iron
+    Loc: -97.0;114.0;2.0;0.0;0.0;Colores
+    DefLevel: 1
+  '23':
+    Type: iron
+    Loc: 97.0;114.0;-2.0;0.0;0.0;Colores
+    DefLevel: 1
+  '24':
+    Type: gold
+    Loc: 0.0;114.0;-101.0;0.0;0.0;Colores
+    DefLevel: 0
+  '25':
+    Type: gold
+    Loc: 0.0;114.0;101.0;0.0;0.0;Colores
+    DefLevel: 0
+  '26':
+    Type: gold
+    Loc: 45.0;109.0;-12.0;0.0;0.0;Colores
+    DefLevel: 2
+  '27':
+    Type: diamond
+    Loc: 3.0;108.0;2.0;0.0;0.0;Colores
+    DefLevel: 2
+  '28':
+    Type: diamond
+    Loc: -3.0;108.0;-2.0;0.0;0.0;Colores
+    DefLevel: 2
+  '29':
+    Type: diamond
+    Loc: -3.0;108.0;2.0;0.0;0.0;Colores
+    DefLevel: 1
+  '30':
+    Type: diamond
+    Loc: 3.0;108.0;-2.0;0.0;0.0;Colores
+    DefLevel: 1
+  '31':
+    Type: gold
+    Loc: -63.0;116.0;34.0;0.0;0.0;Colores
+    DefLevel: 1
+  '32':
+    Type: gold
+    Loc: 63.0;116.0;-34.0;0.0;0.0;Colores
+    DefLevel: 2
+  '33':
+    Type: gold
+    Loc: 12.0;109.0;45.0;0.0;0.0;Colores
+    DefLevel: 2
+  '34':
+    Type: gold
+    Loc: -32.0;115.0;-57.0;0.0;0.0;Colores
+    DefLevel: 2
+  '35':
+    Type: gold
+    Loc: -46.0;119.0;-41.0;0.0;0.0;Colores
+    DefLevel: 2
+  '36':
+    Type: iron
+    Loc: -6.0;114.0;-92.0;0.0;0.0;Colores
+    DefLevel: 1
+  '37':
+    Type: iron
+    Loc: 6.0;114.0;92.0;0.0;0.0;Colores
+    DefLevel: 1
+  '38':
+    Type: iron
+    Loc: -18.0;114.0;-1.0;0.0;0.0;Colores
+    DefLevel: 1
+  '39':
+    Type: iron
+    Loc: 3.0;114.0;-13.0;0.0;0.0;Colores
+    DefLevel: 3
+  '40':
+    Type: gold
+    Loc: 33.0;116.0;64.0;0.0;0.0;Colores
+    DefLevel: 1
+  '41':
+    Type: iron
+    Loc: 1.0;114.0;14.0;0.0;0.0;Colores
+    DefLevel: 3
+  '42':
+    Type: iron
+    Loc: 13.0;114.0;-1.0;0.0;0.0;Colores
+    DefLevel: 1
+  '43':
+    Type: gold
+    Loc: 15.0;114.0;-56.0;0.0;0.0;Colores
+    DefLevel: 2

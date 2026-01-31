@@ -1,0 +1,8 @@
+spawns: 
+  default: 
+    world: world
+    x: -448.5
+    y: 4.0
+    z: 218.5
+    yaw: 89.97182
+    pitch: -2.5052643

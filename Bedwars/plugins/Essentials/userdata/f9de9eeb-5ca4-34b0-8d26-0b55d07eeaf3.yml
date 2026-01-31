@@ -1,0 +1,19 @@
+lastAccountName: gin
+timestamps:
+  login: 1463935647782
+  logout: 1463935667226
+ipAddress: 25.135.62.168
+lastlocation:
+  world: world
+  x: -432.5
+  y: 181.0
+  z: 553.5
+  yaw: 0.0
+  pitch: 0.0
+logoutlocation:
+  world: world
+  x: -433.0789999820083
+  y: 181.0
+  z: 554.200129865626
+  yaw: -339.15018
+  pitch: -0.6000039

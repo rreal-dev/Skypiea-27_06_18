@@ -1,0 +1,20 @@
+timestamps:
+  lastteleport: 1529195139366
+  login: 1529195139411
+  logout: 1529195314222
+lastlocation:
+  world: Halloween
+  x: 2000.3908042216344
+  y: 46.0625
+  z: -5.636229972990275
+  yaw: 159.1405
+  pitch: -17.067602
+lastAccountName: egp254
+ipAddress: 192.168.1.40
+logoutlocation:
+  world: Halloween
+  x: 1998.5443454730153
+  y: 46.0
+  z: -6.4437136308471565
+  yaw: 146.2403
+  pitch: 25.982403

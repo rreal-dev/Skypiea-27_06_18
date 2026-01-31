@@ -1,0 +1,81 @@
+# 
+#  ExamplePortal:
+#    world: it will be the world name
+#    triggerblock: LAVA # will only be used if the hastriggerblock is true and can be id or text
+#    pos1: # dont mess with the data here, if you do it may stop the portal from working.
+#      X:
+#      Y:
+#      Z:
+#    pos2:
+#      X:
+#      Y:
+#      Z:
+#    destination:
+#      issetpoint: true # if this was false point name would not be used and the coordinates would be saved here, it just adds more customisation.
+#      pointname: examplepoint # if issetpoint is false this wont be here and tppos will be.
+#      tppos:
+#        X:
+#        Y:
+#        Z:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+fishslap:
+  world: Cubecraft
+  triggerblock: STATIONARY_WATER
+  pos1:
+    X: 1959
+    Y: 57
+    Z: -66
+  pos2:
+    X: 1958
+    Y: 47
+    Z: -67
+  portalArgs:
+    command:
+      '1': fs join
+vortex:
+  world: Cubecraft
+  triggerblock: STATIONARY_WATER
+  destination: vortex
+  pos1:
+    X: 2073
+    Y: 49
+    Z: 44
+  pos2:
+    X: 2070
+    Y: 44
+    Z: 44
+games:
+  world: Halloween
+  triggerblock: STATIONARY_WATER
+  destination: games
+  pos1:
+    X: 2012
+    Y: 79
+    Z: -61
+  pos2:
+    X: 1992
+    Y: 47
+    Z: -61
+  portalArgs:
+    command:
+      '1': chestcommands open menu

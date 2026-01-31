@@ -1,0 +1,129 @@
+EnabledInWorlds:
+- world
+kit-edit:
+  Enabled: true
+  ID: 340
+  Data: 0
+  Name: '&aEditar Kit'
+  Slot: 6
+  Command: arenapvp kitedit
+  Lore:
+  - '&aClick derecho para editar KIT'
+ranked-queues-1vs1:
+  Enabled: true
+  ID: 276
+  Data: 0
+  Name: '&aRanked'
+  Slot: 0
+  Command: arenapvp ranked1vs1
+  Lore:
+  - '&aClick derecho para abrir'
+ranked-queues-2vs2:
+  Enabled: false
+  ID: 267
+  Data: 0
+  Name: '&aRanked 2vs2'
+  Slot: 1
+  Command: arenapvp 2vs2
+  Lore:
+  - '&aClick derecho para abrir'
+ranked-queues-3vs3:
+  Enabled: false
+  ID: 272
+  Data: 0
+  Name: '&aRanked 3vs3'
+  Slot: 2
+  Command: arenapvp 3vs3
+  Lore:
+  - '&aClick derecho para abrir'
+unranked-queues-1vs1:
+  Enabled: true
+  ID: 268
+  Data: 0
+  Name: '&aUnranked'
+  Slot: 1
+  Command: arenapvp unranked1vs1
+  Lore:
+  - '&aRight click to open'
+party-events:
+  Enabled: true
+  ID: 399
+  Data: 0
+  Name: '&aEvento Party'
+  Slot: 7
+  Command: party events
+  Lore:
+  - '&aClick derecho para abrir'
+spectator:
+  Enabled: true
+  ID: 76
+  Data: 0
+  Name: '&aEspectear un Jugador'
+  Slot: 8
+  Command: spectate
+  Lore:
+  - '&aUsa el comando /spectate <player>'
+  - '&apara espectear un jugador'
+current-queue:
+  Enabled: true
+  ID: 339
+  Data: 0
+  Name: '&aOcurrente Cola'
+  Slot: 0
+  Command: ''
+  Lore:
+  - ''
+current-kit:
+  Enabled: true
+  ID: 340
+  Data: 0
+  Name: '&aOcurrente Kit'
+  Slot: 1
+  Command: ''
+  Lore:
+  - ''
+leave-queue:
+  Enabled: true
+  ID: 339
+  Data: 0
+  Name: '&cSalir de Cola'
+  Slot: 8
+  Command: ''
+  Lore:
+  - ''
+spectator-leave:
+  Enabled: true
+  ID: 76
+  Data: 0
+  Name: '&cSalir de Espectador'
+  Slot: 0
+  Command: ''
+  Lore:
+  - ''
+options:
+  Enabled: true
+  ID: 76
+  Data: 0
+  Name: '&aOpciones'
+  Slot: 8
+  Command: arenapvp options
+  Lore:
+  - ' '
+uhc-meetup:
+  Enabled: true
+  ID: 120
+  Data: 0
+  Name: '&aEntrar a UHCMEETUP'
+  Slot: 4
+  Command: uhcmeetup arenas
+  Lore:
+  - ''
+spectator-teleport:
+  Enabled: true
+  ID: 345
+  Data: 0
+  Name: '&aTeleport to players'
+  Slot: 0
+  Command: ''
+  Lore:
+  - ''

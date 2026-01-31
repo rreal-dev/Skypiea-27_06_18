@@ -1,0 +1,61 @@
+# Citizens NPC Storage
+
+
+last-created-npc-id: 1
+npc:
+  '0':
+    name: "\xa78\xa7l- \xa77KITS \xa78\xa7l-"
+    uuid: 34250703-d3a3-4a45-89ae-66d40e848008
+    traits:
+      type: Creeper
+      location:
+        world: world
+        x: '-6.5395290799201815'
+        y: '115.0'
+        z: '-175.42397967392304'
+        yaw: '179.18655395507812'
+        pitch: '0.0'
+      spawned: true
+      owner:
+        owner: UzumakiYT
+        uuid: 37a9b123-c587-3180-9614-aa425f00c61e
+    traitnames: location,type,owner,spawned
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '1':
+    metadata:
+      player-skin-textures: eyJ0aW1lc3RhbXAiOjE1MjkzMTYyMTM2MjcsInByb2ZpbGVJZCI6IjRjOTg0NDIwMTU3NzRhNDY4OTNjNjNhOTliMjNlYmYyIiwicHJvZmlsZU5hbWUiOiJEZWFsZXIiLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzQxMzUzODQzNGI2NDhjOTAyNGNkNDIzZjQxM2Q4NTgyM2E0MDk4MmIyMGEwMzllNTc2ZGZiMjNhM2UyZGU1YmIifX19
+      cached-skin-uuid-name: dealer
+      cached-skin-uuid: 4c984420-1577-4a46-893c-63a99b23ebf2
+      player-skin-name: dealer
+      player-skin-signature: VU0sOG2kuIZP20VsS8yxLk9G3UBjopVd0nVLkN88u2wpLIpTQMUms+s9/jMGT6BGXpYfVHZPyHt/FLf1LVfF1A9mUWAPFx5lP+K8YhSCJ5IkxdJ+EMY1XHyX9Ixk8nAB8ypqHo2McEYEGgQ5T1DAVjB7gJiEG8DsD5K7tHWUBKcjTnJtho0iYWx7SAP7eVW3GcCgwH1SILzyRubKtkZIIr/TgOhydLdcE/oqEA8jEodSTiAlURP4hVdCeSJTkC1dd+fji3mD/TXS9rZJlWF12jROosZThcril7yty91iIseXdv1sGmdqaxcbNyn4bDJ0mrFx4RcJS4qROmWH8Jq6JL9Lj+yPfXPBEBNznfc5avHuMjVxpLXWRuzerzJKhY2GW3bYfGIxj+ZjaiU0n1DEWBkZUTw8/QMixPszCu6CIQDWE2uO5gaRzG4o/14BG1fAhkmcgnXiryeLWse0kdAtmnnOQi0j/28IYNoeKwsg8Y9B6nrNnbaK7geseUCwD/fNxmwqFwJWKRJXmYy0x+P95QaJcTHx6hjqUXnKLDh/I9Is4EPy3zBOc9W828pETVEW8fmzxrPA+UN/uH/gzmO2GknqyFf/79QkdPVz7oSDsEg1kVxZEWZOMjC6RHrRQyjS4mmL1kGwJXLclMA80HnuLhnutjrBNjTV1ZCf+6OpnxY=
+    name: "\xa7eMARKET"
+    uuid: 553fb49a-95ad-4d95-8bd1-d0f465fd9879
+    traits:
+      location:
+        world: world
+        x: '1.300000011920929'
+        y: '115.0'
+        z: '-184.68238376808256'
+        yaw: '74.23539733886719'
+        pitch: '0.0'
+      inventory: {}
+      spawned: true
+      lookclose:
+        enabled: true
+        range: '5.0'
+        realisticlooking: false
+      owner:
+        owner: UzumakiYT
+        uuid: 37a9b123-c587-3180-9614-aa425f00c61e
+    traitnames: location,lookclose,type,owner,spawned,inventory
+    navigator:
+      pathfindingrange: '25.0'
+      stationaryticks: -1
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true

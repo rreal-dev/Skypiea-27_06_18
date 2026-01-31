@@ -1,0 +1,1205 @@
+[19:37:36] [Server thread/INFO]: Starting minecraft server version 1.8.8
+[19:37:37] [Server thread/INFO]: Loading properties
+[19:37:37] [Server thread/INFO]: Default game type: SURVIVAL
+[19:37:37] [Server thread/INFO]: This server is running CraftBukkit version git-Spigot-db6de12-07c3001 (MC: 1.8.8) (Implementing API version 1.8.8-R0.1-SNAPSHOT)
+[19:37:37] [Server thread/INFO]: Debug logging is disabled
+[19:37:37] [Server thread/INFO]: Using 4 threads for Netty based IO
+[19:37:37] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[19:37:37] [Server thread/INFO]: Generating keypair
+[19:37:38] [Server thread/INFO]: Starting Minecraft server on 192.168.1.40:25566
+[19:37:38] [Server thread/INFO]: Using default channel type
+[19:37:38] [Server thread/ERROR]: Ambiguous plugin name `BannerBoard' for files `plugins\BannerBoard-1.9.8.1.jar' and `plugins\BannerBoard-1.9.4.jar' in `plugins'
+[19:37:38] [Server thread/ERROR]: Could not load 'plugins\BungeeSuitePortals.jar' in folder 'plugins'
+org.bukkit.plugin.InvalidDescriptionException: Invalid plugin.yml
+	at org.bukkit.plugin.java.JavaPluginLoader.getPluginDescription(JavaPluginLoader.java:154) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	at org.bukkit.plugin.SimplePluginManager.loadPlugins(SimplePluginManager.java:133) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at org.bukkit.craftbukkit.v1_8_R3.CraftServer.loadPlugins(CraftServer.java:292) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at net.minecraft.server.v1_8_R3.DedicatedServer.init(DedicatedServer.java:198) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at net.minecraft.server.v1_8_R3.MinecraftServer.run(MinecraftServer.java:525) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at java.lang.Thread.run(Unknown Source) [?:1.8.0_171]
+Caused by: java.io.FileNotFoundException: Jar does not contain plugin.yml
+	... 6 more
+[19:37:38] [Server thread/ERROR]: Could not load 'plugins\CommandSigns.jar' in folder 'plugins'
+org.bukkit.plugin.InvalidDescriptionException: Invalid plugin.yml
+	at org.bukkit.plugin.java.JavaPluginLoader.getPluginDescription(JavaPluginLoader.java:162) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	at org.bukkit.plugin.SimplePluginManager.loadPlugins(SimplePluginManager.java:133) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at org.bukkit.craftbukkit.v1_8_R3.CraftServer.loadPlugins(CraftServer.java:292) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at net.minecraft.server.v1_8_R3.DedicatedServer.init(DedicatedServer.java:198) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at net.minecraft.server.v1_8_R3.MinecraftServer.run(MinecraftServer.java:525) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at java.lang.Thread.run(Unknown Source) [?:1.8.0_171]
+Caused by: java.util.zip.ZipException: zip file is empty
+	at java.util.zip.ZipFile.open(Native Method) ~[?:1.8.0_171]
+	at java.util.zip.ZipFile.<init>(Unknown Source) ~[?:1.8.0_171]
+	at java.util.zip.ZipFile.<init>(Unknown Source) ~[?:1.8.0_171]
+	at java.util.jar.JarFile.<init>(Unknown Source) ~[?:1.8.0_171]
+	at java.util.jar.JarFile.<init>(Unknown Source) ~[?:1.8.0_171]
+	at org.bukkit.plugin.java.JavaPluginLoader.getPluginDescription(JavaPluginLoader.java:150) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	... 5 more
+[19:37:38] [Server thread/ERROR]: Could not load 'plugins\LaggRemover-0.1.9.jar' in folder 'plugins'
+org.bukkit.plugin.InvalidDescriptionException: Invalid plugin.yml
+	at org.bukkit.plugin.java.JavaPluginLoader.getPluginDescription(JavaPluginLoader.java:162) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	at org.bukkit.plugin.SimplePluginManager.loadPlugins(SimplePluginManager.java:133) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at org.bukkit.craftbukkit.v1_8_R3.CraftServer.loadPlugins(CraftServer.java:292) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at net.minecraft.server.v1_8_R3.DedicatedServer.init(DedicatedServer.java:198) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at net.minecraft.server.v1_8_R3.MinecraftServer.run(MinecraftServer.java:525) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at java.lang.Thread.run(Unknown Source) [?:1.8.0_171]
+Caused by: java.util.zip.ZipException: error in opening zip file
+	at java.util.zip.ZipFile.open(Native Method) ~[?:1.8.0_171]
+	at java.util.zip.ZipFile.<init>(Unknown Source) ~[?:1.8.0_171]
+	at java.util.zip.ZipFile.<init>(Unknown Source) ~[?:1.8.0_171]
+	at java.util.jar.JarFile.<init>(Unknown Source) ~[?:1.8.0_171]
+	at java.util.jar.JarFile.<init>(Unknown Source) ~[?:1.8.0_171]
+	at org.bukkit.plugin.java.JavaPluginLoader.getPluginDescription(JavaPluginLoader.java:150) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	... 5 more
+[19:37:39] [Server thread/INFO]: Set PluginClassLoader as parallel capable
+[19:37:40] [Server thread/INFO]: [BannerBoard] [INFO] Successfully registered BannerBoard placeholder %name% for plugin BannerBoard...[m
+[19:37:40] [Server thread/INFO]: [BannerBoard] [INFO] Successfully registered BannerBoard placeholder %BannerBoard:name% for plugin BannerBoard...[m
+[19:37:40] [Server thread/INFO]: [BannerBoard] [INFO] Successfully registered BannerBoard placeholder %uuid% for plugin BannerBoard...[m
+[19:37:40] [Server thread/INFO]: [BannerBoard] [INFO] Successfully registered BannerBoard placeholder %BannerBoard:uuid% for plugin BannerBoard...[m
+[19:37:40] [Server thread/INFO]: [BannerBoard] [INFO] Successfully registered BannerBoard custom renderer COLOR for plugin BannerBoard...[m
+[19:37:40] [Server thread/INFO]: [BannerBoard] [INFO] Successfully registered BannerBoard custom renderer BannerBoard:COLOR for plugin BannerBoard...[m
+[19:37:40] [Server thread/INFO]: [BannerBoard] [INFO] Successfully registered BannerBoard custom renderer IMAGE for plugin BannerBoard...[m
+[19:37:40] [Server thread/INFO]: [BannerBoard] [INFO] Successfully registered BannerBoard custom renderer BannerBoard:IMAGE for plugin BannerBoard...[m
+[19:37:40] [Server thread/INFO]: [BannerBoard] [INFO] Successfully registered BannerBoard custom renderer TEXT for plugin BannerBoard...[m
+[19:37:40] [Server thread/INFO]: [BannerBoard] [INFO] Successfully registered BannerBoard custom renderer BannerBoard:TEXT for plugin BannerBoard...[m
+[19:37:40] [Server thread/INFO]: [BannerBoard] [INFO] Successfully registered BannerBoard custom renderer SKIN for plugin BannerBoard...[m
+[19:37:40] [Server thread/INFO]: [BannerBoard] [INFO] Successfully registered BannerBoard custom renderer BannerBoard:SKIN for plugin BannerBoard...[m
+[19:37:40] [Server thread/INFO]: [BannerBoard] [INFO] Successfully registered BannerBoard custom renderer LIVEIMG for plugin BannerBoard...[m
+[19:37:40] [Server thread/INFO]: [BannerBoard] [INFO] Successfully registered BannerBoard custom renderer BannerBoard:LIVEIMG for plugin BannerBoard...[m
+[19:37:40] [Server thread/INFO]: [BannerBoard] [INFO] Successfully registered BannerBoard custom renderer URLIMG for plugin BannerBoard...[m
+[19:37:40] [Server thread/INFO]: [BannerBoard] [INFO] Successfully registered BannerBoard custom renderer BannerBoard:URLIMG for plugin BannerBoard...[m
+[19:37:40] [Server thread/INFO]: [BannerBoard] [INFO] Successfully registered BannerBoard custom renderer INTERACT for plugin BannerBoard...[m
+[19:37:40] [Server thread/INFO]: [BannerBoard] [INFO] Successfully registered BannerBoard custom renderer BannerBoard:INTERACT for plugin BannerBoard...[m
+[19:37:40] [Server thread/ERROR]: Could not load 'plugins\BungeeSuite.jar' in folder 'plugins'
+org.bukkit.plugin.InvalidPluginException: java.lang.NoClassDefFoundError: net/md_5/bungee/api/plugin/Plugin
+	at org.bukkit.plugin.java.JavaPluginLoader.loadPlugin(JavaPluginLoader.java:135) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	at org.bukkit.plugin.SimplePluginManager.loadPlugin(SimplePluginManager.java:329) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	at org.bukkit.plugin.SimplePluginManager.loadPlugins(SimplePluginManager.java:251) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at org.bukkit.craftbukkit.v1_8_R3.CraftServer.loadPlugins(CraftServer.java:292) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at net.minecraft.server.v1_8_R3.DedicatedServer.init(DedicatedServer.java:198) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at net.minecraft.server.v1_8_R3.MinecraftServer.run(MinecraftServer.java:525) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at java.lang.Thread.run(Unknown Source) [?:1.8.0_171]
+Caused by: java.lang.NoClassDefFoundError: net/md_5/bungee/api/plugin/Plugin
+	at java.lang.ClassLoader.defineClass1(Native Method) ~[?:1.8.0_171]
+	at java.lang.ClassLoader.defineClass(Unknown Source) ~[?:1.8.0_171]
+	at java.security.SecureClassLoader.defineClass(Unknown Source) ~[?:1.8.0_171]
+	at java.net.URLClassLoader.defineClass(Unknown Source) ~[?:1.8.0_171]
+	at java.net.URLClassLoader.access$100(Unknown Source) ~[?:1.8.0_171]
+	at java.net.URLClassLoader$1.run(Unknown Source) ~[?:1.8.0_171]
+	at java.net.URLClassLoader$1.run(Unknown Source) ~[?:1.8.0_171]
+	at java.security.AccessController.doPrivileged(Native Method) ~[?:1.8.0_171]
+	at java.net.URLClassLoader.findClass(Unknown Source) ~[?:1.8.0_171]
+	at org.bukkit.plugin.java.PluginClassLoader.findClass(PluginClassLoader.java:101) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	at org.bukkit.plugin.java.PluginClassLoader.findClass(PluginClassLoader.java:86) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	at java.lang.ClassLoader.loadClass(Unknown Source) ~[?:1.8.0_171]
+	at java.lang.ClassLoader.loadClass(Unknown Source) ~[?:1.8.0_171]
+	at java.lang.Class.forName0(Native Method) ~[?:1.8.0_171]
+	at java.lang.Class.forName(Unknown Source) ~[?:1.8.0_171]
+	at org.bukkit.plugin.java.PluginClassLoader.<init>(PluginClassLoader.java:64) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	at org.bukkit.plugin.java.JavaPluginLoader.loadPlugin(JavaPluginLoader.java:131) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	... 6 more
+Caused by: java.lang.ClassNotFoundException: net.md_5.bungee.api.plugin.Plugin
+	at java.net.URLClassLoader.findClass(Unknown Source) ~[?:1.8.0_171]
+	at org.bukkit.plugin.java.PluginClassLoader.findClass(PluginClassLoader.java:101) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	at org.bukkit.plugin.java.PluginClassLoader.findClass(PluginClassLoader.java:86) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	at java.lang.ClassLoader.loadClass(Unknown Source) ~[?:1.8.0_171]
+	at java.lang.ClassLoader.loadClass(Unknown Source) ~[?:1.8.0_171]
+	at java.lang.ClassLoader.defineClass1(Native Method) ~[?:1.8.0_171]
+	at java.lang.ClassLoader.defineClass(Unknown Source) ~[?:1.8.0_171]
+	at java.security.SecureClassLoader.defineClass(Unknown Source) ~[?:1.8.0_171]
+	at java.net.URLClassLoader.defineClass(Unknown Source) ~[?:1.8.0_171]
+	at java.net.URLClassLoader.access$100(Unknown Source) ~[?:1.8.0_171]
+	at java.net.URLClassLoader$1.run(Unknown Source) ~[?:1.8.0_171]
+	at java.net.URLClassLoader$1.run(Unknown Source) ~[?:1.8.0_171]
+	at java.security.AccessController.doPrivileged(Native Method) ~[?:1.8.0_171]
+	at java.net.URLClassLoader.findClass(Unknown Source) ~[?:1.8.0_171]
+	at org.bukkit.plugin.java.PluginClassLoader.findClass(PluginClassLoader.java:101) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	at org.bukkit.plugin.java.PluginClassLoader.findClass(PluginClassLoader.java:86) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	at java.lang.ClassLoader.loadClass(Unknown Source) ~[?:1.8.0_171]
+	at java.lang.ClassLoader.loadClass(Unknown Source) ~[?:1.8.0_171]
+	at java.lang.Class.forName0(Native Method) ~[?:1.8.0_171]
+	at java.lang.Class.forName(Unknown Source) ~[?:1.8.0_171]
+	at org.bukkit.plugin.java.PluginClassLoader.<init>(PluginClassLoader.java:64) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	at org.bukkit.plugin.java.JavaPluginLoader.loadPlugin(JavaPluginLoader.java:131) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	... 6 more
+[19:37:41] [Server thread/INFO]: [WorldEdit] Loading WorldEdit v6.1;no_git_id
+[19:37:41] [Server thread/INFO]: [TabPrefix] Loading TabPrefix v5.6.3
+[19:37:41] [Server thread/INFO]: [JoinCommands] Loading JoinCommands v4.0.0
+[19:37:41] [Server thread/INFO]: [Essentials] Loading Essentials vTeamCity
+[19:37:41] [Server thread/INFO]: [AntiLag] Loading AntiLag v2.0
+[19:37:41] [Server thread/INFO]: [PlaceholderAPI] Loading PlaceholderAPI v2.5.1
+[19:37:41] [Server thread/INFO]: [PlaceholderAPI] This server is running Spigot
+[19:37:41] [Server thread/INFO]: [PlaceholderAPI] Detected NMS version: v1_8_R3
+[19:37:41] [Server thread/INFO]: [AwesomeChatColor] Loading AwesomeChatColor v3.0
+[19:37:41] [Server thread/INFO]: [AnimatedFrames] Loading AnimatedFrames v4.5.0-SNAPSHOT
+[19:37:41] [Server thread/INFO]: [Lobby] Loading Lobby v1.0
+[19:37:41] [Server thread/INFO]: [BannerBoard] Loading BannerBoard v1.9.8.1
+[19:37:41] [Server thread/INFO]: [Wardrobe] Loading Wardrobe v1.8
+[19:37:41] [Server thread/INFO]: [Settings] Loading Settings v1.1
+[19:37:41] [Server thread/INFO]: [Multiverse-Core] Loading Multiverse-Core v2.5-b717
+[19:37:41] [Server thread/INFO]: [WorldGuard] Loading WorldGuard v6.1
+[19:37:41] [Server thread/INFO]: [AdvancedPortals] Loading AdvancedPortals v0.0.35
+[19:37:41] [Server thread/INFO]: [BungeePortals] Loading BungeePortals v1.2
+[19:37:41] [Server thread/INFO]: [AlwaysDay] Loading AlwaysDay v2.2.8
+[19:37:41] [Server thread/INFO]: [Friends3_0] Loading Friends3_0 v3.0.2.5
+[19:37:41] [Server thread/INFO]: [BungeeSuite] Loading Teleports v0.50b-19
+[19:37:41] [Server thread/INFO]: [EssentialsChat] Loading EssentialsChat vTeamCity
+[19:37:41] [Server thread/INFO]: [PermissionsEx] Loading PermissionsEx v1.23.4
+[19:37:41] [Server thread/WARN]: [PermissionsEx] This server is in offline mode. Unless this server is configured to integrate with a supported proxy (see http://dft.ba/-8ous), UUIDs *may not be stable*!
+[19:37:41] [Server thread/INFO]: [Pumkin-Hunt] Loading Pumkin-Hunt v1.0
+[19:37:41] [Server thread/INFO]: [Achievements] Loading Achievements v1.0.4
+[19:37:41] [Server thread/INFO]: [CustomHelp] Loading CustomHelp v0.3
+[19:37:41] [Server thread/INFO]: [ViaVersion] Loading ViaVersion v1.3.0
+[19:37:41] [Server thread/INFO]: [ViaVersion] ViaVersion 1.3.0 is now loaded, injecting!
+[19:37:42] [Server thread/INFO]: [CustomJoinItems] Loading CustomJoinItems v1.5.2
+[19:37:42] [Server thread/INFO]: [Vault] Loading Vault v1.5.6-b49
+[19:37:42] [Server thread/INFO]: [DailyRewards] Loading DailyRewards v1.2.9
+[19:37:42] [Server thread/INFO]: [EssentialsSpawn] Loading EssentialsSpawn v2.0.1-b434
+[19:37:42] [Server thread/INFO]: [MyCommand] Loading MyCommand v5.3.4
+[19:37:42] [Server thread/INFO]: [UltraCosmetics] Loading UltraCosmetics v2.0.6
+[19:37:42] [Server thread/INFO]: [VortexJumpLite] Loading VortexJumpLite v1.1.0
+[19:37:42] [Server thread/INFO]: [DailyBonus] Loading DailyBonus v2.2.1.8
+[19:37:42] [Server thread/INFO]: [Holograms] Loading Holograms v2.3.0-SNAPSHOT
+[19:37:42] [Server thread/INFO]: [ProtocolLib] Loading ProtocolLib v3.6.4
+[19:37:42] [Server thread/WARN]: [ProtocolLib] Version (MC: 1.8.8) has not yet been tested! Proceed with caution.
+[19:37:42] [Server thread/INFO]: [ChestCommands] Loading ChestCommands v3.1.4
+[19:37:42] [Server thread/INFO]: [HologramsPlaceholders] Loading HologramsPlaceholders v2.1.0-SNAPSHOT
+[19:37:42] [Server thread/INFO]: [HolographicDisplays] Loading HolographicDisplays v2.2.6
+[19:37:42] [Server thread/INFO]: [AParkour] Loading AParkour v2.7
+[19:37:42] [Server thread/INFO]: [Vault] Enabling Vault v1.5.6-b49
+[19:37:42] [Server thread/INFO]: [Vault] [Economy] Essentials Economy found: Waiting
+[19:37:42] [Server thread/INFO]: [Vault] [Permission] PermissionsEx found: Waiting
+[19:37:42] [Server thread/INFO]: [Vault] [Permission] SuperPermissions loaded as backup permission system.
+[19:37:42] [Server thread/INFO]: [Vault] [Chat] PermissionsEx found: Waiting
+[19:37:42] [Server thread/INFO]: [Vault] Enabled Version 1.5.6-b49
+[19:37:42] [Server thread/INFO]: [ProtocolLib] Enabling ProtocolLib v3.6.4
+[19:37:42] [Server thread/INFO]: [ProtocolLib] Started structure compiler thread.
+[19:37:42] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[19:37:42] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[19:37:42] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[19:37:42] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[19:37:42] [Server thread/INFO]: **** Beginning UUID conversion, this may take A LONG time ****
+[19:37:42] [Server thread/INFO]: Preparing level "Lobby_01"
+[19:37:43] [Server thread/INFO]: -------- World Settings For [Lobby_01] --------
+[19:37:43] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[19:37:43] [Server thread/INFO]: Item Merge Radius: 2.5
+[19:37:43] [Server thread/INFO]: Item Despawn Rate: 6000
+[19:37:43] [Server thread/INFO]: Max TNT Explosions: 100
+[19:37:43] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[19:37:43] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[19:37:43] [Server thread/INFO]: Clear tick list: false
+[19:37:43] [Server thread/INFO]: Experience Merge Radius: 3.0
+[19:37:43] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[19:37:43] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[19:37:43] [Server thread/INFO]: View Distance: 10
+[19:37:43] [Server thread/INFO]: Anti X-Ray: true
+[19:37:43] [Server thread/INFO]: 	Engine Mode: 1
+[19:37:43] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[19:37:43] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[19:37:43] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[19:37:43] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[19:37:43] [Server thread/INFO]: Cane Growth Modifier: 100%
+[19:37:43] [Server thread/INFO]: Melon Growth Modifier: 100%
+[19:37:43] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[19:37:43] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[19:37:43] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[19:37:43] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[19:37:43] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[19:37:43] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[19:37:43] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[19:37:43] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[19:37:43] [Server thread/INFO]: Random Lighting Updates: false
+[19:37:43] [Server thread/INFO]: Structure Info Saving: true
+[19:37:43] [Server thread/INFO]: Mob Spawn Range: 4
+[19:37:43] [Server thread/INFO]: Sending up to 10 chunks per packet
+[19:37:43] [Server thread/INFO]: Max Entity Collisions: 8
+[19:37:43] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[19:37:43] [Server thread/INFO]: Preparing start region for level 0 (Seed: -7492186704391147523)
+[19:37:43] [Server thread/WARN]: Tried to add entity Enderman that already exists with UUID de4268e1-053c-4f60-8aed-87ddebff3491
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/INFO]: Preparing spawn area: 45%
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 08de9bda-2576-4030-aeb3-b6cef3448008
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 08de9bda-2576-4030-aeb3-b6cef3448008
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 0579036e-e9a4-41fb-a506-ba002b9efa3d
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 08de9bda-2576-4030-aeb3-b6cef3448008
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 08de9bda-2576-4030-aeb3-b6cef3448008
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 08de9bda-2576-4030-aeb3-b6cef3448008
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 08de9bda-2576-4030-aeb3-b6cef3448008
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 08de9bda-2576-4030-aeb3-b6cef3448008
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 0579036e-e9a4-41fb-a506-ba002b9efa3d
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 08de9bda-2576-4030-aeb3-b6cef3448008
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 0579036e-e9a4-41fb-a506-ba002b9efa3d
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 08de9bda-2576-4030-aeb3-b6cef3448008
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 0579036e-e9a4-41fb-a506-ba002b9efa3d
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 08de9bda-2576-4030-aeb3-b6cef3448008
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 08de9bda-2576-4030-aeb3-b6cef3448008
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity EntityHorse that already exists with UUID 7846ba40-526c-45ec-935c-e9861776f79d
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 12048fb5-0c72-4d3d-b8d5-60eccdb9f059
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 0579036e-e9a4-41fb-a506-ba002b9efa3d
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 08de9bda-2576-4030-aeb3-b6cef3448008
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 08de9bda-2576-4030-aeb3-b6cef3448008
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 0579036e-e9a4-41fb-a506-ba002b9efa3d
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 12048fb5-0c72-4d3d-b8d5-60eccdb9f059
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 12048fb5-0c72-4d3d-b8d5-60eccdb9f059
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 08de9bda-2576-4030-aeb3-b6cef3448008
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 0579036e-e9a4-41fb-a506-ba002b9efa3d
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 0579036e-e9a4-41fb-a506-ba002b9efa3d
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 12048fb5-0c72-4d3d-b8d5-60eccdb9f059
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 12048fb5-0c72-4d3d-b8d5-60eccdb9f059
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 12048fb5-0c72-4d3d-b8d5-60eccdb9f059
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 12048fb5-0c72-4d3d-b8d5-60eccdb9f059
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 12048fb5-0c72-4d3d-b8d5-60eccdb9f059
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 12048fb5-0c72-4d3d-b8d5-60eccdb9f059
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 12048fb5-0c72-4d3d-b8d5-60eccdb9f059
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 12048fb5-0c72-4d3d-b8d5-60eccdb9f059
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 12048fb5-0c72-4d3d-b8d5-60eccdb9f059
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 12048fb5-0c72-4d3d-b8d5-60eccdb9f059
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 08de9bda-2576-4030-aeb3-b6cef3448008
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 0579036e-e9a4-41fb-a506-ba002b9efa3d
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 12048fb5-0c72-4d3d-b8d5-60eccdb9f059
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 12048fb5-0c72-4d3d-b8d5-60eccdb9f059
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 12048fb5-0c72-4d3d-b8d5-60eccdb9f059
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 12048fb5-0c72-4d3d-b8d5-60eccdb9f059
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 12048fb5-0c72-4d3d-b8d5-60eccdb9f059
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 12048fb5-0c72-4d3d-b8d5-60eccdb9f059
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 12048fb5-0c72-4d3d-b8d5-60eccdb9f059
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 08de9bda-2576-4030-aeb3-b6cef3448008
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 08de9bda-2576-4030-aeb3-b6cef3448008
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 08de9bda-2576-4030-aeb3-b6cef3448008
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 08de9bda-2576-4030-aeb3-b6cef3448008
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 08de9bda-2576-4030-aeb3-b6cef3448008
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 08de9bda-2576-4030-aeb3-b6cef3448008
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 08de9bda-2576-4030-aeb3-b6cef3448008
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 08de9bda-2576-4030-aeb3-b6cef3448008
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 08de9bda-2576-4030-aeb3-b6cef3448008
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 08de9bda-2576-4030-aeb3-b6cef3448008
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 08de9bda-2576-4030-aeb3-b6cef3448008
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 08de9bda-2576-4030-aeb3-b6cef3448008
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 08de9bda-2576-4030-aeb3-b6cef3448008
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 08de9bda-2576-4030-aeb3-b6cef3448008
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 08de9bda-2576-4030-aeb3-b6cef3448008
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 8d7d5356-05dd-4e76-9502-27670eab3474
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 08de9bda-2576-4030-aeb3-b6cef3448008
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 08de9bda-2576-4030-aeb3-b6cef3448008
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 0579036e-e9a4-41fb-a506-ba002b9efa3d
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 08de9bda-2576-4030-aeb3-b6cef3448008
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 08de9bda-2576-4030-aeb3-b6cef3448008
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 0579036e-e9a4-41fb-a506-ba002b9efa3d
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 08de9bda-2576-4030-aeb3-b6cef3448008
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 08de9bda-2576-4030-aeb3-b6cef3448008
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 08de9bda-2576-4030-aeb3-b6cef3448008
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 08de9bda-2576-4030-aeb3-b6cef3448008
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID efc165d8-9711-45e1-a84e-89697f853dc4
+[19:37:44] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 12048fb5-0c72-4d3d-b8d5-60eccdb9f059
+[19:37:44] [Server thread/INFO]: [WorldEdit] Enabling WorldEdit v6.1;no_git_id
+[19:37:45] [Server thread/INFO]: WEPIF: Using the Bukkit Permissions API.
+[19:37:46] [Server thread/INFO]: [WorldEdit] Using com.sk89q.worldedit.bukkit.adapter.impl.Spigot_v1_8_R3 as the Bukkit adapter
+[19:37:46] [Server thread/INFO]: [TabPrefix] Enabling TabPrefix v5.6.3
+[19:37:46] [Server thread/INFO]: TabPrefixVersion 5.6.3 Has Been Enabled
+[19:37:46] [Server thread/INFO]: [TabPrefix] Config Loaded
+[19:37:46] [Server thread/INFO]: [TabPrefix] -----------------------
+[19:37:46] [Server thread/INFO]: [TabPrefix]      
+[19:37:46] [Server thread/INFO]: [TabPrefix] TabPrefixes Loaded!
+[19:37:46] [Server thread/INFO]: [TabPrefix]      
+[19:37:46] [Server thread/INFO]: [TabPrefix] -----------------------
+[19:37:46] [Server thread/INFO]: [TabPrefix] v5.6.3 'by UnthinkableRedstone' Enabled
+[19:37:46] [Server thread/INFO]: [JoinCommands] Enabling JoinCommands v4.0.0
+[19:37:46] [Server thread/INFO]: JoinCommands v 4.0.0 - Do not forget to change the config.yml before using.
+[19:37:46] [Server thread/INFO]: [Essentials] Enabling Essentials vTeamCity
+[19:37:46] [Server thread/WARN]: §4Version mismatch! Please update EssentialsSpawn to the same version.
+[19:37:46] [Server thread/INFO]: Bukkit version format changed. Version not checked.
+[19:37:46] [Server thread/INFO]: git-Spigot-db6de12-07c3001 (MC: 1.8.8)
+[19:37:46] [Server thread/INFO]: 1.8.8-R0.1-SNAPSHOT
+[19:37:46] [Server thread/INFO]: Using locale es_ES
+[19:37:46] [Server thread/INFO]: Using locale es_ES
+[19:37:46] [Server thread/INFO]: [Vault][Economy] Essentials Economy hooked.
+[19:37:46] [Server thread/INFO]: Essentials: Using config file enhanced permissions.
+[19:37:46] [Server thread/INFO]: Permissions listed in as player-commands will be given to all users.
+[19:37:46] [Server thread/INFO]: [AntiLag] Enabling AntiLag v2.0
+[19:37:46] [Server thread/INFO]: [PlaceholderAPI] Enabling PlaceholderAPI v2.5.1
+[19:37:46] [Server thread/INFO]: [PlaceholderAPI] Placeholder expansion registration initializing...
+[19:37:46] [Server thread/INFO]: [PlaceholderAPI] Fetching available expansion list from extendedclip.com...
+[19:37:46] [Server thread/INFO]: [PlaceholderAPI] Fetching available injector list from extendedclip.com...
+[19:37:46] [Server thread/INFO]: [AwesomeChatColor] Enabling AwesomeChatColor v3.0
+[19:37:46] [Server thread/INFO]: [0;32;22m----------------------------[m
+[19:37:46] [Server thread/INFO]: [0;32;1mAwesomeChatColor by [0;31;22mRoyendero[m
+[19:37:46] [Server thread/INFO]: [0;32;22m----------------------------[m
+[19:37:46] [Server thread/WARN]: [AwesomeChatColor] Default system encoding may have misread config.yml from plugin jar
+[19:37:46] [Server thread/INFO]: [AnimatedFrames] Enabling AnimatedFrames v4.5.0-SNAPSHOT
+[19:37:46] [Server thread/WARN]: [AnimatedFrames] **************************************************
+[19:37:46] [Server thread/WARN]: [AnimatedFrames]   
+[19:37:46] [Server thread/WARN]: [AnimatedFrames]          This plugin depends on MapManager        
+[19:37:46] [Server thread/WARN]: [AnimatedFrames]              https://r.spiget.org/19198            
+[19:37:46] [Server thread/WARN]: [AnimatedFrames]   
+[19:37:46] [Server thread/WARN]: [AnimatedFrames] **************************************************
+[19:37:46] [Server thread/INFO]: [AnimatedFrames] Disabling AnimatedFrames v4.5.0-SNAPSHOT
+[19:37:46] [Server thread/INFO]: [Lobby] Enabling Lobby v1.0
+[19:37:46] [Server thread/INFO]: [BannerBoard] Enabling BannerBoard v1.9.8.1
+[19:37:46] [Server thread/INFO]: [Wardrobe] Enabling Wardrobe v1.8
+[19:37:46] [Server thread/INFO]: [Wardrobe] -------------------
+[19:37:46] [Server thread/INFO]: [Wardrobe] [Armario] Activado!
+[19:37:46] [Server thread/INFO]: [Wardrobe] -------------------
+[19:37:46] [Server thread/WARN]: [Wardrobe] Default system encoding may have misread config.yml from plugin jar
+[19:37:46] [Server thread/WARN]: [Wardrobe] Default system encoding may have misread config.yml from plugin jar
+[19:37:46] [Server thread/INFO]: [Settings] Enabling Settings v1.1
+[19:37:46] [Server thread/INFO]: [Settings] LobbySettings Enable without error!
+[19:37:46] [Server thread/WARN]: [Settings] Default system encoding may have misread config.yml from plugin jar
+[19:37:46] [Server thread/INFO]: [Multiverse-Core] Enabling Multiverse-Core v2.5-b717
+[19:37:47] [Server thread/WARN]: [Multiverse-Core] WorldManager: Can't load this world because the folder was deleted/moved: lobby_Versions
+[19:37:47] [Server thread/WARN]: [Multiverse-Core] Use '/mv remove' to remove it from the config!
+[19:37:47] [Server thread/INFO]: -------- World Settings For [Cubecraft] --------
+[19:37:47] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[19:37:47] [Server thread/INFO]: Item Merge Radius: 2.5
+[19:37:47] [Server thread/INFO]: Item Despawn Rate: 6000
+[19:37:47] [Server thread/INFO]: Max TNT Explosions: 100
+[19:37:47] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[19:37:47] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[19:37:47] [Server thread/INFO]: Clear tick list: false
+[19:37:47] [Server thread/INFO]: Experience Merge Radius: 3.0
+[19:37:47] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[19:37:47] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[19:37:47] [Server thread/INFO]: View Distance: 10
+[19:37:47] [Server thread/INFO]: Anti X-Ray: true
+[19:37:47] [Server thread/INFO]: 	Engine Mode: 1
+[19:37:47] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[19:37:47] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[19:37:47] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[19:37:47] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[19:37:47] [Server thread/INFO]: Cane Growth Modifier: 100%
+[19:37:47] [Server thread/INFO]: Melon Growth Modifier: 100%
+[19:37:47] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[19:37:47] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[19:37:47] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[19:37:47] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[19:37:47] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[19:37:47] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[19:37:47] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[19:37:47] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[19:37:47] [Server thread/INFO]: Random Lighting Updates: false
+[19:37:47] [Server thread/INFO]: Structure Info Saving: true
+[19:37:47] [Server thread/INFO]: Mob Spawn Range: 4
+[19:37:47] [Server thread/INFO]: Sending up to 10 chunks per packet
+[19:37:47] [Server thread/INFO]: Max Entity Collisions: 8
+[19:37:47] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[19:37:47] [Server thread/INFO]: Preparing start region for level 1 (Seed: 0)
+[19:37:47] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 349ef417-6169-4389-9c4d-ad68d3660238
+[19:37:47] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 44f5b4d4-fcb1-46c6-9290-0351dbab0138
+[19:37:47] [Server thread/WARN]: Tried to add entity Chicken that already exists with UUID 0a75322d-bfb4-4bde-8421-0825869f1985
+[19:37:47] [Server thread/WARN]: Tried to add entity Chicken that already exists with UUID 0a75322d-bfb4-4bde-8421-0825869f1985
+[19:37:47] [Server thread/WARN]: Tried to add entity Chicken that already exists with UUID 0a75322d-bfb4-4bde-8421-0825869f1985
+[19:37:47] [Server thread/WARN]: Tried to add entity Chicken that already exists with UUID 0a75322d-bfb4-4bde-8421-0825869f1985
+[19:37:47] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:47] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 44f5b4d4-fcb1-46c6-9290-0351dbab0138
+[19:37:47] [Server thread/WARN]: Tried to add entity EntityHorse that already exists with UUID aa11b6d2-6627-4b1a-90bc-0348621ee388
+[19:37:47] [Server thread/WARN]: Tried to add entity EntityHorse that already exists with UUID aa11b6d2-6627-4b1a-90bc-0348621ee388
+[19:37:47] [Server thread/WARN]: Tried to add entity Chicken that already exists with UUID 0a75322d-bfb4-4bde-8421-0825869f1985
+[19:37:47] [Server thread/WARN]: Tried to add entity Chicken that already exists with UUID 0a75322d-bfb4-4bde-8421-0825869f1985
+[19:37:47] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:47] [Server thread/WARN]: Tried to add entity Chicken that already exists with UUID 0a75322d-bfb4-4bde-8421-0825869f1985
+[19:37:47] [Server thread/WARN]: Tried to add entity Chicken that already exists with UUID 0a75322d-bfb4-4bde-8421-0825869f1985
+[19:37:47] [Server thread/WARN]: Tried to add entity Chicken that already exists with UUID 0a75322d-bfb4-4bde-8421-0825869f1985
+[19:37:47] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:47] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:47] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 44f5b4d4-fcb1-46c6-9290-0351dbab0138
+[19:37:47] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 44f5b4d4-fcb1-46c6-9290-0351dbab0138
+[19:37:47] [Server thread/WARN]: Tried to add entity Chicken that already exists with UUID 0a75322d-bfb4-4bde-8421-0825869f1985
+[19:37:47] [Server thread/WARN]: Tried to add entity Chicken that already exists with UUID 0a75322d-bfb4-4bde-8421-0825869f1985
+[19:37:47] [Server thread/WARN]: Tried to add entity EntityHorse that already exists with UUID aa11b6d2-6627-4b1a-90bc-0348621ee388
+[19:37:47] [Server thread/WARN]: Tried to add entity Chicken that already exists with UUID 0a75322d-bfb4-4bde-8421-0825869f1985
+[19:37:47] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:47] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:47] [Server thread/WARN]: Tried to add entity Chicken that already exists with UUID 0a75322d-bfb4-4bde-8421-0825869f1985
+[19:37:47] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:47] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:47] [Server thread/WARN]: Tried to add entity Chicken that already exists with UUID 0a75322d-bfb4-4bde-8421-0825869f1985
+[19:37:47] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:47] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:47] [Server thread/WARN]: Tried to add entity Chicken that already exists with UUID 0a75322d-bfb4-4bde-8421-0825869f1985
+[19:37:47] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:47] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:47] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:47] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Chicken that already exists with UUID 0a75322d-bfb4-4bde-8421-0825869f1985
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Chicken that already exists with UUID 0a75322d-bfb4-4bde-8421-0825869f1985
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity EntityHorse that already exists with UUID aa11b6d2-6627-4b1a-90bc-0348621ee388
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Chicken that already exists with UUID 0a75322d-bfb4-4bde-8421-0825869f1985
+[19:37:48] [Server thread/WARN]: Tried to add entity Chicken that already exists with UUID 0a75322d-bfb4-4bde-8421-0825869f1985
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Chicken that already exists with UUID 0a75322d-bfb4-4bde-8421-0825869f1985
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity EntityHorse that already exists with UUID aa11b6d2-6627-4b1a-90bc-0348621ee388
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Chicken that already exists with UUID 0a75322d-bfb4-4bde-8421-0825869f1985
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Chicken that already exists with UUID 0a75322d-bfb4-4bde-8421-0825869f1985
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Chicken that already exists with UUID 0a75322d-bfb4-4bde-8421-0825869f1985
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Chicken that already exists with UUID 0a75322d-bfb4-4bde-8421-0825869f1985
+[19:37:48] [Server thread/WARN]: Tried to add entity Chicken that already exists with UUID 0a75322d-bfb4-4bde-8421-0825869f1985
+[19:37:48] [Server thread/WARN]: Tried to add entity Rabbit that already exists with UUID b1729cfa-c0f1-4dd0-81c7-26617fe1cd46
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Rabbit that already exists with UUID b1729cfa-c0f1-4dd0-81c7-26617fe1cd46
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Chicken that already exists with UUID 0a75322d-bfb4-4bde-8421-0825869f1985
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Chicken that already exists with UUID 0a75322d-bfb4-4bde-8421-0825869f1985
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Rabbit that already exists with UUID b1729cfa-c0f1-4dd0-81c7-26617fe1cd46
+[19:37:48] [Server thread/WARN]: Tried to add entity EntityHorse that already exists with UUID aa11b6d2-6627-4b1a-90bc-0348621ee388
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity EntityHorse that already exists with UUID aa11b6d2-6627-4b1a-90bc-0348621ee388
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Rabbit that already exists with UUID b1729cfa-c0f1-4dd0-81c7-26617fe1cd46
+[19:37:48] [Server thread/WARN]: Tried to add entity Chicken that already exists with UUID 0a75322d-bfb4-4bde-8421-0825869f1985
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Chicken that already exists with UUID 0a75322d-bfb4-4bde-8421-0825869f1985
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Rabbit that already exists with UUID b1729cfa-c0f1-4dd0-81c7-26617fe1cd46
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Chicken that already exists with UUID 0a75322d-bfb4-4bde-8421-0825869f1985
+[19:37:48] [Server thread/WARN]: Tried to add entity Chicken that already exists with UUID 0a75322d-bfb4-4bde-8421-0825869f1985
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Rabbit that already exists with UUID aec62ea4-53ab-49c4-80aa-537aaf0767ff
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Chicken that already exists with UUID 0a75322d-bfb4-4bde-8421-0825869f1985
+[19:37:48] [Server thread/WARN]: Tried to add entity Rabbit that already exists with UUID b1729cfa-c0f1-4dd0-81c7-26617fe1cd46
+[19:37:48] [Server thread/WARN]: Tried to add entity Chicken that already exists with UUID 0a75322d-bfb4-4bde-8421-0825869f1985
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Rabbit that already exists with UUID b1729cfa-c0f1-4dd0-81c7-26617fe1cd46
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Rabbit that already exists with UUID b1729cfa-c0f1-4dd0-81c7-26617fe1cd46
+[19:37:48] [Server thread/WARN]: Tried to add entity Rabbit that already exists with UUID b1729cfa-c0f1-4dd0-81c7-26617fe1cd46
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Rabbit that already exists with UUID b1729cfa-c0f1-4dd0-81c7-26617fe1cd46
+[19:37:48] [Server thread/WARN]: Tried to add entity Rabbit that already exists with UUID b1729cfa-c0f1-4dd0-81c7-26617fe1cd46
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Chicken that already exists with UUID 0a75322d-bfb4-4bde-8421-0825869f1985
+[19:37:48] [Server thread/WARN]: Tried to add entity Chicken that already exists with UUID 0a75322d-bfb4-4bde-8421-0825869f1985
+[19:37:48] [Server thread/WARN]: Tried to add entity Rabbit that already exists with UUID aec62ea4-53ab-49c4-80aa-537aaf0767ff
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Chicken that already exists with UUID 0a75322d-bfb4-4bde-8421-0825869f1985
+[19:37:48] [Server thread/WARN]: Tried to add entity EntityHorse that already exists with UUID aa11b6d2-6627-4b1a-90bc-0348621ee388
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 74193c73-afac-47fd-aa8b-8a01a08a53ea
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Pig that already exists with UUID 88226395-03e2-423e-a730-d1d707f40092
+[19:37:48] [Server thread/WARN]: Tried to add entity Sheep that already exists with UUID 74193c73-afac-47fd-aa8b-8a01a08a53ea
+[19:37:48] [Server thread/INFO]: -------- World Settings For [Halloween] --------
+[19:37:48] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[19:37:48] [Server thread/INFO]: Item Merge Radius: 2.5
+[19:37:48] [Server thread/INFO]: Item Despawn Rate: 6000
+[19:37:48] [Server thread/INFO]: Max TNT Explosions: 100
+[19:37:48] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[19:37:48] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[19:37:48] [Server thread/INFO]: Clear tick list: false
+[19:37:48] [Server thread/INFO]: Experience Merge Radius: 3.0
+[19:37:48] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[19:37:48] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[19:37:48] [Server thread/INFO]: View Distance: 10
+[19:37:48] [Server thread/INFO]: Anti X-Ray: true
+[19:37:48] [Server thread/INFO]: 	Engine Mode: 1
+[19:37:48] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[19:37:48] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[19:37:48] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[19:37:48] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[19:37:48] [Server thread/INFO]: Cane Growth Modifier: 100%
+[19:37:48] [Server thread/INFO]: Melon Growth Modifier: 100%
+[19:37:48] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[19:37:48] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[19:37:48] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[19:37:48] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[19:37:48] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[19:37:48] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[19:37:48] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[19:37:48] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[19:37:48] [Server thread/INFO]: Random Lighting Updates: false
+[19:37:48] [Server thread/INFO]: Structure Info Saving: true
+[19:37:48] [Server thread/INFO]: Mob Spawn Range: 4
+[19:37:48] [Server thread/INFO]: Sending up to 10 chunks per packet
+[19:37:48] [Server thread/INFO]: Max Entity Collisions: 8
+[19:37:48] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[19:37:48] [Server thread/INFO]: Preparing start region for level 2 (Seed: 0)
+[19:37:49] [Server thread/INFO]: [Multiverse-Core] 3 - World(s) loaded.
+[19:37:49] [Server thread/INFO]: [Multiverse-Core] Version 2.5-b717 (API v20) Enabled - By Rigby, fernferret, lithium3141 and main--
+[19:37:49] [Server thread/INFO]: [WorldGuard] Enabling WorldGuard v6.1
+[19:37:49] [Server thread/INFO]: [WorldGuard] (Lobby_01) TNT ignition is PERMITTED.
+[19:37:49] [Server thread/INFO]: [WorldGuard] (Lobby_01) Lighters are PERMITTED.
+[19:37:49] [Server thread/INFO]: [WorldGuard] (Lobby_01) Lava fire is blocked.
+[19:37:49] [Server thread/INFO]: [WorldGuard] (Lobby_01) Fire spread is UNRESTRICTED.
+[19:37:49] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'Lobby_01'
+[19:37:49] [Server thread/INFO]: [WorldGuard] (Cubecraft) TNT ignition is PERMITTED.
+[19:37:49] [Server thread/INFO]: [WorldGuard] (Cubecraft) Lighters are PERMITTED.
+[19:37:49] [Server thread/INFO]: [WorldGuard] (Cubecraft) Lava fire is blocked.
+[19:37:49] [Server thread/INFO]: [WorldGuard] (Cubecraft) Fire spread is UNRESTRICTED.
+[19:37:49] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'Cubecraft'
+[19:37:49] [Server thread/INFO]: [WorldGuard] (Halloween) TNT ignition is PERMITTED.
+[19:37:49] [Server thread/INFO]: [WorldGuard] (Halloween) Lighters are PERMITTED.
+[19:37:49] [Server thread/INFO]: [WorldGuard] (Halloween) Lava fire is blocked.
+[19:37:49] [Server thread/INFO]: [WorldGuard] (Halloween) Fire spread is UNRESTRICTED.
+[19:37:49] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'Halloween'
+[19:37:49] [Server thread/INFO]: [WorldGuard] Loading region data...
+[19:37:49] [Server thread/INFO]: [AdvancedPortals] Enabling AdvancedPortals v0.0.35
+[19:37:49] [Server thread/INFO]: [AdvancedPortals] Old version detected, changing chat method
+[19:37:50] [Server thread/INFO]: [AdvancedPortals] Using old effect name: PORTAL_TRAVEL
+[19:37:50] [Server thread/INFO]: [AdvancedPortals] Using old effect name: ENDERMAN_TELEPORT
+[19:37:50] [Server thread/INFO]: [AdvancedPortals] Using old effect name: EXPLODE
+[19:37:50] [Server thread/INFO]: [0;32;1mAdvanced portals have been successfully enabled![m
+[19:37:50] [Server thread/INFO]: [BungeePortals] Enabling BungeePortals v1.2
+[19:37:50] [Server thread/INFO]: [BungeePortals] Metrics initiated!
+[19:37:50] [Server thread/INFO]: [BungeePortals] Commands registered!
+[19:37:50] [Server thread/INFO]: [BungeePortals] Events registered!
+[19:37:50] [Server thread/INFO]: [BungeePortals] Plugin channel registered!
+[19:37:50] [Server thread/INFO]: [BungeePortals] Configuration file config.yml loaded!
+[19:37:50] [Server thread/INFO]: [BungeePortals] Configuration file portals.yml loaded!
+[19:37:50] [Server thread/INFO]: [BungeePortals] Portal data loaded! (1ms)
+[19:37:50] [Server thread/INFO]: [BungeePortals] Save task started!
+[19:37:50] [Server thread/INFO]: [BungeePortals] Version 1.2 has been enabled. (64ms)
+[19:37:50] [Server thread/INFO]: [AlwaysDay] Enabling AlwaysDay v2.2.8
+[19:37:50] [Server thread/INFO]: [AlwaysDay] AlwaysDay v2.2.8 is now enabled.
+[19:37:50] [Server thread/INFO]: Please donate at the AlwaysDay page (http://dev.bukkit.org/server-mods/always-day/) if you are enjoying this plugin! Any contributions are greatly appreciated!
+[19:37:50] [Server thread/INFO]: [Friends3_0] Enabling Friends3_0 v3.0.2.5
+[19:37:50] [Server thread/INFO]: [0;33;1mFriends [0;37;22m| [0;31;1mTo use BungeeMode you have to enable MySQL![m
+[19:37:50] [Server thread/INFO]: [0;33;1mFriends [0;37;22m| [0;31;1mPlease enable SQL in the MySQL.yml and restart your server![m
+[19:37:50] [Server thread/INFO]: [Friends3_0] Disabling Friends3_0 v3.0.2.5
+[19:37:50] [Server thread/INFO]: [BungeeSuite] Enabling Teleports v0.50b-19
+[19:37:50] [Server thread/INFO]: [EssentialsChat] Enabling EssentialsChat vTeamCity
+[19:37:50] [Server thread/INFO]: [PermissionsEx] Enabling PermissionsEx v1.23.4
+[19:37:50] [Server thread/INFO]: [PermissionsEx] Initializing file backend
+[19:37:50] [Server thread/INFO]: [PermissionsEx] Permissions file successfully reloaded
+[19:37:50] [Server thread/INFO]: WEPIF: PermissionsEx detected! Using PermissionsEx for permissions.
+[19:37:50] [Server thread/INFO]: [Vault][Permission] PermissionsEx hooked.
+[19:37:50] [Server thread/INFO]: [Vault][Chat] PermissionsEx_Chat hooked.
+[19:37:50] [Server thread/INFO]: Essentials: Using PermissionsEx based permissions.
+[19:37:50] [Server thread/INFO]: [Pumkin-Hunt] Enabling Pumkin-Hunt v1.0
+[19:37:50] [Server thread/INFO]: [Achievements] Enabling Achievements v1.0.4
+[19:37:50] [Server thread/INFO]: [0;32;1m[Achievements] Enable![m
+[19:37:50] [Server thread/INFO]: [CustomHelp] Enabling CustomHelp v0.3
+[19:37:50] [Server thread/INFO]: [ViaVersion] Enabling ViaVersion v1.3.0
+[19:37:50] [Server thread/INFO]: [CustomJoinItems] Enabling CustomJoinItems v1.5.2
+[19:37:50] [Server thread/INFO]: [DailyRewards] Enabling DailyRewards v1.2.9
+[19:37:51] [Server thread/INFO]: [EssentialsSpawn] Enabling EssentialsSpawn v2.0.1-b434
+[19:37:51] [Server thread/WARN]: La version no coincide! Por favor actualiza todos los jars de Essentials a la misma version.
+[19:37:51] [Server thread/INFO]: [MyCommand] Enabling MyCommand v5.3.4
+[19:37:51] [Server thread/INFO]: *-=-=-=-=-=-=-=-=-=-* MyCommand *-=-=-=-=-=-=-=-=-=-=-*
+[19:37:51] [Server thread/INFO]: | You are using an not fully supported server version. (v1_8_R3)
+[19:37:51] [Server thread/INFO]: | Vault  : Ok. Hooked on Vault 1.5.6-b49
+[19:37:51] [Server thread/INFO]: | Command file(s) found : 1
+[19:37:51] [Server thread/INFO]: | Config : Ready.
+[19:37:51] [Server thread/INFO]: | PlaceholderAPI: Hooked, Ok.
+[19:37:51] [Server thread/INFO]: | Custom commands loaded : 38
+[19:37:51] [Server thread/INFO]: | Version: 5.3.4
+[19:37:51] [Server thread/INFO]: | Author : emmerrei a.k.a Ivanpro
+[19:37:53] [Server thread/INFO]: | You are running the latest version of MyCommand.
+[19:37:53] [Server thread/INFO]: *-=-=-=-=-=-=-=-=-=-*   Done!   *-=-=-=-=-=-=-=-=-=-=-*
+[19:37:53] [Server thread/INFO]: [UltraCosmetics] Enabling UltraCosmetics v2.0.6
+[19:37:53] [Server thread/INFO]: UltraCosmetics -> -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+[19:37:53] [Server thread/INFO]: UltraCosmetics -> UltraCosmetics v2.0.6 is being loaded...
+[19:37:53] [Server thread/INFO]: UltraCosmetics -> 
+[19:37:53] [Server thread/INFO]: UltraCosmetics -> Thanks for having downloaded it!
+[19:37:53] [Server thread/INFO]: UltraCosmetics -> 
+[19:37:53] [Server thread/INFO]: UltraCosmetics -> Plugin by iSach.
+[19:37:53] [Server thread/INFO]: UltraCosmetics -> Link: http://bit.ly/UltraCosmetics
+[19:37:53] [Server thread/INFO]: UltraCosmetics -> 
+[19:37:53] [Server thread/INFO]: UltraCosmetics -> Loading configuration...
+[19:37:53] [Server thread/INFO]: UltraCosmetics -> Configuration loaded.
+[19:37:53] [Server thread/INFO]: UltraCosmetics -> 
+[19:37:53] [Server thread/INFO]: UltraCosmetics -> Registering Custom Entities...
+[19:37:53] [Server thread/INFO]: UltraCosmetics -> Custom Entities registered.
+[19:37:53] [Server thread/INFO]: UltraCosmetics -> 
+[19:37:53] [Server thread/INFO]: UltraCosmetics -> 
+[19:37:53] [Server thread/INFO]: UltraCosmetics -> Preparing Metrics data.
+[19:37:53] [Server thread/INFO]: UltraCosmetics -> Data sent to Metrics successfully.
+[19:37:53] [Server thread/INFO]: UltraCosmetics -> 
+[19:37:53] [Server thread/INFO]: UltraCosmetics -> 
+[19:37:53] [Server thread/INFO]: UltraCosmetics -> Registering Messages...
+[19:37:53] [Server thread/INFO]: UltraCosmetics -> Messages registered.
+[19:37:53] [Server thread/INFO]: UltraCosmetics -> 
+[19:37:53] [Server thread/INFO]: UltraCosmetics -> 
+[19:37:53] [Server thread/INFO]: UltraCosmetics -> Registering commands...
+[19:37:53] [Server thread/INFO]: UltraCosmetics ->   Registered subcommand 'gadgets'
+[19:37:53] [Server thread/INFO]: UltraCosmetics ->   Registered subcommand 'selfview'
+[19:37:53] [Server thread/INFO]: UltraCosmetics ->   Registered subcommand 'menu'
+[19:37:53] [Server thread/INFO]: UltraCosmetics ->   Registered subcommand 'give'
+[19:37:53] [Server thread/INFO]: UltraCosmetics ->   Registered subcommand 'toggle'
+[19:37:53] [Server thread/INFO]: UltraCosmetics ->   Registered subcommand 'clear'
+[19:37:53] [Server thread/INFO]: UltraCosmetics ->   Registered subcommand 'treasure'
+[19:37:53] [Server thread/INFO]: UltraCosmetics -> Registered command: '/ultracosmetics'.
+[19:37:53] [Server thread/INFO]: UltraCosmetics -> Registered command: '/uc'.
+[19:37:53] [Server thread/INFO]: UltraCosmetics -> Registered commands.
+[19:37:53] [Server thread/INFO]: UltraCosmetics -> 
+[19:37:54] [Server thread/INFO]: UltraCosmetics -> Registering Cosmetics...
+[19:37:55] [Server thread/INFO]: UltraCosmetics -> Gadgets Registered.
+[19:37:55] [Server thread/INFO]: UltraCosmetics -> 
+[19:37:55] [Server thread/INFO]: UltraCosmetics -> Morphs require Lib's Disguises!
+[19:37:55] [Server thread/INFO]: UltraCosmetics -> 
+[19:37:55] [Server thread/INFO]: UltraCosmetics -> Morphs are disabling..
+[19:37:55] [Server thread/INFO]: UltraCosmetics -> 
+[19:37:55] [Server thread/INFO]: UltraCosmetics -> 
+[19:37:55] [Server thread/INFO]: UltraCosmetics -> Registering listeners...
+[19:37:56] [Server thread/INFO]: UltraCosmetics -> Listeners registered.
+[19:37:56] [Server thread/INFO]: UltraCosmetics -> 
+[19:37:56] [Server thread/INFO]: UltraCosmetics -> 
+[19:37:56] [Server thread/INFO]: UltraCosmetics -> UltraCosmetics finished loading and is now enabled!
+[19:37:56] [Server thread/INFO]: UltraCosmetics -> -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+[19:37:56] [Server thread/ERROR]: Error occurred while enabling UltraCosmetics v2.0.6 (Is it up to date?)
+java.lang.NoClassDefFoundError: me/libraryaddict/disguise/disguisetypes/DisguiseType
+	at be.isach.ultracosmetics.cosmetics.morphs.MorphType.<clinit>(MorphType.java:21) ~[?:?]
+	at be.isach.ultracosmetics.util.GeneralUtil.printPermissions(GeneralUtil.java:74) ~[?:?]
+	at be.isach.ultracosmetics.Core.onEnable(Core.java:637) ~[?:?]
+	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:321) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	at org.bukkit.plugin.java.JavaPluginLoader.enablePlugin(JavaPluginLoader.java:340) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at org.bukkit.plugin.SimplePluginManager.enablePlugin(SimplePluginManager.java:405) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at org.bukkit.craftbukkit.v1_8_R3.CraftServer.loadPlugin(CraftServer.java:357) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at org.bukkit.craftbukkit.v1_8_R3.CraftServer.enablePlugins(CraftServer.java:317) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at net.minecraft.server.v1_8_R3.MinecraftServer.s(MinecraftServer.java:414) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at net.minecraft.server.v1_8_R3.MinecraftServer.k(MinecraftServer.java:378) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at net.minecraft.server.v1_8_R3.MinecraftServer.a(MinecraftServer.java:333) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at net.minecraft.server.v1_8_R3.DedicatedServer.init(DedicatedServer.java:263) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at net.minecraft.server.v1_8_R3.MinecraftServer.run(MinecraftServer.java:525) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at java.lang.Thread.run(Unknown Source) [?:1.8.0_171]
+Caused by: java.lang.ClassNotFoundException: me.libraryaddict.disguise.disguisetypes.DisguiseType
+	at java.net.URLClassLoader.findClass(Unknown Source) ~[?:1.8.0_171]
+	at org.bukkit.plugin.java.PluginClassLoader.findClass(PluginClassLoader.java:101) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	at org.bukkit.plugin.java.PluginClassLoader.findClass(PluginClassLoader.java:86) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	at java.lang.ClassLoader.loadClass(Unknown Source) ~[?:1.8.0_171]
+	at java.lang.ClassLoader.loadClass(Unknown Source) ~[?:1.8.0_171]
+	... 14 more
+[19:37:56] [Server thread/INFO]: [VortexJumpLite] Enabling VortexJumpLite v1.1.0
+[19:37:56] [Server thread/INFO]: [DailyBonus] Enabling DailyBonus v2.2.1.8
+[19:37:57] [Server thread/INFO]: [DailyBonus] DailyBonus has hooked into Vault
+[19:37:57] [Server thread/INFO]: [Holograms] Enabling Holograms v2.3.0-SNAPSHOT
+[19:37:57] [Server thread/INFO]: [Holograms] HologramEntityController set to: com.sainttx.holograms.nms.v1_8_R3.HologramEntityControllerImpl
+[19:37:57] [Server thread/INFO]: [ChestCommands] Enabling ChestCommands v3.1.4
+[19:37:57] [Server thread/INFO]: [HologramsPlaceholders] Enabling HologramsPlaceholders v2.1.0-SNAPSHOT
+[19:37:57] [Server thread/INFO]: [HolographicDisplays] Enabling HolographicDisplays v2.2.6
+[19:37:57] [Server thread/INFO]: [HolographicDisplays] Found ProtocolLib, using old version.
+[19:37:57] [Server thread/INFO]: [HolographicDisplays] Enabled player relative placeholders with ProtocolLib.
+[19:37:57] [Server thread/INFO]: [AParkour] Enabling AParkour v2.7
+[19:37:57] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[19:37:58] [Server thread/INFO]: Done (15,232s)! For help, type "help" or "?"
+[19:37:58] [Server thread/INFO]: [INFO] [BannerBoard] Loading images...[m
+[19:37:58] [Server thread/INFO]: [INFO] [BannerBoard] Succesfully loaded 0 image(s).[m
+[19:37:58] [Server thread/INFO]: [INFO] [BannerBoard] Connecting to skinrender.com with key ***********EY_HERE...[m
+[19:37:59] [Server thread/INFO]: [ViaVersion] ViaVersion detected server version: 1.8.x(47)
+[19:37:59] [Craft Scheduler Thread - 3/INFO]: [PlaceholderAPI] 118 placeholder expansions are available on the cloud.
+[19:37:59] [Craft Scheduler Thread - 3/INFO]: [PlaceholderAPI] 0 expansions you use have updates.
+[19:38:00] [Craft Scheduler Thread - 9/INFO]: [Vault] Checking for Updates ... 
+[19:38:00] [Craft Scheduler Thread - 17/INFO]: [PlaceholderAPI] Failed to check for a update on spigot.
+[19:38:00] [Craft Scheduler Thread - 6/INFO]: [PlaceholderAPI] 4 placeholder injectors are available on the cloud.
+[19:38:00] [Craft Scheduler Thread - 6/INFO]: [PlaceholderAPI] 0 injectors you use have updates.
+[19:38:00] [Craft Scheduler Thread - 9/INFO]: [Vault] No new version available
+[19:39:08] [Thread-17/INFO]: UUID of player ElTuerkas_OL is c69cc246-4c33-33ff-a728-430bac7c4f68
+[19:39:08] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[19:39:08] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[19:39:08] [Server thread/INFO]: [0;31;1mYou must specify a player from the console.[m
+[19:39:08] [Server thread/INFO]: [WorldGuard] Enabled auto-god mode for ElTuerkas_OL
+[19:39:09] [Server thread/INFO]: File created!
+[19:39:09] [Server thread/INFO]: ElTuerkas_OL[/192.168.1.40:49781] logged in with entity id 538 at ([Halloween]2000.5, 46.0, -3.5)
+[19:39:09] [Craft Scheduler Thread - 3/WARN]: Exception in thread "Craft Scheduler Thread - 3" 
+[19:39:09] [Craft Scheduler Thread - 3/WARN]: org.apache.commons.lang.UnhandledException: Plugin Essentials vTeamCity generated an exception while executing task 64
+	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:56)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.lang.Thread.run(Unknown Source)
+Caused by: java.lang.NoSuchMethodError: com.earth2me.essentials.ISettings.isSpawnOnJoin()Z
+	at com.earth2me.essentials.spawn.EssentialsSpawnPlayerListener.delayedJoin(EssentialsSpawnPlayerListener.java:75)
+	at com.earth2me.essentials.spawn.EssentialsSpawnPlayerListener$1.run(EssentialsSpawnPlayerListener.java:66)
+	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftTask.run(CraftTask.java:71)
+	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:53)
+	... 3 more
+
+[19:39:16] [Server thread/INFO]: ElTuerkas_OL issued server command: /travel
+[19:39:41] [Server thread/INFO]: ElTuerkas_OL lost connection: Disconnected
+[19:39:41] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[19:39:41] [Server thread/INFO]: ElTuerkas_OL left the game.
+[19:43:05] [Thread-18/INFO]: UUID of player ElTuerkas_OL is c69cc246-4c33-33ff-a728-430bac7c4f68
+[19:43:05] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[19:43:05] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[19:43:05] [Server thread/INFO]: [0;31;1mYou must specify a player from the console.[m
+[19:43:05] [Server thread/INFO]: [WorldGuard] Enabled auto-god mode for ElTuerkas_OL
+[19:43:05] [Server thread/INFO]: File created!
+[19:43:06] [Server thread/INFO]: ElTuerkas_OL[/192.168.1.40:50530] logged in with entity id 5303 at ([Halloween]2000.5, 46.0, -3.5)
+[19:43:06] [Craft Scheduler Thread - 21/WARN]: Exception in thread "Craft Scheduler Thread - 21" 
+[19:43:06] [Craft Scheduler Thread - 21/WARN]: org.apache.commons.lang.UnhandledException: Plugin Essentials vTeamCity generated an exception while executing task 140
+	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:56)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.lang.Thread.run(Unknown Source)
+Caused by: java.lang.NoSuchMethodError: com.earth2me.essentials.ISettings.isSpawnOnJoin()Z
+	at com.earth2me.essentials.spawn.EssentialsSpawnPlayerListener.delayedJoin(EssentialsSpawnPlayerListener.java:75)
+	at com.earth2me.essentials.spawn.EssentialsSpawnPlayerListener$1.run(EssentialsSpawnPlayerListener.java:66)
+	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftTask.run(CraftTask.java:71)
+	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:53)
+	... 3 more
+
+[19:43:07] [Server thread/INFO]: ElTuerkas_OL issued server command: /travel
+[19:43:09] [Server thread/INFO]: ElTuerkas_OL lost connection: Disconnected
+[19:43:09] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[19:43:09] [Server thread/INFO]: ElTuerkas_OL left the game.
+[19:43:53] [Thread-19/INFO]: UUID of player ElTuerkas_OL is c69cc246-4c33-33ff-a728-430bac7c4f68
+[19:43:53] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[19:43:53] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[19:43:53] [Server thread/INFO]: [0;31;1mYou must specify a player from the console.[m
+[19:43:53] [Server thread/INFO]: [WorldGuard] Enabled auto-god mode for ElTuerkas_OL
+[19:43:53] [Server thread/INFO]: File created!
+[19:43:53] [Server thread/INFO]: ElTuerkas_OL[/192.168.1.40:50680] logged in with entity id 5858 at ([Halloween]2000.5, 46.0, -3.5)
+[19:43:53] [Craft Scheduler Thread - 20/WARN]: Exception in thread "Craft Scheduler Thread - 20" 
+[19:43:53] [Craft Scheduler Thread - 20/WARN]: org.apache.commons.lang.UnhandledException: Plugin Essentials vTeamCity generated an exception while executing task 160
+	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:56)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.lang.Thread.run(Unknown Source)
+Caused by: java.lang.NoSuchMethodError: com.earth2me.essentials.ISettings.isSpawnOnJoin()Z
+	at com.earth2me.essentials.spawn.EssentialsSpawnPlayerListener.delayedJoin(EssentialsSpawnPlayerListener.java:75)
+	at com.earth2me.essentials.spawn.EssentialsSpawnPlayerListener$1.run(EssentialsSpawnPlayerListener.java:66)
+	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftTask.run(CraftTask.java:71)
+	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:53)
+	... 3 more
+
+[19:43:55] [Server thread/INFO]: ElTuerkas_OL issued server command: /travel
+[19:43:57] [Server thread/INFO]: ElTuerkas_OL lost connection: Disconnected
+[19:43:57] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[19:43:58] [Server thread/INFO]: ElTuerkas_OL left the game.
+[19:44:40] [Thread-20/INFO]: UUID of player ElTuerkas_OL is c69cc246-4c33-33ff-a728-430bac7c4f68
+[19:44:40] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[19:44:40] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[19:44:40] [Server thread/INFO]: [0;31;1mYou must specify a player from the console.[m
+[19:44:40] [Server thread/INFO]: [WorldGuard] Enabled auto-god mode for ElTuerkas_OL
+[19:44:40] [Server thread/INFO]: File created!
+[19:44:40] [Server thread/INFO]: ElTuerkas_OL[/192.168.1.40:50836] logged in with entity id 6351 at ([Halloween]2000.5, 46.0, -3.5)
+[19:44:40] [Craft Scheduler Thread - 25/WARN]: Exception in thread "Craft Scheduler Thread - 25" 
+[19:44:40] [Craft Scheduler Thread - 25/WARN]: org.apache.commons.lang.UnhandledException: Plugin Essentials vTeamCity generated an exception while executing task 180
+	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:56)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.lang.Thread.run(Unknown Source)
+Caused by: java.lang.NoSuchMethodError: com.earth2me.essentials.ISettings.isSpawnOnJoin()Z
+	at com.earth2me.essentials.spawn.EssentialsSpawnPlayerListener.delayedJoin(EssentialsSpawnPlayerListener.java:75)
+	at com.earth2me.essentials.spawn.EssentialsSpawnPlayerListener$1.run(EssentialsSpawnPlayerListener.java:66)
+	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftTask.run(CraftTask.java:71)
+	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:53)
+	... 3 more
+
+[19:44:42] [Server thread/INFO]: ElTuerkas_OL lost connection: Disconnected
+[19:44:42] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[19:44:42] [Server thread/INFO]: ElTuerkas_OL left the game.
+[19:44:55] [Thread-21/INFO]: UUID of player ElTuerkas_OL is c69cc246-4c33-33ff-a728-430bac7c4f68
+[19:44:55] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[19:44:55] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[19:44:55] [Server thread/INFO]: [0;31;1mYou must specify a player from the console.[m
+[19:44:55] [Server thread/INFO]: [WorldGuard] Enabled auto-god mode for ElTuerkas_OL
+[19:44:55] [Server thread/INFO]: File created!
+[19:44:55] [Server thread/INFO]: ElTuerkas_OL[/192.168.1.40:50907] logged in with entity id 6668 at ([Halloween]2000.5, 46.0, -3.5)
+[19:44:55] [Craft Scheduler Thread - 27/WARN]: Exception in thread "Craft Scheduler Thread - 27" 
+[19:44:55] [Craft Scheduler Thread - 27/WARN]: org.apache.commons.lang.UnhandledException: Plugin Essentials vTeamCity generated an exception while executing task 197
+	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:56)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.lang.Thread.run(Unknown Source)
+Caused by: java.lang.NoSuchMethodError: com.earth2me.essentials.ISettings.isSpawnOnJoin()Z
+	at com.earth2me.essentials.spawn.EssentialsSpawnPlayerListener.delayedJoin(EssentialsSpawnPlayerListener.java:75)
+	at com.earth2me.essentials.spawn.EssentialsSpawnPlayerListener$1.run(EssentialsSpawnPlayerListener.java:66)
+	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftTask.run(CraftTask.java:71)
+	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:53)
+	... 3 more
+
+[19:44:59] [Server thread/INFO]: ElTuerkas_OL issued server command: /cc open lobbies
+[19:45:00] [Server thread/INFO]: ElTuerkas_OL issued server command: /mv tp cubecraft
+[19:45:04] [Server thread/INFO]: ElTuerkas_OL issued server command: /travel
+[19:45:14] [Server thread/INFO]: ElTuerkas_OL lost connection: Disconnected
+[19:45:14] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[19:45:14] [Server thread/INFO]: ElTuerkas_OL left the game.
+[19:45:28] [Thread-22/INFO]: UUID of player ElTuerkas_OL is c69cc246-4c33-33ff-a728-430bac7c4f68
+[19:45:28] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[19:45:28] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[19:45:28] [Server thread/INFO]: [0;31;1mYou must specify a player from the console.[m
+[19:45:28] [Server thread/INFO]: [WorldGuard] Enabled auto-god mode for ElTuerkas_OL
+[19:45:28] [Server thread/INFO]: File created!
+[19:45:28] [Server thread/WARN]: Failed to handle packet for /192.168.1.40:51009
+java.lang.IllegalArgumentException: Listener already listening
+	at net.minecraft.server.v1_8_R3.Container.addSlotListener(Container.java:56) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	at net.minecraft.server.v1_8_R3.EntityPlayer.syncInventory(EntityPlayer.java:174) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	at net.minecraft.server.v1_8_R3.PlayerList.a(PlayerList.java:174) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	at net.minecraft.server.v1_8_R3.LoginListener.b(LoginListener.java:144) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	at net.minecraft.server.v1_8_R3.LoginListener.c(LoginListener.java:54) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	at net.minecraft.server.v1_8_R3.NetworkManager.a(NetworkManager.java:231) ~[spigot.jar:git-Spigot-db6de12-07c3001]
+	at net.minecraft.server.v1_8_R3.ServerConnection.c(ServerConnection.java:148) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at net.minecraft.server.v1_8_R3.MinecraftServer.B(MinecraftServer.java:814) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at net.minecraft.server.v1_8_R3.DedicatedServer.B(DedicatedServer.java:374) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at net.minecraft.server.v1_8_R3.MinecraftServer.A(MinecraftServer.java:654) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at net.minecraft.server.v1_8_R3.MinecraftServer.run(MinecraftServer.java:557) [spigot.jar:git-Spigot-db6de12-07c3001]
+	at java.lang.Thread.run(Unknown Source) [?:1.8.0_171]
+[19:45:28] [Craft Scheduler Thread - 28/WARN]: Exception in thread "Craft Scheduler Thread - 28" 
+[19:45:28] [Craft Scheduler Thread - 28/WARN]: org.apache.commons.lang.UnhandledException: Plugin Essentials vTeamCity generated an exception while executing task 257
+	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:56)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.lang.Thread.run(Unknown Source)
+Caused by: java.lang.NoSuchMethodError: com.earth2me.essentials.ISettings.isSpawnOnJoin()Z
+	at com.earth2me.essentials.spawn.EssentialsSpawnPlayerListener.delayedJoin(EssentialsSpawnPlayerListener.java:75)
+	at com.earth2me.essentials.spawn.EssentialsSpawnPlayerListener$1.run(EssentialsSpawnPlayerListener.java:66)
+	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftTask.run(CraftTask.java:71)
+	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:53)
+	... 3 more
+
+[19:45:28] [Server thread/INFO]: ElTuerkas_OL lost connection: Internal server error
+[19:45:28] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[19:45:28] [Server thread/INFO]: ElTuerkas_OL left the game.
+[19:45:33] [Thread-23/INFO]: UUID of player ElTuerkas_OL is c69cc246-4c33-33ff-a728-430bac7c4f68
+[19:45:33] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[19:45:33] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[19:45:33] [Server thread/INFO]: [0;31;1mYou must specify a player from the console.[m
+[19:45:33] [Server thread/INFO]: [WorldGuard] Enabled auto-god mode for ElTuerkas_OL
+[19:45:33] [Server thread/INFO]: File created!
+[19:45:33] [Server thread/INFO]: ElTuerkas_OL[/192.168.1.40:51026] logged in with entity id 10167 at ([Halloween]2000.5, 46.0, -3.5)
+[19:45:33] [Craft Scheduler Thread - 4/WARN]: Exception in thread "Craft Scheduler Thread - 4" 
+[19:45:33] [Craft Scheduler Thread - 4/WARN]: org.apache.commons.lang.UnhandledException: Plugin Essentials vTeamCity generated an exception while executing task 270
+	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:56)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.lang.Thread.run(Unknown Source)
+Caused by: java.lang.NoSuchMethodError: com.earth2me.essentials.ISettings.isSpawnOnJoin()Z
+	at com.earth2me.essentials.spawn.EssentialsSpawnPlayerListener.delayedJoin(EssentialsSpawnPlayerListener.java:75)
+	at com.earth2me.essentials.spawn.EssentialsSpawnPlayerListener$1.run(EssentialsSpawnPlayerListener.java:66)
+	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftTask.run(CraftTask.java:71)
+	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:53)
+	... 3 more
+
+[19:45:33] [Server thread/INFO]: ElTuerkas_OL issued server command: /travel
+[19:45:35] [Server thread/INFO]: ElTuerkas_OL lost connection: Disconnected
+[19:45:35] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[19:45:35] [Server thread/INFO]: ElTuerkas_OL left the game.
+[19:45:37] [Thread-24/INFO]: UUID of player ElTuerkas_OL is c69cc246-4c33-33ff-a728-430bac7c4f68
+[19:45:37] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[19:45:37] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[19:45:37] [Server thread/INFO]: [0;31;1mYou must specify a player from the console.[m
+[19:45:37] [Server thread/INFO]: [WorldGuard] Enabled auto-god mode for ElTuerkas_OL
+[19:45:37] [Server thread/INFO]: File created!
+[19:45:37] [Server thread/INFO]: ElTuerkas_OL[/192.168.1.40:51042] logged in with entity id 10451 at ([Halloween]2000.5, 46.0, -3.5)
+[19:45:37] [Craft Scheduler Thread - 24/WARN]: Exception in thread "Craft Scheduler Thread - 24" 
+[19:45:37] [Craft Scheduler Thread - 24/WARN]: org.apache.commons.lang.UnhandledException: Plugin Essentials vTeamCity generated an exception while executing task 286
+	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:56)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.lang.Thread.run(Unknown Source)
+Caused by: java.lang.NoSuchMethodError: com.earth2me.essentials.ISettings.isSpawnOnJoin()Z
+	at com.earth2me.essentials.spawn.EssentialsSpawnPlayerListener.delayedJoin(EssentialsSpawnPlayerListener.java:75)
+	at com.earth2me.essentials.spawn.EssentialsSpawnPlayerListener$1.run(EssentialsSpawnPlayerListener.java:66)
+	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftTask.run(CraftTask.java:71)
+	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:53)
+	... 3 more
+
+[19:45:38] [Server thread/INFO]: ElTuerkas_OL issued server command: /travel
+[19:45:41] [Server thread/INFO]: ElTuerkas_OL lost connection: Disconnected
+[19:45:41] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[19:45:41] [Server thread/INFO]: ElTuerkas_OL left the game.
+[19:46:18] [Thread-25/INFO]: UUID of player ElTuerkas_OL is c69cc246-4c33-33ff-a728-430bac7c4f68
+[19:46:18] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[19:46:18] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[19:46:18] [Server thread/INFO]: [0;31;1mYou must specify a player from the console.[m
+[19:46:18] [Server thread/INFO]: [WorldGuard] Enabled auto-god mode for ElTuerkas_OL
+[19:46:18] [Server thread/INFO]: File created!
+[19:46:18] [Server thread/INFO]: ElTuerkas_OL[/192.168.1.40:51175] logged in with entity id 11013 at ([Halloween]2000.5, 46.0, -3.5)
+[19:46:18] [Craft Scheduler Thread - 23/WARN]: Exception in thread "Craft Scheduler Thread - 23" 
+[19:46:18] [Craft Scheduler Thread - 23/WARN]: org.apache.commons.lang.UnhandledException: Plugin Essentials vTeamCity generated an exception while executing task 308
+	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:56)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.lang.Thread.run(Unknown Source)
+Caused by: java.lang.NoSuchMethodError: com.earth2me.essentials.ISettings.isSpawnOnJoin()Z
+	at com.earth2me.essentials.spawn.EssentialsSpawnPlayerListener.delayedJoin(EssentialsSpawnPlayerListener.java:75)
+	at com.earth2me.essentials.spawn.EssentialsSpawnPlayerListener$1.run(EssentialsSpawnPlayerListener.java:66)
+	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftTask.run(CraftTask.java:71)
+	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:53)
+	... 3 more
+
+[19:46:19] [Server thread/INFO]: ElTuerkas_OL issued server command: /travel
+[19:46:22] [Server thread/INFO]: ElTuerkas_OL lost connection: Disconnected
+[19:46:22] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[19:46:22] [Server thread/INFO]: ElTuerkas_OL left the game.
+[19:46:52] [Server thread/INFO]: [0;33;22m[AntiLag] [m>[0;33;22m All dropped items will be removed in 10 seconds[m
+[19:46:53] [Server thread/INFO]: [0;33;22m[AntiLag] [m>[0;33;22m All dropped items will be removed in 9 seconds[m
+[19:46:54] [Server thread/INFO]: [0;33;22m[AntiLag] [m>[0;33;22m All dropped items will be removed in 8 seconds[m
+[19:46:55] [Server thread/INFO]: [0;33;22m[AntiLag] [m>[0;33;22m All dropped items will be removed in 7 seconds[m
+[19:46:56] [Server thread/INFO]: [0;33;22m[AntiLag] [m>[0;33;22m All dropped items will be removed in 6 seconds[m
+[19:46:57] [Server thread/INFO]: [0;33;22m[AntiLag] [m>[0;33;22m All dropped items will be removed in 5 seconds[m
+[19:46:58] [Server thread/INFO]: [0;33;22m[AntiLag] [m>[0;33;22m All dropped items will be removed in 4 seconds[m
+[19:46:59] [Server thread/INFO]: [0;33;22m[AntiLag] [m>[0;33;22m All dropped items will be removed in 3 seconds[m
+[19:47:00] [Server thread/INFO]: [0;33;22m[AntiLag] [m>[0;33;22m All dropped items will be removed in 2 seconds[m
+[19:47:01] [Server thread/INFO]: [0;33;22m[AntiLag] [m>[0;33;22m All dropped items will be removed in 1 seconds[m
+[19:47:02] [Server thread/INFO]: [0;33;22m[AntiLag] [m>[0;33;22m Removing...[m
+[19:47:05] [Thread-26/INFO]: UUID of player ElTuerkas_OL is c69cc246-4c33-33ff-a728-430bac7c4f68
+[19:47:05] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[19:47:05] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[19:47:05] [Server thread/INFO]: [0;31;1mYou must specify a player from the console.[m
+[19:47:05] [Server thread/INFO]: [WorldGuard] Enabled auto-god mode for ElTuerkas_OL
+[19:47:05] [Server thread/INFO]: File created!
+[19:47:05] [Server thread/INFO]: ElTuerkas_OL[/192.168.1.40:51337] logged in with entity id 11472 at ([Halloween]2000.5, 46.0, -3.5)
+[19:47:05] [Craft Scheduler Thread - 34/WARN]: Exception in thread "Craft Scheduler Thread - 34" 
+[19:47:05] [Craft Scheduler Thread - 34/WARN]: org.apache.commons.lang.UnhandledException: Plugin Essentials vTeamCity generated an exception while executing task 330
+	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:56)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.lang.Thread.run(Unknown Source)
+Caused by: java.lang.NoSuchMethodError: com.earth2me.essentials.ISettings.isSpawnOnJoin()Z
+	at com.earth2me.essentials.spawn.EssentialsSpawnPlayerListener.delayedJoin(EssentialsSpawnPlayerListener.java:75)
+	at com.earth2me.essentials.spawn.EssentialsSpawnPlayerListener$1.run(EssentialsSpawnPlayerListener.java:66)
+	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftTask.run(CraftTask.java:71)
+	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:53)
+	... 3 more
+
+[19:47:07] [Server thread/INFO]: ElTuerkas_OL issued server command: /travel
+[19:47:12] [Server thread/INFO]: ElTuerkas_OL lost connection: Disconnected
+[19:47:12] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[19:47:12] [Server thread/INFO]: ElTuerkas_OL left the game.
+[19:52:25] [Thread-27/INFO]: UUID of player ElTuerkas_OL is c69cc246-4c33-33ff-a728-430bac7c4f68
+[19:52:25] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[19:52:25] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[19:52:25] [Server thread/INFO]: [0;31;1mYou must specify a player from the console.[m
+[19:52:25] [Server thread/INFO]: [WorldGuard] Enabled auto-god mode for ElTuerkas_OL
+[19:52:25] [Server thread/INFO]: File created!
+[19:52:25] [Server thread/INFO]: ElTuerkas_OL[/192.168.1.40:52349] logged in with entity id 12499 at ([Halloween]2000.5, 46.0, -3.5)
+[19:52:26] [Craft Scheduler Thread - 36/WARN]: Exception in thread "Craft Scheduler Thread - 36" 
+[19:52:26] [Craft Scheduler Thread - 36/WARN]: org.apache.commons.lang.UnhandledException: Plugin Essentials vTeamCity generated an exception while executing task 356
+	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:56)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.lang.Thread.run(Unknown Source)
+Caused by: java.lang.NoSuchMethodError: com.earth2me.essentials.ISettings.isSpawnOnJoin()Z
+	at com.earth2me.essentials.spawn.EssentialsSpawnPlayerListener.delayedJoin(EssentialsSpawnPlayerListener.java:75)
+	at com.earth2me.essentials.spawn.EssentialsSpawnPlayerListener$1.run(EssentialsSpawnPlayerListener.java:66)
+	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftTask.run(CraftTask.java:71)
+	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:53)
+	... 3 more
+
+[19:52:26] [Server thread/INFO]: ElTuerkas_OL issued server command: /travel
+[19:52:28] [Server thread/INFO]: ElTuerkas_OL lost connection: Disconnected
+[19:52:28] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[19:52:28] [Server thread/INFO]: ElTuerkas_OL left the game.
+[19:52:34] [Thread-28/INFO]: UUID of player ElTuerkas_OL is c69cc246-4c33-33ff-a728-430bac7c4f68
+[19:52:35] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[19:52:35] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[19:52:35] [Server thread/INFO]: [0;31;1mYou must specify a player from the console.[m
+[19:52:35] [Server thread/INFO]: [WorldGuard] Enabled auto-god mode for ElTuerkas_OL
+[19:52:35] [Server thread/INFO]: File created!
+[19:52:35] [Server thread/INFO]: ElTuerkas_OL[/192.168.1.40:52381] logged in with entity id 12970 at ([Halloween]2000.5, 46.0, -3.5)
+[19:52:35] [Craft Scheduler Thread - 39/WARN]: Exception in thread "Craft Scheduler Thread - 39" 
+[19:52:35] [Craft Scheduler Thread - 39/WARN]: org.apache.commons.lang.UnhandledException: Plugin Essentials vTeamCity generated an exception while executing task 374
+	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:56)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.lang.Thread.run(Unknown Source)
+Caused by: java.lang.NoSuchMethodError: com.earth2me.essentials.ISettings.isSpawnOnJoin()Z
+	at com.earth2me.essentials.spawn.EssentialsSpawnPlayerListener.delayedJoin(EssentialsSpawnPlayerListener.java:75)
+	at com.earth2me.essentials.spawn.EssentialsSpawnPlayerListener$1.run(EssentialsSpawnPlayerListener.java:66)
+	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftTask.run(CraftTask.java:71)
+	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:53)
+	... 3 more
+
+[19:52:35] [Server thread/INFO]: ElTuerkas_OL issued server command: /travel
+[19:52:39] [Server thread/INFO]: ElTuerkas_OL issued server command: /travel
+[19:52:43] [Server thread/INFO]: ElTuerkas_OL issued server command: /travel
+[19:52:49] [Server thread/INFO]: ElTuerkas_OL issued server command: /travel
+[19:52:51] [Server thread/INFO]: ElTuerkas_OL issued server command: /travel
+[19:52:52] [Server thread/INFO]: ElTuerkas_OL lost connection: Disconnected
+[19:52:52] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[19:52:53] [Server thread/INFO]: ElTuerkas_OL left the game.
+[19:53:04] [Thread-29/INFO]: UUID of player ElTuerkas_OL is c69cc246-4c33-33ff-a728-430bac7c4f68
+[19:53:04] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[19:53:04] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[19:53:04] [Server thread/INFO]: [0;31;1mYou must specify a player from the console.[m
+[19:53:04] [Server thread/INFO]: [WorldGuard] Enabled auto-god mode for ElTuerkas_OL
+[19:53:04] [Server thread/INFO]: File created!
+[19:53:04] [Server thread/INFO]: ElTuerkas_OL[/192.168.1.40:52492] logged in with entity id 15901 at ([Halloween]2000.5, 46.0, -3.5)
+[19:53:04] [Craft Scheduler Thread - 37/WARN]: Exception in thread "Craft Scheduler Thread - 37" 
+[19:53:04] [Craft Scheduler Thread - 37/WARN]: org.apache.commons.lang.UnhandledException: Plugin Essentials vTeamCity generated an exception while executing task 426
+	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:56)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.lang.Thread.run(Unknown Source)
+Caused by: java.lang.NoSuchMethodError: com.earth2me.essentials.ISettings.isSpawnOnJoin()Z
+	at com.earth2me.essentials.spawn.EssentialsSpawnPlayerListener.delayedJoin(EssentialsSpawnPlayerListener.java:75)
+	at com.earth2me.essentials.spawn.EssentialsSpawnPlayerListener$1.run(EssentialsSpawnPlayerListener.java:66)
+	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftTask.run(CraftTask.java:71)
+	at org.bukkit.craftbukkit.v1_8_R3.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:53)
+	... 3 more
+
+[19:53:04] [Server thread/INFO]: ElTuerkas_OL issued server command: /travel
+[19:53:07] [Server thread/INFO]: ElTuerkas_OL issued server command: /travel
+[19:54:14] [Server thread/INFO]: ElTuerkas_OL lost connection: Disconnected
+[19:54:14] [Server thread/INFO]: Unknown command. Type "/help" for help.[m
+[19:54:14] [Server thread/INFO]: ElTuerkas_OL left the game.

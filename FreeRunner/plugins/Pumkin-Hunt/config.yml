@@ -1,0 +1,14 @@
+Settings:
+  scoreboard:
+    enabled: false
+    name: '&6Edit in config'
+  foundallmsg: '&c&lCongratulations message an online staff member to claim your prize'
+  broadcastwinners: true
+  broadcastmsg: '&3&l%p% &b&lhas found 5 pumkins'
+  amounttofind: 4
+882343f7-769b-38f2-8fc5-7877eed1922d:
+  Pumkins: 4
+6441a591-252c-3158-8321-4ace88a902a5:
+  Pumkins: 4
+7d087612-16c0-3077-869c-ea064ce78589:
+  Pumkins: 1

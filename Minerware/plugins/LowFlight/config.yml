@@ -1,0 +1,18 @@
+# Web de ayuda para desactivar el auto vuelo por mundos hasta que yo agregue uno al plugin propio >> https://dev.bukkit.org/projects/flydisabler
+# Web help to disable auto flight by worlds until I added one to the plugin itself >> https://dev.bukkit.org/projects/flydisabler
+# Variables = $player = (player name)
+# Reload configuration with command /rlfly and /reloadfly soon permission!
+
+DISABLE:
+- '&a&l(!) &cBuscando autorizacion para deshabilitar el vuelo...'
+- '&a&l(!) &7La autorizacion se ha &b&odesactivado&7.'
+ENABLE:
+- '&a&l(!) &cBuscando autorizacion para deshabilitar el vuelo...'
+- '&a&l(!) &7La autorizacion se ha &b&ohabilitado&7.'
+VIP_PERMISSIONS:
+- '&a&l(!) &cSolo los jugadores pernetenciantes al &a&lVIP tienen autorizacion para
+  volar.'
+- '&a&l(!) &7Puedes adquirir un rango en nuestra tienda oficial..'
+CONSOLE: '&c&lSolo los jugadores dentro del servidor pueden utilizar el comando!'
+PERMISSIONS_EDIT: lowflight.vips
+AUTO_FLY_PERM: lowflight.autofly.bypass

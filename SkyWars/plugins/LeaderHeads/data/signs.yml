@@ -1,0 +1,26 @@
+sw-kills:
+  '1':
+  - LobbySW, -233, 5, 114
+  - Lobby, 992, 66, -11
+  - Skywars, 992, 66, -11
+  '2':
+  - LobbySW, -232, 4, 114
+  - Lobby, 992, 65, -10
+  - Skywars, 992, 65, -10
+  '3':
+  - LobbySW, -234, 4, 114
+  - Lobby, 992, 65, -12
+  - Skywars, 992, 65, -12
+sw-wins:
+  '1':
+  - LobbySW, -232, 5, 107
+  - Lobby, 1004, 66, -11
+  - Skywars, 1004, 66, -11
+  '2':
+  - LobbySW, -233, 4, 107
+  - Lobby, 1004, 65, -12
+  - Skywars, 1004, 65, -12
+  '3':
+  - LobbySW, -231, 4, 107
+  - Lobby, 1004, 65, -10
+  - Skywars, 1004, 65, -10

@@ -1,0 +1,204 @@
+Name: Villager
+MaxPlayersPerTeam: 1
+Teams: 10
+MinPlayers: 8
+Countdown: 120
+Generators: 35
+Lobby: 3866.5;101.0;73.5;90.0;75.600105;Villager
+Center: 3866.5;101.0;73.5;90.0;75.600105;Villager
+Time: 0
+GameCountdown: 6
+FullCountdown: 10
+OldMode: false
+Team:
+  '1':
+    Spawn: 4066.5;68.0;81.5;90.0;192.60101;Villager
+    Villager: 4060.300000011921;38.0;67.30000001192093;64.499954;345.90054;Villager
+    Egg: 4061.5214995616298;40.0;80.39243690662121;86.249954;125.250496;Villager
+    Respawn: 4064.162561219819;38.0;69.08474781434148;90.0;292.20105;Villager
+  '2':
+    Spawn: 4013.5;68.0;96.5;90.0;265.35175;Villager
+    Villager: 4026.699999988079;38.0;89.46626420320332;90.0;94.3519;Villager
+    Egg: 4013.7838672954194;40.0;90.4096436201916;88.95;98.40167;Villager
+    Respawn: 4024.053847708705;38.0;94.20644698514876;90.0;2.4017334;Villager
+  '3':
+    Spawn: 3970.5;68.0;96.5;90.0;264.60217;Villager
+    Villager: 3984.699999988079;38.0;89.30683762638488;90.0;93.302216;Villager
+    Egg: 3971.727125817075;40.0;90.26655050697946;89.85;113.70218;Villager
+    Respawn: 3982.216423230424;38.0;93.68566462277964;90.0;27.902222;Villager
+  '4':
+    Spawn: 3925.5;68.0;79.5;88.65;256.80157;Villager
+    Villager: 3938.699999988079;38.0;72.38839131459676;88.34999;58.951508;Villager
+    Egg: 3925.577569803143;40.0;73.4903540579833;90.0;261.9016;Villager
+    Respawn: 3937.0464679294664;38.0;77.14147424306665;90.0;30.901611;Villager
+  '5':
+    Spawn: 3919.5;68.0;24.5;88.19999;335.8514;Villager
+    Villager: 3926.300000011921;38.0;38.69999998807907;90.0;154.95148;Villager
+    Egg: 3925.0327652317915;40.0;25.6769883339371;84.89998;275.10135;Villager
+    Respawn: 3922.2700345294866;38.0;36.13627641426978;90.0;135.60168;Villager
+  '6':
+    Spawn: 3936.5;68.0;-17.5;87.29997;318.45148;Villager
+    Villager: 3943.699999988079;38.0;-4.300000011920929;78.15;152.25165;Villager
+    Egg: 3942.2492291151652;40.0;-18.044048691871534;81.89999;331.65143;Villager
+    Respawn: 3939.712670115399;38.0;-7.062615423587521;90.0;90.601654;Villager
+  '7':
+    Spawn: 3983.5;68.0;-21.5;87.0;175.35173;Villager
+    Villager: 3976.300000011921;38.0;-34.69999998807907;87.450005;353.25146;Villager
+    Egg: 3977.4952207529227;40.0;-21.250098467551144;83.9999;276.30173;Villager
+    Respawn: 3980.4348623312167;38.0;-32.4216357875423;86.70001;299.70178;Villager
+  '8':
+    Spawn: 4025.5;68.0;-33.5;90.0;78.00171;Villager
+    Villager: 4012.300000011921;38.0;-26.522168016336764;90.0;257.1018;Villager
+    Egg: 4025.38704010708;40.0;-27.793069684038844;90.0;268.95166;Villager
+    Respawn: 4015.21883509841;38.0;-30.605269360506064;90.0;177.75175;Villager
+  '9':
+    Spawn: 4068.5;68.0;-16.5;90.0;34.05191;Villager
+    Villager: 4055.300000011921;38.0;-9.300000011920927;90.0;247.05173;Villager
+    Egg: 4068.406897111886;40.0;-10.870469903975328;90.0;18.901978;Villager
+    Respawn: 4057.5422133987363;38.0;-12.929966142516848;90.0;218.10178;Villager
+  '10':
+    Spawn: 4084.5;68.0;38.5;88.799995;164.40192;Villager
+    Villager: 4077.6926288278773;38.0;24.30000001192093;90.0;352.80185;Villager
+    Egg: 4078.702541009905;40.0;37.62053852309921;88.5;99.151855;Villager
+    Respawn: 4082.156990132948;38.0;26.943177325561827;90.0;270.4518;Villager
+Generator:
+  '1':
+    Type: gold
+    Loc: 4010.0;36.0;30.0;0.0;0.0;Villager
+    DefLevel: 2
+  '2':
+    Type: iron
+    Loc: 3945.0;39.0;-7.0;0.0;0.0;Villager
+    DefLevel: 1
+  '3':
+    Type: iron
+    Loc: 4058.0;39.0;69.0;0.0;0.0;Villager
+    DefLevel: 1
+  '4':
+    Type: gold
+    Loc: 4055.0;39.0;-18.0;0.0;0.0;Villager
+    DefLevel: 1
+  '5':
+    Type: diamond
+    Loc: 4053.0;39.0;-18.0;0.0;0.0;Villager
+    DefLevel: 0
+  '6':
+    Type: diamond
+    Loc: 3986.0;39.0;97.0;0.0;0.0;Villager
+    DefLevel: 0
+  '7':
+    Type: diamond
+    Loc: 3918.0;39.0;40.0;0.0;0.0;Villager
+    DefLevel: 0
+  '8':
+    Type: diamond
+    Loc: 3935.0;39.0;-3.0;0.0;0.0;Villager
+    DefLevel: 0
+  '9':
+    Type: gold
+    Loc: 4085.0;39.0;24.0;0.0;0.0;Villager
+    DefLevel: 1
+  '10':
+    Type: diamond
+    Loc: 4085.0;39.0;22.0;0.0;0.0;Villager
+    DefLevel: 0
+  '11':
+    Type: gold
+    Loc: 3935.0;39.0;-5.0;0.0;0.0;Villager
+    DefLevel: 1
+  '12':
+    Type: diamond
+    Loc: 3974.0;35.0;45.0;0.0;0.0;Villager
+    DefLevel: 2
+  '13':
+    Type: gold
+    Loc: 3984.0;39.0;-35.0;0.0;0.0;Villager
+    DefLevel: 1
+  '14':
+    Type: iron
+    Loc: 3996.0;34.0;46.0;0.0;0.0;Villager
+    DefLevel: 3
+  '15':
+    Type: iron
+    Loc: 3928.0;39.0;36.0;0.0;0.0;Villager
+    DefLevel: 1
+  '16':
+    Type: gold
+    Loc: 3989.0;35.0;14.0;0.0;0.0;Villager
+    DefLevel: 2
+  '17':
+    Type: diamond
+    Loc: 4010.0;39.0;-35.0;0.0;0.0;Villager
+    DefLevel: 0
+  '18':
+    Type: gold
+    Loc: 3938.0;39.0;80.0;0.0;0.0;Villager
+    DefLevel: 1
+  '19':
+    Type: iron
+    Loc: 4024.0;39.0;87.0;0.0;0.0;Villager
+    DefLevel: 1
+  '20':
+    Type: gold
+    Loc: 3918.0;39.0;38.0;0.0;0.0;Villager
+    DefLevel: 1
+  '21':
+    Type: diamond
+    Loc: 3984.0;39.0;-37.0;0.0;0.0;Villager
+    DefLevel: 0
+  '22':
+    Type: iron
+    Loc: 3936.0;39.0;70.0;0.0;0.0;Villager
+    DefLevel: 1
+  '23':
+    Type: iron
+    Loc: 4075.0;39.0;26.0;0.0;0.0;Villager
+    DefLevel: 1
+  '24':
+    Type: gold
+    Loc: 4068.0;39.0;67.0;0.0;0.0;Villager
+    DefLevel: 1
+  '25':
+    Type: gold
+    Loc: 3984.0;39.0;97.0;0.0;0.0;Villager
+    DefLevel: 1
+  '26':
+    Type: iron
+    Loc: 4057.0;39.0;-8.0;0.0;0.0;Villager
+    DefLevel: 1
+  '27':
+    Type: diamond
+    Loc: 4028.0;39.0;97.0;0.0;0.0;Villager
+    DefLevel: 0
+  '28':
+    Type: diamond
+    Loc: 4026.0;35.0;21.0;0.0;0.0;Villager
+    DefLevel: 1
+  '29':
+    Type: iron
+    Loc: 4014.0;39.0;-25.0;0.0;0.0;Villager
+    DefLevel: 1
+  '30':
+    Type: iron
+    Loc: 3974.0;39.0;-33.0;0.0;0.0;Villager
+    DefLevel: 1
+  '31':
+    Type: diamond
+    Loc: 4068.0;39.0;65.0;0.0;0.0;Villager
+    DefLevel: 0
+  '32':
+    Type: gold
+    Loc: 4026.0;39.0;97.0;0.0;0.0;Villager
+    DefLevel: 1
+  '33':
+    Type: gold
+    Loc: 4012.0;39.0;-35.0;0.0;0.0;Villager
+    DefLevel: 1
+  '34':
+    Type: diamond
+    Loc: 3940.0;39.0;80.0;0.0;0.0;Villager
+    DefLevel: 0
+  '35':
+    Type: iron
+    Loc: 3982.0;39.0;87.0;0.0;0.0;Villager
+    DefLevel: 1

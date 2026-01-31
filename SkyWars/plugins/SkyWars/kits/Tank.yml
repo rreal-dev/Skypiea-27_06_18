@@ -1,0 +1,21 @@
+###Kit Price (if price is 0, the kit is free)
+price: 1000
+###Icon in menu
+icon:
+  ###Slot in menu (0-53)
+  slot: 12
+  ###Item in menu (ID,DATA)
+  item: 306,0
+###Description of the kit
+contents:
+  - 1 Caso De Hierro
+  - 1 Pechera De Hierro
+  - 1 Pantalon De Hierro
+  - 1 Par De Botas De Hierro
+###Item in kit
+items:
+  ###ID,AMOUNT,DATA,ECHANTMENT:LEVEL,ECHANTMENT:LEVEL,ECHANTMENT:LEVEL,..,name:&aCUSTOM NAME,lore:&7CUSTOM LORE,lore:&7CUSTOM LORE,lore:&7CUSTOM LORE,leather_color:255-0-0,...
+  - 306,1,0
+  - 307,1,0
+  - 308,1,0
+  - 309,1,0

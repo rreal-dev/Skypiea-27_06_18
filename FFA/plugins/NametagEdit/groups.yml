@@ -1,0 +1,46 @@
+Groups:
+  Owner:
+    Permission: cc.owner
+    Prefix: '&f'
+    Suffix: '&f'
+    SortPriority: 9
+  Admin:
+    Permission: cc.admin
+    Prefix: '&4'
+    Suffix: '&f'
+    SortPriority: 8
+  Helper:
+    Permission: cc.helper
+    Prefix: '&d'
+    Suffix: '&f'
+    SortPriority: 7
+  Mod:
+    Permission: cc.mod
+    Prefix: '&c'
+    Suffix: '&f'
+    SortPriority: 6
+  SrMod:
+    Permission: cc.srmod
+    Prefix: '&c'
+    Suffix: '&f'
+    SortPriority: 5
+  Aqua:
+    Permission: cc.aqua
+    Prefix: '&3'
+    Suffix: '&f'
+    SortPriority: 4
+  Fire:
+    Permission: cc.fire
+    Prefix: '&6'
+    Suffix: '&f'
+    SortPriority: 3
+  Silver:
+    Permission: cc.silver
+    Prefix: '&7'
+    Suffix: '&f'
+    SortPriority: 2
+  Default:
+    Permission: cc.default
+    Prefix: '&9'
+    Suffix: '&f'
+    SortPriority: 1

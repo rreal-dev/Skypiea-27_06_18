@@ -1,0 +1,146 @@
+Menu:
+  Run Commands:
+    Commands:
+    - CONSOLE:say &e{PLAYER} opening the GadgetsMenu!
+    - PLAYER:say &e{PLAYER} opening the GadgetsMenu!
+    - PLAYERCHAT:i'm &e{PLAYER}!
+    Allow: false
+  Give Item: true
+  Material: 399
+  MaterialData: 0
+  Slot: 5
+  Name: '&6Cosmeticos &7(Click Derecho)'
+  Lore:
+  - ''
+  - '&7Enjoy fun cosmetic features!'
+  - '&7More stuff will be added over time,'
+  - '&7make sure to check our update forums!'
+  - '&7Thanks You for supporting our server.'
+Disabled Cosmetics:
+  Hats: false
+  Particles: false
+  Wardrobe: false
+  DiscoArmor: false
+  Tags: false
+  Gadgets: false
+Messages:
+  No Permission: '&cNecesitas el permiso &b{PERMISSION}&c !'
+  GetVersion: '&b{PLUGIN} &cconfigurado por xFruty.'
+  CreateSign: '&3Successful create &b{SIGN} &3sign.'
+  BreakSign: '&3Successful break &b{SIGN} &3sign.'
+  Select Hat: '&3Disfruta tu nuevo sombrero &b({HAT}&b)&3!'
+  Select Particle: '&3Disfruta tus particulas &b({PARTICLE}&b)&3!'
+  Select Tag: '&3Disfruta tu nuevo TAG &b({TAG}&b)&3!'
+  Not Having Hat: '&cYou''re not having a hat!'
+  Disabled World: '&cYou do not have permission to do that on this world!'
+  Player Not Found: '&cPlayer not found!'
+  Add Menu: '&3Add GadgetsMenu into your inventory!'
+  Cooldown: '&cTienes que esperar &b{COOLDOWN}s &cpara usarlo nuevamente!'
+Config Version: 2
+GadgetsMenu Prefix:
+  Global: "&3GadgetsMenu &6\xbb "
+  Hats: "&3Sombreros &6\xbb "
+  Particles: "&3Particulas &6\xbb "
+  Wardrobe: "&3Ropero &6\xbb "
+  DiscoArmor: "&3DiscoArmor &6\xbb "
+  Tags: "&3Tags &6\xbb "
+  Gadgets: "&3Gadgets &6\xbb "
+GadgetsMenu GUI Name:
+  GadgetsMenu: '&bCosmeticos'
+  Hats: '&bSombreros'
+  Particles: '&bParticulas'
+  Wardrobe: '&bRopero'
+  DiscoArmor: '&bDiscoArmor'
+  Tags: '&bTags'
+  Gadgets: '&bGadgets'
+Sign:
+  Line 1: '&e[&cGadgets&bMenu&e]'
+Disabled worlds:
+- disableworld1
+- disableworld2
+- disableworld3
+Quit Game:
+  ClearInventory: false
+CloseInventory:
+  No Permission: false
+  Select: true
+Permission:
+  Show in Lore: true
+  No Permission:
+    Material: 351
+    MaterialData: 8
+    Lore:
+    - ''
+    - '&7Estado: &cBLOQUEADO'
+  Has Permission:
+    Lore: ''
+Items:
+  Go Back:
+    Name: '&eVolver'
+    Material: 262
+    MaterialData: 0
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  Previous Page:
+    Name: '&ePagina anterior'
+    Material: 262
+    MaterialData: 0
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  Next Page:
+    Name: '&eSiguiente pagina'
+    Material: 262
+    MaterialData: 0
+    Lore: ''
+    Run Commands:
+      Allow: false
+      Commands: ''
+  Already Selected:
+    Show in Lore: true
+    Lore:
+    - ''
+    - '&7Seleccionado!'
+  Click To Select:
+    Show in Lore: true
+    Lore:
+    - ''
+    - '&eClick para seleccionar!'
+Usage:
+  '1':
+  - '&e---------------&fHelp: GadgetsMenu&e---------------'
+  - '&3Usage: GadgetsMenu &e[command|help] &3- &eGadgetsMenu Command &b[1/3]'
+  - ' &3/menu &6- &eShow the main commands.'
+  - ' &3/menu checkupdate &6- &eCheck latest GadgetsMenu version.'
+  - ' &3/menu givemenu [player] &6- &eGive a player GadgetsMenu.'
+  - ' &3/menu discoarmor &6- &eBring up DiscoArmor Menu.'
+  - ' &3/menu hats &6- &eBring up Hats Menu.'
+  - ' &3/menu link &6- &eGet GadgetsMenu Helpful Links.'
+  - ' &3/menu menu &6- &eBring up GadgetsMenu Menu.'
+  - ' &3/menu particles &6- &eBring up Particles Menu.'
+  - '&3Use /menu 2 to display next page!'
+  '2':
+  - '&e---------------&fHelp: GadgetsMenu&e---------------'
+  - '&3Usage: GadgetsMenu &e[command|help] &3- &eGadgetsMenu Command &b[2/3]'
+  - ' &3/menu tags &6- &eBring up Tags Menu.'
+  - ' &3/menu wardrobe &6- &eBring up Wardrobe Menu.'
+  - ' &3/menu gadgets &6- &eBring up Gadgets Menu.'
+  - ' &3/menu reload &6- &eReload GadgetsMenu configuration.'
+  - ' &3/menu version &6- &eGet GadgetsMenu version.'
+  - '&3Use /menu 3 to display next page!'
+  '3':
+  - '&e---------------&fHelp: GadgetsMenu&e---------------'
+  - '&3Usage: GadgetsMenu &e[command|help] &3- &eGadgetsMenu Command &b[3/3]'
+  - '&3Use /menu 2 to display page 2!'
+SignUsage:
+- "&3Usage &6\xbb &3GadgetsMenu Sign"
+- '&fLine 1: &e[GadgetsMenu]'
+- '&fLine 2: &eMenu&f, &eHats&f, &eParticles&f, &eWardrobe&f, &eDiscoArmor&f, &eTags&f,
+  &eGadgets'
+- '&fLine 3: &ecustomize'
+- '&fLine 4: &ecustomize'
+- You can use Color Code(&) when you edit the sign.
+Check Update: true

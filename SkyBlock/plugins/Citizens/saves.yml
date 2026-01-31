@@ -1,0 +1,1260 @@
+# Citizens NPC Storage
+
+
+
+
+last-created-npc-id: 25
+npc:
+  '5':
+    name: §b§lZonas
+    uuid: 22a281a5-6476-481c-b887-2843c76e8a4c
+    traits:
+      location:
+        world: pvp
+        x: '7.3642'
+        y: '197.0'
+        z: '148.5337'
+        yaw: '135.5606689453125'
+        pitch: '0.0'
+      spawned: true
+      type: WOLF
+      lookclose:
+        enabled: true
+        range: '5.0'
+        realisticlooking: false
+      age:
+        age: -1
+        locked: true
+      owner:
+        owner: Luisomar0361
+        uuid: 33fad23c-db20-37ce-a208-acfc569c541c
+    traitnames: age,owner,mounttrait,lookclose,spawned,type,location
+    navigator:
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '4':
+    name: §b§lZonas
+    uuid: bcaba523-9f3b-4029-b5e3-c805c53635a2
+    traits:
+      location:
+        world: Lobby
+        x: '123.6436'
+        y: '132.0'
+        z: '122.4975'
+        yaw: '2.0075716972351074'
+        pitch: '0.0'
+      spawned: true
+      type: WOLF
+      lookclose:
+        enabled: true
+        range: '5.0'
+        realisticlooking: false
+      age:
+        age: -1
+        locked: true
+      owner:
+        owner: Luisomar0361
+        uuid: 33fad23c-db20-37ce-a208-acfc569c541c
+    traitnames: age,owner,mounttrait,lookclose,spawned,type,location
+    navigator:
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '3':
+    name: §b§lZonas
+    uuid: d63211a9-e3ca-4eb1-b803-a881a8e18a99
+    traits:
+      location:
+        world: islas
+        x: '236.5935'
+        y: '120.0'
+        z: '-252.538'
+        yaw: '273.74395751953125'
+        pitch: '0.0'
+      spawned: true
+      type: WOLF
+      lookclose:
+        enabled: true
+        range: '5.0'
+        realisticlooking: false
+      age:
+        age: -1
+        locked: true
+      owner:
+        owner: Luisomar0361
+        uuid: 33fad23c-db20-37ce-a208-acfc569c541c
+    traitnames: age,owner,mounttrait,lookclose,spawned,type,location
+    navigator:
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '2':
+    name: §b§lZonas
+    uuid: 65e0a2ec-38bc-4441-9da4-0f260bacf676
+    traits:
+      location:
+        world: islas
+        x: '154.4499'
+        y: '126.0'
+        z: '-242.6023'
+        yaw: '183.4043426513672'
+        pitch: '0.0'
+      spawned: true
+      type: WOLF
+      lookclose:
+        enabled: true
+        range: '5.0'
+        realisticlooking: false
+      age:
+        age: -1
+        locked: true
+      owner:
+        owner: Luisomar0361
+        uuid: 33fad23c-db20-37ce-a208-acfc569c541c
+    traitnames: age,owner,mounttrait,lookclose,spawned,type,location
+    navigator:
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '1':
+    name: §b§lZonas
+    uuid: 82a650fb-ae50-42b8-b2ae-f3d2ba83837a
+    traits:
+      location:
+        world: Lobby
+        x: '124.3893'
+        y: '137.0'
+        z: '22.5274'
+        yaw: '90.68658447265625'
+        pitch: '0.0'
+      spawned: true
+      type: WOLF
+      lookclose:
+        enabled: true
+        range: '5.0'
+        realisticlooking: false
+      age:
+        age: -1
+        locked: true
+      owner:
+        owner: Luisomar0361
+        uuid: 33fad23c-db20-37ce-a208-acfc569c541c
+    traitnames: age,owner,mounttrait,lookclose,spawned,type,location
+    navigator:
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '0':
+    metadata:
+      player-skin-textures: eyJ0aW1lc3RhbXAiOjE1MjkzMTYzMzY1OTcsInByb2ZpbGVJZCI6ImY2OTVhYWU0NjAwYjQ4M2Y4NDY0YzkzYjhiNTJlMjdmIiwicHJvZmlsZU5hbWUiOiJMdWlzb21hcjAzNjEiLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzY1YWJmYjVkZjVhMTJjNTIxZjhhYjBlYmM4NzllMWUxOTQ1YTQ2MDA3NzYzNDYyZjUwN2QzMGQ4YjkyYzhiYzIifX19
+      cached-skin-uuid-name: luisomar0361
+      cached-skin-uuid: f695aae4-600b-483f-8464-c93b8b52e27f
+      player-skin-signature: mBExo3LG20dKPIZe4q9zHEP9jlWm8r26JrnHobt3QBMvvV6VAaMa9Q7rJDShkMMMRy0N+ap+01fwD4GSZDFCZsn/A4Fo9NTr9XpjggAjpc74TXjNRvxPtTtljyVrXAqFZ5KWZZ9dLehgRLSNtA/DgnOB1A6DHFFbF7yEzhUoHg/aHGSBRL6El87kALSAP1PKH11WK11BgP8W6n59xWzEsJLDlz3/yco5xi5oqBqHTL0X+8QYrxoss08OQKmmoLYVF8Waw3gGL0qAm1Ba8Bgu7yqadnWO9C6g/08tJxhB7bcnNgjZXMWeMV4WZdGmMkMZh5jfhOMkpTzawHKw1DdvuyTmsZ93gwHEK4aJIPyqri9aEPoNChZSVPFv4j+ckgOUS7Y2z3deRsMuauF35G7n/0d0LKEcIbmCiR/3fPamsuvdIyoOsAYCwFScAHcooHEIkZwEbCfs4PgFD3/ldhj31fFXpZVHYXVZhIhBXs01D2G/k9sJjhqVEVA1R0yHV94LPzFexPLyGpKTQIqGGnY0O5NF5wOb7hGBzWJ77p8gESeTwUm4iF2sGc+7uxwwe0E5H3/g0hCWmcquN8bseLneJz59o9+JXNHoK1lZde7ObfZgTvJKNdNI10y2lbjk4ECwFA3aUSfVZ0g3BMaYzdvggcZklyeuag5lw/YCzmRWYB8=
+    name: §b§lLuisomar0361
+    uuid: 597d64d4-fe57-4f84-8644-19338c4626fa
+    traits:
+      equipment:
+        hand:
+          type: ENDER_PEARL
+          amount: 1
+          durability: 0
+          mdata: 0
+      location:
+        world: Lobby
+        x: '118.4873'
+        y: '122.0'
+        z: '81.4154'
+        yaw: '54.52851104736328'
+        pitch: '0.0'
+      spawned: true
+      type: PLAYER
+      gravity:
+        enabled: false
+      lookclose:
+        enabled: true
+        range: '5.0'
+        realisticlooking: false
+      inventory:
+        '0':
+          type: ENDER_PEARL
+          amount: 1
+          durability: 0
+          mdata: 0
+      owner:
+        owner: Luisomar0361
+        uuid: 33fad23c-db20-37ce-a208-acfc569c541c
+    traitnames: inventory,equipment,owner,mounttrait,lookclose,spawned,type,location
+    navigator:
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '10':
+    name: §6§lKits
+    uuid: 37b67c7b-1031-4c2a-b010-3a80f6ba8663
+    traits:
+      age:
+        age: -1
+        locked: true
+      spawned: true
+      type: OCELOT
+      location:
+        world: pvp
+        x: '1.4734'
+        y: '197.0'
+        z: '148.4165'
+        yaw: '-179.59469604492188'
+        pitch: '0.0'
+      lookclose:
+        enabled: true
+        range: '5.0'
+        realisticlooking: false
+      owner:
+        owner: Luisomar0361
+        uuid: 33fad23c-db20-37ce-a208-acfc569c541c
+    traitnames: age,owner,mounttrait,lookclose,spawned,type,location
+    navigator:
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '9':
+    metadata:
+      player-skin-textures: eyJ0aW1lc3RhbXAiOjE1MjkzMTYzMzczMjIsInByb2ZpbGVJZCI6IjUwM2JlNjIzMTZlMDQ3ZDFiNjk2ZWQ0MWY3NTE3ZWU0IiwicHJvZmlsZU5hbWUiOiJHb2xkX09yZSIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjY0MGQ1NzY5YzAzNThlYzNhMGE4ODE0ZjYxYjFjZThhNjRmZjU3ZTE3ZWY0ZDI5YzkyZTQwODY2M2IwMjM1MCJ9fX0=
+      cached-skin-uuid-name: gold_ore
+      cached-skin-uuid: 503be623-16e0-47d1-b696-ed41f7517ee4
+      player-skin-name: gold_ore
+      player-skin-signature: So4p6cj0CPa9Iv2vVVCggzmGK6J0b/a1uG3zHCImA48+cNA5aVLiEs+IH4/+UrGQegMLgm5kf7VbGMJ/DOzUAef1eBdF5si420wgXqXq7916dTHEE6uhVcj68PrWuISRKgOFic0VJ9JaK7urHZ5lUeTDK6naG5mCZqazSQqhQUC9j+pYeYzfBFMbXJPZ0sr89Te3ou6EuE1q5m56Mx4nCw87QcbI+QPzC8kKMyEo3woX9XOkxhaJ3xdRxkZBvoEC1whvR94rOhitDjw9c0gjUeB2gi1TCO2BIthUFiiL+tYiwEJ7qVOliylLB/czo4MTA5hX2ZsgUuQxHuPb5T15O1PDqu+XRSBombNj4mqUo76RD4MbpK4bnj6/v1OMsBn9Z/V04OT29eH88w9AWx2uNjsic7iOwU8MHxMjpc2U6tUruvHMULod8mcIzAfo9N+UzK+R5nJdjp5K7vAsl28YR0ErPloSYr1CmX7/u+nfP4oUOaaFrJq5/6CDeOdcYaMSnR4EW5RieYuY6LxPj9KVh5vUW3JANWLJwxQ/xLS9drWJ0TB786c8N15CzOo7RsnNqh5XUdLS1fExJBJEdGB8LolDCuIFgweWWLlmYHILeDTGQEdRs2rSvXn86lWbnj793KgeC0aZ/egC5XmNivvkbvgguT9BtK2Vf5liRQ2pptI=
+    name: §e§lDinero
+    uuid: c5366e46-d9c1-41b0-a9bd-eb1cf2816295
+    traits:
+      spawned: true
+      type: PLAYER
+      inventory:
+        '0':
+          type: GOLD_INGOT
+          amount: 1
+          durability: 0
+          mdata: 0
+        '36':
+          type: GOLD_BOOTS
+          amount: 1
+          durability: 0
+          mdata: 0
+        '37':
+          type: GOLD_LEGGINGS
+          amount: 1
+          durability: 0
+          mdata: 0
+        '38':
+          type: GOLD_CHESTPLATE
+          amount: 1
+          durability: 0
+          mdata: 0
+      location:
+        world: islas
+        x: '236.4499'
+        y: '120.0'
+        z: '-246.5157'
+        yaw: '-129.12890625'
+        pitch: '0.0'
+      gravity:
+        enabled: false
+      lookclose:
+        enabled: true
+        range: '5.0'
+        realisticlooking: false
+      equipment:
+        hand:
+          type: GOLD_INGOT
+          amount: 1
+          durability: 0
+          mdata: 0
+        chestplate:
+          type: GOLD_CHESTPLATE
+          amount: 1
+          durability: 0
+          mdata: 0
+        leggings:
+          type: GOLD_LEGGINGS
+          amount: 1
+          durability: 0
+          mdata: 0
+        boots:
+          type: GOLD_BOOTS
+          amount: 1
+          durability: 0
+          mdata: 0
+      owner:
+        owner: Luisomar0361
+        uuid: 33fad23c-db20-37ce-a208-acfc569c541c
+    traitnames: equipment,inventory,gravity,owner,mounttrait,lookclose,spawned,type,location
+    navigator:
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '8':
+    metadata:
+      player-skin-textures: eyJ0aW1lc3RhbXAiOjE1MjkzMTYzMzgxNjIsInByb2ZpbGVJZCI6ImNjMTAwMDgzYjI2NDRmZjM4MDhiNjQ5NTM1YjI0NWQ4IiwicHJvZmlsZU5hbWUiOiJpcm9uX211ZmZpbjEwIiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS81ZmE5YzYwODRkYzhiMTVmNGU2YjM5NGVmNjliMjI3OTA0YmM2ZjJhN2Q4MWUwZTk4OGNkNzVlYTZkZmQ3MWQ5In19fQ==
+      cached-skin-uuid-name: iron_muffin10
+      cached-skin-uuid: cc100083-b264-4ff3-808b-649535b245d8
+      player-skin-name: iron_muffin10
+      player-skin-signature: tPA6uegIm4gtAS/aioaN6rpHC/B5xzb6N16+XWQc80TqaQcHiAEila+btiqiP4LwoSH8wCMvjkR/hH0n0OLjbRe9rTlua1RunDh5RKhh3bs71okgpOeM23dhXSstGRBIosz74Q4OuHkToSzSTuPOArDgWDBHZa3dpySwTPVJ3aA8Ni04QP4rXTYKCVCcGXIk/C+Dk62Z+C4uniwQ9iTAOkFwFtj7AYcPQVQGngBDdmCx9DqjMi3hx6VNYUYOvovD/PP9B1rANvRDXc07n0GvSKdZDW5YkolBlFUpXL1NTpMjjeh2d/fOxycDfHaCdKy7FFyEaGPTmKWNdujuhxygfnoOMTH1RC/0///XSKM4NOJYYWTMn9UqkBcTVnN+7Hw01Z5kmTZiOvFJkWUvt6FiHtfrjl61Yz1gzUalv2E8CWjrj/eDCXIIRMj2HBF/GX9NtEWDVsuuKEPhp84BhpM64Anbwr9nGuCjzLW09egAeN+PngFxJyNmpLe4CfEAGm0aanjml957okQlwcttXiQEfCf/2IP20xGRIWEQ1h0A0pSQOTzLaOMQJz5o8KBnZzepLSJft5ubAHAq59oRVWPpKz8pkJlaIu2Ei9+vkuXIGeYXqXpyhjXFoshWykc5iPjxuqOyvl5cft8ZZIiOQTYYl6BgPlqgGwar6b4/HA6aKG0=
+    name: §a§lAyuda
+    uuid: 59daf0ba-3e97-4d6b-b030-35e16ee34594
+    traits:
+      spawned: true
+      type: PLAYER
+      inventory:
+        '0':
+          type: GRASS
+          amount: 1
+          durability: 0
+          mdata: 0
+        '36':
+          type: DIAMOND_BOOTS
+          amount: 1
+          durability: 0
+          mdata: 0
+        '37':
+          type: DIAMOND_LEGGINGS
+          amount: 1
+          durability: 0
+          mdata: 0
+        '38':
+          type: DIAMOND_CHESTPLATE
+          amount: 1
+          durability: 0
+          mdata: 0
+      location:
+        world: islas
+        x: '158.4267'
+        y: '126.0'
+        z: '-242.5646'
+        yaw: '-135.21597290039062'
+        pitch: '0.0'
+      gravity:
+        enabled: false
+      lookclose:
+        enabled: true
+        range: '5.0'
+        realisticlooking: false
+      equipment:
+        hand:
+          type: GRASS
+          amount: 1
+          durability: 0
+          mdata: 0
+        chestplate:
+          type: DIAMOND_CHESTPLATE
+          amount: 1
+          durability: 0
+          mdata: 0
+        leggings:
+          type: DIAMOND_LEGGINGS
+          amount: 1
+          durability: 0
+          mdata: 0
+        boots:
+          type: DIAMOND_BOOTS
+          amount: 1
+          durability: 0
+          mdata: 0
+      owner:
+        owner: Luisomar0361
+        uuid: 33fad23c-db20-37ce-a208-acfc569c541c
+    traitnames: inventory,equipment,gravity,owner,mounttrait,lookclose,spawned,type,location
+    navigator:
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '7':
+    metadata:
+      player-skin-textures: eyJ0aW1lc3RhbXAiOjE1MjkzMTYzMzgxNjIsInByb2ZpbGVJZCI6ImNjMTAwMDgzYjI2NDRmZjM4MDhiNjQ5NTM1YjI0NWQ4IiwicHJvZmlsZU5hbWUiOiJpcm9uX211ZmZpbjEwIiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS81ZmE5YzYwODRkYzhiMTVmNGU2YjM5NGVmNjliMjI3OTA0YmM2ZjJhN2Q4MWUwZTk4OGNkNzVlYTZkZmQ3MWQ5In19fQ==
+      cached-skin-uuid-name: iron_muffin10
+      cached-skin-uuid: cc100083-b264-4ff3-808b-649535b245d8
+      player-skin-name: iron_muffin10
+      player-skin-signature: tPA6uegIm4gtAS/aioaN6rpHC/B5xzb6N16+XWQc80TqaQcHiAEila+btiqiP4LwoSH8wCMvjkR/hH0n0OLjbRe9rTlua1RunDh5RKhh3bs71okgpOeM23dhXSstGRBIosz74Q4OuHkToSzSTuPOArDgWDBHZa3dpySwTPVJ3aA8Ni04QP4rXTYKCVCcGXIk/C+Dk62Z+C4uniwQ9iTAOkFwFtj7AYcPQVQGngBDdmCx9DqjMi3hx6VNYUYOvovD/PP9B1rANvRDXc07n0GvSKdZDW5YkolBlFUpXL1NTpMjjeh2d/fOxycDfHaCdKy7FFyEaGPTmKWNdujuhxygfnoOMTH1RC/0///XSKM4NOJYYWTMn9UqkBcTVnN+7Hw01Z5kmTZiOvFJkWUvt6FiHtfrjl61Yz1gzUalv2E8CWjrj/eDCXIIRMj2HBF/GX9NtEWDVsuuKEPhp84BhpM64Anbwr9nGuCjzLW09egAeN+PngFxJyNmpLe4CfEAGm0aanjml957okQlwcttXiQEfCf/2IP20xGRIWEQ1h0A0pSQOTzLaOMQJz5o8KBnZzepLSJft5ubAHAq59oRVWPpKz8pkJlaIu2Ei9+vkuXIGeYXqXpyhjXFoshWykc5iPjxuqOyvl5cft8ZZIiOQTYYl6BgPlqgGwar6b4/HA6aKG0=
+    name: §a§lAyuda
+    uuid: 89808bb2-c9fc-448c-b6e5-ce5781161f92
+    traits:
+      spawned: true
+      type: PLAYER
+      inventory:
+        '0':
+          type: GRASS
+          amount: 1
+          durability: 0
+          mdata: 0
+        '36':
+          type: DIAMOND_BOOTS
+          amount: 1
+          durability: 0
+          mdata: 0
+        '37':
+          type: DIAMOND_LEGGINGS
+          amount: 1
+          durability: 0
+          mdata: 0
+        '38':
+          type: DIAMOND_CHESTPLATE
+          amount: 1
+          durability: 0
+          mdata: 0
+      location:
+        world: Lobby
+        x: '113.4933'
+        y: '132.0'
+        z: '122.4569'
+        yaw: '-137.72344970703125'
+        pitch: '0.0'
+      gravity:
+        enabled: false
+      lookclose:
+        enabled: true
+        range: '5.0'
+        realisticlooking: false
+      equipment:
+        hand:
+          type: GRASS
+          amount: 1
+          durability: 0
+          mdata: 0
+        chestplate:
+          type: DIAMOND_CHESTPLATE
+          amount: 1
+          durability: 0
+          mdata: 0
+        leggings:
+          type: DIAMOND_LEGGINGS
+          amount: 1
+          durability: 0
+          mdata: 0
+        boots:
+          type: DIAMOND_BOOTS
+          amount: 1
+          durability: 0
+          mdata: 0
+      owner:
+        owner: Luisomar0361
+        uuid: 33fad23c-db20-37ce-a208-acfc569c541c
+    traitnames: inventory,equipment,owner,mounttrait,lookclose,spawned,type,location
+    navigator:
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '6':
+    metadata:
+      player-skin-textures: eyJ0aW1lc3RhbXAiOjE1MjkzMTYzMzgxNjIsInByb2ZpbGVJZCI6ImNjMTAwMDgzYjI2NDRmZjM4MDhiNjQ5NTM1YjI0NWQ4IiwicHJvZmlsZU5hbWUiOiJpcm9uX211ZmZpbjEwIiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS81ZmE5YzYwODRkYzhiMTVmNGU2YjM5NGVmNjliMjI3OTA0YmM2ZjJhN2Q4MWUwZTk4OGNkNzVlYTZkZmQ3MWQ5In19fQ==
+      cached-skin-uuid-name: iron_muffin10
+      cached-skin-uuid: cc100083-b264-4ff3-808b-649535b245d8
+      player-skin-name: iron_muffin10
+      player-skin-signature: tPA6uegIm4gtAS/aioaN6rpHC/B5xzb6N16+XWQc80TqaQcHiAEila+btiqiP4LwoSH8wCMvjkR/hH0n0OLjbRe9rTlua1RunDh5RKhh3bs71okgpOeM23dhXSstGRBIosz74Q4OuHkToSzSTuPOArDgWDBHZa3dpySwTPVJ3aA8Ni04QP4rXTYKCVCcGXIk/C+Dk62Z+C4uniwQ9iTAOkFwFtj7AYcPQVQGngBDdmCx9DqjMi3hx6VNYUYOvovD/PP9B1rANvRDXc07n0GvSKdZDW5YkolBlFUpXL1NTpMjjeh2d/fOxycDfHaCdKy7FFyEaGPTmKWNdujuhxygfnoOMTH1RC/0///XSKM4NOJYYWTMn9UqkBcTVnN+7Hw01Z5kmTZiOvFJkWUvt6FiHtfrjl61Yz1gzUalv2E8CWjrj/eDCXIIRMj2HBF/GX9NtEWDVsuuKEPhp84BhpM64Anbwr9nGuCjzLW09egAeN+PngFxJyNmpLe4CfEAGm0aanjml957okQlwcttXiQEfCf/2IP20xGRIWEQ1h0A0pSQOTzLaOMQJz5o8KBnZzepLSJft5ubAHAq59oRVWPpKz8pkJlaIu2Ei9+vkuXIGeYXqXpyhjXFoshWykc5iPjxuqOyvl5cft8ZZIiOQTYYl6BgPlqgGwar6b4/HA6aKG0=
+    name: §a§lAyuda
+    uuid: 65e5e932-343e-4dde-a97b-6b6349c971f6
+    traits:
+      spawned: true
+      type: PLAYER
+      inventory:
+        '0':
+          type: GRASS
+          amount: 1
+          durability: 0
+          mdata: 0
+        '36':
+          type: DIAMOND_BOOTS
+          amount: 1
+          durability: 0
+          mdata: 0
+        '37':
+          type: DIAMOND_LEGGINGS
+          amount: 1
+          durability: 0
+          mdata: 0
+        '38':
+          type: DIAMOND_CHESTPLATE
+          amount: 1
+          durability: 0
+          mdata: 0
+      location:
+        world: Lobby
+        x: '112.5117'
+        y: '137.0'
+        z: '6.533'
+        yaw: '-68.71859741210938'
+        pitch: '0.0'
+      gravity:
+        enabled: false
+      lookclose:
+        enabled: true
+        range: '5.0'
+        realisticlooking: false
+      equipment:
+        hand:
+          type: GRASS
+          amount: 1
+          durability: 0
+          mdata: 0
+        chestplate:
+          type: DIAMOND_CHESTPLATE
+          amount: 1
+          durability: 0
+          mdata: 0
+        leggings:
+          type: DIAMOND_LEGGINGS
+          amount: 1
+          durability: 0
+          mdata: 0
+        boots:
+          type: DIAMOND_BOOTS
+          amount: 1
+          durability: 0
+          mdata: 0
+      owner:
+        owner: Luisomar0361
+        uuid: 33fad23c-db20-37ce-a208-acfc569c541c
+    traitnames: inventory,equipment,owner,mounttrait,lookclose,spawned,type,location
+    navigator:
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '15':
+    metadata:
+      player-skin-textures: eyJ0aW1lc3RhbXAiOjE1MjkzMTYzMzgxNjIsInByb2ZpbGVJZCI6ImNjMTAwMDgzYjI2NDRmZjM4MDhiNjQ5NTM1YjI0NWQ4IiwicHJvZmlsZU5hbWUiOiJpcm9uX211ZmZpbjEwIiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS81ZmE5YzYwODRkYzhiMTVmNGU2YjM5NGVmNjliMjI3OTA0YmM2ZjJhN2Q4MWUwZTk4OGNkNzVlYTZkZmQ3MWQ5In19fQ==
+      cached-skin-uuid-name: iron_muffin10
+      cached-skin-uuid: cc100083-b264-4ff3-808b-649535b245d8
+      player-skin-name: iron_muffin10
+      player-skin-signature: tPA6uegIm4gtAS/aioaN6rpHC/B5xzb6N16+XWQc80TqaQcHiAEila+btiqiP4LwoSH8wCMvjkR/hH0n0OLjbRe9rTlua1RunDh5RKhh3bs71okgpOeM23dhXSstGRBIosz74Q4OuHkToSzSTuPOArDgWDBHZa3dpySwTPVJ3aA8Ni04QP4rXTYKCVCcGXIk/C+Dk62Z+C4uniwQ9iTAOkFwFtj7AYcPQVQGngBDdmCx9DqjMi3hx6VNYUYOvovD/PP9B1rANvRDXc07n0GvSKdZDW5YkolBlFUpXL1NTpMjjeh2d/fOxycDfHaCdKy7FFyEaGPTmKWNdujuhxygfnoOMTH1RC/0///XSKM4NOJYYWTMn9UqkBcTVnN+7Hw01Z5kmTZiOvFJkWUvt6FiHtfrjl61Yz1gzUalv2E8CWjrj/eDCXIIRMj2HBF/GX9NtEWDVsuuKEPhp84BhpM64Anbwr9nGuCjzLW09egAeN+PngFxJyNmpLe4CfEAGm0aanjml957okQlwcttXiQEfCf/2IP20xGRIWEQ1h0A0pSQOTzLaOMQJz5o8KBnZzepLSJft5ubAHAq59oRVWPpKz8pkJlaIu2Ei9+vkuXIGeYXqXpyhjXFoshWykc5iPjxuqOyvl5cft8ZZIiOQTYYl6BgPlqgGwar6b4/HA6aKG0=
+    name: §a§lAyuda
+    uuid: 879f3016-1c39-4777-aebe-f5bbec87eb16
+    traits:
+      spawned: true
+      type: PLAYER
+      inventory:
+        '0':
+          type: GRASS
+          amount: 1
+          durability: 0
+          mdata: 0
+        '36':
+          type: DIAMOND_BOOTS
+          amount: 1
+          durability: 0
+          mdata: 0
+        '37':
+          type: DIAMOND_LEGGINGS
+          amount: 1
+          durability: 0
+          mdata: 0
+        '38':
+          type: DIAMOND_CHESTPLATE
+          amount: 1
+          durability: 0
+          mdata: 0
+      location:
+        world: Lobby
+        x: '56.6077'
+        y: '126.0'
+        z: '56.6779'
+        yaw: '-18.04621124267578'
+        pitch: '0.0'
+      gravity:
+        enabled: false
+      lookclose:
+        enabled: true
+        range: '5.0'
+        realisticlooking: false
+      equipment:
+        hand:
+          type: GRASS
+          amount: 1
+          durability: 0
+          mdata: 0
+        chestplate:
+          type: DIAMOND_CHESTPLATE
+          amount: 1
+          durability: 0
+          mdata: 0
+        leggings:
+          type: DIAMOND_LEGGINGS
+          amount: 1
+          durability: 0
+          mdata: 0
+        boots:
+          type: DIAMOND_BOOTS
+          amount: 1
+          durability: 0
+          mdata: 0
+      owner:
+        owner: Luisomar0361
+        uuid: 33fad23c-db20-37ce-a208-acfc569c541c
+    traitnames: equipment,inventory,owner,mounttrait,lookclose,spawned,type,location
+    navigator:
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '14':
+    metadata:
+      player-skin-textures: eyJ0aW1lc3RhbXAiOjE1MjkzMTYzMzgxNjIsInByb2ZpbGVJZCI6ImNjMTAwMDgzYjI2NDRmZjM4MDhiNjQ5NTM1YjI0NWQ4IiwicHJvZmlsZU5hbWUiOiJpcm9uX211ZmZpbjEwIiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS81ZmE5YzYwODRkYzhiMTVmNGU2YjM5NGVmNjliMjI3OTA0YmM2ZjJhN2Q4MWUwZTk4OGNkNzVlYTZkZmQ3MWQ5In19fQ==
+      cached-skin-uuid-name: iron_muffin10
+      cached-skin-uuid: cc100083-b264-4ff3-808b-649535b245d8
+      player-skin-name: iron_muffin10
+      player-skin-signature: tPA6uegIm4gtAS/aioaN6rpHC/B5xzb6N16+XWQc80TqaQcHiAEila+btiqiP4LwoSH8wCMvjkR/hH0n0OLjbRe9rTlua1RunDh5RKhh3bs71okgpOeM23dhXSstGRBIosz74Q4OuHkToSzSTuPOArDgWDBHZa3dpySwTPVJ3aA8Ni04QP4rXTYKCVCcGXIk/C+Dk62Z+C4uniwQ9iTAOkFwFtj7AYcPQVQGngBDdmCx9DqjMi3hx6VNYUYOvovD/PP9B1rANvRDXc07n0GvSKdZDW5YkolBlFUpXL1NTpMjjeh2d/fOxycDfHaCdKy7FFyEaGPTmKWNdujuhxygfnoOMTH1RC/0///XSKM4NOJYYWTMn9UqkBcTVnN+7Hw01Z5kmTZiOvFJkWUvt6FiHtfrjl61Yz1gzUalv2E8CWjrj/eDCXIIRMj2HBF/GX9NtEWDVsuuKEPhp84BhpM64Anbwr9nGuCjzLW09egAeN+PngFxJyNmpLe4CfEAGm0aanjml957okQlwcttXiQEfCf/2IP20xGRIWEQ1h0A0pSQOTzLaOMQJz5o8KBnZzepLSJft5ubAHAq59oRVWPpKz8pkJlaIu2Ei9+vkuXIGeYXqXpyhjXFoshWykc5iPjxuqOyvl5cft8ZZIiOQTYYl6BgPlqgGwar6b4/HA6aKG0=
+    name: §a§lAyuda
+    uuid: 43330c35-8e07-4b58-96d3-f192996efb9d
+    traits:
+      spawned: true
+      type: PLAYER
+      inventory:
+        '0':
+          type: GRASS
+          amount: 1
+          durability: 0
+          mdata: 0
+        '36':
+          type: DIAMOND_BOOTS
+          amount: 1
+          durability: 0
+          mdata: 0
+        '37':
+          type: DIAMOND_LEGGINGS
+          amount: 1
+          durability: 0
+          mdata: 0
+        '38':
+          type: DIAMOND_CHESTPLATE
+          amount: 1
+          durability: 0
+          mdata: 0
+      location:
+        world: Lobby_the_end
+        x: '977.4415'
+        y: '63.0'
+        z: '306.3478'
+        yaw: '-45.463661193847656'
+        pitch: '0.0'
+      gravity:
+        enabled: false
+      lookclose:
+        enabled: true
+        range: '5.0'
+        realisticlooking: false
+      equipment:
+        hand:
+          type: GRASS
+          amount: 1
+          durability: 0
+          mdata: 0
+        chestplate:
+          type: DIAMOND_CHESTPLATE
+          amount: 1
+          durability: 0
+          mdata: 0
+        leggings:
+          type: DIAMOND_LEGGINGS
+          amount: 1
+          durability: 0
+          mdata: 0
+        boots:
+          type: DIAMOND_BOOTS
+          amount: 1
+          durability: 0
+          mdata: 0
+      owner:
+        owner: Luisomar0361
+        uuid: 33fad23c-db20-37ce-a208-acfc569c541c
+    traitnames: inventory,equipment,gravity,owner,mounttrait,lookclose,spawned,type,location
+    navigator:
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '13':
+    metadata:
+      player-skin-textures: eyJ0aW1lc3RhbXAiOjE1MjkzMTYzMzg1NzYsInByb2ZpbGVJZCI6ImUxZjEzOWY3ZmEzYjRiNjY4NTg0OTgzOTMxOWY4NzdmIiwicHJvZmlsZU5hbWUiOiJsb2l3aW9sIiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9hMGJmN2M1ZGJiMjY3N2VjNGEzMmI4Y2EwOWQxMzU1NTVlZGFmNGYzMDRmY2I2YzM5OGVmMzY4MzdkMmRhZTU4In19fQ==
+      cached-skin-uuid-name: loiwiol
+      cached-skin-uuid: e1f139f7-fa3b-4b66-8584-9839319f877f
+      player-skin-name: loiwiol
+      player-skin-signature: a1flxur1apb+pbY5MFR/WwbKSDkWFJQs9B/3cf8TUagS/4CRCMFva7fJIWAsXJM+kFj0zEbHa2Ae7XmoQVU8a9MGgdATnNxgFfSx5kTB5ITJJRinO4jHq+SrkL2SnaAkYRDSpNeXIbwo/CX2PAOsgCnN+lrn3f+7+FA1Mnj9vX5B6rMfoUp09U3tVlapxBg669NTquqv3FS29urMHPw6ophkORxH53Sc88E7UQynZS6RM/BSXgpKf5knl28k8ArjWLRNC7ffznz+8doJQFt6rR6Ecm5he+95GUucZcwQY10B8wscZKKA8mFLxqKu2n7vi16PPVMy/j4dOd8n+PNoNNR8Z1Zo+1HT9VS1PFMnXB64WFA8AjnS/aNnBGrg7qQ9kZ7JYubt+PvS5/KtUgz7+axeJG7INjdZX8DfuWbT2KJ/QnNDL314uXZ62I5Hmf6+v4TwkuEbFE/we8JHuXvfT1h0sfChWVv7PB3I7+1RNOvwJaUGrTXERU3YlPXxRKS9IUzAi130JBTon9FUFXvPbYRuyJ0DvVhCd37zQtsa7Yj2xdU4qNAd9NWHkyWBa7aVVWzlVoaXqIVAg+dCoi/ytGBjhFwwmztHy8qak6kntBfNQoFpVdgw3gIct1F4dyp99p20zrCTqJ4B8czf6JpBDaRT/Uq6rpWSaGu7VU94hnw=
+    name: §6§lKits
+    uuid: 7b2be840-0fcd-4c0b-932f-044dafabc821
+    traits:
+      spawned: true
+      type: PLAYER
+      inventory:
+        '0':
+          type: DIAMOND_SWORD
+          amount: 1
+          durability: 0
+          mdata: 0
+          meta:
+            unbreakable: false
+            repaircost: 0
+          enchantments:
+            DAMAGE_ALL: 5
+        '39':
+          type: DIAMOND_HELMET
+          amount: 1
+          durability: 0
+          mdata: 0
+          meta:
+            unbreakable: false
+            repaircost: 0
+          enchantments:
+            PROTECTION_ENVIRONMENTAL: 2
+      location:
+        world: Lobby_the_end
+        x: '994.504'
+        y: '63.0'
+        z: '282.5767'
+        yaw: '-63.97969055175781'
+        pitch: '0.0'
+      gravity:
+        enabled: false
+      lookclose:
+        enabled: true
+        range: '5.0'
+        realisticlooking: false
+      equipment:
+        hand:
+          type: DIAMOND_SWORD
+          amount: 1
+          durability: 0
+          mdata: 0
+          meta:
+            unbreakable: false
+            repaircost: 0
+          enchantments:
+            DAMAGE_ALL: 5
+        helmet:
+          type: DIAMOND_HELMET
+          amount: 1
+          durability: 0
+          mdata: 0
+          meta:
+            unbreakable: false
+            repaircost: 0
+          enchantments:
+            PROTECTION_ENVIRONMENTAL: 2
+      owner:
+        owner: Luisomar0361
+        uuid: 33fad23c-db20-37ce-a208-acfc569c541c
+    traitnames: equipment,inventory,gravity,owner,mounttrait,lookclose,spawned,type,location
+    navigator:
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '12':
+    metadata:
+      player-skin-textures: eyJ0aW1lc3RhbXAiOjE1MjkzMTYzMzg1NzYsInByb2ZpbGVJZCI6ImUxZjEzOWY3ZmEzYjRiNjY4NTg0OTgzOTMxOWY4NzdmIiwicHJvZmlsZU5hbWUiOiJsb2l3aW9sIiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9hMGJmN2M1ZGJiMjY3N2VjNGEzMmI4Y2EwOWQxMzU1NTVlZGFmNGYzMDRmY2I2YzM5OGVmMzY4MzdkMmRhZTU4In19fQ==
+      cached-skin-uuid-name: loiwiol
+      cached-skin-uuid: e1f139f7-fa3b-4b66-8584-9839319f877f
+      player-skin-name: loiwiol
+      player-skin-signature: a1flxur1apb+pbY5MFR/WwbKSDkWFJQs9B/3cf8TUagS/4CRCMFva7fJIWAsXJM+kFj0zEbHa2Ae7XmoQVU8a9MGgdATnNxgFfSx5kTB5ITJJRinO4jHq+SrkL2SnaAkYRDSpNeXIbwo/CX2PAOsgCnN+lrn3f+7+FA1Mnj9vX5B6rMfoUp09U3tVlapxBg669NTquqv3FS29urMHPw6ophkORxH53Sc88E7UQynZS6RM/BSXgpKf5knl28k8ArjWLRNC7ffznz+8doJQFt6rR6Ecm5he+95GUucZcwQY10B8wscZKKA8mFLxqKu2n7vi16PPVMy/j4dOd8n+PNoNNR8Z1Zo+1HT9VS1PFMnXB64WFA8AjnS/aNnBGrg7qQ9kZ7JYubt+PvS5/KtUgz7+axeJG7INjdZX8DfuWbT2KJ/QnNDL314uXZ62I5Hmf6+v4TwkuEbFE/we8JHuXvfT1h0sfChWVv7PB3I7+1RNOvwJaUGrTXERU3YlPXxRKS9IUzAi130JBTon9FUFXvPbYRuyJ0DvVhCd37zQtsa7Yj2xdU4qNAd9NWHkyWBa7aVVWzlVoaXqIVAg+dCoi/ytGBjhFwwmztHy8qak6kntBfNQoFpVdgw3gIct1F4dyp99p20zrCTqJ4B8czf6JpBDaRT/Uq6rpWSaGu7VU94hnw=
+    name: §6§lKits
+    uuid: c6226f83-5525-40cb-8fd7-23f5a3eda06c
+    traits:
+      spawned: true
+      type: PLAYER
+      inventory:
+        '0':
+          type: DIAMOND_SWORD
+          amount: 1
+          durability: 0
+          mdata: 0
+          meta:
+            unbreakable: false
+            repaircost: 0
+          enchantments:
+            DAMAGE_ALL: 5
+        '39':
+          type: DIAMOND_HELMET
+          amount: 1
+          durability: 0
+          mdata: 0
+          meta:
+            unbreakable: false
+            repaircost: 0
+          enchantments:
+            PROTECTION_ENVIRONMENTAL: 2
+      location:
+        world: Lobby
+        x: '110.4804'
+        y: '132.0'
+        z: '126.4051'
+        yaw: '-115.9315414428711'
+        pitch: '0.0'
+      gravity:
+        enabled: false
+      lookclose:
+        enabled: true
+        range: '5.0'
+        realisticlooking: false
+      equipment:
+        hand:
+          type: DIAMOND_SWORD
+          amount: 1
+          durability: 0
+          mdata: 0
+          meta:
+            unbreakable: false
+            repaircost: 0
+          enchantments:
+            DAMAGE_ALL: 5
+        helmet:
+          type: DIAMOND_HELMET
+          amount: 1
+          durability: 0
+          mdata: 0
+          meta:
+            unbreakable: false
+            repaircost: 0
+          enchantments:
+            PROTECTION_ENVIRONMENTAL: 2
+      owner:
+        owner: Luisomar0361
+        uuid: 33fad23c-db20-37ce-a208-acfc569c541c
+    traitnames: inventory,equipment,owner,mounttrait,lookclose,spawned,type,location
+    navigator:
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '11':
+    metadata:
+      player-skin-textures: eyJ0aW1lc3RhbXAiOjE1MjkzMTYzMzg1NzYsInByb2ZpbGVJZCI6ImUxZjEzOWY3ZmEzYjRiNjY4NTg0OTgzOTMxOWY4NzdmIiwicHJvZmlsZU5hbWUiOiJsb2l3aW9sIiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9hMGJmN2M1ZGJiMjY3N2VjNGEzMmI4Y2EwOWQxMzU1NTVlZGFmNGYzMDRmY2I2YzM5OGVmMzY4MzdkMmRhZTU4In19fQ==
+      cached-skin-uuid-name: loiwiol
+      cached-skin-uuid: e1f139f7-fa3b-4b66-8584-9839319f877f
+      player-skin-name: loiwiol
+      player-skin-signature: a1flxur1apb+pbY5MFR/WwbKSDkWFJQs9B/3cf8TUagS/4CRCMFva7fJIWAsXJM+kFj0zEbHa2Ae7XmoQVU8a9MGgdATnNxgFfSx5kTB5ITJJRinO4jHq+SrkL2SnaAkYRDSpNeXIbwo/CX2PAOsgCnN+lrn3f+7+FA1Mnj9vX5B6rMfoUp09U3tVlapxBg669NTquqv3FS29urMHPw6ophkORxH53Sc88E7UQynZS6RM/BSXgpKf5knl28k8ArjWLRNC7ffznz+8doJQFt6rR6Ecm5he+95GUucZcwQY10B8wscZKKA8mFLxqKu2n7vi16PPVMy/j4dOd8n+PNoNNR8Z1Zo+1HT9VS1PFMnXB64WFA8AjnS/aNnBGrg7qQ9kZ7JYubt+PvS5/KtUgz7+axeJG7INjdZX8DfuWbT2KJ/QnNDL314uXZ62I5Hmf6+v4TwkuEbFE/we8JHuXvfT1h0sfChWVv7PB3I7+1RNOvwJaUGrTXERU3YlPXxRKS9IUzAi130JBTon9FUFXvPbYRuyJ0DvVhCd37zQtsa7Yj2xdU4qNAd9NWHkyWBa7aVVWzlVoaXqIVAg+dCoi/ytGBjhFwwmztHy8qak6kntBfNQoFpVdgw3gIct1F4dyp99p20zrCTqJ4B8czf6JpBDaRT/Uq6rpWSaGu7VU94hnw=
+    name: §6§lKits
+    uuid: 04228b83-cfea-490a-bfe4-35a40f638539
+    traits:
+      spawned: true
+      type: PLAYER
+      inventory:
+        '0':
+          type: DIAMOND_SWORD
+          amount: 1
+          durability: 0
+          mdata: 0
+          meta:
+            unbreakable: false
+            repaircost: 0
+          enchantments:
+            DAMAGE_ALL: 5
+        '39':
+          type: DIAMOND_HELMET
+          amount: 1
+          durability: 0
+          mdata: 0
+          meta:
+            unbreakable: false
+            repaircost: 0
+          enchantments:
+            PROTECTION_ENVIRONMENTAL: 2
+      location:
+        world: Lobby
+        x: '124.629'
+        y: '137.0'
+        z: '6.5022'
+        yaw: '46.495758056640625'
+        pitch: '0.0'
+      gravity:
+        enabled: false
+      lookclose:
+        enabled: true
+        range: '5.0'
+        realisticlooking: false
+      equipment:
+        hand:
+          type: DIAMOND_SWORD
+          amount: 1
+          durability: 0
+          mdata: 0
+          meta:
+            unbreakable: false
+            repaircost: 0
+          enchantments:
+            DAMAGE_ALL: 5
+        helmet:
+          type: DIAMOND_HELMET
+          amount: 1
+          durability: 0
+          mdata: 0
+          meta:
+            unbreakable: false
+            repaircost: 0
+          enchantments:
+            PROTECTION_ENVIRONMENTAL: 2
+      owner:
+        owner: Luisomar0361
+        uuid: 33fad23c-db20-37ce-a208-acfc569c541c
+    traitnames: inventory,equipment,owner,mounttrait,lookclose,spawned,type,location
+    navigator:
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '18':
+    metadata:
+      player-skin-textures: eyJ0aW1lc3RhbXAiOjE1MjkzMTYzMzc2NDQsInByb2ZpbGVJZCI6IjgzZDQzNWI1MDlhNzQwMTE4ZThiMGQ1N2NjZTZhNGZhIiwicHJvZmlsZU5hbWUiOiJUaGVIb21lU2xpY2UiLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2JjZTI5MjllOGI4ODZmNmNiNTNlZDg1NmM3ZmNkYTVlNGM0NmUyNjFlMDdmMjhhZThiNWViYTA0NDYyMTM3MWUifX19
+      cached-skin-uuid-name: thehomeslice
+      cached-skin-uuid: 83d435b5-09a7-4011-8e8b-0d57cce6a4fa
+      player-skin-name: thehomeslice
+      player-skin-signature: qrXxMxA8zkSpILjR5Rc2S/H8Mq5KgPNODvBxzQuWOkraGUstlA76Z7t6neqeb8amK3NwQHPYmMFTx4iRvowy+/IV4SRORUH5GnL8qQ3b5IOUHrsctrAW9t5bcsFcIMhW+jmrJQKKWUBDbg+ARWr5jqsn8AtBB6ZA9mRyH0S7UN10+Zl9qN6maRICY3QQ61IU39TvkAeyr3GmNTABxXh+nmL9yJGcXACn1UWAdSBet/Vz1qNn/L9qcEw8RvM0KTY99xMcJO8WUCGfzDgv5724Vl+Fs6P04/bv4iz3KdLlJMIcXidN/JdSJkLg4WIvcDWC6j1porjUV0URNKTjaHSs7OSxMj3gDn15XwHNv8YXwZKKuAbb+oMH2V8j26BqxqYv7LNNg1+GrvPD0+53e3e5uE7SZt77ZBq83llONA4kYMVTjl7tg/fnQ44zYQSQrwhFWBTmBhhncd4cIMOumBcmZoui0X/VDGMsoDunR2wvn13KYJRY8MiNDBRXg7Xfy+npo+ZjmWduEfJ7fUYPRUoIviwj0A0+8MO8X65qxSQH6r6GWCyrs5AC0cjWwIzbQ97uKnfIxZlf62/Av/h8I0JW/d4tPr92XRuMLDLU5RQVRSbhj3JBcubkHZAUh2WelI3ijjy7G5LU/VUchoH0pE6MFHfJZkOWpx5hpG2JY57CZC4=
+    name: §d§lMascotas
+    uuid: 4e12cf9d-22d3-45a5-bfb9-5f911ccfb7de
+    traits:
+      spawned: true
+      gravity:
+        enabled: false
+      location:
+        world: Lobby_the_end
+        x: '977.6861'
+        y: '63.0'
+        z: '310.3894'
+        yaw: '-137.78175354003906'
+        pitch: '0.0'
+      lookclose:
+        enabled: true
+        range: '5.0'
+        realisticlooking: false
+      type: PLAYER
+      owner:
+        owner: Luisomar0361
+        uuid: 33fad23c-db20-37ce-a208-acfc569c541c
+    traitnames: inventory,equipment,gravity,owner,mounttrait,lookclose,spawned,type,location
+    navigator:
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '17':
+    metadata:
+      player-skin-textures: eyJ0aW1lc3RhbXAiOjE1MjkzMTYzMzc2NDQsInByb2ZpbGVJZCI6IjgzZDQzNWI1MDlhNzQwMTE4ZThiMGQ1N2NjZTZhNGZhIiwicHJvZmlsZU5hbWUiOiJUaGVIb21lU2xpY2UiLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2JjZTI5MjllOGI4ODZmNmNiNTNlZDg1NmM3ZmNkYTVlNGM0NmUyNjFlMDdmMjhhZThiNWViYTA0NDYyMTM3MWUifX19
+      cached-skin-uuid-name: thehomeslice
+      cached-skin-uuid: 83d435b5-09a7-4011-8e8b-0d57cce6a4fa
+      player-skin-name: thehomeslice
+      player-skin-signature: qrXxMxA8zkSpILjR5Rc2S/H8Mq5KgPNODvBxzQuWOkraGUstlA76Z7t6neqeb8amK3NwQHPYmMFTx4iRvowy+/IV4SRORUH5GnL8qQ3b5IOUHrsctrAW9t5bcsFcIMhW+jmrJQKKWUBDbg+ARWr5jqsn8AtBB6ZA9mRyH0S7UN10+Zl9qN6maRICY3QQ61IU39TvkAeyr3GmNTABxXh+nmL9yJGcXACn1UWAdSBet/Vz1qNn/L9qcEw8RvM0KTY99xMcJO8WUCGfzDgv5724Vl+Fs6P04/bv4iz3KdLlJMIcXidN/JdSJkLg4WIvcDWC6j1porjUV0URNKTjaHSs7OSxMj3gDn15XwHNv8YXwZKKuAbb+oMH2V8j26BqxqYv7LNNg1+GrvPD0+53e3e5uE7SZt77ZBq83llONA4kYMVTjl7tg/fnQ44zYQSQrwhFWBTmBhhncd4cIMOumBcmZoui0X/VDGMsoDunR2wvn13KYJRY8MiNDBRXg7Xfy+npo+ZjmWduEfJ7fUYPRUoIviwj0A0+8MO8X65qxSQH6r6GWCyrs5AC0cjWwIzbQ97uKnfIxZlf62/Av/h8I0JW/d4tPr92XRuMLDLU5RQVRSbhj3JBcubkHZAUh2WelI3ijjy7G5LU/VUchoH0pE6MFHfJZkOWpx5hpG2JY57CZC4=
+    name: §d§lMascotas
+    uuid: 11392bce-aa88-460d-a707-ec61b3b133e3
+    traits:
+      spawned: true
+      gravity:
+        enabled: false
+      location:
+        world: Lobby
+        x: '126.5147'
+        y: '132.0'
+        z: '126.5661'
+        yaw: '114.72219848632812'
+        pitch: '0.0'
+      lookclose:
+        enabled: true
+        range: '5.0'
+        realisticlooking: false
+      type: PLAYER
+      owner:
+        owner: Luisomar0361
+        uuid: 33fad23c-db20-37ce-a208-acfc569c541c
+    traitnames: equipment,inventory,owner,mounttrait,lookclose,spawned,type,location
+    navigator:
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '16':
+    metadata:
+      player-skin-textures: eyJ0aW1lc3RhbXAiOjE1MjkzMTYzMzc2NDQsInByb2ZpbGVJZCI6IjgzZDQzNWI1MDlhNzQwMTE4ZThiMGQ1N2NjZTZhNGZhIiwicHJvZmlsZU5hbWUiOiJUaGVIb21lU2xpY2UiLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2JjZTI5MjllOGI4ODZmNmNiNTNlZDg1NmM3ZmNkYTVlNGM0NmUyNjFlMDdmMjhhZThiNWViYTA0NDYyMTM3MWUifX19
+      cached-skin-uuid-name: thehomeslice
+      cached-skin-uuid: 83d435b5-09a7-4011-8e8b-0d57cce6a4fa
+      player-skin-name: thehomeslice
+      player-skin-signature: qrXxMxA8zkSpILjR5Rc2S/H8Mq5KgPNODvBxzQuWOkraGUstlA76Z7t6neqeb8amK3NwQHPYmMFTx4iRvowy+/IV4SRORUH5GnL8qQ3b5IOUHrsctrAW9t5bcsFcIMhW+jmrJQKKWUBDbg+ARWr5jqsn8AtBB6ZA9mRyH0S7UN10+Zl9qN6maRICY3QQ61IU39TvkAeyr3GmNTABxXh+nmL9yJGcXACn1UWAdSBet/Vz1qNn/L9qcEw8RvM0KTY99xMcJO8WUCGfzDgv5724Vl+Fs6P04/bv4iz3KdLlJMIcXidN/JdSJkLg4WIvcDWC6j1porjUV0URNKTjaHSs7OSxMj3gDn15XwHNv8YXwZKKuAbb+oMH2V8j26BqxqYv7LNNg1+GrvPD0+53e3e5uE7SZt77ZBq83llONA4kYMVTjl7tg/fnQ44zYQSQrwhFWBTmBhhncd4cIMOumBcmZoui0X/VDGMsoDunR2wvn13KYJRY8MiNDBRXg7Xfy+npo+ZjmWduEfJ7fUYPRUoIviwj0A0+8MO8X65qxSQH6r6GWCyrs5AC0cjWwIzbQ97uKnfIxZlf62/Av/h8I0JW/d4tPr92XRuMLDLU5RQVRSbhj3JBcubkHZAUh2WelI3ijjy7G5LU/VUchoH0pE6MFHfJZkOWpx5hpG2JY57CZC4=
+    name: §d§lMascotas
+    uuid: 14f795fa-4680-4d84-aee2-3d4d8bb62f1c
+    traits:
+      spawned: true
+      gravity:
+        enabled: false
+      location:
+        world: Lobby
+        x: '120.5494'
+        y: '137.0'
+        z: '4.7229'
+        yaw: '14.276466369628906'
+        pitch: '0.0'
+      lookclose:
+        enabled: true
+        range: '5.0'
+        realisticlooking: false
+      type: PLAYER
+      owner:
+        owner: Luisomar0361
+        uuid: 33fad23c-db20-37ce-a208-acfc569c541c
+    traitnames: equipment,inventory,owner,mounttrait,lookclose,spawned,type,location
+    navigator:
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '22':
+    name: §e§l/island go
+    uuid: 32436978-151a-40d7-af85-39e25753186d
+    traits:
+      lookclose:
+        enabled: true
+        range: '5.0'
+        realisticlooking: false
+      location:
+        world: Lobby
+        x: '176.6845'
+        y: '126.0'
+        z: '83.4445'
+        yaw: '-158.3549346923828'
+        pitch: '0.0'
+      spawned: true
+      type: SLIME
+      slimesize:
+        size: 1
+      owner:
+        owner: Luisomar0361
+        uuid: 33fad23c-db20-37ce-a208-acfc569c541c
+    traitnames: owner,mounttrait,lookclose,spawned,slimesize,type,location
+    navigator:
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '21':
+    name: §e§l/island biome
+    uuid: 1788ad3b-0c7b-48ad-ad6c-17f61ca20636
+    traits:
+      lookclose:
+        enabled: true
+        range: '5.0'
+        realisticlooking: false
+      location:
+        world: Lobby
+        x: '184.2512'
+        y: '126.0'
+        z: '83.6089'
+        yaw: '135.5029296875'
+        pitch: '0.0'
+      spawned: true
+      type: SLIME
+      slimesize:
+        size: 1
+      owner:
+        owner: Luisomar0361
+        uuid: 33fad23c-db20-37ce-a208-acfc569c541c
+    traitnames: owner,mounttrait,lookclose,spawned,slimesize,type,location
+    navigator:
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '25':
+    name: §e§l/island invite
+    uuid: eb4fa565-f8fa-46b2-8972-fb55fac9c341
+    traits:
+      type: SLIME
+      spawned: true
+      slimesize:
+        size: 1
+      lookclose:
+        enabled: true
+        range: '5.0'
+        realisticlooking: false
+      location:
+        world: Lobby
+        x: '183.2366'
+        y: '126.0'
+        z: '88.5417'
+        yaw: '143.27981567382812'
+        pitch: '0.0'
+      owner:
+        owner: Luisomar0361
+        uuid: 33fad23c-db20-37ce-a208-acfc569c541c
+    traitnames: owner,mounttrait,lookclose,spawned,slimesize,type,location
+    navigator:
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '24':
+    name: §e§l/challenges
+    uuid: 743b84fc-3409-48be-9ce1-2be90c90bc77
+    traits:
+      type: SLIME
+      spawned: true
+      slimesize:
+        size: 1
+      lookclose:
+        enabled: true
+        range: '5.0'
+        realisticlooking: false
+      location:
+        world: Lobby
+        x: '177.6708'
+        y: '126.0'
+        z: '88.4268'
+        yaw: '-148.0945587158203'
+        pitch: '0.0'
+      owner:
+        owner: Luisomar0361
+        uuid: 33fad23c-db20-37ce-a208-acfc569c541c
+    traitnames: owner,mounttrait,lookclose,spawned,slimesize,type,location
+    navigator:
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '26':
+    metadata:
+      player-skin-textures: eyJ0aW1lc3RhbXAiOjE1MjkzMTYzMzgwMTksInByb2ZpbGVJZCI6IjMzYWIwZWM5MWY4ZTRkZTc4NjBiZmM0MjVkODg5OWY0IiwicHJvZmlsZU5hbWUiOiJHcmFjZWZ1bE5hcndoYWwiLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2UxOGI3OGViNTUxNjlkNWUxMGRmNjJmOTk1NmM0ZDZlYTRhYWVhYTMzZDQwNmQxMWY0NzMwZmJjMjViZDRmNGUifX19
+      cached-skin-uuid-name: gracefulnarwhal
+      cached-skin-uuid: 33ab0ec9-1f8e-4de7-860b-fc425d8899f4
+      player-skin-name: gracefulnarwhal
+      player-skin-signature: tAzlwDntLUbx5GyLGJoC0xaem9GtFrLiQxfaaPDX5JHqYGDZtiYR0YFdGYbKoY6cPRqlCLAahDUx9FsAig0RskDArT6uv1M6vJHYVtO2NKCLo2gHcAoERgykceV2ctGVsesABlg61SaZd2a9ykush7YbfUSok8uXEuT/2dp2InWdNuu9F28G0lZWi03BSGCjgOuCOro8rYe4NewoD7XlrvJ2l8JUTUSA/9per3xkOlO1pVj457QQlsEPL/VIBDgAbHLvxIJzk8F7noUaH+nK5R0KhZ+S0HwqAPSHZWjUHSnag10EZ/dvR4ZGikRHvYXG+2G2JSMc1jL9adXg92iwShjI/S14UbZMqYAkdtr8uvW10jmOonIWR7BiXJmaGB3arEYMMOANAD7WdllPCcWLSbByCvGww9Jo0bejPQeZeUsWV58GusMDcjTtp8qGpca1qT8yjFTZWHyHKO0HO1letiACz8/dc3+ew3WYjpE27xAxjnnwBgCW/egvvKgBjYcyxANpNkpfOqE2RieUeZtGvbU+2wlzlN9VF71L2Su/ObP4wBjMPag1NPksdXGowHQRkoydidr8r7v7fDmCXSIAGX7q01ffPRE4JdIgxje+4iYUQZ/2AbXyFKE0JmF82d7y8DvaLerizBG+bEfIZQnX/0dNKTRopj/U9Wdz/M+bfms=
+    name: §a§l/island
+    uuid: 652a61d3-6e02-4a4e-ba4a-d3e5615594bc
+    traits:
+      gravity:
+        enabled: false
+      location:
+        world: Lobby
+        x: '180.4404'
+        y: '126.0'
+        z: '93.183'
+        yaw: '170.15841674804688'
+        pitch: '0.0'
+      lookclose:
+        enabled: true
+        range: '5.0'
+        realisticlooking: false
+      type: PLAYER
+      spawned: true
+      owner:
+        owner: Luisomar0361
+        uuid: 33fad23c-db20-37ce-a208-acfc569c541c
+    traitnames: inventory,equipment,owner,mounttrait,lookclose,spawned,type,location
+    navigator:
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '29':
+    name: §d§lEnd
+    uuid: ce33c5eb-f515-494c-948e-04fdbd690929
+    traits:
+      type: ENDERMAN
+      lookclose:
+        enabled: true
+        range: '5.0'
+        realisticlooking: false
+      spawned: true
+      location:
+        world: islas
+        x: '185.8317'
+        y: '124.0'
+        z: '-226.9196'
+        yaw: '222.63143920898438'
+        pitch: '0.0'
+      owner:
+        owner: Luisomar0361
+        uuid: 33fad23c-db20-37ce-a208-acfc569c541c
+    traitnames: owner,mounttrait,lookclose,spawned,type,location
+    navigator:
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '28':
+    metadata:
+      player-skin-textures: eyJ0aW1lc3RhbXAiOjE1MjkzMTYzMzY3NjQsInByb2ZpbGVJZCI6ImEyNGI2NGM2MzM2NTQ2YWU5ZTRjOTQ1M2IzM2NiMmY5IiwicHJvZmlsZU5hbWUiOiJtZXRhbGhlZGQiLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzYxYTNlMDk3MWE3ODgxOGUwNWI1NGNhMDcwZjlhN2VkOGRmYzBlZjcyNjkwNzhkYTBhZmY0NTc1NDk5ODg3YjEifX19
+      cached-skin-uuid-name: metalhedd
+      cached-skin-uuid: a24b64c6-3365-46ae-9e4c-9453b33cb2f9
+      player-skin-name: metalhedd
+      player-skin-signature: xTvqLAwS759Jjx5IKSM/Ur55agKUiZX4F2btAohmFiHROa1QXtKdGhGXqu+BrWI84vYFQzIMgjGo0JreWmwMlfsq83DFwh1GEXvgz73b7nVePP00IHJUjeQFz8AcCFa6HAnbKc9PBPiGThRiZlYEbzldIs3J31scAPQPD3QHff4f64f6tqdHnbtxGksmYITu6liL0aqHRsiqQkupQTA1ZKdjKi1DnEsYIe2PPQR+nbXmOYRKhpKHFysy/lVzOYETw/W8QB0u3obz/K3iZ0x0XOU1ZsVF4PwlTGVbLpRSWBRiwMyUgpYP/Qacb6V6ZzB3lfLrwXOPWvNEWmhGRZGavfZt7GFUsYthcmRFDalVBQQSrLAYJ3qC3TGGlks3/sMlbyq/VsnOz5TVc3nWhjrX06BZKDdFWUYwtlAKy8348T3i+DkAmX0iNZPHF40vVpYxe4IkUjO3wC2ON+Win8lYW1/ZkE+ZWBxRQC770D9QZ5Smn90l3YZKUCD3l1sf5Z0sKa8jaOUWi3uYyYxP0fkbTHkaciLcZ2GFh3Lo9hgxqi2S3aPEpuZkwVD/SH9EcYm92pN6r6L0Q0ID6RLUb6se0ezkMX5OQfSWXGMkzsddb3CXfRr+vuOg3/OB6Bb4v68f9ohnVZGHb1tJpR9jfF0mKmVzn548weiGn6PfAc7uOLU=
+    name: §e§lTrabajos
+    uuid: fdad118c-ddfe-4f82-9be5-e90cc9b95c16
+    traits:
+      equipment:
+        hand:
+          type: DIAMOND_PICKAXE
+          amount: 1
+          durability: 0
+          mdata: 0
+      type: PLAYER
+      lookclose:
+        enabled: true
+        range: '5.0'
+        realisticlooking: false
+      inventory:
+        '0':
+          type: DIAMOND_PICKAXE
+          amount: 1
+          durability: 0
+          mdata: 0
+      gravity:
+        enabled: false
+      spawned: true
+      location:
+        world: Lobby
+        x: '116.614'
+        y: '137.0'
+        z: '4.6497'
+        yaw: '-24.260787963867188'
+        pitch: '0.0'
+      owner:
+        owner: Luisomar0361
+        uuid: 33fad23c-db20-37ce-a208-acfc569c541c
+    traitnames: equipment,inventory,owner,mounttrait,lookclose,spawned,type,location
+    navigator:
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '27':
+    name: §b§lWarps
+    uuid: 65494d29-0567-4abc-bbbf-d971dd9aca04
+    traits:
+      type: WOLF
+      age:
+        age: -1
+        locked: true
+      lookclose:
+        enabled: true
+        range: '5.0'
+        realisticlooking: false
+      spawned: true
+      location:
+        world: Lobby_the_end
+        x: '977.7345'
+        y: '63.0'
+        z: '302.5097'
+        yaw: '268.15875244140625'
+        pitch: '0.0'
+      owner:
+        owner: Luisomar0361
+        uuid: 33fad23c-db20-37ce-a208-acfc569c541c
+    traitnames: age,owner,mounttrait,lookclose,spawned,type,location
+    navigator:
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true
+  '32':
+    name: §c§lPvP
+    uuid: 41d8c50e-c6a3-4b4d-b15e-ec0742163c0a
+    traits:
+      type: SHEEP
+      location:
+        world: pvp
+        x: '4.5163'
+        y: '196.0'
+        z: '140.5732'
+        yaw: '2.586501121520996'
+        pitch: '-9.921937942504883'
+      lookclose:
+        enabled: true
+        range: '5.0'
+        realisticlooking: false
+      age:
+        age: 0
+        locked: true
+      spawned: true
+      owner:
+        owner: Luisomar0361
+        uuid: 33fad23c-db20-37ce-a208-acfc569c541c
+    traitnames: age,owner,mounttrait,lookclose,spawned,type,location
+    navigator:
+      speedmodifier: '1.0'
+      avoidwater: false
+      usedefaultstuckaction: true

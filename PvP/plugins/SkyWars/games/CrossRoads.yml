@@ -1,0 +1,24 @@
+name: CrossRoads
+min_players: 2
+max_players: 12
+spawnpoints:
+- CrossRoads,9065.5,33.0,30.5,0,80.19846
+- CrossRoads,9048.5,33.0,13.5,0,60.564774
+- CrossRoads,9021.5,33.0,-13.5,0,41.929375
+- CrossRoads,9004.5,33.0,-30.5,0,-1.331279
+- CrossRoads,8987.5,33.0,-13.5,0,-22.29604
+- CrossRoads,8960.5,33.0,13.5,0,-57.90291
+- CrossRoads,8943.5,33.0,30.5,0,-91.51306
+- CrossRoads,8960.5,33.0,47.5,0,-111.81232
+- CrossRoads,8987.5,33.0,74.5,0,-162.7268
+- CrossRoads,9004.5,33.0,91.5,0,-183.02614
+- CrossRoads,9021.5,33.0,74.5,0,-197.66823
+- CrossRoads,9048.5,33.0,47.5,0,-244.61674
+spectator_spawn: CrossRoads,9004.5,50.08506880603956,29.5,0,-3.4170837
+countdown:
+  starting: 90
+  starting_message: 90,60,30,10,9,8,7,6,5,4,3,2,1
+  starting_full: 10
+  end: 10
+options:
+  abilities: true

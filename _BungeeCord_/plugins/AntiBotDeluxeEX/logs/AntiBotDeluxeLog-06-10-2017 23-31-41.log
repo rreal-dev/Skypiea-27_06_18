@@ -1,0 +1,25 @@
+[23:31:43] - [AntiBotDeluxeEX] > Licensing to IPv4-Address 187.225.75.132
+[23:31:46] - [AntiBotDeluxeEX] > You do not have connection to the internet, starting in safe mode!
+[23:31:46] - [AntiBotDeluxeEX] > Webpanel server started...
+[23:31:46] - [AntiBotDeluxeEX] > java.io.FileNotFoundException: https://pastebin.com/XdPRtuPB18722575132version812license1731674185uid183709usernameaddada
+	at sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1872)
+	at sun.net.www.protocol.http.HttpURLConnection.access$200(HttpURLConnection.java:91)
+	at sun.net.www.protocol.http.HttpURLConnection$9.run(HttpURLConnection.java:1466)
+	at sun.net.www.protocol.http.HttpURLConnection$9.run(HttpURLConnection.java:1464)
+	at java.security.AccessController.doPrivileged(Native Method)
+	at java.security.AccessController.doPrivilegedWithCombiner(AccessController.java:782)
+	at sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1463)
+	at sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:254)
+	at a.b.c.d.e.f.g.h.i.j.k.l.m.n.o.p.q.r.s.t.u.v.w.x.y.z.1.2.3.4.5.6.7.8.9.0.w.z.e.f.z.u.h.f.e.s.d.g.u.z.g.d.f.v.g.j.z.z.d.a.b.c.d.e.f.g.h.i.j.k.l.m.n.o.p.q.r.s.t.u.v.w.x.y.z.1.2.3.4.5.6.7.8.9.0.w.z.e.f.z.u.h.f.e.s.d.g.u.z.g.d.f.v.g.j.z.z.d.a.b.c.d.e.f.g.h.i.j.k.l.m.n.o.p.q.r.s.t.u.v.w.x.y.z.1.2.3.4.5.6.7.8.9.0.w.z.e.f.z.u.h.f.e.s.d.g.u.z.g.d.f.v.g.j.z.z.d..IIllIIlIIllIIlIIllIIllIIIllIlllIIlIllIIlIllIIIlIIlIIllIllIIIllIIlIIlllIIIlllIIIlIllIIlIIlIlIllIlIIlIIllIlIIIllIIlIIlIlllIIlIIlllIIIlllIlllIlllIIlIlIIlIIlllIIIllIIllIlIIllIIllIIIllIIlIlIIIlIIIllIlIlIIlIlIIIlIIllIIlllIlIlIIIllIIlIllIIlIIlIIllIllIlllIIIlIIIlIIllIIlllIllIllIIllIlIl.IIllIIlIllIIlIlllIIllIIIllIIIllIlIIlIIIllIIlllIIllIllIlIIlllIIlllIlIlIIlllIIlllIIIllIIllIIlIIIllIIIlllIIIllIllIIIlllIIllIllIlllIIIllIIIllIIlIlIIllIIlIIIlllIIllIIllIllIlllIIIlIIlIIIlIIllIlIIllIlllIlIIIllIIIlIIIllIIIlIlIllIIllIlIllIIllIIIlIIIllIIIlIlIllIIllIlIll(LicenseRepository.java)
+	at de.deluxedevs.antibotdeluxeex.bungee.AntiBotDeluxeEX.onEnable(AntiBotDeluxeEX.java)
+	at net.md_5.bungee.api.plugin.PluginManager.enablePlugins(PluginManager.java:227)
+	at net.md_5.bungee.BungeeCord.start(BungeeCord.java:273)
+	at net.md_5.bungee.BungeeCordLauncher.main(BungeeCordLauncher.java:55)
+	at net.md_5.bungee.Bootstrap.main(Bootstrap.java:15)
+
+[23:31:46] - [AntiBotDeluxeEX] > Couldn't find GeoLite2-City.mmdb, starting download-operation
+[23:31:46] - [AntiBotDeluxeEX] > Loaded Countries [Germany, Bulgaria, Austria, Switzerland, Czech Republic]
+[23:31:47] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=31&bots=0&players=0&ram=5&maxram=494&cpu=74.4&hour=11&uuid=183709&
+[23:32:46] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=32&bots=0&players=0&ram=7&maxram=494&cpu=40.9&hour=11&uuid=183709&
+[23:32:56] - [AntiBotDeluxeEX] > [Ping] Ping from [187.225.75.132] has been catched!
+[23:33:46] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=33&bots=0&players=0&ram=8&maxram=494&cpu=42.1&hour=11&uuid=183709&

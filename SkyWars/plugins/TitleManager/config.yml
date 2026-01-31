@@ -1,0 +1,33 @@
+usingConfig: true
+config-version: 3
+using-bungeecord: true
+legacy-client-support: false
+updater:
+  check-automatically: false
+tabmenu:
+  enabled: true
+  header: '&6Bienvenido a &4&k||&9&lCubeCraft.Games&4&k||'
+  footer: '&6CubeGames.mcnetwork.me'
+welcome_message:
+  enabled: true
+  title: '&6Bienvenido &9{PLAYER}&7!'
+  subtitle: '&6a Cubecraft Games'
+  fadeIn: 20
+  stay: 40
+  fadeOut: 20
+  first-join:
+    title: '&7Gracias por entrar &a{PLAYER}'
+    subtitle: '&7Distruta el server!'
+actionbar-welcome:
+  enabled: true
+  message: '&6&lBienvenido!'
+  first-join:
+    message: '&2&&lGracias por entrar!'
+number-format:
+  enabled: true
+  format: '#,###.##'
+date-format:
+  format: EEE, dd MMM yyyy HH:mm:ss z
+disabled-variables:
+- my-disabled-variable
+- also-called-placeholders

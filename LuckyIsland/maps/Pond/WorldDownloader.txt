@@ -1,0 +1,4 @@
+#Estes opciones son de solo un mundo de un servidor con multiworld.
+#Sat Sep 02 19:22:48 CDT 2017
+WorldName=pond
+LastSaved=1504398168001

@@ -1,0 +1,702 @@
+17-05-22 21:28:33 [INFORMACIÓN] Logger started.
+17-05-22 21:28:33 [INFORMACIÓN] Logging system initialized.
+17-05-22 21:28:33 [INFORMACIÓN] Detected Minecraft version: 1.8.8
+17-05-22 21:28:41 [INFORMACIÓN] McAccess set to: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+17-05-22 21:28:41 [INFORMACIÓN] Added block-info for Minecraft 1.5 blocks.
+17-05-22 21:28:41 [INFORMACIÓN] Added block-info for Minecraft 1.6.1 blocks.
+17-05-22 21:28:41 [INFORMACIÓN] Added block-info for Minecraft 1.7.2 blocks.
+17-05-22 21:28:41 [INFORMACIÓN] Added block-info for Minecraft 1.8 blocks.
+17-05-22 21:28:41 [INFORMACIÓN] Inventory checks: FastConsume is available, disabled InstantEat.
+17-05-22 21:28:41 [ADVERTENCIA] NoCheatPlus supports ProtocolLib 3.6.4 on Minecraft 1.7.10 and earlier, ProtocolLib 3.6.4 or 3.6.5 on Minecraft 1.8, ProtocolLib 3.7 on Minecraft 1.9, ProtocolLib 4.0.0 or later on Minecraft 1.9 [EXPERIMENTAL].
+17-05-22 21:28:41 [INFORMACIÓN] Packet level access: ProtocolLib is not available.
+17-05-22 21:28:41 [INFORMACIÓN] Version 3.14.0-SNAPSHOT-sMD5NET-b959 is enabled.
+17-05-22 21:28:44 [INFORMACIÓN] Added hook: AllViolations(NCP) [1.0].
+17-05-22 21:28:44 [INFORMACIÓN] Post-enable running...
+17-05-22 21:28:44 [INFORMACIÓN] Post-enable finished.
+17-05-22 21:28:45 [INFORMACIÓN] ---- Version information ----
+#### Server ####
+git-Spigot-21fe707-e1ebe52 ~MC: 1.8.8~
+  detected: 1.8.8
+#### NoCheatPlus ####
+Plugin: 3.14.0-SNAPSHOT-sMD5NET-b959
+MCAccess: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+Features:
+  blocks: BlocksMC1_4 | BlocksMC1_5 | BlocksMC1_6_1 | BlocksMC1_7_2 | BlocksMC1_8
+  defaults: pvpKnockBackVelocity
+Hooks: AllViolations~NCP~ 1.0
+#### Related Plugins ####
+ProtocolLib v4.2.0
+17-05-22 21:29:19 [INFORMACIÓN] Removed hook: AllViolations(NCP) [1.0].
+17-05-22 21:29:19 [DETALLADO] | canceldead 0 | illegalitem 0 | boatsanywhere 0 | throwenderpearl 0 | fakeinvulnerable 0 | eggonentity 0 | event.player.move.handled 0 | event.player.move.handled.pos 0 | event.player.move.handled.look 0 | event.player.move.handled.pos_look 0 |
+17-05-23 10:48:43 [INFORMACIÓN] Logger started.
+17-05-23 10:48:43 [INFORMACIÓN] Logging system initialized.
+17-05-23 10:48:43 [INFORMACIÓN] Detected Minecraft version: 1.8.8
+17-05-23 10:48:53 [INFORMACIÓN] McAccess set to: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+17-05-23 10:48:53 [INFORMACIÓN] Added block-info for Minecraft 1.5 blocks.
+17-05-23 10:48:53 [INFORMACIÓN] Added block-info for Minecraft 1.6.1 blocks.
+17-05-23 10:48:53 [INFORMACIÓN] Added block-info for Minecraft 1.7.2 blocks.
+17-05-23 10:48:53 [INFORMACIÓN] Added block-info for Minecraft 1.8 blocks.
+17-05-23 10:48:53 [INFORMACIÓN] Inventory checks: FastConsume is available, disabled InstantEat.
+17-05-23 10:48:53 [ADVERTENCIA] NoCheatPlus supports ProtocolLib 3.6.4 on Minecraft 1.7.10 and earlier, ProtocolLib 3.6.4 or 3.6.5 on Minecraft 1.8, ProtocolLib 3.7 on Minecraft 1.9, ProtocolLib 4.0.0 or later on Minecraft 1.9 [EXPERIMENTAL].
+17-05-23 10:48:53 [INFORMACIÓN] Packet level access: ProtocolLib is not available.
+17-05-23 10:48:53 [INFORMACIÓN] Version 3.14.0-SNAPSHOT-sMD5NET-b959 is enabled.
+17-05-23 10:48:56 [INFORMACIÓN] Added hook: AllViolations(NCP) [1.0].
+17-05-23 10:48:56 [INFORMACIÓN] Post-enable running...
+17-05-23 10:48:57 [INFORMACIÓN] Post-enable finished.
+17-05-23 10:48:57 [INFORMACIÓN] ---- Version information ----
+#### Server ####
+git-Spigot-21fe707-e1ebe52 ~MC: 1.8.8~
+  detected: 1.8.8
+#### NoCheatPlus ####
+Plugin: 3.14.0-SNAPSHOT-sMD5NET-b959
+MCAccess: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+Features:
+  blocks: BlocksMC1_4 | BlocksMC1_5 | BlocksMC1_6_1 | BlocksMC1_7_2 | BlocksMC1_8
+  checks: FastConsume | Gutenberg
+  defaults: pvpKnockBackVelocity
+Hooks: AllViolations~NCP~ 1.0
+#### Related Plugins ####
+ProtocolLib v4.2.0
+17-05-23 11:05:11 [INFORMACIÓN] Removed hook: AllViolations(NCP) [1.0].
+17-05-23 11:05:11 [DETALLADO] | canceldead 0 | illegalitem 0 | boatsanywhere 0 | throwenderpearl 0 | fakeinvulnerable 0 | eggonentity 0 | event.player.move.handled 9375 (9375/0) | event.player.move.handled.pos 3195 (3195/0) | event.player.move.handled.look 293 (293/0) | event.player.move.handled.pos_look 5884 (5884/0) |
+17-05-23 12:31:30 [INFORMACIÓN] Logger started.
+17-05-23 12:31:30 [INFORMACIÓN] Logging system initialized.
+17-05-23 12:31:30 [INFORMACIÓN] Detected Minecraft version: 1.8.8
+17-05-23 12:31:35 [INFORMACIÓN] McAccess set to: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+17-05-23 12:31:36 [INFORMACIÓN] Added block-info for Minecraft 1.5 blocks.
+17-05-23 12:31:36 [INFORMACIÓN] Added block-info for Minecraft 1.6.1 blocks.
+17-05-23 12:31:36 [INFORMACIÓN] Added block-info for Minecraft 1.7.2 blocks.
+17-05-23 12:31:36 [INFORMACIÓN] Added block-info for Minecraft 1.8 blocks.
+17-05-23 12:31:36 [INFORMACIÓN] Inventory checks: FastConsume is available, disabled InstantEat.
+17-05-23 12:31:36 [ADVERTENCIA] NoCheatPlus supports ProtocolLib 3.6.4 on Minecraft 1.7.10 and earlier, ProtocolLib 3.6.4 or 3.6.5 on Minecraft 1.8, ProtocolLib 3.7 on Minecraft 1.9, ProtocolLib 4.0.0 or later on Minecraft 1.9 [EXPERIMENTAL].
+17-05-23 12:31:36 [INFORMACIÓN] Packet level access: ProtocolLib is not available.
+17-05-23 12:31:36 [INFORMACIÓN] Version 3.14.0-SNAPSHOT-sMD5NET-b959 is enabled.
+17-05-23 12:31:39 [INFORMACIÓN] Added hook: AllViolations(NCP) [1.0].
+17-05-23 12:31:39 [INFORMACIÓN] Post-enable running...
+17-05-23 12:31:39 [INFORMACIÓN] Post-enable finished.
+17-05-23 12:31:39 [INFORMACIÓN] ---- Version information ----
+#### Server ####
+git-Spigot-21fe707-e1ebe52 ~MC: 1.8.8~
+  detected: 1.8.8
+#### NoCheatPlus ####
+Plugin: 3.14.0-SNAPSHOT-sMD5NET-b959
+MCAccess: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+Features:
+  blocks: BlocksMC1_4 | BlocksMC1_5 | BlocksMC1_6_1 | BlocksMC1_7_2 | BlocksMC1_8
+  checks: FastConsume | Gutenberg
+  defaults: pvpKnockBackVelocity
+Hooks: AllViolations~NCP~ 1.0
+#### Related Plugins ####
+ProtocolLib v4.2.0
+17-05-23 12:55:35 [INFORMACIÓN] Removed hook: AllViolations(NCP) [1.0].
+17-05-23 12:55:35 [DETALLADO] | canceldead 0 | illegalitem 0 | boatsanywhere 0 | throwenderpearl 0 | fakeinvulnerable 0 | eggonentity 0 | event.player.move.handled 8970 (8970/0) | event.player.move.handled.pos 3053 (3053/0) | event.player.move.handled.look 251 (251/0) | event.player.move.handled.pos_look 5663 (5663/0) |
+17-05-23 13:42:38 [INFORMACIÓN] Logger started.
+17-05-23 13:42:38 [INFORMACIÓN] Logging system initialized.
+17-05-23 13:42:38 [INFORMACIÓN] Detected Minecraft version: 1.8.8
+17-05-23 13:42:42 [INFORMACIÓN] McAccess set to: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+17-05-23 13:42:42 [INFORMACIÓN] Added block-info for Minecraft 1.5 blocks.
+17-05-23 13:42:42 [INFORMACIÓN] Added block-info for Minecraft 1.6.1 blocks.
+17-05-23 13:42:42 [INFORMACIÓN] Added block-info for Minecraft 1.7.2 blocks.
+17-05-23 13:42:42 [INFORMACIÓN] Added block-info for Minecraft 1.8 blocks.
+17-05-23 13:42:43 [INFORMACIÓN] Inventory checks: FastConsume is available, disabled InstantEat.
+17-05-23 13:42:43 [ADVERTENCIA] NoCheatPlus supports ProtocolLib 3.6.4 on Minecraft 1.7.10 and earlier, ProtocolLib 3.6.4 or 3.6.5 on Minecraft 1.8, ProtocolLib 3.7 on Minecraft 1.9, ProtocolLib 4.0.0 or later on Minecraft 1.9 [EXPERIMENTAL].
+17-05-23 13:42:43 [INFORMACIÓN] Packet level access: ProtocolLib is not available.
+17-05-23 13:42:43 [INFORMACIÓN] Version 3.14.0-SNAPSHOT-sMD5NET-b959 is enabled.
+17-05-23 13:42:46 [INFORMACIÓN] Post-enable running...
+17-05-23 13:42:46 [INFORMACIÓN] Post-enable finished.
+17-05-23 13:42:46 [INFORMACIÓN] Added hook: AllViolations(NCP) [1.0].
+17-05-23 13:42:46 [INFORMACIÓN] ---- Version information ----
+#### Server ####
+git-Spigot-21fe707-e1ebe52 ~MC: 1.8.8~
+  detected: 1.8.8
+#### NoCheatPlus ####
+Plugin: 3.14.0-SNAPSHOT-sMD5NET-b959
+MCAccess: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+Features:
+  blocks: BlocksMC1_4 | BlocksMC1_5 | BlocksMC1_6_1 | BlocksMC1_7_2 | BlocksMC1_8
+  checks: FastConsume | Gutenberg
+  defaults: pvpKnockBackVelocity
+Hooks: AllViolations~NCP~ 1.0
+#### Related Plugins ####
+ProtocolLib v4.2.0
+17-06-02 17:43:12 [INFORMACIÓN] Logger started.
+17-06-02 17:43:12 [INFORMACIÓN] Logging system initialized.
+17-06-02 17:43:12 [INFORMACIÓN] Detected Minecraft version: 1.8.8
+17-06-02 17:43:18 [INFORMACIÓN] McAccess set to: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+17-06-02 17:43:18 [INFORMACIÓN] Added block-info for Minecraft 1.5 blocks.
+17-06-02 17:43:18 [INFORMACIÓN] Added block-info for Minecraft 1.6.1 blocks.
+17-06-02 17:43:18 [INFORMACIÓN] Added block-info for Minecraft 1.7.2 blocks.
+17-06-02 17:43:18 [INFORMACIÓN] Added block-info for Minecraft 1.8 blocks.
+17-06-02 17:43:18 [INFORMACIÓN] Inventory checks: FastConsume is available, disabled InstantEat.
+17-06-02 17:43:18 [ADVERTENCIA] NoCheatPlus supports ProtocolLib 3.6.4 on Minecraft 1.7.10 and earlier, ProtocolLib 3.6.4 or 3.6.5 on Minecraft 1.8, ProtocolLib 3.7 on Minecraft 1.9, ProtocolLib 4.0.0 or later on Minecraft 1.9 [EXPERIMENTAL].
+17-06-02 17:43:18 [INFORMACIÓN] Packet level access: ProtocolLib is not available.
+17-06-02 17:43:18 [INFORMACIÓN] Version 3.14.0-SNAPSHOT-sMD5NET-b959 is enabled.
+17-06-02 17:43:22 [INFORMACIÓN] Post-enable running...
+17-06-02 17:43:22 [INFORMACIÓN] Post-enable finished.
+17-06-02 17:43:22 [INFORMACIÓN] Added hook: AllViolations(NCP) [1.0].
+17-06-02 17:43:22 [INFORMACIÓN] ---- Version information ----
+#### Server ####
+git-Spigot-21fe707-e1ebe52 ~MC: 1.8.8~
+  detected: 1.8.8
+#### NoCheatPlus ####
+Plugin: 3.14.0-SNAPSHOT-sMD5NET-b959
+MCAccess: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+Features:
+  blocks: BlocksMC1_4 | BlocksMC1_5 | BlocksMC1_6_1 | BlocksMC1_7_2 | BlocksMC1_8
+  checks: FastConsume | Gutenberg
+  defaults: pvpKnockBackVelocity
+Hooks: AllViolations~NCP~ 1.0
+#### Related Plugins ####
+ProtocolLib v4.2.0
+17-06-02 17:44:10 [INFORMACIÓN] Removed hook: AllViolations(NCP) [1.0].
+17-06-02 17:44:10 [DETALLADO] | canceldead 0 | illegalitem 0 | boatsanywhere 0 | throwenderpearl 0 | fakeinvulnerable 0 | eggonentity 0 | event.player.move.handled 0 | event.player.move.handled.pos 0 | event.player.move.handled.look 0 | event.player.move.handled.pos_look 0 |
+17-06-03 21:50:47 [INFORMACIÓN] Logger started.
+17-06-03 21:50:47 [INFORMACIÓN] Logging system initialized.
+17-06-03 21:50:47 [INFORMACIÓN] Detected Minecraft version: 1.8.8
+17-06-03 21:50:54 [INFORMACIÓN] McAccess set to: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+17-06-03 21:50:54 [INFORMACIÓN] Added block-info for Minecraft 1.5 blocks.
+17-06-03 21:50:54 [INFORMACIÓN] Added block-info for Minecraft 1.6.1 blocks.
+17-06-03 21:50:54 [INFORMACIÓN] Added block-info for Minecraft 1.7.2 blocks.
+17-06-03 21:50:54 [INFORMACIÓN] Added block-info for Minecraft 1.8 blocks.
+17-06-03 21:50:54 [INFORMACIÓN] Inventory checks: FastConsume is available, disabled InstantEat.
+17-06-03 21:50:54 [ADVERTENCIA] NoCheatPlus supports ProtocolLib 3.6.4 on Minecraft 1.7.10 and earlier, ProtocolLib 3.6.4 or 3.6.5 on Minecraft 1.8, ProtocolLib 3.7 on Minecraft 1.9, ProtocolLib 4.0.0 or later on Minecraft 1.9 [EXPERIMENTAL].
+17-06-03 21:50:54 [INFORMACIÓN] Packet level access: ProtocolLib is not available.
+17-06-03 21:50:54 [INFORMACIÓN] Version 3.14.0-SNAPSHOT-sMD5NET-b959 is enabled.
+17-06-03 21:51:18 [INFORMACIÓN] Post-enable running...
+17-06-03 21:51:18 [INFORMACIÓN] Post-enable finished.
+17-06-03 21:51:19 [INFORMACIÓN] Added hook: AllViolations(NCP) [1.0].
+17-06-03 21:51:19 [INFORMACIÓN] ---- Version information ----
+#### Server ####
+git-Spigot-21fe707-e1ebe52 ~MC: 1.8.8~
+  detected: 1.8.8
+#### NoCheatPlus ####
+Plugin: 3.14.0-SNAPSHOT-sMD5NET-b959
+MCAccess: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+Features:
+  blocks: BlocksMC1_4 | BlocksMC1_5 | BlocksMC1_6_1 | BlocksMC1_7_2 | BlocksMC1_8
+  checks: FastConsume | Gutenberg
+  defaults: pvpKnockBackVelocity
+Hooks: AllViolations~NCP~ 1.0
+#### Related Plugins ####
+ProtocolLib v4.2.0
+17-06-03 23:25:45 [INFORMACIÓN] Removed hook: AllViolations(NCP) [1.0].
+17-06-03 23:25:45 [DETALLADO] | canceldead 0 | illegalitem 0 | boatsanywhere 0 | throwenderpearl 0 | fakeinvulnerable 0 | eggonentity 0 | event.player.move.handled 6668 (6668/0) | event.player.move.handled.pos 4587 (4587/0) | event.player.move.handled.look 83 (83/0) | event.player.move.handled.pos_look 1998 (1998/0) |
+17-06-03 23:53:05 [INFORMACIÓN] Logger started.
+17-06-03 23:53:05 [INFORMACIÓN] Logging system initialized.
+17-06-03 23:53:05 [INFORMACIÓN] Detected Minecraft version: 1.8.8
+17-06-03 23:53:09 [INFORMACIÓN] McAccess set to: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+17-06-03 23:53:09 [INFORMACIÓN] Added block-info for Minecraft 1.5 blocks.
+17-06-03 23:53:09 [INFORMACIÓN] Added block-info for Minecraft 1.6.1 blocks.
+17-06-03 23:53:09 [INFORMACIÓN] Added block-info for Minecraft 1.7.2 blocks.
+17-06-03 23:53:09 [INFORMACIÓN] Added block-info for Minecraft 1.8 blocks.
+17-06-03 23:53:09 [INFORMACIÓN] Inventory checks: FastConsume is available, disabled InstantEat.
+17-06-03 23:53:09 [ADVERTENCIA] NoCheatPlus supports ProtocolLib 3.6.4 on Minecraft 1.7.10 and earlier, ProtocolLib 3.6.4 or 3.6.5 on Minecraft 1.8, ProtocolLib 3.7 on Minecraft 1.9, ProtocolLib 4.0.0 or later on Minecraft 1.9 [EXPERIMENTAL].
+17-06-03 23:53:09 [INFORMACIÓN] Packet level access: ProtocolLib is not available.
+17-06-03 23:53:09 [INFORMACIÓN] Version 3.14.0-SNAPSHOT-sMD5NET-b959 is enabled.
+17-06-03 23:53:21 [INFORMACIÓN] Post-enable running...
+17-06-03 23:53:21 [INFORMACIÓN] Post-enable finished.
+17-06-03 23:53:21 [INFORMACIÓN] Added hook: AllViolations(NCP) [1.0].
+17-06-03 23:53:21 [INFORMACIÓN] ---- Version information ----
+#### Server ####
+git-Spigot-21fe707-e1ebe52 ~MC: 1.8.8~
+  detected: 1.8.8
+#### NoCheatPlus ####
+Plugin: 3.14.0-SNAPSHOT-sMD5NET-b959
+MCAccess: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+Features:
+  blocks: BlocksMC1_4 | BlocksMC1_5 | BlocksMC1_6_1 | BlocksMC1_7_2 | BlocksMC1_8
+  checks: FastConsume | Gutenberg
+  defaults: pvpKnockBackVelocity
+Hooks: AllViolations~NCP~ 1.0
+#### Related Plugins ####
+ProtocolLib v4.2.0
+17-06-04 00:13:02 [INFORMACIÓN] Removed hook: AllViolations(NCP) [1.0].
+17-06-04 00:13:02 [DETALLADO] | canceldead 0 | illegalitem 0 | boatsanywhere 0 | throwenderpearl 0 | fakeinvulnerable 0 | eggonentity 0 | event.player.move.handled 7848 (7848/0) | event.player.move.handled.pos 4348 (4348/0) | event.player.move.handled.look 407 (407/0) | event.player.move.handled.pos_look 3087 (3087/0) |
+17-06-04 07:53:58 [INFORMACIÓN] Logger started.
+17-06-04 07:53:58 [INFORMACIÓN] Logging system initialized.
+17-06-04 07:53:58 [INFORMACIÓN] Detected Minecraft version: 1.8.8
+17-06-04 07:54:03 [INFORMACIÓN] McAccess set to: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+17-06-04 07:54:03 [INFORMACIÓN] Added block-info for Minecraft 1.5 blocks.
+17-06-04 07:54:03 [INFORMACIÓN] Added block-info for Minecraft 1.6.1 blocks.
+17-06-04 07:54:03 [INFORMACIÓN] Added block-info for Minecraft 1.7.2 blocks.
+17-06-04 07:54:03 [INFORMACIÓN] Added block-info for Minecraft 1.8 blocks.
+17-06-04 07:54:04 [INFORMACIÓN] Inventory checks: FastConsume is available, disabled InstantEat.
+17-06-04 07:54:04 [ADVERTENCIA] NoCheatPlus supports ProtocolLib 3.6.4 on Minecraft 1.7.10 and earlier, ProtocolLib 3.6.4 or 3.6.5 on Minecraft 1.8, ProtocolLib 3.7 on Minecraft 1.9, ProtocolLib 4.0.0 or later on Minecraft 1.9 [EXPERIMENTAL].
+17-06-04 07:54:04 [INFORMACIÓN] Packet level access: ProtocolLib is not available.
+17-06-04 07:54:04 [INFORMACIÓN] Version 3.14.0-SNAPSHOT-sMD5NET-b959 is enabled.
+17-06-04 07:54:07 [INFORMACIÓN] Post-enable running...
+17-06-04 07:54:07 [INFORMACIÓN] Post-enable finished.
+17-06-04 07:54:07 [INFORMACIÓN] Added hook: AllViolations(NCP) [1.0].
+17-06-04 07:54:07 [INFORMACIÓN] ---- Version information ----
+#### Server ####
+git-Spigot-21fe707-e1ebe52 ~MC: 1.8.8~
+  detected: 1.8.8
+#### NoCheatPlus ####
+Plugin: 3.14.0-SNAPSHOT-sMD5NET-b959
+MCAccess: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+Features:
+  blocks: BlocksMC1_4 | BlocksMC1_5 | BlocksMC1_6_1 | BlocksMC1_7_2 | BlocksMC1_8
+  checks: FastConsume | Gutenberg
+  defaults: pvpKnockBackVelocity
+Hooks: AllViolations~NCP~ 1.0
+#### Related Plugins ####
+ProtocolLib v4.2.0
+17-06-04 07:54:16 [INFORMACIÓN] Removed hook: AllViolations(NCP) [1.0].
+17-06-04 07:54:16 [DETALLADO] | canceldead 0 | illegalitem 0 | boatsanywhere 0 | throwenderpearl 0 | fakeinvulnerable 0 | eggonentity 0 | event.player.move.handled 0 | event.player.move.handled.pos 0 | event.player.move.handled.look 0 | event.player.move.handled.pos_look 0 |
+17-06-04 08:03:22 [INFORMACIÓN] Logger started.
+17-06-04 08:03:22 [INFORMACIÓN] Logging system initialized.
+17-06-04 08:03:22 [INFORMACIÓN] Detected Minecraft version: 1.8.8
+17-06-04 08:03:26 [INFORMACIÓN] McAccess set to: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+17-06-04 08:03:26 [INFORMACIÓN] Added block-info for Minecraft 1.5 blocks.
+17-06-04 08:03:26 [INFORMACIÓN] Added block-info for Minecraft 1.6.1 blocks.
+17-06-04 08:03:26 [INFORMACIÓN] Added block-info for Minecraft 1.7.2 blocks.
+17-06-04 08:03:26 [INFORMACIÓN] Added block-info for Minecraft 1.8 blocks.
+17-06-04 08:03:26 [INFORMACIÓN] Inventory checks: FastConsume is available, disabled InstantEat.
+17-06-04 08:03:26 [ADVERTENCIA] NoCheatPlus supports ProtocolLib 3.6.4 on Minecraft 1.7.10 and earlier, ProtocolLib 3.6.4 or 3.6.5 on Minecraft 1.8, ProtocolLib 3.7 on Minecraft 1.9, ProtocolLib 4.0.0 or later on Minecraft 1.9 [EXPERIMENTAL].
+17-06-04 08:03:26 [INFORMACIÓN] Packet level access: ProtocolLib is not available.
+17-06-04 08:03:26 [INFORMACIÓN] Version 3.14.0-SNAPSHOT-sMD5NET-b959 is enabled.
+17-06-04 08:03:29 [INFORMACIÓN] Post-enable running...
+17-06-04 08:03:29 [INFORMACIÓN] Post-enable finished.
+17-06-04 08:03:29 [INFORMACIÓN] Added hook: AllViolations(NCP) [1.0].
+17-06-04 08:03:29 [INFORMACIÓN] ---- Version information ----
+#### Server ####
+git-Spigot-21fe707-e1ebe52 ~MC: 1.8.8~
+  detected: 1.8.8
+#### NoCheatPlus ####
+Plugin: 3.14.0-SNAPSHOT-sMD5NET-b959
+MCAccess: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+Features:
+  blocks: BlocksMC1_4 | BlocksMC1_5 | BlocksMC1_6_1 | BlocksMC1_7_2 | BlocksMC1_8
+  checks: FastConsume | Gutenberg
+  defaults: pvpKnockBackVelocity
+Hooks: AllViolations~NCP~ 1.0
+#### Related Plugins ####
+ProtocolLib v4.2.0
+17-06-04 08:46:07 [INFORMACIÓN] Removed hook: AllViolations(NCP) [1.0].
+17-06-04 08:46:07 [DETALLADO] | canceldead 0 | illegalitem 0 | boatsanywhere 0 | throwenderpearl 0 | fakeinvulnerable 0 | eggonentity 0 | event.player.move.handled 15291 (15291/0) | event.player.move.handled.pos 6185 (6185/0) | event.player.move.handled.look 876 (876/0) | event.player.move.handled.pos_look 8186 (8186/0) |
+17-06-04 08:47:45 [INFORMACIÓN] Logger started.
+17-06-04 08:47:45 [INFORMACIÓN] Logging system initialized.
+17-06-04 08:47:45 [INFORMACIÓN] Detected Minecraft version: 1.8.8
+17-06-04 08:47:50 [INFORMACIÓN] McAccess set to: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+17-06-04 08:47:50 [INFORMACIÓN] Added block-info for Minecraft 1.5 blocks.
+17-06-04 08:47:50 [INFORMACIÓN] Added block-info for Minecraft 1.6.1 blocks.
+17-06-04 08:47:50 [INFORMACIÓN] Added block-info for Minecraft 1.7.2 blocks.
+17-06-04 08:47:50 [INFORMACIÓN] Added block-info for Minecraft 1.8 blocks.
+17-06-04 08:47:50 [INFORMACIÓN] Inventory checks: FastConsume is available, disabled InstantEat.
+17-06-04 08:47:50 [ADVERTENCIA] NoCheatPlus supports ProtocolLib 3.6.4 on Minecraft 1.7.10 and earlier, ProtocolLib 3.6.4 or 3.6.5 on Minecraft 1.8, ProtocolLib 3.7 on Minecraft 1.9, ProtocolLib 4.0.0 or later on Minecraft 1.9 [EXPERIMENTAL].
+17-06-04 08:47:50 [INFORMACIÓN] Packet level access: ProtocolLib is not available.
+17-06-04 08:47:50 [INFORMACIÓN] Version 3.14.0-SNAPSHOT-sMD5NET-b959 is enabled.
+17-06-04 08:47:53 [INFORMACIÓN] Post-enable running...
+17-06-04 08:47:53 [INFORMACIÓN] Post-enable finished.
+17-06-04 08:47:53 [INFORMACIÓN] Added hook: AllViolations(NCP) [1.0].
+17-06-04 08:47:53 [INFORMACIÓN] ---- Version information ----
+#### Server ####
+git-Spigot-21fe707-e1ebe52 ~MC: 1.8.8~
+  detected: 1.8.8
+#### NoCheatPlus ####
+Plugin: 3.14.0-SNAPSHOT-sMD5NET-b959
+MCAccess: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+Features:
+  blocks: BlocksMC1_4 | BlocksMC1_5 | BlocksMC1_6_1 | BlocksMC1_7_2 | BlocksMC1_8
+  checks: FastConsume | Gutenberg
+  defaults: pvpKnockBackVelocity
+Hooks: AllViolations~NCP~ 1.0
+#### Related Plugins ####
+ProtocolLib v4.2.0
+17-06-04 09:00:24 [INFORMACIÓN] Removed hook: AllViolations(NCP) [1.0].
+17-06-04 09:00:24 [DETALLADO] | canceldead 0 | illegalitem 0 | boatsanywhere 0 | throwenderpearl 0 | fakeinvulnerable 0 | eggonentity 0 | event.player.move.handled 4978 (4978/0) | event.player.move.handled.pos 2791 (2791/0) | event.player.move.handled.look 29 (29/0) | event.player.move.handled.pos_look 2157 (2157/0) |
+17-06-04 09:01:44 [INFORMACIÓN] Logger started.
+17-06-04 09:01:44 [INFORMACIÓN] Logging system initialized.
+17-06-04 09:01:44 [INFORMACIÓN] Detected Minecraft version: 1.8.8
+17-06-04 09:01:49 [INFORMACIÓN] McAccess set to: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+17-06-04 09:01:49 [INFORMACIÓN] Added block-info for Minecraft 1.5 blocks.
+17-06-04 09:01:49 [INFORMACIÓN] Added block-info for Minecraft 1.6.1 blocks.
+17-06-04 09:01:49 [INFORMACIÓN] Added block-info for Minecraft 1.7.2 blocks.
+17-06-04 09:01:49 [INFORMACIÓN] Added block-info for Minecraft 1.8 blocks.
+17-06-04 09:01:49 [INFORMACIÓN] Inventory checks: FastConsume is available, disabled InstantEat.
+17-06-04 09:01:49 [ADVERTENCIA] NoCheatPlus supports ProtocolLib 3.6.4 on Minecraft 1.7.10 and earlier, ProtocolLib 3.6.4 or 3.6.5 on Minecraft 1.8, ProtocolLib 3.7 on Minecraft 1.9, ProtocolLib 4.0.0 or later on Minecraft 1.9 [EXPERIMENTAL].
+17-06-04 09:01:49 [INFORMACIÓN] Packet level access: ProtocolLib is not available.
+17-06-04 09:01:49 [INFORMACIÓN] Version 3.14.0-SNAPSHOT-sMD5NET-b959 is enabled.
+17-06-04 09:01:52 [INFORMACIÓN] Post-enable running...
+17-06-04 09:01:52 [INFORMACIÓN] Post-enable finished.
+17-06-04 09:01:52 [INFORMACIÓN] Added hook: AllViolations(NCP) [1.0].
+17-06-04 09:01:52 [INFORMACIÓN] ---- Version information ----
+#### Server ####
+git-Spigot-21fe707-e1ebe52 ~MC: 1.8.8~
+  detected: 1.8.8
+#### NoCheatPlus ####
+Plugin: 3.14.0-SNAPSHOT-sMD5NET-b959
+MCAccess: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+Features:
+  blocks: BlocksMC1_4 | BlocksMC1_5 | BlocksMC1_6_1 | BlocksMC1_7_2 | BlocksMC1_8
+  checks: FastConsume | Gutenberg
+  defaults: pvpKnockBackVelocity
+Hooks: AllViolations~NCP~ 1.0
+#### Related Plugins ####
+ProtocolLib v4.2.0
+17-06-04 09:05:54 [INFORMACIÓN] Removed hook: AllViolations(NCP) [1.0].
+17-06-04 09:05:54 [DETALLADO] | canceldead 0 | illegalitem 0 | boatsanywhere 0 | throwenderpearl 0 | fakeinvulnerable 0 | eggonentity 0 | event.player.move.handled 872 (872/0) | event.player.move.handled.pos 583 (583/0) | event.player.move.handled.look 0 | event.player.move.handled.pos_look 289 (289/0) |
+17-06-04 09:48:01 [INFORMACIÓN] Logger started.
+17-06-04 09:48:01 [INFORMACIÓN] Logging system initialized.
+17-06-04 09:48:01 [INFORMACIÓN] Detected Minecraft version: 1.8.8
+17-06-04 09:48:05 [INFORMACIÓN] McAccess set to: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+17-06-04 09:48:05 [INFORMACIÓN] Added block-info for Minecraft 1.5 blocks.
+17-06-04 09:48:05 [INFORMACIÓN] Added block-info for Minecraft 1.6.1 blocks.
+17-06-04 09:48:05 [INFORMACIÓN] Added block-info for Minecraft 1.7.2 blocks.
+17-06-04 09:48:05 [INFORMACIÓN] Added block-info for Minecraft 1.8 blocks.
+17-06-04 09:48:05 [INFORMACIÓN] Inventory checks: FastConsume is available, disabled InstantEat.
+17-06-04 09:48:05 [ADVERTENCIA] NoCheatPlus supports ProtocolLib 3.6.4 on Minecraft 1.7.10 and earlier, ProtocolLib 3.6.4 or 3.6.5 on Minecraft 1.8, ProtocolLib 3.7 on Minecraft 1.9, ProtocolLib 4.0.0 or later on Minecraft 1.9 [EXPERIMENTAL].
+17-06-04 09:48:05 [INFORMACIÓN] Packet level access: ProtocolLib is not available.
+17-06-04 09:48:05 [INFORMACIÓN] Version 3.14.0-SNAPSHOT-sMD5NET-b959 is enabled.
+17-06-04 09:48:08 [INFORMACIÓN] Post-enable running...
+17-06-04 09:48:08 [INFORMACIÓN] Post-enable finished.
+17-06-04 09:48:08 [INFORMACIÓN] Added hook: AllViolations(NCP) [1.0].
+17-06-04 09:48:09 [INFORMACIÓN] ---- Version information ----
+#### Server ####
+git-Spigot-21fe707-e1ebe52 ~MC: 1.8.8~
+  detected: 1.8.8
+#### NoCheatPlus ####
+Plugin: 3.14.0-SNAPSHOT-sMD5NET-b959
+MCAccess: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+Features:
+  blocks: BlocksMC1_4 | BlocksMC1_5 | BlocksMC1_6_1 | BlocksMC1_7_2 | BlocksMC1_8
+  checks: FastConsume | Gutenberg
+  defaults: pvpKnockBackVelocity
+Hooks: AllViolations~NCP~ 1.0
+#### Related Plugins ####
+ProtocolLib v4.2.0
+17-06-04 09:52:24 [INFORMACIÓN] Removed hook: AllViolations(NCP) [1.0].
+17-06-04 09:52:24 [DETALLADO] | canceldead 0 | illegalitem 0 | boatsanywhere 0 | throwenderpearl 0 | fakeinvulnerable 0 | eggonentity 0 | event.player.move.handled 1915 (1915/0) | event.player.move.handled.pos 836 (836/0) | event.player.move.handled.look 25 (25/0) | event.player.move.handled.pos_look 1053 (1053/0) |
+17-06-04 09:53:42 [INFORMACIÓN] Logger started.
+17-06-04 09:53:42 [INFORMACIÓN] Logging system initialized.
+17-06-04 09:53:42 [INFORMACIÓN] Detected Minecraft version: 1.8.8
+17-06-04 09:53:46 [INFORMACIÓN] McAccess set to: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+17-06-04 09:53:46 [INFORMACIÓN] Added block-info for Minecraft 1.5 blocks.
+17-06-04 09:53:46 [INFORMACIÓN] Added block-info for Minecraft 1.6.1 blocks.
+17-06-04 09:53:46 [INFORMACIÓN] Added block-info for Minecraft 1.7.2 blocks.
+17-06-04 09:53:46 [INFORMACIÓN] Added block-info for Minecraft 1.8 blocks.
+17-06-04 09:53:46 [INFORMACIÓN] Inventory checks: FastConsume is available, disabled InstantEat.
+17-06-04 09:53:46 [ADVERTENCIA] NoCheatPlus supports ProtocolLib 3.6.4 on Minecraft 1.7.10 and earlier, ProtocolLib 3.6.4 or 3.6.5 on Minecraft 1.8, ProtocolLib 3.7 on Minecraft 1.9, ProtocolLib 4.0.0 or later on Minecraft 1.9 [EXPERIMENTAL].
+17-06-04 09:53:46 [INFORMACIÓN] Packet level access: ProtocolLib is not available.
+17-06-04 09:53:47 [INFORMACIÓN] Version 3.14.0-SNAPSHOT-sMD5NET-b959 is enabled.
+17-06-04 09:53:49 [INFORMACIÓN] Post-enable running...
+17-06-04 09:53:49 [INFORMACIÓN] Post-enable finished.
+17-06-04 09:53:50 [INFORMACIÓN] Added hook: AllViolations(NCP) [1.0].
+17-06-04 09:53:50 [INFORMACIÓN] ---- Version information ----
+#### Server ####
+git-Spigot-21fe707-e1ebe52 ~MC: 1.8.8~
+  detected: 1.8.8
+#### NoCheatPlus ####
+Plugin: 3.14.0-SNAPSHOT-sMD5NET-b959
+MCAccess: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+Features:
+  blocks: BlocksMC1_4 | BlocksMC1_5 | BlocksMC1_6_1 | BlocksMC1_7_2 | BlocksMC1_8
+  checks: FastConsume | Gutenberg
+  defaults: pvpKnockBackVelocity
+Hooks: AllViolations~NCP~ 1.0
+#### Related Plugins ####
+ProtocolLib v4.2.0
+17-06-04 10:02:23 [INFORMACIÓN] Removed hook: AllViolations(NCP) [1.0].
+17-06-04 10:02:23 [DETALLADO] | canceldead 0 | illegalitem 0 | boatsanywhere 0 | throwenderpearl 0 | fakeinvulnerable 0 | eggonentity 0 | event.player.move.handled 7050 (7050/0) | event.player.move.handled.pos 2746 (2746/0) | event.player.move.handled.look 77 (77/0) | event.player.move.handled.pos_look 4225 (4225/0) |
+17-06-04 10:32:33 [INFORMACIÓN] Logger started.
+17-06-04 10:32:33 [INFORMACIÓN] Logging system initialized.
+17-06-04 10:32:33 [INFORMACIÓN] Detected Minecraft version: 1.8.8
+17-06-04 10:32:38 [INFORMACIÓN] McAccess set to: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+17-06-04 10:32:38 [INFORMACIÓN] Added block-info for Minecraft 1.5 blocks.
+17-06-04 10:32:38 [INFORMACIÓN] Added block-info for Minecraft 1.6.1 blocks.
+17-06-04 10:32:38 [INFORMACIÓN] Added block-info for Minecraft 1.7.2 blocks.
+17-06-04 10:32:38 [INFORMACIÓN] Added block-info for Minecraft 1.8 blocks.
+17-06-04 10:32:38 [INFORMACIÓN] Inventory checks: FastConsume is available, disabled InstantEat.
+17-06-04 10:32:38 [ADVERTENCIA] NoCheatPlus supports ProtocolLib 3.6.4 on Minecraft 1.7.10 and earlier, ProtocolLib 3.6.4 or 3.6.5 on Minecraft 1.8, ProtocolLib 3.7 on Minecraft 1.9, ProtocolLib 4.0.0 or later on Minecraft 1.9 [EXPERIMENTAL].
+17-06-04 10:32:38 [INFORMACIÓN] Packet level access: ProtocolLib is not available.
+17-06-04 10:32:38 [INFORMACIÓN] Version 3.14.0-SNAPSHOT-sMD5NET-b959 is enabled.
+17-06-04 10:32:41 [INFORMACIÓN] Post-enable running...
+17-06-04 10:32:41 [INFORMACIÓN] Post-enable finished.
+17-06-04 10:32:42 [INFORMACIÓN] Added hook: AllViolations(NCP) [1.0].
+17-06-04 10:32:42 [INFORMACIÓN] ---- Version information ----
+#### Server ####
+git-Spigot-21fe707-e1ebe52 ~MC: 1.8.8~
+  detected: 1.8.8
+#### NoCheatPlus ####
+Plugin: 3.14.0-SNAPSHOT-sMD5NET-b959
+MCAccess: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+Features:
+  blocks: BlocksMC1_4 | BlocksMC1_5 | BlocksMC1_6_1 | BlocksMC1_7_2 | BlocksMC1_8
+  checks: FastConsume | Gutenberg
+  defaults: pvpKnockBackVelocity
+Hooks: AllViolations~NCP~ 1.0
+#### Related Plugins ####
+ProtocolLib v4.2.0
+17-06-04 10:55:10 [INFORMACIÓN] Removed hook: AllViolations(NCP) [1.0].
+17-06-04 10:55:10 [DETALLADO] | canceldead 0 | illegalitem 0 | boatsanywhere 0 | throwenderpearl 0 | fakeinvulnerable 0 | eggonentity 0 | event.player.move.handled 5808 (5808/0) | event.player.move.handled.pos 1992 (1992/0) | event.player.move.handled.look 303 (303/0) | event.player.move.handled.pos_look 3508 (3508/0) |
+17-06-04 11:42:51 [INFORMACIÓN] Logger started.
+17-06-04 11:42:51 [INFORMACIÓN] Logging system initialized.
+17-06-04 11:42:51 [INFORMACIÓN] Detected Minecraft version: 1.8.8
+17-06-04 11:42:56 [INFORMACIÓN] McAccess set to: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+17-06-04 11:42:56 [INFORMACIÓN] Added block-info for Minecraft 1.5 blocks.
+17-06-04 11:42:56 [INFORMACIÓN] Added block-info for Minecraft 1.6.1 blocks.
+17-06-04 11:42:56 [INFORMACIÓN] Added block-info for Minecraft 1.7.2 blocks.
+17-06-04 11:42:56 [INFORMACIÓN] Added block-info for Minecraft 1.8 blocks.
+17-06-04 11:42:57 [INFORMACIÓN] Inventory checks: FastConsume is available, disabled InstantEat.
+17-06-04 11:42:57 [ADVERTENCIA] NoCheatPlus supports ProtocolLib 3.6.4 on Minecraft 1.7.10 and earlier, ProtocolLib 3.6.4 or 3.6.5 on Minecraft 1.8, ProtocolLib 3.7 on Minecraft 1.9, ProtocolLib 4.0.0 or later on Minecraft 1.9 [EXPERIMENTAL].
+17-06-04 11:42:57 [INFORMACIÓN] Packet level access: ProtocolLib is not available.
+17-06-04 11:42:57 [INFORMACIÓN] Version 3.14.0-SNAPSHOT-sMD5NET-b959 is enabled.
+17-06-04 11:43:00 [INFORMACIÓN] Post-enable running...
+17-06-04 11:43:00 [INFORMACIÓN] Post-enable finished.
+17-06-04 11:43:00 [INFORMACIÓN] Added hook: AllViolations(NCP) [1.0].
+17-06-04 11:43:00 [INFORMACIÓN] ---- Version information ----
+#### Server ####
+git-Spigot-21fe707-e1ebe52 ~MC: 1.8.8~
+  detected: 1.8.8
+#### NoCheatPlus ####
+Plugin: 3.14.0-SNAPSHOT-sMD5NET-b959
+MCAccess: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+Features:
+  blocks: BlocksMC1_4 | BlocksMC1_5 | BlocksMC1_6_1 | BlocksMC1_7_2 | BlocksMC1_8
+  checks: FastConsume | Gutenberg
+  defaults: pvpKnockBackVelocity
+Hooks: AllViolations~NCP~ 1.0
+#### Related Plugins ####
+ProtocolLib v4.2.0
+17-06-04 11:49:52 [INFORMACIÓN] Removed hook: AllViolations(NCP) [1.0].
+17-06-04 11:49:52 [DETALLADO] | canceldead 0 | illegalitem 0 | boatsanywhere 0 | throwenderpearl 0 | fakeinvulnerable 0 | eggonentity 0 | event.player.move.handled 3098 (3098/0) | event.player.move.handled.pos 1237 (1237/0) | event.player.move.handled.look 31 (31/0) | event.player.move.handled.pos_look 1819 (1819/0) |
+17-06-04 16:57:03 [INFORMACIÓN] Logger started.
+17-06-04 16:57:03 [INFORMACIÓN] Logging system initialized.
+17-06-04 16:57:03 [INFORMACIÓN] Detected Minecraft version: 1.8.8
+17-06-04 16:57:08 [INFORMACIÓN] McAccess set to: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+17-06-04 16:57:08 [INFORMACIÓN] Added block-info for Minecraft 1.5 blocks.
+17-06-04 16:57:08 [INFORMACIÓN] Added block-info for Minecraft 1.6.1 blocks.
+17-06-04 16:57:08 [INFORMACIÓN] Added block-info for Minecraft 1.7.2 blocks.
+17-06-04 16:57:08 [INFORMACIÓN] Added block-info for Minecraft 1.8 blocks.
+17-06-04 16:57:09 [INFORMACIÓN] Inventory checks: FastConsume is available, disabled InstantEat.
+17-06-04 16:57:09 [ADVERTENCIA] NoCheatPlus supports ProtocolLib 3.6.4 on Minecraft 1.7.10 and earlier, ProtocolLib 3.6.4 or 3.6.5 on Minecraft 1.8, ProtocolLib 3.7 on Minecraft 1.9, ProtocolLib 4.0.0 or later on Minecraft 1.9 [EXPERIMENTAL].
+17-06-04 16:57:09 [INFORMACIÓN] Packet level access: ProtocolLib is not available.
+17-06-04 16:57:09 [INFORMACIÓN] Version 3.14.0-SNAPSHOT-sMD5NET-b959 is enabled.
+17-06-04 16:57:11 [INFORMACIÓN] Post-enable running...
+17-06-04 16:57:12 [INFORMACIÓN] Post-enable finished.
+17-06-04 16:57:12 [INFORMACIÓN] Added hook: AllViolations(NCP) [1.0].
+17-06-04 16:57:12 [INFORMACIÓN] ---- Version information ----
+#### Server ####
+git-Spigot-21fe707-e1ebe52 ~MC: 1.8.8~
+  detected: 1.8.8
+#### NoCheatPlus ####
+Plugin: 3.14.0-SNAPSHOT-sMD5NET-b959
+MCAccess: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+Features:
+  blocks: BlocksMC1_4 | BlocksMC1_5 | BlocksMC1_6_1 | BlocksMC1_7_2 | BlocksMC1_8
+  checks: FastConsume | Gutenberg
+  defaults: pvpKnockBackVelocity
+Hooks: AllViolations~NCP~ 1.0
+#### Related Plugins ####
+ProtocolLib v4.2.0
+17-06-04 17:37:06 [INFORMACIÓN] Removed hook: AllViolations(NCP) [1.0].
+17-06-04 17:37:06 [DETALLADO] | canceldead 0 | illegalitem 0 | boatsanywhere 0 | throwenderpearl 0 | fakeinvulnerable 0 | eggonentity 0 | event.player.move.handled 16103 (16103/0) | event.player.move.handled.pos 4580 (4580/0) | event.player.move.handled.look 1342 (1342/0) | event.player.move.handled.pos_look 10144 (10144/0) |
+18-06-23 18:24:47 [INFORMACIÓN] Logger started.
+18-06-23 18:24:47 [INFORMACIÓN] Logging system initialized.
+18-06-23 18:24:47 [INFORMACIÓN] Detected Minecraft version: 1.8.8
+18-06-23 18:24:49 [INFORMACIÓN] McAccess set to: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+18-06-23 18:24:49 [INFORMACIÓN] Added block-info for Minecraft 1.5 blocks.
+18-06-23 18:24:49 [INFORMACIÓN] Added block-info for Minecraft 1.6.1 blocks.
+18-06-23 18:24:49 [INFORMACIÓN] Added block-info for Minecraft 1.7.2 blocks.
+18-06-23 18:24:49 [INFORMACIÓN] Added block-info for Minecraft 1.8 blocks.
+18-06-23 18:24:49 [INFORMACIÓN] Inventory checks: FastConsume is available, disabled InstantEat.
+18-06-23 18:24:49 [ADVERTENCIA] NoCheatPlus supports ProtocolLib 3.6.4 on Minecraft 1.7.10 and earlier, ProtocolLib 3.6.4 or 3.6.5 on Minecraft 1.8, ProtocolLib 3.7 on Minecraft 1.9, ProtocolLib 4.0.0 or later on Minecraft 1.9 [EXPERIMENTAL].
+18-06-23 18:24:49 [INFORMACIÓN] Packet level access: ProtocolLib is not available.
+18-06-23 18:24:49 [INFORMACIÓN] Version 3.14.0-SNAPSHOT-sMD5NET-b959 is enabled.
+18-06-23 18:24:50 [INFORMACIÓN] Post-enable running...
+18-06-23 18:24:50 [INFORMACIÓN] Post-enable finished.
+18-06-23 18:24:50 [INFORMACIÓN] Added hook: AllViolations(NCP) [1.0].
+18-06-23 18:24:50 [INFORMACIÓN] ---- Version information ----
+#### Server ####
+git-Spigot-21fe707-e1ebe52 ~MC: 1.8.8~
+  detected: 1.8.8
+#### NoCheatPlus ####
+Plugin: 3.14.0-SNAPSHOT-sMD5NET-b959
+MCAccess: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+Features:
+  blocks: BlocksMC1_4 | BlocksMC1_5 | BlocksMC1_6_1 | BlocksMC1_7_2 | BlocksMC1_8
+  checks: FastConsume | Gutenberg
+  defaults: pvpKnockBackVelocity
+Hooks: AllViolations~NCP~ 1.0
+#### Related Plugins ####
+ProtocolLib v4.2.0
+18-06-23 18:27:42 [INFORMACIÓN] Removed hook: AllViolations(NCP) [1.0].
+18-06-23 18:27:42 [DETALLADO] | canceldead 0 | illegalitem 0 | boatsanywhere 0 | throwenderpearl 0 | fakeinvulnerable 0 | eggonentity 0 | event.player.move.handled 0 | event.player.move.handled.pos 0 | event.player.move.handled.look 0 | event.player.move.handled.pos_look 0 |
+18-06-23 18:27:42 [INFORMACIÓN] Logger started.
+18-06-23 18:27:42 [INFORMACIÓN] Logging system initialized.
+18-06-23 18:27:42 [INFORMACIÓN] Detected Minecraft version: 1.8.8
+18-06-23 18:27:43 [INFORMACIÓN] McAccess set to: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+18-06-23 18:27:43 [INFORMACIÓN] Added block-info for Minecraft 1.5 blocks.
+18-06-23 18:27:43 [INFORMACIÓN] Added block-info for Minecraft 1.6.1 blocks.
+18-06-23 18:27:43 [INFORMACIÓN] Added block-info for Minecraft 1.7.2 blocks.
+18-06-23 18:27:43 [INFORMACIÓN] Added block-info for Minecraft 1.8 blocks.
+18-06-23 18:27:43 [INFORMACIÓN] Inventory checks: FastConsume is available, disabled InstantEat.
+18-06-23 18:27:43 [ADVERTENCIA] NoCheatPlus supports ProtocolLib 3.6.4 on Minecraft 1.7.10 and earlier, ProtocolLib 3.6.4 or 3.6.5 on Minecraft 1.8, ProtocolLib 3.7 on Minecraft 1.9, ProtocolLib 4.0.0 or later on Minecraft 1.9 [EXPERIMENTAL].
+18-06-23 18:27:43 [INFORMACIÓN] Packet level access: ProtocolLib is not available.
+18-06-23 18:27:43 [INFORMACIÓN] Version 3.14.0-SNAPSHOT-sMD5NET-b959 is enabled.
+18-06-23 18:27:44 [INFORMACIÓN] Post-enable running...
+18-06-23 18:27:44 [INFORMACIÓN] Post-enable finished.
+18-06-23 18:27:44 [INFORMACIÓN] Added hook: AllViolations(NCP) [1.0].
+18-06-23 18:27:44 [INFORMACIÓN] ---- Version information ----
+#### Server ####
+git-Spigot-21fe707-e1ebe52 ~MC: 1.8.8~
+  detected: 1.8.8
+#### NoCheatPlus ####
+Plugin: 3.14.0-SNAPSHOT-sMD5NET-b959
+MCAccess: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+Features:
+  blocks: BlocksMC1_4 | BlocksMC1_5 | BlocksMC1_6_1 | BlocksMC1_7_2 | BlocksMC1_8
+  checks: FastConsume | Gutenberg
+  defaults: pvpKnockBackVelocity
+Hooks: AllViolations~NCP~ 1.0
+#### Related Plugins ####
+ProtocolLib v4.2.0
+18-06-23 18:35:10 [INFORMACIÓN] Removed hook: AllViolations(NCP) [1.0].
+18-06-23 18:35:10 [DETALLADO] | canceldead 0 | illegalitem 0 | boatsanywhere 0 | throwenderpearl 0 | fakeinvulnerable 0 | eggonentity 0 | event.player.move.handled 0 | event.player.move.handled.pos 0 | event.player.move.handled.look 0 | event.player.move.handled.pos_look 0 |
+18-06-23 18:36:54 [INFORMACIÓN] Logger started.
+18-06-23 18:36:54 [INFORMACIÓN] Logging system initialized.
+18-06-23 18:36:54 [INFORMACIÓN] Detected Minecraft version: 1.8.8
+18-06-23 18:36:57 [INFORMACIÓN] McAccess set to: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+18-06-23 18:36:57 [INFORMACIÓN] Added block-info for Minecraft 1.5 blocks.
+18-06-23 18:36:57 [INFORMACIÓN] Added block-info for Minecraft 1.6.1 blocks.
+18-06-23 18:36:57 [INFORMACIÓN] Added block-info for Minecraft 1.7.2 blocks.
+18-06-23 18:36:57 [INFORMACIÓN] Added block-info for Minecraft 1.8 blocks.
+18-06-23 18:36:58 [INFORMACIÓN] Inventory checks: FastConsume is available, disabled InstantEat.
+18-06-23 18:36:58 [ADVERTENCIA] NoCheatPlus supports ProtocolLib 3.6.4 on Minecraft 1.7.10 and earlier, ProtocolLib 3.6.4 or 3.6.5 on Minecraft 1.8, ProtocolLib 3.7 on Minecraft 1.9, ProtocolLib 4.0.0 or later on Minecraft 1.9 [EXPERIMENTAL].
+18-06-23 18:36:58 [INFORMACIÓN] Packet level access: ProtocolLib is not available.
+18-06-23 18:36:58 [INFORMACIÓN] Version 3.14.0-SNAPSHOT-sMD5NET-b959 is enabled.
+18-06-23 18:36:59 [INFORMACIÓN] Post-enable running...
+18-06-23 18:36:59 [INFORMACIÓN] Post-enable finished.
+18-06-23 18:36:59 [INFORMACIÓN] Added hook: AllViolations(NCP) [1.0].
+18-06-23 18:36:59 [INFORMACIÓN] ---- Version information ----
+#### Server ####
+git-Spigot-db6de12-07c3001 ~MC: 1.8.8~
+  detected: 1.8.8
+#### NoCheatPlus ####
+Plugin: 3.14.0-SNAPSHOT-sMD5NET-b959
+MCAccess: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+Features:
+  blocks: BlocksMC1_4 | BlocksMC1_5 | BlocksMC1_6_1 | BlocksMC1_7_2 | BlocksMC1_8
+  checks: FastConsume | Gutenberg
+  defaults: pvpKnockBackVelocity
+Hooks: AllViolations~NCP~ 1.0
+#### Related Plugins ####
+ProtocolLib v4.2.0
+18-06-23 18:47:37 [INFORMACIÓN] Logger started.
+18-06-23 18:47:37 [INFORMACIÓN] Logging system initialized.
+18-06-23 18:47:37 [INFORMACIÓN] Detected Minecraft version: 1.8.8
+18-06-23 18:47:40 [INFORMACIÓN] McAccess set to: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+18-06-23 18:47:40 [INFORMACIÓN] Added block-info for Minecraft 1.5 blocks.
+18-06-23 18:47:40 [INFORMACIÓN] Added block-info for Minecraft 1.6.1 blocks.
+18-06-23 18:47:40 [INFORMACIÓN] Added block-info for Minecraft 1.7.2 blocks.
+18-06-23 18:47:40 [INFORMACIÓN] Added block-info for Minecraft 1.8 blocks.
+18-06-23 18:47:41 [INFORMACIÓN] Inventory checks: FastConsume is available, disabled InstantEat.
+18-06-23 18:47:41 [ADVERTENCIA] NoCheatPlus supports ProtocolLib 3.6.4 on Minecraft 1.7.10 and earlier, ProtocolLib 3.6.4 or 3.6.5 on Minecraft 1.8, ProtocolLib 3.7 on Minecraft 1.9, ProtocolLib 4.0.0 or later on Minecraft 1.9 [EXPERIMENTAL].
+18-06-23 18:47:41 [INFORMACIÓN] Packet level access: ProtocolLib is not available.
+18-06-23 18:47:41 [INFORMACIÓN] Version 3.14.0-SNAPSHOT-sMD5NET-b959 is enabled.
+18-06-23 18:47:42 [INFORMACIÓN] Added hook: AllViolations(NCP) [1.0].
+18-06-23 18:47:42 [INFORMACIÓN] Post-enable running...
+18-06-23 18:47:42 [INFORMACIÓN] Post-enable finished.
+18-06-23 18:47:42 [INFORMACIÓN] ---- Version information ----
+#### Server ####
+git-Spigot-db6de12-07c3001 ~MC: 1.8.8~
+  detected: 1.8.8
+#### NoCheatPlus ####
+Plugin: 3.14.0-SNAPSHOT-sMD5NET-b959
+MCAccess: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+Features:
+  blocks: BlocksMC1_4 | BlocksMC1_5 | BlocksMC1_6_1 | BlocksMC1_7_2 | BlocksMC1_8
+  checks: FastConsume | Gutenberg
+  defaults: pvpKnockBackVelocity
+Hooks: AllViolations~NCP~ 1.0
+#### Related Plugins ####
+ProtocolLib v4.2.0
+18-06-23 18:55:32 [INFORMACIÓN] Logger started.
+18-06-23 18:55:32 [INFORMACIÓN] Logging system initialized.
+18-06-23 18:55:32 [INFORMACIÓN] Detected Minecraft version: 1.8.8
+18-06-23 18:55:34 [INFORMACIÓN] McAccess set to: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+18-06-23 18:55:34 [INFORMACIÓN] Added block-info for Minecraft 1.5 blocks.
+18-06-23 18:55:34 [INFORMACIÓN] Added block-info for Minecraft 1.6.1 blocks.
+18-06-23 18:55:34 [INFORMACIÓN] Added block-info for Minecraft 1.7.2 blocks.
+18-06-23 18:55:34 [INFORMACIÓN] Added block-info for Minecraft 1.8 blocks.
+18-06-23 18:55:34 [INFORMACIÓN] Inventory checks: FastConsume is available, disabled InstantEat.
+18-06-23 18:55:34 [ADVERTENCIA] NoCheatPlus supports ProtocolLib 3.6.4 on Minecraft 1.7.10 and earlier, ProtocolLib 3.6.4 or 3.6.5 on Minecraft 1.8, ProtocolLib 3.7 on Minecraft 1.9, ProtocolLib 4.0.0 or later on Minecraft 1.9 [EXPERIMENTAL].
+18-06-23 18:55:34 [INFORMACIÓN] Packet level access: ProtocolLib is not available.
+18-06-23 18:55:34 [INFORMACIÓN] Version 3.14.0-SNAPSHOT-sMD5NET-b959 is enabled.
+18-06-23 18:55:35 [INFORMACIÓN] Added hook: AllViolations(NCP) [1.0].
+18-06-23 18:55:35 [INFORMACIÓN] Post-enable running...
+18-06-23 18:55:35 [INFORMACIÓN] Post-enable finished.
+18-06-23 18:55:35 [INFORMACIÓN] ---- Version information ----
+#### Server ####
+git-Spigot-21fe707-e1ebe52 ~MC: 1.8.8~
+  detected: 1.8.8
+#### NoCheatPlus ####
+Plugin: 3.14.0-SNAPSHOT-sMD5NET-b959
+MCAccess: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+Features:
+  blocks: BlocksMC1_4 | BlocksMC1_5 | BlocksMC1_6_1 | BlocksMC1_7_2 | BlocksMC1_8
+  checks: FastConsume | Gutenberg
+  defaults: pvpKnockBackVelocity
+Hooks: AllViolations~NCP~ 1.0
+#### Related Plugins ####
+ProtocolLib v4.2.0
+18-06-23 18:57:29 [INFORMACIÓN] Removed hook: AllViolations(NCP) [1.0].
+18-06-23 18:57:29 [DETALLADO] | canceldead 0 | illegalitem 0 | boatsanywhere 0 | throwenderpearl 0 | fakeinvulnerable 0 | eggonentity 0 | event.player.move.handled 0 | event.player.move.handled.pos 0 | event.player.move.handled.look 0 | event.player.move.handled.pos_look 0 |
+18-06-23 18:57:29 [INFORMACIÓN] Logger started.
+18-06-23 18:57:29 [INFORMACIÓN] Logging system initialized.
+18-06-23 18:57:29 [INFORMACIÓN] Detected Minecraft version: 1.8.8
+18-06-23 18:57:31 [INFORMACIÓN] McAccess set to: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+18-06-23 18:57:31 [INFORMACIÓN] Added block-info for Minecraft 1.5 blocks.
+18-06-23 18:57:31 [INFORMACIÓN] Added block-info for Minecraft 1.6.1 blocks.
+18-06-23 18:57:31 [INFORMACIÓN] Added block-info for Minecraft 1.7.2 blocks.
+18-06-23 18:57:31 [INFORMACIÓN] Added block-info for Minecraft 1.8 blocks.
+18-06-23 18:57:31 [INFORMACIÓN] Inventory checks: FastConsume is available, disabled InstantEat.
+18-06-23 18:57:31 [ADVERTENCIA] NoCheatPlus supports ProtocolLib 3.6.4 on Minecraft 1.7.10 and earlier, ProtocolLib 3.6.4 or 3.6.5 on Minecraft 1.8, ProtocolLib 3.7 on Minecraft 1.9, ProtocolLib 4.0.0 or later on Minecraft 1.9 [EXPERIMENTAL].
+18-06-23 18:57:31 [INFORMACIÓN] Packet level access: ProtocolLib is not available.
+18-06-23 18:57:31 [INFORMACIÓN] Version 3.14.0-SNAPSHOT-sMD5NET-b959 is enabled.
+18-06-23 18:57:31 [INFORMACIÓN] Added hook: AllViolations(NCP) [1.0].
+18-06-23 18:57:31 [INFORMACIÓN] Post-enable running...
+18-06-23 18:57:31 [INFORMACIÓN] Post-enable finished.
+18-06-23 18:57:31 [INFORMACIÓN] ---- Version information ----
+#### Server ####
+git-Spigot-21fe707-e1ebe52 ~MC: 1.8.8~
+  detected: 1.8.8
+#### NoCheatPlus ####
+Plugin: 3.14.0-SNAPSHOT-sMD5NET-b959
+MCAccess: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+Features:
+  blocks: BlocksMC1_4 | BlocksMC1_5 | BlocksMC1_6_1 | BlocksMC1_7_2 | BlocksMC1_8
+  checks: FastConsume | Gutenberg
+  defaults: pvpKnockBackVelocity
+Hooks: AllViolations~NCP~ 1.0
+#### Related Plugins ####
+ProtocolLib v4.2.0
+18-06-23 19:36:26 [INFORMACIÓN] Logger started.
+18-06-23 19:36:26 [INFORMACIÓN] Logging system initialized.
+18-06-23 19:36:26 [INFORMACIÓN] Detected Minecraft version: 1.8.8
+18-06-23 19:36:28 [INFORMACIÓN] McAccess set to: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+18-06-23 19:36:28 [INFORMACIÓN] Added block-info for Minecraft 1.5 blocks.
+18-06-23 19:36:28 [INFORMACIÓN] Added block-info for Minecraft 1.6.1 blocks.
+18-06-23 19:36:28 [INFORMACIÓN] Added block-info for Minecraft 1.7.2 blocks.
+18-06-23 19:36:28 [INFORMACIÓN] Added block-info for Minecraft 1.8 blocks.
+18-06-23 19:36:28 [INFORMACIÓN] Inventory checks: FastConsume is available, disabled InstantEat.
+18-06-23 19:36:28 [ADVERTENCIA] NoCheatPlus supports ProtocolLib 3.6.4 on Minecraft 1.7.10 and earlier, ProtocolLib 3.6.4 or 3.6.5 on Minecraft 1.8, ProtocolLib 3.7 on Minecraft 1.9, ProtocolLib 4.0.0 or later on Minecraft 1.9 [EXPERIMENTAL].
+18-06-23 19:36:28 [INFORMACIÓN] Packet level access: ProtocolLib is not available.
+18-06-23 19:36:28 [INFORMACIÓN] Version 3.14.0-SNAPSHOT-sMD5NET-b959 is enabled.
+18-06-23 19:36:29 [INFORMACIÓN] Added hook: AllViolations(NCP) [1.0].
+18-06-23 19:36:29 [INFORMACIÓN] Post-enable running...
+18-06-23 19:36:29 [INFORMACIÓN] Post-enable finished.
+18-06-23 19:36:29 [INFORMACIÓN] ---- Version information ----
+#### Server ####
+git-Spigot-21fe707-e1ebe52 ~MC: 1.8.8~
+  detected: 1.8.8
+#### NoCheatPlus ####
+Plugin: 3.14.0-SNAPSHOT-sMD5NET-b959
+MCAccess: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+Features:
+  blocks: BlocksMC1_4 | BlocksMC1_5 | BlocksMC1_6_1 | BlocksMC1_7_2 | BlocksMC1_8
+  checks: FastConsume | Gutenberg
+  defaults: pvpKnockBackVelocity
+Hooks: AllViolations~NCP~ 1.0
+#### Related Plugins ####
+ProtocolLib v4.2.0

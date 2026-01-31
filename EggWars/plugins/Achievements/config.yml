@@ -1,0 +1,268 @@
+Menu_Name: '&6&k||&b&lAchievements&6&k||'
+Menu_Slots: 6
+Give_Points_Join_Cooldown: 10
+Challenges:
+  Diamonds_20:
+    Name:
+     locked: '&cMining 20 diamonds'
+     unlocked: '&aMining 20 diamonds'
+    Id:
+     locked: 374
+     unlocked: 384
+    Lore:
+     locked:
+      - '&7Mining yout first 20 diamonds.'
+      - '&f'
+      - '&6Rewards:'
+      - '&7- &b100 points'
+      - '&f'
+      - '&5Get: &9%Get%/20'
+     unlocked:
+      - '&7Mining yout first 20 diamonds.'
+      - '&f'
+      - '&6Rewards:'
+      - '&7- &b100 points'
+      - '&f'
+      - '&5Get: &920/20'
+    Slot:
+     locked: 1
+     unlocked: 1
+  Diamonds_50:
+    Name:
+     locked: '&cMining 50 diamonds'
+     unlocked: '&aMining 50 diamonds'
+    Id:
+     locked: 374
+     unlocked: 384
+    Lore:
+     locked:
+      - '&7Mining 50 diamonds.'
+      - '&f'
+      - '&6Rewards:'
+      - '&7- &b200 points'
+      - '&f'
+      - '&5Get: &9%Get%/50'
+     unlocked:
+      - '&7Mining 50 diamonds.'
+      - '&f'
+      - '&6Rewards:'
+      - '&7- &b200 points'
+      - '&f'
+      - '&5Get: &950/50'
+    Slot:
+     locked: 2
+     unlocked: 2
+  Kills_10:
+    Name:
+     locked: '&cKill 10 players'
+     unlocked: '&aKill 10 players'
+    Id:
+     locked: 374
+     unlocked: 384
+    Lore:
+     locked:
+      - '&7Kill yout first 10 players.'
+      - '&f'
+      - '&6Rewards:'
+      - '&7- &b100 points'
+      - '&f'
+      - '&5Get: &9%Get%/10'
+     unlocked:
+      - '&7Kill yout first 10 players.'
+      - '&f'
+      - '&6Rewards:'
+      - '&7- &b100 points'
+      - '&f'
+      - '&5Get: &910/10'
+    Slot:
+     locked: 3
+     unlocked: 3
+  Kills_50:
+    Name:
+     locked: '&cKill 50 players'
+     unlocked: '&aKill 50 players'
+    Id:
+     locked: 374
+     unlocked: 384
+    Lore:
+     locked:
+      - '&7Kill 50 players.'
+      - '&f'
+      - '&6Rewards:'
+      - '&7- &b250 points'
+      - '&f'
+      - '&5Get: &9%Get%/50'
+     unlocked:
+      - '&7Kill 50 players.'
+      - '&f'
+      - '&6Rewards:'
+      - '&7- &b250 points'
+      - '&f'
+      - '&5Get: &950/50'
+    Slot:
+     locked: 4
+     unlocked: 4
+  Shots_30:
+    Name:
+     locked: '&cShot 30 arrows'
+     unlocked: '&aShot 30 arrows'
+    Id:
+     locked: 374
+     unlocked: 384
+    Lore:
+     locked:
+      - '&7Shot yout first 30 arrows.'
+      - '&f'
+      - '&6Rewards:'
+      - '&7- &b100 points'
+      - '&f'
+      - '&5Get: &9%Get%/30'
+     unlocked:
+      - '&7Shot yout first 30 arrows.'
+      - '&f'
+      - '&6Rewards:'
+      - '&7- &b100 points'
+      - '&f'
+      - '&5Get: &930/30'
+    Slot:
+     locked: 5
+     unlocked: 5
+  Shots_100:
+    Name:
+     locked: '&cShot 100 arrows'
+     unlocked: '&aShot 100 arrows'
+    Id:
+     locked: 374
+     unlocked: 384
+    Lore:
+     locked:
+      - '&7Shot 100 arrows.'
+      - '&f'
+      - '&6Rewards:'
+      - '&7- &b250 points'
+      - '&f'
+      - '&5Get: &9%Get%/100'
+     unlocked:
+      - '&7Shot 100 arrows.'
+      - '&f'
+      - '&6Rewards:'
+      - '&7- &b250 points'
+      - '&f'
+      - '&5Get: &9100/100'
+    Slot:
+     locked: 6
+     unlocked: 6
+  Join_50:
+    Name:
+     locked: '&cJoin the server 50 times'
+     unlocked: '&aJoin the server 50 times'
+    Id:
+     locked: 374
+     unlocked: 384
+    Lore:
+     locked:
+      - '&7Join the server 50 times.'
+      - '&f'
+      - '&6Rewards:'
+      - '&7- &b100 points'
+      - '&f'
+      - '&5Get: &9%Get%/50'
+     unlocked:
+      - '&7Join the server 50 times.'
+      - '&f'
+      - '&6Rewards:'
+      - '&7- &b100 points'
+      - '&f'
+      - '&5Get: &950/50'
+    Slot:
+     locked: 7
+     unlocked: 7
+  Join_150:
+    Name:
+     locked: '&cJoin the server 150 times'
+     unlocked: '&aJoin the server 150 times'
+    Id:
+     locked: 374
+     unlocked: 384
+    Lore:
+     locked:
+      - '&7Join the server 150 times.'
+      - '&f'
+      - '&6Rewards:'
+      - '&7- &b300 points'
+      - '&f'
+      - '&5Get: &9%Get%/150'
+     unlocked:
+      - '&7Join the server 150 times.'
+      - '&f'
+      - '&6Rewards:'
+      - '&7- &b300 points'
+      - '&f'
+      - '&5Get: &9150/150'
+    Slot:
+     locked: 8
+     unlocked: 8
+  Challenges_Completed:
+    Name: '&aChallenges completed:'
+    Item: 395
+    Lore:
+     - '&6Completed: %Get%/8'
+    Slot: 48
+  Leave:
+    Name: '&7Leave'
+    Item: 340
+    Lore:
+     - '&cClose menu'
+    Slot: 49
+  Stats:
+    Name: '&aStats'
+    Item: 264
+    Lore:
+     - '&6%Player% &eStatis:'
+     - '&7- &bDiamonds: &f%Diamonds%'
+     - '&7- &bKills: &f%Kills%'
+     - '&7- &bShots: &f%Shots%'
+     - '&7- &bJoin: &f%Join%'
+    Slot: 50
+Messages:
+ No-Permissons: '&cYou do not have permission!'
+ Wait-Log: '&cWait 10 seconds to give you 1 point to join!'
+ Got:
+  Diamonds-20: '&aCongratulations you completed challenge: &6Mining 20 Diamonds'
+  Diamonds-50: '&aCongratulations you completed challenge: &6Mining 50 Diamonds'
+  Kills-10: '&aCongratulations you completed challenge: &6Mining 10 Kills'
+  Kills-50: '&aCongratulations you completed challenge: &6Mining 50 Kills'
+  Joins-50: '&aCongratulations you completed challenge: &6Join 50 times.'
+  Joins-150: '&aCongratulations you completed challenge: &6Join 150 times.'
+mysql:
+ enable: false
+ host: localhost
+ database: achievements
+ password: cheese
+ username: root
+ port: 3306
+Rewards:
+ Diamonds-20:
+  - pex user %Player% add achievements.diamonds20
+  - eco give %Player% 100
+ Diamonds-50:
+  - pex user %Player% add achievements.diamonds50
+  - eco give %Player% 200
+ Kills-10:
+  - pex user %Player% add achievements.kills10
+  - eco give %Player% 100
+ Kills-50:
+  - pex user %Player% add achievements.kills50
+  - eco give %Player% 250
+ Shots-30:
+  - pex user %Player% add achievements.shots30
+  - eco give %Player% 100
+ Shots-100:
+  - pex user %Player% add achievements.shots100
+  - eco give %Player% 250
+ Joins-50:
+  - pex user %Player% add achievements.join50
+  - eco give %Player% 100
+ Joins-150:
+  - pex user %Player% add achievements.join150
+  - eco give %Player% 250

@@ -1,0 +1,21 @@
+DailyRanked: 17
+Elo:
+  Archer: 1000
+  BuildUHC: 1000
+  Diamond: 1000
+  GApple: 1000
+  Iron: 1000
+  IronSoup: 1000
+  Debuff: 1000
+  NoDebuff: 1000
+  SG: 1000
+  UHC: 1000
+  Vanilla: 1000
+  Combo: 1000
+RankedLeft: 30
+Wins: 0
+Kills: 0
+Scoreboard: Enabled
+DuelType: INVENTORY
+PartyInvites: Enabled
+DuelRequests: Enabled

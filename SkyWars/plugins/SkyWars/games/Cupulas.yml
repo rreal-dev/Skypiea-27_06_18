@@ -1,0 +1,23 @@
+name: Cupulas
+min_players: 2
+max_players: 12
+spawnpoints:
+- Cupulas,6.5,46.0,-48.5,0,352.12708
+- Cupulas,32.5,46.0,-41.5,0,268.5688
+- Cupulas,49.5,46.0,-24.5,0,326.3225
+- Cupulas,56.5,46.0,1.5,0,21.004028
+- Cupulas,49.5,46.0,27.5,0,12.402588
+- Cupulas,32.5,46.0,44.5,0,75.07092
+- Cupulas,6.5,46.0,51.5,0,73.84216
+- Cupulas,-19.5,46.0,44.5,0,175.21716
+- Cupulas,-36.5,46.0,27.5,0,139.58179
+- Cupulas,-43.5,46.0,1.5,0,205.3219
+- Cupulas,-36.5,46.0,-24.5,0,197.33447
+- Cupulas,-19.5,46.0,-41.5,0,244.02771
+countdown:
+  starting: 30
+  starting_message: 90,60,30,10,9,8,7,6,5,4,3,2,1
+  starting_full: 10
+  end: 10
+options:
+  abilities: true

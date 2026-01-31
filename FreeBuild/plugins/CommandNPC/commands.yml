@@ -1,0 +1,13 @@
+NPCS:
+  '0':
+    Commands:
+    - shop~~false
+  '1':
+    Commands:
+    - survival~~false
+  '2':
+    Commands:
+    - creativo~~false
+  '3':
+    Commands:
+    - Skywars~~false

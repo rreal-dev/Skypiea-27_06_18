@@ -1,0 +1,23 @@
+b1:
+  location: Lobby, 1006.483, 32.240, 21.700
+  lines:
+  - '&aClick to open rewards'
+  - You have 1 reward
+b2:
+  location: Lobby, 992.528, 32.240, 21.700
+  lines:
+  - '&aClick to open rewards'
+  - You have 1 reward
+cube2:
+  location: Lobby, 991.490, 32.062, 0.540
+  lines:
+  - '&aClick to open a Cubelet!'
+reglasegg:
+  location: Lobby, 999.360, 34.200, -8.997
+  lines:
+  - '&4&l&k::::&4&lReglas&4&l&k::::.'
+  - '&9&lRegla-1 No Pedir rango, o Cosas al Staff'
+  - '&8&lRegla-2 No usar ningun cliente modificado, o hacks'
+  - '&5&lRegla-3No Insultar al Staff, o usuarios'
+  - '&7&lRegla-4 No team En Modo Solo'
+  - '&a&lCon Todo esto ya cumplido, Disfruta Del Servidor :D'

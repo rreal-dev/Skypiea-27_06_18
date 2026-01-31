@@ -1,0 +1,21 @@
+###Kit Price (if price is 0, the kit is free)
+price: 1200
+###Icon in menu
+icon:
+  ###Slot in menu (0-53)
+  slot: 13
+  ###Item in menu (ID,DATA)
+  item: 46,0
+###Description of the kit
+contents:
+  - 10 De TNT
+  - 5 De Redstone
+  - 3 Hilos
+  - 2 Ganchos
+###Item in kit
+items:
+  ###ID,AMOUNT,DATA,ECHANTMENT:LEVEL,ECHANTMENT:LEVEL,ECHANTMENT:LEVEL,..,name:&aCUSTOM NAME,lore:&7CUSTOM LORE,lore:&7CUSTOM LORE,lore:&7CUSTOM LORE,leather_color:255-0-0,...
+  - 46,10,0
+  - 331,5,0
+  - 287,3,0
+  - 131,2,0

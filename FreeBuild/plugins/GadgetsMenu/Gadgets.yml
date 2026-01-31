@@ -1,0 +1,100 @@
+GadgetsMenu Gadgets:
+  Paintball Gun:
+    Name: '&ePistola Paintball'
+    Radius: 2
+    BlackList:
+    - SAND
+    - GRAVEL
+    Cooldown: 1
+    Lore:
+    - '&7Colorea todo el spawn!'
+    Run Commands:
+      Allow: false
+      Commands: ''
+  Explosive Bow:
+    Name: '&eArco Explosivo'
+    Cooldown: 8
+    Lore:
+    - '&7Hazte con tu arco!'
+    Run Commands:
+      Allow: false
+      Commands: ''
+  Bat Launcher:
+    Name: '&eLanza murcielagos'
+    Cooldown: 5
+    Messages:
+      Actived: '&cYa esta activo!'
+    Lore:
+    - '&7Lanza murcielagos a lo loco!'
+    Run Commands:
+      Allow: false
+      Commands: ''
+  Let It Snow:
+    Name: '&eLluvia de nieve'
+    Cooldown: 60
+    Messages:
+      Actived: '&cYa esta activo!'
+    Lore:
+    - '&7Invoca una lluevia de nieve!'
+    Run Commands:
+      Allow: false
+      Commands: ''
+  Fire Trail:
+    Name: '&eCamino de fuego'
+    Cooldown: 30
+    Messages:
+      Actived: '&cYa esta activo!'
+    Lore:
+    - '&7Al caminar dejaras fuego :o!'
+    Run Commands:
+      Allow: false
+      Commands: ''
+  TNT Fountain:
+    Name: '&eMagia Explosiva'
+    Cooldown: 60
+    Lore:
+    - '&7Hazte con la magia explosiva!'
+    Run Commands:
+      Allow: false
+      Commands: ''
+  Melon Launcher:
+    Name: '&eLanza Melon'
+    Cooldown: 3
+    Lore:
+    - '&7Lanza melones explosivos!'
+    Run Commands:
+      Allow: false
+      Commands: ''
+  Party Popper:
+    Name: '&eFiesta con lanas'
+    Cooldown: 60
+    Messages:
+      Actived: '&cYa esta activo!'
+    Lore:
+    - '&7Lanas encima de tu cabeza! :o'
+    Run Commands:
+      Allow: false
+      Commands: ''
+  Teleport Stick:
+    Name: '&eBarita Magica'
+    Cooldown: 5
+    Messages:
+      Target Is Not A Block: '&cNecesitas mirar un bloque!'
+      Not Enough Space: '&cNo hay suficiente espacio!'
+    Lore:
+    - '&7Teletransportate con la barita magica!'
+    Run Commands:
+      Allow: false
+      Commands: ''
+Select Gadget Slot: 0
+Reset Gadget:
+  Name: '&3Reiniciar Gadgets'
+  Material: 95
+  MaterialData: 14
+  Lore: ''
+  Play Sound:
+    Allow: true
+    Sound: NOTE_PLING
+  Run Commands:
+    Allow: false
+    Commands: ''

@@ -1,0 +1,15 @@
+# Todos los colores disponibles con & y el color que quieras
+# Variables = <$jugador> - <$mensajes> - (Disponibles en "CHAT, ENTER".)
+# <-> = ¯ (Sólo, disponible en el mensaje de "ENTER".)
+
+ENTER:
+- '&b&l<-><-><-><-><-><-><-><-><-><-><-><-><-><-><-><-><-><-><-><-><-><-><-><-><-><-><-><-><-><-><-><-><-><-><->'
+- "&r&l                  \xa1 BIENVENIDO/AS !"
+- ''
+- "&e&l  \xa1Bienvenido, puedes obtener mejoras en nuestras tiendas!"
+- "&e&l \xa1Compras tu rank VIP, o superior para mejorar tu experiencia!"
+- "&e&l   \xa1Y tambi\xe9n obtener un buen soporte si tienes problemas!"
+- ''
+- '&3                 * shop.servidor.com*'
+- '&b&l<-><-><-><-><-><-><-><-><-><-><-><-><-><-><-><-><-><-><-><-><-><-><-><-><-><-><-><-><-><-><-><-><-><-><->'
+Chat: '&8[] &b<$jugador> &r<$mensajes>'

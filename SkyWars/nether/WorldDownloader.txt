@@ -1,0 +1,4 @@
+#
+#Thu Sep 18 22:56:31 CEST 2014
+LinkedWorlds=
+ServerName=nether

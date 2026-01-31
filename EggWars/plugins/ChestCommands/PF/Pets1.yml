@@ -1,0 +1,397 @@
+######################
+#+                  +#
+#   MENU SETTINGS    #
+#+                  +#
+######################
+
+
+menu-settings:
+  name: 'Pets (&01&8/2)'
+  rows: 6
+  command: 'pets'
+
+######################
+#+                  +#
+#       ITEMS        #
+#+                  +#
+######################
+
+
+11:
+  COMMAND: 'op: headpets spawn santaclaus'
+  NAME: '&6Pet Santa'
+  LORE:
+  ID: 397:3
+  SKULL-OWNER: 'santa'
+  KEEP-OPEN: true
+  PERMISSION: 'menu.3'
+  PERMISSION-MESSAGE: '&7[&eMenu&7] &cNecesitas rango &bDiamond'
+  POSITION-X: 2
+  POSITION-Y: 2
+12:
+  COMMAND: 'op: headpets spawn squirtle'
+  NAME: '&6Pet Squirtle'
+  LORE:
+  ID: 397:3
+  SKULL-OWNER: 'lone_wolf_ninja'
+  KEEP-OPEN: true
+  PERMISSION: 'menu.3'
+  PERMISSION-MESSAGE: '&7[&eMenu&7] &cNecesitas rango &bDiamond'
+  POSITION-X: 3
+  POSITION-Y: 2
+13:
+  COMMAND: 'op: headpets spawn sonic'
+  NAME: '&6Pet Sonic'
+  LORE:
+  ID: 397:3
+  SKULL-OWNER: 'sonic'
+  KEEP-OPEN: true
+  PERMISSION: 'menu.3'
+  PERMISSION-MESSAGE: '&7[&eMenu&7] &cNecesitas rango &bDiamond'
+  POSITION-X: 4
+  POSITION-Y: 2
+14:
+  COMMAND: 'op: headpets spawn mario'
+  NAME: '&6Pet Mario'
+  LORE:
+  ID: 397:3
+  SKULL-OWNER: 'mario'
+  KEEP-OPEN: true
+  PERMISSION: 'menu.3'
+  PERMISSION-MESSAGE: '&7[&eMenu&7] &cNecesitas rango &bDiamond'
+  POSITION-X: 5
+  POSITION-Y: 2
+15:
+  COMMAND: 'op: headpets spawn luigi'
+  NAME: '&6Pet Luigi'
+  LORE:
+  ID: 397:3
+  SKULL-OWNER: 'imcool'
+  KEEP-OPEN: true
+  PERMISSION: 'menu.3'
+  PERMISSION-MESSAGE: '&7[&eMenu&7] &cNecesitas rango &bDiamond'
+  POSITION-X: 6
+  POSITION-Y: 2
+16:
+  COMMAND: 'op: headpets spawn bowser'
+  NAME: '&6Pet bowser'
+  LORE:
+  ID: 397:3
+  SKULL-OWNER: 'bowser'
+  KEEP-OPEN: true
+  PERMISSION: 'menu.3'
+  PERMISSION-MESSAGE: '&7[&eMenu&7] &cNecesitas rango &bDiamond'
+  POSITION-X: 7
+  POSITION-Y: 2
+17:
+  COMMAND: 'op: headpets spawn batman'
+  NAME: '&6Pet BatMan'
+  LORE:
+  ID: 397:3
+  SKULL-OWNER: 'batman'
+  KEEP-OPEN: true
+  PERMISSION: 'menu.3'
+  PERMISSION-MESSAGE: '&7[&eMenu&7] &cNecesitas rango &bDiamond'
+  POSITION-X: 8
+  POSITION-Y: 2
+18:
+  COMMAND: 'op: headpets spawn captainamerica'
+  NAME: '&6Pet Capitan America'
+  LORE:
+  ID: 397:3
+  SKULL-OWNER: 'captainamerica'
+  KEEP-OPEN: true
+  PERMISSION: 'menu.4'
+  PERMISSION-MESSAGE: '&7[&eMenu&7] &cSe puede ganar en el cofre &b&lLegendario'
+  POSITION-X: 2
+  POSITION-Y: 3
+19:
+  COMMAND: 'op: headpets spawn deadpool'
+  NAME: '&6Pet DeadPool'
+  LORE:
+  ID: 397:3
+  SKULL-OWNER: 'dead_pool'
+  KEEP-OPEN: true
+  PERMISSION: 'menu.5'
+  PERMISSION-MESSAGE: '&7[&eMenu&7] &cSe puede ganar en el cofre &b&lLegendario'
+  POSITION-X: 3
+  POSITION-Y: 3
+20:
+  COMMAND: 'op: headpets spawn r2d2'
+  NAME: '&6Pet R2D2'
+  LORE:
+  ID: 397:3
+  SKULL-OWNER: 'r2d2'
+  KEEP-OPEN: true
+  PERMISSION: 'menu.6'
+  PERMISSION-MESSAGE: '&7[&eMenu&7] &cSe puede ganar en el cofre &b&lLegendario'
+  POSITION-X: 4
+  POSITION-Y: 3
+21:
+  COMMAND: 'op: headpets spawn darthvader'
+  NAME: '&6Pet Darth Vader'
+  LORE:
+  ID: 397:3
+  SKULL-OWNER: 'darth_vader'
+  KEEP-OPEN: true
+  PERMISSION: 'menu.3'
+  PERMISSION-MESSAGE: '&7[&eMenu&7] &cSe puede ganar en el cofre &b&lLegendario'
+  POSITION-X: 5
+  POSITION-Y: 3
+22:
+  COMMAND: 'op: headpets spawn masterchief'
+  NAME: '&6Pet Master Chief'
+  LORE:
+  ID: 397:3
+  SKULL-OWNER: 'tjb206'
+  KEEP-OPEN: true
+  PERMISSION: 'menu.3'
+  PERMISSION-MESSAGE: '&7[&eMenu&7] &cSe puede ganar en el cofre &b&lLegendario'
+  POSITION-X: 6
+  POSITION-Y: 3
+23:
+  NAME: '&cProximamente.'
+  LORE:
+  ID: dye:8
+  KEEP-OPEN: true
+  POSITION-X: 7
+  POSITION-Y: 3
+24:
+  NAME: '&cProximamente.'
+  LORE:
+  ID: dye:8
+  KEEP-OPEN: true
+  POSITION-X: 8
+  POSITION-Y: 3
+quitartodos:
+  COMMAND: 'op: headpets remove'
+  NAME: '&cQuitar todos los Pets'
+  LORE:
+  ID: barrier
+  KEEP-OPEN: true
+  POSITION-X: 5
+  POSITION-Y: 5
+next:
+  COMMAND: 'pet1'
+  NAME: '&eSiguiente &7&l[arrow_right]'
+  LORE:
+  ID: 338
+  KEEP-OPEN: true
+  POSITION-X: 8
+  POSITION-Y: 5
+
+perfil:
+  COMMAND: 'op: perfil'
+  NAME: '&ePerfil'
+  LORE:
+    - '&7Ver &aperfil&7 estadisticas y mas'
+  ID: skull:3
+  SKULL-OWNER: commandblock
+  KEEP-OPEN: true
+  POSITION-X: 4
+  POSITION-Y: 6
+
+page:
+  NAME: '&eTienda'
+  LORE:
+    - '&7Click para entrar a la tienda'
+  ID: skull:3
+  SKULL-OWNER: chest
+  KEEP-OPEN: true
+  POSITION-X: 6
+  POSITION-Y: 6
+
+close:
+  COMMAND: 'op: menu'
+  NAME: '&cvolver atras'
+  LORE:
+  ID: 355
+  KEEP-OPEN: true
+  POSITION-X: 5
+  POSITION-Y: 6
+
+2a:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 2
+  POSITION-Y: 6
+3a:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 3
+  POSITION-Y: 6
+
+a6:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 7
+  POSITION-Y: 6
+a7:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 8
+  POSITION-Y: 6
+1a0:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 1
+  POSITION-Y: 1
+1a2:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 2
+  POSITION-Y: 1
+1a3:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 3
+  POSITION-Y: 1
+1a4:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 4
+  POSITION-Y: 1
+1a5:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 5
+  POSITION-Y: 1
+16a:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 6
+  POSITION-Y: 1
+17a:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 7
+  POSITION-Y: 1
+1a8:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 8
+  POSITION-Y: 1
+19a:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 9
+  POSITION-Y: 1
+aa:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 1
+  POSITION-Y: 2
+ba:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 1
+  POSITION-Y: 3
+c:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 1
+  POSITION-Y: 4
+d:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 9
+  POSITION-Y: 2
+e:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 9
+  POSITION-Y: 3
+f:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 9
+  POSITION-Y: 4
+as:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 1
+  POSITION-Y: 5
+cf:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 9
+  POSITION-Y: 5
+c2f:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 9
+  POSITION-Y: 6
+cassssdf:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 1
+  POSITION-Y: 6

@@ -1,0 +1,8 @@
+spawns: 
+  default: 
+    world: Lobby
+    x: 999.183658015247
+    y: 30.0
+    z: -12.689480155722759
+    yaw: 0.0
+    pitch: 0.0

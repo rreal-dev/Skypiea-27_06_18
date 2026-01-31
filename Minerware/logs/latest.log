@@ -1,0 +1,385 @@
+[19:36:25] [Server thread/INFO]: Starting minecraft server version 1.8.8
+[19:36:25] [Server thread/INFO]: Loading properties
+[19:36:25] [Server thread/INFO]: Default game type: SURVIVAL
+[19:36:25] [Server thread/INFO]: This server is running CraftBukkit version git-Spigot-21fe707-e1ebe52 (MC: 1.8.8) (Implementing API version 1.8.8-R0.1-SNAPSHOT)
+[19:36:25] [Server thread/INFO]: Debug logging is disabled
+[19:36:25] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[19:36:25] [Server thread/INFO]: Using 4 threads for Netty based IO
+[19:36:25] [Server thread/INFO]: Generating keypair
+[19:36:26] [Server thread/INFO]: Starting Minecraft server on 192.168.1.40:25579
+[19:36:26] [Server thread/INFO]: Using default channel type
+[19:36:26] [Server thread/WARN]: Plugin `OP_Message v1.2' uses the space-character (0x20) in its name `OP Message' - this is discouraged
+[19:36:26] [Server thread/INFO]: Set PluginClassLoader as parallel capable
+[19:36:26] [Server thread/INFO]: [WorldEdit] Loading WorldEdit v6.1.5-SNAPSHOT;3623-34c31dc
+[19:36:26] [Server thread/INFO]: [ColoredSigns] Loading ColoredSigns v2.0
+[19:36:26] [Server thread/INFO]: [LowFlight] Loading LowFlight v10.0PreF
+[19:36:26] [Server thread/INFO]: [PlaceholderAPI] Loading PlaceholderAPI v2.7.1
+[19:36:26] [Server thread/INFO]: [PacketListenerApi] Loading PacketListenerApi v3.4.2
+[19:36:26] [Server thread/INFO]: [ReflectionHelper] Version is v1_8_R3 (10803)
+[19:36:26] [Server thread/INFO]: [PacketListenerAPI] Using INChannel
+[19:36:26] [Server thread/INFO]: Injected custom channel handlers.
+[19:36:26] [Server thread/INFO]: [NametagEdit] Loading NametagEdit v4.0.2
+[19:36:26] [Server thread/INFO]: [Multiverse-Core] Loading Multiverse-Core v2.4-b527
+[19:36:26] [Server thread/INFO]: [WorldGuard] Loading WorldGuard v6.1
+[19:36:26] [Server thread/INFO]: [BannedWords] Loading BannedWords v4.5
+[19:36:26] [Server thread/INFO]: [ChatFormat] Loading ChatFormat v0.0.1a
+[19:36:26] [Server thread/INFO]: [SkinsRestorer] Loading SkinsRestorer v12.9.4
+[19:36:26] [Server thread/INFO]: [Void2Spawn] Loading Void2Spawn v1.1.0
+[19:36:26] [Server thread/INFO]: [csm] Loading CustomServerMessages v5.2
+[19:36:26] [Server thread/INFO]: [DoFriends] Loading DoFriends v0.8
+[19:36:26] [Server thread/INFO]: [Minerware] Loading Minerware v1.1
+[19:36:26] [Server thread/INFO]: [LowNoPlugins] Loading LowNoPlugins v2.0Build
+[19:36:26] [Server thread/INFO]: [PermissionsEx] Loading PermissionsEx v1.23.4
+[19:36:26] [Server thread/WARN]: [PermissionsEx] This server is in offline mode. Unless this server is configured to integrate with a supported proxy (see http://dft.ba/-8ous), UUIDs *may not be stable*!
+[19:36:26] [Server thread/INFO]: [TabBlock] Loading TabBlock v1.0
+[19:36:26] [Server thread/INFO]: [OP_Message] Loading OP_Message v1.2
+[19:36:26] [Server thread/INFO]: [ViaVersion] Loading ViaVersion v1.3.0
+[19:36:26] [Server thread/INFO]: [ViaVersion] ViaVersion 1.3.0 is now loaded, injecting!
+[19:36:26] [Server thread/INFO]: [Vault] Loading Vault v1.5.6-b49
+[19:36:26] [Server thread/INFO]: [BlockParticles] Loading BlockParticles v1.9.5.1
+[19:36:26] [Server thread/INFO]: [ArmorStandTools] Loading ArmorStandTools v2.06
+[19:36:26] [Server thread/INFO]: [ProtocolLib] Loading ProtocolLib v4.2.0
+[19:36:26] [Server thread/INFO]: [NoCheatPlus] Loading NoCheatPlus v3.14.0-SNAPSHOT-sMD5NET-b959
+[19:36:26] [Server thread/INFO]: onLoad: Early set up of static API, configuration, logging.
+[19:36:26] [Server thread/INFO]: [NoCheatPlus] Logging system initialized.
+[19:36:26] [Server thread/INFO]: [NoCheatPlus] Detected Minecraft version: 1.8.8
+[19:36:26] [Server thread/INFO]: [Tab] Loading Tab v1.1
+[19:36:26] [Server thread/INFO]: [HolographicDisplays] Loading HolographicDisplays v2.2.3
+[19:36:26] [Server thread/INFO]: [Citizens] Loading Citizens v2.0.16-SNAPSHOT (build 1272)
+[19:36:26] [Server thread/INFO]: [SuperDeliveryMan] Loading SuperDeliveryMan v2.1.2.2
+[19:36:26] [Server thread/INFO]: [SkinsRestorer] Enabling SkinsRestorer v12.9.4
+[19:36:26] [Server thread/INFO]: [0;32;1mDetected Minecraft [0;33;1mv1_8_R3[0;32;1m, using [0;33;1mUniversalSkinFactory[m
+[19:36:27] [Server thread/INFO]: Failed to check for an update on spigot.
+[19:36:27] [Server thread/INFO]: [m
+[19:36:27] [Server thread/INFO]: [0;32;1m    +===============+[m
+[19:36:27] [Server thread/INFO]: [0;32;1m    | SkinsRestorer |[m
+[19:36:27] [Server thread/INFO]: [0;32;1m    |---------------|[m
+[19:36:27] [Server thread/INFO]: [0;32;1m    |  Bungee Mode  |[m
+[19:36:27] [Server thread/INFO]: [0;32;1m    +===============+[m
+[19:36:27] [Server thread/INFO]: [m
+[19:36:27] [Server thread/INFO]: [0;36;1m    Current version: [0;32;1m12.9.4[m
+[19:36:27] [Server thread/INFO]: [0;32;1m    The latest version![m
+[19:36:27] [Server thread/INFO]: [m
+[19:36:27] [Server thread/INFO]: [Vault] Enabling Vault v1.5.6-b49
+[19:36:27] [Server thread/INFO]: [Vault] [Permission] PermissionsEx found: Waiting
+[19:36:27] [Server thread/INFO]: [Vault] [Permission] SuperPermissions loaded as backup permission system.
+[19:36:27] [Server thread/INFO]: [Vault] [Chat] PermissionsEx found: Waiting
+[19:36:27] [Server thread/INFO]: [Vault] Enabled Version 1.5.6-b49
+[19:36:27] [Server thread/INFO]: [ProtocolLib] Enabling ProtocolLib v4.2.0
+[19:36:27] [Server thread/INFO]: [ProtocolLib] Started structure compiler thread.
+[19:36:27] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[19:36:27] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[19:36:27] [Server thread/WARN]: Whilst this makes it possible to use BungeeCord, unless access to your server is properly restricted, it also opens up the ability for hackers to connect with any username they choose.
+[19:36:27] [Server thread/WARN]: Please see http://www.spigotmc.org/wiki/firewall-guide/ for further information.
+[19:36:27] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[19:36:27] [Server thread/INFO]: **** Beginning UUID conversion, this may take A LONG time ****
+[19:36:27] [Server thread/INFO]: Preparing level "Lobby"
+[19:36:27] [Server thread/INFO]: -------- World Settings For [Lobby] --------
+[19:36:27] [Server thread/INFO]: Item Merge Radius: 2.5
+[19:36:27] [Server thread/INFO]: Item Despawn Rate: 6000
+[19:36:27] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[19:36:27] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[19:36:27] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[19:36:27] [Server thread/INFO]: Clear tick list: false
+[19:36:27] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[19:36:27] [Server thread/INFO]: Max Entity Collisions: 8
+[19:36:27] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[19:36:27] [Server thread/INFO]: View Distance: 10
+[19:36:27] [Server thread/INFO]: Experience Merge Radius: 3.0
+[19:36:27] [Server thread/INFO]: Mob Spawn Range: 4
+[19:36:27] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[19:36:27] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[19:36:27] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[19:36:27] [Server thread/INFO]: Structure Info Saving: true
+[19:36:27] [Server thread/INFO]: Random Lighting Updates: false
+[19:36:27] [Server thread/INFO]: Sending up to 10 chunks per packet
+[19:36:27] [Server thread/INFO]: Anti X-Ray: true
+[19:36:27] [Server thread/INFO]: 	Engine Mode: 1
+[19:36:27] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[19:36:27] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[19:36:27] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[19:36:27] [Server thread/INFO]: Cane Growth Modifier: 100%
+[19:36:27] [Server thread/INFO]: Melon Growth Modifier: 100%
+[19:36:27] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[19:36:27] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[19:36:27] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[19:36:27] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[19:36:27] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[19:36:27] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[19:36:27] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[19:36:27] [Server thread/INFO]: Max TNT Explosions: 100
+[19:36:27] [Server thread/INFO]: Preparing start region for level 0 (Seed: 0)
+[19:36:27] [Server thread/INFO]: [WorldEdit] Enabling WorldEdit v6.1.5-SNAPSHOT;3623-34c31dc
+[19:36:27] [Server thread/INFO]: WEPIF: Using the Bukkit Permissions API.
+[19:36:27] [Server thread/INFO]: [WorldEdit] Using com.sk89q.worldedit.bukkit.adapter.impl.Spigot_v1_8_R3 as the Bukkit adapter
+[19:36:27] [Server thread/INFO]: [ColoredSigns] Enabling ColoredSigns v2.0
+[19:36:27] [Server thread/INFO]: [ColoredSigns] ColoredSigns enabling.
+[19:36:27] [Server thread/WARN]: [ColoredSigns] PermissionsEx support is disabled.
+[19:36:27] [Server thread/INFO]: [ColoredSigns] Starting services.. loading file and library's.
+[19:36:27] [Server thread/INFO]: [LowFlight] Enabling LowFlight v10.0PreF
+[19:36:27] [Server thread/INFO]: [0;36;1mLow[0;37;1mFlight[0;35;1m[SPIGOT] [0;30;1m| [0;33;1mCargando configs...[m
+[19:36:27] [Server thread/INFO]: [0;32;1m [m
+[19:36:27] [Server thread/INFO]: [0;32;1m**************************************************[m
+[19:36:27] [Server thread/INFO]: [0;32;1m----------------- LowFlight ------------------[m
+[19:36:27] [Server thread/INFO]: [0;32;1m [m
+[19:36:27] [Server thread/INFO]: [0;31;1m   - Esta habilitado actual![m
+[19:36:27] [Server thread/INFO]: [0;31;1m   - Desarrollado por 50SombrasDeJuanc_i[m
+[19:36:27] [Server thread/INFO]: [0;31;1m   - Copyright 2017 LowFlight![m
+[19:36:27] [Server thread/INFO]: [0;32;1m [m
+[19:36:27] [Server thread/INFO]: [0;33;1mPuede obtener nuevas versiones con este enlace:[m
+[19:36:27] [Server thread/INFO]: [0;33;1m>https://goo.gl/8bS9Eh[m
+[19:36:27] [Server thread/INFO]: [0;32;1m [m
+[19:36:27] [Server thread/INFO]: [0;32;1m----------------- LowFlight ------------------[m
+[19:36:27] [Server thread/INFO]:  [m
+[19:36:27] [Server thread/INFO]: [0;35;1m[NOTE] [0;30;1m| [0;31;1mEs recomendable que estes con Vault para mejor calidad![m
+[19:36:27] [Server thread/INFO]: [PlaceholderAPI] Enabling PlaceholderAPI v2.7.1
+[19:36:27] [Server thread/INFO]: [PlaceholderAPI] Placeholder expansion registration initializing...
+[19:36:27] [Server thread/INFO]: [PlaceholderAPI] Fetching available expansion list from extendedclip.com...
+[19:36:27] [Server thread/INFO]: [PacketListenerApi] Enabling PacketListenerApi v3.4.2
+[19:36:27] [Server thread/INFO]: [PacketListenerApi] Metrics started
+[19:36:27] [Server thread/INFO]: Adding channels for online players...
+[19:36:27] [Server thread/INFO]: [NametagEdit] Enabling NametagEdit v4.0.2
+[19:36:27] [Server thread/INFO]: [NametagEdit] Found PermissionsEx! Hooking in.
+[19:36:27] [Server thread/INFO]: [Multiverse-Core] Enabling Multiverse-Core v2.4-b527
+[19:36:27] [Server thread/INFO]: [Multiverse-Core] - Version 2.4-b527 (API v14) Enabled - By Rigby, fernferret, lithium3141 and main--
+[19:36:27] [Server thread/INFO]: [AllPay] - Version 10.0 - using only an item based economy for Multiverse-Core v2.4-b527
+[19:36:27] [Server thread/INFO]: [Multiverse-Core] Loading World & Settings - 'Lobby' - Env: NORMAL - Type: FLAT & seed: 0
+[19:36:27] [Server thread/INFO]: [Multiverse-Core] Loading World & Settings - 'Map1' - Env: NORMAL - Type: FLAT & seed: 0
+[19:36:27] [Server thread/INFO]: -------- World Settings For [Map1] --------
+[19:36:27] [Server thread/INFO]: Item Merge Radius: 2.5
+[19:36:27] [Server thread/INFO]: Item Despawn Rate: 6000
+[19:36:27] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[19:36:27] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[19:36:27] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[19:36:27] [Server thread/INFO]: Clear tick list: false
+[19:36:27] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[19:36:27] [Server thread/INFO]: Max Entity Collisions: 8
+[19:36:27] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[19:36:27] [Server thread/INFO]: View Distance: 10
+[19:36:27] [Server thread/INFO]: Experience Merge Radius: 3.0
+[19:36:27] [Server thread/INFO]: Mob Spawn Range: 4
+[19:36:27] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[19:36:27] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[19:36:27] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[19:36:27] [Server thread/INFO]: Structure Info Saving: true
+[19:36:27] [Server thread/INFO]: Random Lighting Updates: false
+[19:36:27] [Server thread/INFO]: Sending up to 10 chunks per packet
+[19:36:27] [Server thread/INFO]: Anti X-Ray: true
+[19:36:27] [Server thread/INFO]: 	Engine Mode: 1
+[19:36:27] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[19:36:27] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[19:36:27] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[19:36:27] [Server thread/INFO]: Cane Growth Modifier: 100%
+[19:36:27] [Server thread/INFO]: Melon Growth Modifier: 100%
+[19:36:27] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[19:36:27] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[19:36:27] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[19:36:27] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[19:36:27] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[19:36:27] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[19:36:27] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[19:36:27] [Server thread/INFO]: Max TNT Explosions: 100
+[19:36:27] [Server thread/INFO]: Preparing start region for level 1 (Seed: 0)
+[19:36:27] [Server thread/INFO]: [Multiverse-Core] Loading World & Settings - 'Map2' - Env: NORMAL - Type: FLAT & seed: 0
+[19:36:27] [Server thread/INFO]: -------- World Settings For [Map2] --------
+[19:36:27] [Server thread/INFO]: Item Merge Radius: 2.5
+[19:36:27] [Server thread/INFO]: Item Despawn Rate: 6000
+[19:36:27] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[19:36:27] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[19:36:27] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[19:36:27] [Server thread/INFO]: Clear tick list: false
+[19:36:27] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[19:36:27] [Server thread/INFO]: Max Entity Collisions: 8
+[19:36:27] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[19:36:27] [Server thread/INFO]: View Distance: 10
+[19:36:27] [Server thread/INFO]: Experience Merge Radius: 3.0
+[19:36:27] [Server thread/INFO]: Mob Spawn Range: 4
+[19:36:27] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[19:36:27] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[19:36:27] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[19:36:27] [Server thread/INFO]: Structure Info Saving: true
+[19:36:27] [Server thread/INFO]: Random Lighting Updates: false
+[19:36:27] [Server thread/INFO]: Sending up to 10 chunks per packet
+[19:36:27] [Server thread/INFO]: Anti X-Ray: true
+[19:36:27] [Server thread/INFO]: 	Engine Mode: 1
+[19:36:27] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[19:36:27] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[19:36:27] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[19:36:27] [Server thread/INFO]: Cane Growth Modifier: 100%
+[19:36:27] [Server thread/INFO]: Melon Growth Modifier: 100%
+[19:36:27] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[19:36:27] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[19:36:27] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[19:36:27] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[19:36:27] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[19:36:27] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[19:36:27] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[19:36:27] [Server thread/INFO]: Max TNT Explosions: 100
+[19:36:27] [Server thread/INFO]: Preparing start region for level 2 (Seed: 0)
+[19:36:28] [Server thread/INFO]: [Multiverse-Core] Loading World & Settings - 'Map3' - Env: NORMAL - Type: FLAT & seed: 0
+[19:36:28] [Server thread/INFO]: -------- World Settings For [Map3] --------
+[19:36:28] [Server thread/INFO]: Item Merge Radius: 2.5
+[19:36:28] [Server thread/INFO]: Item Despawn Rate: 6000
+[19:36:28] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[19:36:28] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[19:36:28] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[19:36:28] [Server thread/INFO]: Clear tick list: false
+[19:36:28] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[19:36:28] [Server thread/INFO]: Max Entity Collisions: 8
+[19:36:28] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[19:36:28] [Server thread/INFO]: View Distance: 10
+[19:36:28] [Server thread/INFO]: Experience Merge Radius: 3.0
+[19:36:28] [Server thread/INFO]: Mob Spawn Range: 4
+[19:36:28] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[19:36:28] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[19:36:28] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[19:36:28] [Server thread/INFO]: Structure Info Saving: true
+[19:36:28] [Server thread/INFO]: Random Lighting Updates: false
+[19:36:28] [Server thread/INFO]: Sending up to 10 chunks per packet
+[19:36:28] [Server thread/INFO]: Anti X-Ray: true
+[19:36:28] [Server thread/INFO]: 	Engine Mode: 1
+[19:36:28] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[19:36:28] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[19:36:28] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[19:36:28] [Server thread/INFO]: Cane Growth Modifier: 100%
+[19:36:28] [Server thread/INFO]: Melon Growth Modifier: 100%
+[19:36:28] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[19:36:28] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[19:36:28] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[19:36:28] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[19:36:28] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[19:36:28] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[19:36:28] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[19:36:28] [Server thread/INFO]: Max TNT Explosions: 100
+[19:36:28] [Server thread/INFO]: Preparing start region for level 3 (Seed: 0)
+[19:36:28] [Server thread/INFO]: [Multiverse-Core] 4 - World(s) loaded.
+[19:36:28] [Server thread/INFO]: [WorldGuard] Enabling WorldGuard v6.1
+[19:36:28] [Server thread/INFO]: [WorldGuard] (Lobby) TNT ignition is PERMITTED.
+[19:36:28] [Server thread/INFO]: [WorldGuard] (Lobby) Lighters are PERMITTED.
+[19:36:28] [Server thread/INFO]: [WorldGuard] (Lobby) Lava fire is blocked.
+[19:36:28] [Server thread/INFO]: [WorldGuard] (Lobby) Fire spread is UNRESTRICTED.
+[19:36:28] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'Lobby'
+[19:36:28] [Server thread/INFO]: [WorldGuard] (Map1) TNT ignition is PERMITTED.
+[19:36:28] [Server thread/INFO]: [WorldGuard] (Map1) Lighters are PERMITTED.
+[19:36:28] [Server thread/INFO]: [WorldGuard] (Map1) Lava fire is blocked.
+[19:36:28] [Server thread/INFO]: [WorldGuard] (Map1) Fire spread is UNRESTRICTED.
+[19:36:28] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'Map1'
+[19:36:28] [Server thread/INFO]: [WorldGuard] (Map2) TNT ignition is PERMITTED.
+[19:36:28] [Server thread/INFO]: [WorldGuard] (Map2) Lighters are PERMITTED.
+[19:36:28] [Server thread/INFO]: [WorldGuard] (Map2) Lava fire is blocked.
+[19:36:28] [Server thread/INFO]: [WorldGuard] (Map2) Fire spread is UNRESTRICTED.
+[19:36:28] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'Map2'
+[19:36:28] [Server thread/INFO]: [WorldGuard] (Map3) TNT ignition is PERMITTED.
+[19:36:28] [Server thread/INFO]: [WorldGuard] (Map3) Lighters are PERMITTED.
+[19:36:28] [Server thread/INFO]: [WorldGuard] (Map3) Lava fire is blocked.
+[19:36:28] [Server thread/INFO]: [WorldGuard] (Map3) Fire spread is UNRESTRICTED.
+[19:36:28] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'Map3'
+[19:36:28] [Server thread/INFO]: [WorldGuard] Loading region data...
+[19:36:28] [Server thread/INFO]: [BannedWords] Enabling BannedWords v4.5
+[19:36:28] [Server thread/INFO]: [0;31;1mBannedWords [0;33;1mthis now enabled [0;37;22m- [0;33;1mVersion Using:[0;36;1m 4.5[m
+[19:36:28] [Server thread/INFO]: [ChatFormat] Enabling ChatFormat v0.0.1a
+[19:36:28] [Server thread/INFO]: [0;36;1mChatFormat[0;37;1m+Join[0;35;1m[SPIGOT] [0;30;1m| [0;33;1mCargando configs...[m
+[19:36:28] [Server thread/WARN]: [ChatFormat] Default system encoding may have misread config.yml from plugin jar
+[19:36:28] [Server thread/INFO]: [0;32;1m ??????????????????????????[m
+[19:36:28] [Server thread/INFO]: [0;32;1m [m
+[19:36:28] [Server thread/INFO]: [0;37;1m[21m>> [0;33;1mEl source se ha habilidado![m
+[19:36:28] [Server thread/INFO]: [0;32;1m [m
+[19:36:28] [Server thread/INFO]: [0;33;1m - Podrás obtener nuevas updates[m
+[19:36:28] [Server thread/INFO]: [0;33;1m  - En la página de spigot..[m
+[19:36:28] [Server thread/INFO]: [0;33;1m  - Se estará actualizando..[m
+[19:36:28] [Server thread/INFO]: [0;33;1m  - Constantemente :)![m
+[19:36:28] [Server thread/INFO]: [0;32;1m [m
+[19:36:28] [Server thread/INFO]: [0;32;1m ??????????????????????????[m
+[19:36:28] [Server thread/INFO]:  [m
+[19:36:28] [Server thread/INFO]: [0;35;1m[NOTE] [0;30;1m| [0;31;1mEs recomendable que estes con Vault para mejor calidad![m
+[19:36:28] [Server thread/INFO]: [Void2Spawn] Enabling Void2Spawn v1.1.0
+[19:36:28] [Server thread/INFO]: [Void2Spawn] Void2Spawn Starting!
+[19:36:28] [Server thread/INFO]: [csm] Enabling CustomServerMessages v5.2
+[19:36:28] [Server thread/INFO]: [0;34;1m[[0;36;1mCSM[0;34;1m] [0;33;1m[0;32;1mEnabled Custom Server Messages![m
+[19:36:28] [Server thread/INFO]: [DoFriends] Enabling DoFriends v0.8
+[19:36:28] [Server thread/INFO]: [0;33;1mDoFriends[0;32;1m v0.8[0;31;1mBETA [0;33;1mhas been enable![m
+[19:36:28] [Server thread/INFO]: [Minerware] Enabling Minerware v1.1
+[19:36:28] [Server thread/INFO]: [Minerware] Your server is running version v1_8_R3
+[19:36:28] [Server thread/INFO]: [Minerware] The plugin setup process is complete!
+[19:36:28] [Server thread/INFO]: [LowNoPlugins] Enabling LowNoPlugins v2.0Build
+[19:36:28] [Server thread/INFO]: [0;36;1mLow[0;37;1mAccess[0;35;1m[SPIGOT] [0;30;1m| [0;33;1mCargando configs...[m
+[19:36:28] [Server thread/WARN]: [LowNoPlugins] Default system encoding may have misread config.yml from plugin jar
+[19:36:28] [Server thread/INFO]: [0;32;1m [m
+[19:36:28] [Server thread/INFO]: [0;32;1m**************************************************[m
+[19:36:28] [Server thread/INFO]: [0;32;1m----------------- LowAccess ------------------[m
+[19:36:28] [Server thread/INFO]: [0;32;1m [m
+[19:36:28] [Server thread/INFO]: [0;31;1m   - Esta habilitado actual![m
+[19:36:28] [Server thread/INFO]: [0;31;1m   - Desarrollado por 50SombrasDeJuanc_i[m
+[19:36:28] [Server thread/INFO]: [0;31;1m   - Copyright 2017 LowAccess![m
+[19:36:28] [Server thread/INFO]: [0;32;1m [m
+[19:36:28] [Server thread/INFO]: [0;33;1mPuede obtener nuevas versiones con este enlace:[m
+[19:36:28] [Server thread/INFO]: [0;31;1m>https://goo.gl/0KPNeE[m
+[19:36:28] [Server thread/INFO]: [0;32;1m [m
+[19:36:28] [Server thread/INFO]: [0;32;1m----------------- LowAccess ------------------[m
+[19:36:28] [Server thread/INFO]:  [m
+[19:36:28] [Server thread/INFO]: [0;35;1m[NOTE] [0;30;1m| [0;31;1mEs recomendable que estes con Vault para mejor calidad![m
+[19:36:28] [Server thread/INFO]: [PermissionsEx] Enabling PermissionsEx v1.23.4
+[19:36:28] [Server thread/INFO]: [PermissionsEx] Initializing file backend
+[19:36:28] [Server thread/INFO]: [PermissionsEx] Permissions file successfully reloaded
+[19:36:28] [Server thread/INFO]: WEPIF: PermissionsEx detected! Using PermissionsEx for permissions.
+[19:36:28] [Server thread/INFO]: [Vault][Permission] PermissionsEx hooked.
+[19:36:28] [Server thread/INFO]: [Vault][Chat] PermissionsEx_Chat hooked.
+[19:36:28] [Server thread/INFO]: [TabBlock] Enabling TabBlock v1.0
+[19:36:28] [Server thread/INFO]: Loaded TabBlock
+[19:36:28] [Server thread/INFO]: [OP_Message] Enabling OP_Message v1.2
+[19:36:28] [Server thread/INFO]: [OP_Message] Successfully enabled v1.2
+[19:36:28] [Server thread/INFO]: [ViaVersion] Enabling ViaVersion v1.3.0
+[19:36:28] [Server thread/INFO]: [BlockParticles] Enabling BlockParticles v1.9.5.1
+[19:36:28] [Server thread/INFO]: [ArmorStandTools] Enabling ArmorStandTools v2.06
+[19:36:28] [Server thread/INFO]: [ArmorStandTools] WorldGuard plugin found. WorldGuard support enabled.
+[19:36:28] [Server thread/INFO]: [NoCheatPlus] Enabling NoCheatPlus v3.14.0-SNAPSHOT-sMD5NET-b959
+[19:36:28] [Server thread/INFO]: [NoCheatPlus] McAccess set to: 1.8.4-1.8.8 / Spigot-CB-1.8_R3
+[19:36:28] [Server thread/INFO]: [NoCheatPlus] Added block-info for Minecraft 1.5 blocks.
+[19:36:28] [Server thread/INFO]: [NoCheatPlus] Added block-info for Minecraft 1.6.1 blocks.
+[19:36:28] [Server thread/INFO]: [NoCheatPlus] Added block-info for Minecraft 1.7.2 blocks.
+[19:36:28] [Server thread/INFO]: [NoCheatPlus] Added block-info for Minecraft 1.8 blocks.
+[19:36:28] [Server thread/INFO]: [NoCheatPlus] Inventory checks: FastConsume is available, disabled InstantEat.
+[19:36:28] [Server thread/WARN]: [NoCheatPlus] NoCheatPlus supports ProtocolLib 3.6.4 on Minecraft 1.7.10 and earlier, ProtocolLib 3.6.4 or 3.6.5 on Minecraft 1.8, ProtocolLib 3.7 on Minecraft 1.9, ProtocolLib 4.0.0 or later on Minecraft 1.9 [EXPERIMENTAL].
+[19:36:28] [Server thread/INFO]: [NoCheatPlus] Packet level access: ProtocolLib is not available.
+[19:36:28] [Server thread/INFO]: [NoCheatPlus] Version 3.14.0-SNAPSHOT-sMD5NET-b959 is enabled.
+[19:36:29] [Server thread/INFO]: [Tab] Enabling Tab v1.1
+[19:36:29] [Server thread/INFO]: [9m---------------------[m
+[19:36:29] [Server thread/INFO]: [0;32;1m [m
+[19:36:29] [Server thread/INFO]: [0;32;1m [m
+[19:36:29] [Server thread/INFO]: [0;33;22mTab is enable[m
+[19:36:29] [Server thread/INFO]: [0;32;1m [m
+[19:36:29] [Server thread/INFO]: [0;32;1m [m
+[19:36:29] [Server thread/INFO]: [9m---------------------[m
+[19:36:29] [Server thread/INFO]: [HolographicDisplays] Enabling HolographicDisplays v2.2.3
+[19:36:29] [Server thread/INFO]: [HolographicDisplays] Found ProtocolLib, using new version.
+[19:36:29] [Server thread/INFO]: [HolographicDisplays] Enabled player relative placeholders with ProtocolLib.
+[19:36:29] [Server thread/INFO]: [Citizens] Enabling Citizens v2.0.16-SNAPSHOT (build 1272)
+[19:36:29] [Server thread/INFO]: [SuperDeliveryMan] Enabling SuperDeliveryMan v2.1.2.2
+[19:36:29] [Server thread/INFO]: [0;36;1mSuperDeliveryMan [0;37;22m| [0;33;1mLoading config files...[m
+[19:36:29] [Server thread/INFO]: [0;36;1mSuperDeliveryMan [0;37;22m| [0;33;1mConnecting to sqlite database...[m
+[19:36:29] [Server thread/INFO]: [0;36;1mSuperDeliveryMan [0;37;22m| [0;33;1mConnected to sqlite database correctly[m
+[19:36:29] [Server thread/INFO]: [0;36;1mSuperDeliveryMan [0;37;22m| [0;33;1mVotifier is enabled, searching votifier...[m
+[19:36:29] [Server thread/INFO]: [0;36;1mSuperDeliveryMan [0;37;22m| [0;31;1mVotifier has no been founded! Check it![m
+[19:36:29] [Server thread/INFO]: [0;36;1mSuperDeliveryMan [0;37;22m| [0;33;1mPlugin loaded![m
+[19:36:29] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[19:36:29] [Server thread/INFO]: Done (2,287s)! For help, type "help" or "?"
+[19:36:29] [Thread-11/INFO]: [0;34;1m[[0;36;1mCSM[0;34;1m] [0;33;1mNo update available.[m
+[19:36:29] [Server thread/INFO]: [ViaVersion] ViaVersion detected server version: 1.8.x(47)
+[19:36:29] [Craft Scheduler Thread - 6/INFO]: [NoCheatPlus] Added hook: AllViolations(NCP) [1.0].
+[19:36:29] [Craft Scheduler Thread - 5/INFO]: [PlaceholderAPI] Failed to check for a update on spigot.
+[19:36:29] [Server thread/INFO]: [NoCheatPlus] Post-enable running...
+[19:36:29] [Server thread/INFO]: [NoCheatPlus] Post-enable finished.
+[19:36:29] [Server thread/INFO]: [Citizens] Cargando a 2 NPCs.
+[19:36:29] [Craft Scheduler Thread - 9/INFO]: [Vault] Checking for Updates ... 
+[19:36:29] [Server thread/INFO]: [HolographicDisplays] Found a new version available: v2.2.6
+[19:36:29] [Server thread/INFO]: [HolographicDisplays] Download it on Bukkit Dev:
+[19:36:29] [Server thread/INFO]: [HolographicDisplays] dev.bukkit.org/bukkit-plugins/holographic-displays
+[19:36:29] [Craft Scheduler Thread - 9/INFO]: [Vault] No new version available
+[19:36:30] [Craft Scheduler Thread - 7/INFO]: [PlaceholderAPI] 118 placeholder expansions are available on the cloud.
+[19:36:30] [Craft Scheduler Thread - 7/INFO]: [PlaceholderAPI] 0 expansions you use have updates.
+[19:45:13] [Thread-15/INFO]: UUID of player ElTuerkas_OL is b42a1449-42f2-4d89-b8c3-a050dd128dd5
+[19:45:14] [Server thread/INFO]: ElTuerkas_OL[/127.0.0.1:50964] logged in with entity id 17640 at ([Lobby]-34.8718148743503, 45.0, -3.244352263125216)
+[19:45:28] [Server thread/INFO]: ElTuerkas_OL lost connection: Disconnected
+[19:45:34] [Thread-16/INFO]: UUID of player ElTuerkas_OL is b42a1449-42f2-4d89-b8c3-a050dd128dd5
+[19:45:34] [Server thread/INFO]: ElTuerkas_OL[/127.0.0.1:51035] logged in with entity id 18415 at ([Map1]3.699999988079071, 39.0, 0.043912434560804015)
+[19:45:37] [Server thread/INFO]: ElTuerkas_OL lost connection: Disconnected

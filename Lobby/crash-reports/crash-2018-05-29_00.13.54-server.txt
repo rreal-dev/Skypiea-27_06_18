@@ -1,0 +1,81 @@
+---- Minecraft Crash Report ----
+// On the bright side, I bought you a teddy bear!
+
+Time: 29/05/18 0:13
+Description: Ticking entity
+
+java.lang.OutOfMemoryError: Java heap space
+	at net.minecraft.server.v1_8_R3.PacketPlayOutMapChunk.a(PacketPlayOutMapChunk.java:71)
+	at net.minecraft.server.v1_8_R3.PacketPlayOutMapChunkBulk.<init>(PacketPlayOutMapChunkBulk.java:26)
+	at net.minecraft.server.v1_8_R3.EntityPlayer.t_(EntityPlayer.java:247)
+	at net.minecraft.server.v1_8_R3.World.entityJoinedWorld(World.java:1607)
+	at net.minecraft.server.v1_8_R3.World.g(World.java:1582)
+	at net.minecraft.server.v1_8_R3.World.tickEntities(World.java:1425)
+	at net.minecraft.server.v1_8_R3.WorldServer.tickEntities(WorldServer.java:597)
+	at net.minecraft.server.v1_8_R3.MinecraftServer.B(MinecraftServer.java:786)
+	at net.minecraft.server.v1_8_R3.DedicatedServer.B(DedicatedServer.java:374)
+	at net.minecraft.server.v1_8_R3.MinecraftServer.A(MinecraftServer.java:654)
+	at net.minecraft.server.v1_8_R3.MinecraftServer.run(MinecraftServer.java:557)
+	at java.lang.Thread.run(Unknown Source)
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Stacktrace:
+	at net.minecraft.server.v1_8_R3.PacketPlayOutMapChunk.a(PacketPlayOutMapChunk.java:71)
+	at net.minecraft.server.v1_8_R3.PacketPlayOutMapChunkBulk.<init>(PacketPlayOutMapChunkBulk.java:26)
+	at net.minecraft.server.v1_8_R3.EntityPlayer.t_(EntityPlayer.java:247)
+	at net.minecraft.server.v1_8_R3.World.entityJoinedWorld(World.java:1607)
+	at net.minecraft.server.v1_8_R3.World.g(World.java:1582)
+
+-- Entity being ticked --
+Details:
+	Entity Type: null (net.minecraft.server.v1_8_R3.EntityPlayer)
+	Entity ID: 252
+	Entity Name: ELTuerkas777
+	Entity's Exact location: 2000,50, 46,00, -3,50
+	Entity's Block location: 2000,00,46,00,-4,00 - World: (2000,46,-4), Chunk: (at 0,2,12 in 125,-1; contains blocks 2000,0,-16 to 2015,255,-1), Region: (3,-1; contains chunks 96,-32 to 127,-1, blocks 1536,0,-512 to 2047,255,-1)
+	Entity's Momentum: 0,00, -0,08, 0,00
+	Entity's Rider: ~~ERROR~~ NullPointerException: null
+	Entity's Vehicle: ~~ERROR~~ NullPointerException: null
+Stacktrace:
+	at net.minecraft.server.v1_8_R3.World.tickEntities(World.java:1425)
+	at net.minecraft.server.v1_8_R3.WorldServer.tickEntities(WorldServer.java:597)
+
+-- Affected level --
+Details:
+	Level name: Halloween
+	All players: 1 total; [EntityPlayer['ELTuerkas777'/252, l='Halloween', x=2000,50, y=46,00, z=-3,50](ELTuerkas777 at 2000.5,46.0,-3.5)]
+	Chunk stats: ServerChunkCache: 625 Drop: 0
+	Level seed: 0
+	Level generator: ID 01 - flat, ver 0. Features enabled: false
+	Level generator options: ;0
+	Level spawn location: 1998,00,46,00,-17,00 - World: (1998,46,-17), Chunk: (at 14,2,15 in 124,-2; contains blocks 1984,0,-32 to 1999,255,-17), Region: (3,-1; contains chunks 96,-32 to 127,-1, blocks 1536,0,-512 to 2047,255,-1)
+	Level time: 668491186 game time, 673390600 day time
+	Level dimension: 0
+	Level storage version: 0x04ABD - Anvil
+	Level weather: Rain time: 55693 (now: false), thunder time: 25328 (now: false)
+	Level game mode: Game mode: survival (ID 0). Hardcore: false. Cheats: true
+Stacktrace:
+	at net.minecraft.server.v1_8_R3.MinecraftServer.B(MinecraftServer.java:786)
+	at net.minecraft.server.v1_8_R3.DedicatedServer.B(DedicatedServer.java:374)
+	at net.minecraft.server.v1_8_R3.MinecraftServer.A(MinecraftServer.java:654)
+	at net.minecraft.server.v1_8_R3.MinecraftServer.run(MinecraftServer.java:557)
+	at java.lang.Thread.run(Unknown Source)
+
+-- System Details --
+Details:
+	Minecraft Version: 1.8.8
+	Operating System: Windows 10 (x86) version 10.0
+	Java Version: 1.8.0_171, Oracle Corporation
+	Java VM Version: Java HotSpot(TM) Client VM (mixed mode, sharing), Oracle Corporation
+	Memory: 22768 bytes (0 MB) / 259522560 bytes (247 MB) up to 259522560 bytes (247 MB)
+	JVM Flags: 0 total; 
+	IntCache: cache: 0, tcache: 0, allocated: 12, tallocated: 94
+	CraftBukkit Information: ~~ERROR~~ OutOfMemoryError: Java heap space
+	Profiler Position: N/A (disabled)
+	Player Count: 1 / 100; [EntityPlayer['ELTuerkas777'/252, l='Halloween', x=2000,50, y=46,00, z=-3,50](ELTuerkas777 at 2000.5,46.0,-3.5)]
+	Is Modded: Definitely; Server brand changed to 'Spigot'
+	Type: Dedicated Server (map_server.txt)

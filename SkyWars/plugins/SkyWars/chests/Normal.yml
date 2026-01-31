@@ -1,0 +1,109 @@
+name: Normal
+
+item:
+
+  item: CHAINMAIL_HELMET
+
+  name: '&6Normal Chests'
+
+  slot: 13
+
+  description:
+
+    - '&7Chest will contain:'
+
+    - '&7Random armour'
+
+    - '&7Any swords'
+
+    - '&7Food and some weak golden apples'
+
+    - '&7And other struff'
+
+items:
+
+# CHANCE MIN-AMOUNT MAX-AMOUNT ITEM:DATA,ECHANTMENT:LEVEL,ECHANTMENT:LEVEL,ECHANTMENT:LEVEL,..,name:&aCUSTOM NAME,lore:&7CUSTOM LORE,lore:&7CUSTOM LORE,lore:&7CUSTOM LORE,leather_color:255-0-0,...
+
+
+
+# Random Stuff
+
+- 50 1 12 wood
+
+- 50 4 12 exp_bottle
+
+- 50 1 3 wood
+
+- 50 1 6 egg
+
+- 50 1 1 lava_bucket
+
+- 50 1 1 water_bucket
+
+- 70 6 16 stone
+
+- 70 4 7 snow_ball
+
+
+
+# Food
+
+- 20 1 1 apple
+
+- 40 1 1 golden_apple
+
+- 35 1 2 cooked_fish
+ 
+- 30 1 1 mushroom_soup
+
+- 35 1 1 cooked_beef
+
+
+
+# Bow and arrows
+
+- 40 1 1 bow
+
+- 25 1 1 bow,POWER:1
+
+- 25 3 11 arrow
+
+- 40 1 1 fishing_rod
+
+
+
+# weapons
+
+- 35 1 1 diamond_sword
+
+- 40 1 1 wood_sword,DAMAGE_ALL:2
+
+- 25 1 1 stone_sword,DAMAGE_ALL:1
+
+- 40 1 1 stone_axe,DAMAGE_ALL:1
+
+- 35 1 1 diamond_pickaxe,EFFICIENCY:2 
+
+
+
+# Iron Stuff
+
+- 30 1 1 iron_chestplate,PROTECTION:1
+
+- 30 1 1 chainmail_leggings
+
+- 25 1 1 leather_helmet,PROTECTION:2
+
+- 20 1 1 gold_boots,PROTECTION:3
+
+
+
+# Leather Stuff
+
+- 35 1 1 diamond_chestplate,PROTECTION:1
+
+- 30 1 1 diamond_helmet
+
+- 25 1 1 diamond_leggings,PROTECTION:1 
+
+- 20 1 1 diamond_boots

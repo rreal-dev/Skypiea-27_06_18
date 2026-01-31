@@ -1,0 +1,21 @@
+timestamps:
+  lastteleport: 1508118662773
+  login: 1508118669652
+  logout: 1508116579000
+lastlocation:
+  world: Cubecraft
+  x: 2089.715707394727
+  y: 90.65074123772331
+  z: 89.32837813516562
+  yaw: -194.2154
+  pitch: 6.330219
+lastAccountName: iSamir_
+ipAddress: 127.0.0.1
+logoutlocation:
+  world: Cubecraft
+  x: 2089.715707394727
+  y: 90.65074123772331
+  z: 89.32837813516562
+  yaw: -194.2154
+  pitch: 6.330219
+afk: true

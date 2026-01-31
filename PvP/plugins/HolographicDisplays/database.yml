@@ -1,0 +1,47 @@
+b1:
+  location: PvP, 975.528, 20.402, 4.300
+  lines:
+  - '&aClick to open rewards'
+  - You have 1 reward
+b2:
+  location: PvP, 989.488, 20.402, 4.300
+  lines:
+  - '&aClick to open rewards'
+  - You have 1 reward
+cube:
+  location: PvP, -4.333, 14.865, -9.384
+  lines:
+  - '&aClick to open a Cubelet!'
+cube2:
+  location: PvP, -4.658, 14.865, 6.494
+  lines:
+  - '&aClick to open a Cubelet!'
+selector:
+  location: PvP, 997.487, 21.782, 10.563
+  lines:
+  - '&e&lFree for all'
+  - '&bNormal &7mode'
+  - '&dClick Izquierdo'
+  - '&7Partida Random'
+  - '&dClick Derecho'
+  - '&7Seleccionar Mapa'
+selector2:
+  location: Space, 5041.577, 121.688, 98.881
+  lines:
+  - '&dClick Izquierdo'
+  - '&7Random Spawn'
+  - '&dClick Derecho'
+  - '&7Seleccionar Spawn'
+selector3:
+  location: PvP, 967.500, 22.177, 10.500
+  lines:
+  - '&e&l1vs1, 2vs2, 3vs3 Duels'
+  - '&bNormal &7mode'
+  - '&dClick Derecho'
+  - '&7Selector de Modo de Juego'
+selector5:
+  location: PvP, 969.671, 21.226, 4.520
+  lines:
+  - '&e&lInfo Duels'
+  - '&bInfo &7Duels'
+  - '&dClick Derecho'

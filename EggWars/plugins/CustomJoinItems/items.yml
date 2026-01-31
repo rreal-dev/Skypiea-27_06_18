@@ -1,0 +1,64 @@
+vanidad:
+  name: '&1&k::&6&lVanity&1&k::'
+  id: 38
+  slot: 7
+  lore:
+    - '&7Click to open the vanity menu!'
+  command: 'vanity'
+  allow-drop: false
+  block-movement: false
+  give-at-respawn: true
+  
+  name: '&4&k::&9&lTravel&4&k::'
+  id: 345
+  slot: 1
+  lore:
+    - '&7Click me to open the server'
+    - '&7travel, and navigate the network!'
+  command: 'Travel'
+  allow-drop: false
+  block-movement: true
+  give-at-respawn: true
+  
+3:
+  name: '&4&k::&9&lLobbies&4&k::'
+  id: 339
+  slot: 9
+  command: 'cc open lobbies'
+  allow-drop: false
+  block-movement: true
+  give-at-respawn: true
+
+5:
+  name: '&3&k::&6&lChallenges Menu&3&k::'
+  id: 264
+  slot: 2
+  lore:
+    - '&7This item is open to the chellenges menu.'
+  command: 'cmenu'
+  allow-drop: false
+  block-movement: true
+  give-at-respawn: true
+  
+Settings:
+  name: '&6&k::&5&lSettings&6&k::'
+  id: 54
+  slot: 8
+  lore:
+    - '&7Change settings'
+  command: 'settings'
+  allow-drop: false
+  block-movement: true
+  give-on-world-change: false
+  give-at-respawn: true
+  
+opciones:
+  name: '&c&lOpciones de EggWars'
+  id: 340
+  slot: 3
+  data-value: 0
+  command: 'swopcion'
+  allow-drop: false
+  block-movement: true
+  give-at-respawn: true
+ 

@@ -1,0 +1,75 @@
+Plugin:
+  Updates: true
+  Metrics: true
+Event:
+  Join:
+    Enable: true
+    Message: ''
+  Quit:
+    Enable: true
+    Message: ''
+  Whitelist:
+    Enable: false
+    Message: '&e&l(!) &7No te puedes conectar con el servidor por estamos en mantenimiento
+      regresaremos en unas horas para mas informacion visita nuestra paginas oficiales.'
+  ServerFull:
+    Enable: true
+    Message: '&e&l(!) &7No se pudo conectar con el servidor: necesitas tener &6&lVIP
+      para ingresar al servidor aunque se encuentre lleno el servidor..'
+Server:
+  Motd:
+    Enable: true
+    Messages:
+    - ''
+Command:
+  Say:
+    Enable: true
+    Message: '&8[&cAlerta&8] &7%Message'
+  Me:
+    Enable: true
+    Message: '&e* %Player &7%Message'
+  Plugins:
+    Enable: false
+    Message: '&c&l(!) &7No tienes los suficientes permisos para este comando.'
+  Version:
+    Enable: false
+    Message: '&c&l(!) &7No tienes los suficientes permisos para este comando.'
+  Seed:
+    Enable: true
+    Message: '&c&l(!) &7No tienes los suficientes permisos para este comando.'
+DeathMessages:
+  Enable: true
+  Messages:
+    Drowned: '&e%Player &7Se ahogo'
+    FallDamage: '&e%Player &7Cayo desde muy alto'
+    Void: '&e%Player &7Cayo al vacio'
+    Lava: '&e%Player &7Trato de nadar en la lava'
+    Fire: '&e%Player &7Ardio en llamas'
+    Explosion: '&e%Player &7Exploto'
+    Magic: '&e%Player &7Fue asesinado por la magia'
+    Suffocated: '&e%Player &7Se asfixiado en una pared'
+    Projectile: '&e%Player &7Fue pinchado asta la muerte'
+    Starved: '&e%Player &7Murio de hambre'
+    Withered: '&e%Player &7Se ha marchitado'
+    Died: '&e%Player &7Murio'
+    Player: '&e%Killer &7ha asesinado a &e%Killed'
+    Slain:
+      Pigman: '&e%Player &7Fue asesinado por Zombie Pigman'
+      Zombie: '&e%Player &7Fue asesinado por Zombie'
+      Spider: '&e%Player &7Fue asesinado por Spider'
+      Silverfish: '&e%Player &7Fue asesinado por Silverfish'
+      Slime: '&e%Player &7Fue asesinado por Slime'
+      Creeper: '&e%Player &7Fue explotado por un Creeper'
+      MagmaCube: '&e%Player &7Fue asesinado por Magma Cube'
+      Enderman: '&e%Player &7Fue asesinado por Enderman'
+      EnderDragon: '&e%Player &7Fue asesinado por EnderDragon'
+      CaveSpider: '&e%Player &7Fue asesinado por CaveSpider'
+      IronGolem: '&e%Player &7Fue asesinado por IronGolem'
+      Wolf: '&e%Player &7Fue asesinado por Wolf'
+      Giant: '&e%Player &7Fue asesinado por Giant'
+      Wither: '&e%Player &7Fue asesinado por Wither'
+      Skeleton: '&e%Player &7Fue asesinado por Skeleton'
+      Blaze: '&e%Player &7Fue disparado por un Blaze'
+      Ghast: '&e%Player &7Fue disparado por un Ghast'
+      Witch: '&e%Player &7Fue asesinado por Bruja'
+      WitherSkeleton: '&e%Player &7Fue asesinado por WitherSkeleton'

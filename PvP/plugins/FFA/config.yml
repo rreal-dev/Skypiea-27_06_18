@@ -1,0 +1,175 @@
+Prefix: '&6FFA &f>> &7'
+MySQL:
+  enable: false
+  host: localhost
+  user: root
+  password: PW
+  database: ffa
+  port: 3306
+Bungeecord:
+  enabled: false
+  ArenaName: Name
+BlockedCommands:
+- warp
+- warps
+LeaveCommands:
+- leave
+- spawn
+- hub
+Scoreboard:
+  DisplayName: ''
+  '12': ''
+  '11': ''
+  '10': ''
+  '9': ''
+  '8': ''
+  '7': ''
+  '6': ''
+  '5': ''
+  '4': ''
+  '3': ''
+  '2': ''
+  '1': ''
+Sign:
+  Heading: '&8[&6FFA&8]'
+  States:
+    Lobby: '&aLobby'
+    Disabled: '&4Disabled'
+    Error: '&4Error'
+  PlayerCount: '&f[ingame]&8/&7[maxplayers]'
+StatsSign:
+  Heading: '&8[&6FFA&8]'
+  StatsLine: '&oStats'
+Top5Signs:
+  Line4: '&8[&6FFA&8]'
+  Line3: '&b[name]'
+  Line2: '[kills] Kills'
+  Line1: '[number]'
+Jumppad:
+  ID: 147
+  Y: 0.5
+  Multiply: 2.0
+Messages:
+  General:
+    Join: ''
+    Leave: ''
+    Death: ''
+    Killed: ''
+  Arena:
+    Kit_set: '&7You set the FFA Kit! (saved in Config.yml)'
+    Kit_Arena_set: '&7You set the Kit for the Arena &f[Arena]!'
+    Already_in_other_arena: '&cYou are already in an other arena!'
+    Already_in_arena: '&cYou are already in an arena!'
+    Not_in_arena: '&cYou are not in an arena!'
+    Arena_not_exist: '&cThis arena does not exist!'
+    Arena_already_exist: '&cThis arena does already exist!'
+    Arena_Full: '&cThis arena is full!'
+    Arena_create: '&7You created the arena &f[Arena]'
+    Arena_delete: '&7You deleted the arena &f[Arena]'
+    Arena_set_Pos1: '&7You set the first Region Location for the arena &f[Arena]'
+    Arena_set_Pos2: '&7You set the second Region Location for the arena &f[Arena]'
+    Arena_set_Sign: '&7You set the Sing Location for this arena!'
+    Arena_disabled_join: '&cThis arena is disabled!'
+    Arena_already_enabled: '&7This arena is already enabled!'
+    Arena_already_disabled: '&7This arena is already disabled!'
+    Arena_enabled: '&7You &fenabled&7 this arena!'
+    Arena_disabled: '&7You &fdisabled&7 this arena!'
+    Spawn_not_set: '&cJoin Spawn is not set!'
+    Statsnotonline: '&cThis Player is not online!'
+  Shop:
+    buy: '&7You bought this Item for &f[Coins]&7 Coins!'
+    not_enough: '&cYou have not enough Coins!'
+    NotOnline: '&cThis player is not online!'
+    added: '&7You added &f[Coins] &7Coins to this player!'
+  Stats:
+    OwnStats:
+    - ''
+    - '[prefix]&7Joins: &f[joins]'
+    - '[prefix]&7Deaths: &f[deaths]'
+    - '[prefix]&7Kills : &f[kills]'
+    - '[prefix]&7KD: &f[KD]'
+    - '[prefix]&7Coins: &f[coins]'
+    - ''
+    OtherStats:
+    - ''
+    - '[prefix]&f[player]s Stats'
+    - '[prefix]&7Joins: &f[joins]'
+    - '[prefix]&7Deaths: &f[deaths]'
+    - '[prefix]&7Kills : &f[kills]'
+    - '[prefix]&7KD: &f[KD]'
+    - '[prefix]&7Coins: &f[coins]'
+    - ''
+Killstreaks:
+  '5':
+    reward: 10
+    message: '&f[player] &7has a Killstreak of 5 Kills!'
+  '10':
+    reward: 20
+    message: '&f[player] &7has a Killstreak of 10 Kills!'
+  '15':
+    reward: 30
+    message: '&f[player] &7has a Killstreak of 15 Kills!'
+Prefixe:
+  Owner:
+    chat: '&8[&4Owner&8]&7 '
+  Admin:
+    chat: '&8[&cAdmin&8]&7 '
+  Moderator:
+    chat: '&8[&cModerator&8]&7 '
+  SirModerator:
+    chat: '&8[&cSirModerator&8]&7 '
+  Dev:
+    chat: '&8[&3Developer&8]&7 '
+  Supporter:
+    chat: '&8[&bSupporter&8]&7 '
+  Builder:
+    chat: '&8[&aBuilder&8]&7 '
+  YouTuber:
+    chat: '&8[&5YouTuber&8]&7 '
+  PremiumPlus:
+    chat: '&8[&6PremiumPlus&8]&7 '
+  Premium:
+    chat: '&8[&6Premium&8]&7 '
+  Spieler:
+    chat: '&7'
+Kit:
+  Slot:
+    '0':
+      ==: org.bukkit.inventory.ItemStack
+      type: IRON_SWORD
+    '1':
+      ==: org.bukkit.inventory.ItemStack
+      type: BOW
+    '2':
+      ==: org.bukkit.inventory.ItemStack
+      type: ARROW
+      amount: 16
+    '3':
+      ==: org.bukkit.inventory.ItemStack
+      type: COOKED_BEEF
+      amount: 16
+    '36':
+      ==: org.bukkit.inventory.ItemStack
+      type: IRON_BOOTS
+    '37':
+      ==: org.bukkit.inventory.ItemStack
+      type: IRON_LEGGINGS
+    '38':
+      ==: org.bukkit.inventory.ItemStack
+      type: ELYTRA
+    '39':
+      ==: org.bukkit.inventory.ItemStack
+      type: IRON_HELMET
+  Armor:
+    '0':
+      ==: org.bukkit.inventory.ItemStack
+      type: IRON_BOOTS
+    '1':
+      ==: org.bukkit.inventory.ItemStack
+      type: IRON_LEGGINGS
+    '2':
+      ==: org.bukkit.inventory.ItemStack
+      type: ELYTRA
+    '3':
+      ==: org.bukkit.inventory.ItemStack
+      type: IRON_HELMET

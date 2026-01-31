@@ -1,0 +1,49 @@
+# This is the BannerBoard configuration
+# Make sure to always make a backup of this file before making any changes!
+# Made by BigTeddy98
+# 
+# Every BannerBoard has some internal settings stored in this file.
+# Please do not make any changes to whatever is in the internal section.
+
+lastUsedId: 2
+idrange:
+  startid: 25000
+  amount: 5000
+skinserver: http://www.skinrender.com:2798/
+skinrender_key: INSERT_SKINRENDER_KEY_HERE
+bannerboards:
+  '2':
+    internal:
+      frames:
+      - LobbyLI_11.0_15.0_-6.0_0.0_0.0
+      - LobbyLI_11.0_14.0_-6.0_0.0_0.0
+      - LobbyLI_11.0_13.0_-6.0_0.0_0.0
+      - LobbyLI_11.0_15.0_-5.0_0.0_0.0
+      - LobbyLI_11.0_14.0_-5.0_0.0_0.0
+      - LobbyLI_11.0_13.0_-5.0_0.0_0.0
+      - LobbyLI_11.0_15.0_-4.0_0.0_0.0
+      - LobbyLI_11.0_14.0_-4.0_0.0_0.0
+      - LobbyLI_11.0_13.0_-4.0_0.0_0.0
+      - LobbyLI_11.0_15.0_-3.0_0.0_0.0
+      - LobbyLI_11.0_14.0_-3.0_0.0_0.0
+      - LobbyLI_11.0_13.0_-3.0_0.0_0.0
+      - LobbyLI_11.0_15.0_-2.0_0.0_0.0
+      - LobbyLI_11.0_14.0_-2.0_0.0_0.0
+      - LobbyLI_11.0_13.0_-2.0_0.0_0.0
+      - LobbyLI_11.0_15.0_-1.0_0.0_0.0
+      - LobbyLI_11.0_14.0_-1.0_0.0_0.0
+      - LobbyLI_11.0_13.0_-1.0_0.0_0.0
+      - LobbyLI_11.0_15.0_0.0_0.0_0.0
+      - LobbyLI_11.0_14.0_0.0_0.0_0.0
+      - LobbyLI_11.0_13.0_0.0_0.0_0.0
+      - LobbyLI_11.0_15.0_1.0_0.0_0.0
+      - LobbyLI_11.0_14.0_1.0_0.0_0.0
+      - LobbyLI_11.0_13.0_1.0_0.0_0.0
+      - LobbyLI_11.0_15.0_2.0_0.0_0.0
+      - LobbyLI_11.0_14.0_2.0_0.0_0.0
+      - LobbyLI_11.0_13.0_2.0_0.0_0.0
+      facing: EAST
+    configurable:
+      renderers:
+      - IMAGE -src SkyWars.jpg -width 1430 -height 530
+      - IMAGE -src SkyWars.png -width 1200 -height 430

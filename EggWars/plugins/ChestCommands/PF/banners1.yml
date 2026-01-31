@@ -1,0 +1,414 @@
+######################
+#+                  +#
+#   MENU SETTINGS    #
+#+                  +#
+######################
+
+
+menu-settings:
+  name: 'Banners (&02&8/2)'
+  rows: 6
+  command: 'bannerss1'
+
+######################
+#+                  +#
+#       ITEMS        #
+#+                  +#
+######################
+
+
+11:
+  COMMAND: 'op: banner 15'
+  NAME: '&6Banner Cabeza de Esqueleto'
+  LORE:
+  ID: 2259
+  PERMISSION: 'menu.2'
+  VIEW-PERMISSION: 'menu.2'
+  KEEP-OPEN: true
+  POSITION-X: 2
+  POSITION-Y: 2
+12:
+  COMMAND: 'op: banner panda'
+  NAME: '&6Banner Panda'
+  LORE:
+  ID: 2264
+  PERMISSION: 'menu.3'
+  VIEW-PERMISSION: 'menu.3'
+  KEEP-OPEN: true
+  POSITION-X: 3
+  POSITION-Y: 2
+13:
+  COMMAND: 'op: banner enderdragon'
+  NAME: '&6Banner EnderDragon'
+  LORE:
+  ID: 2263
+  PERMISSION: 'menu.3'
+  VIEW-PERMISSION: 'menu.3'
+  KEEP-OPEN: true
+  POSITION-X: 4
+  POSITION-Y: 2
+14:
+  COMMAND: 'op: banner octopi'
+  NAME: '&6Banner Pulpo'
+  LORE:
+  ID: 2267
+  PERMISSION: 'menu.3'
+  VIEW-PERMISSION: 'menu.3'
+  KEEP-OPEN: true
+  POSITION-X: 5
+  POSITION-Y: 2
+15:
+  COMMAND: 'op: banner 25'
+  NAME: '&6Banner Creeper'
+  LORE:
+  ID: 2257
+  PERMISSION: 'menu.3'
+  VIEW-PERMISSION: 'menu.3'
+  KEEP-OPEN: true
+  POSITION-X: 6
+  POSITION-Y: 2
+16:
+  COMMAND: 'op: banner 22'
+  NAME: '&6Banner Romper'
+  LORE:
+  ID: 2258
+  PERMISSION: 'menu.3'
+  VIEW-PERMISSION: 'menu.3'
+  KEEP-OPEN: true
+  POSITION-X: 7
+  POSITION-Y: 2
+17:
+  COMMAND: 'op: banner Mojang'
+  NAME: '&6Banner Mojang'
+  LORE:
+  ID: 2256
+  PERMISSION: 'menu.3'
+  VIEW-PERMISSION: 'menu.3'
+  KEEP-OPEN: true
+  POSITION-X: 8
+  POSITION-Y: 2
+18:
+  COMMAND: 'op: banner Star'
+  NAME: '&6Banner Star'
+  LORE:
+  ID: 2262
+  PERMISSION: 'menu.3'
+  VIEW-PERMISSION: 'menu.3'
+  KEEP-OPEN: true
+  POSITION-X: 2
+  POSITION-Y: 3
+19:
+  COMMAND: 'op: banner 20'
+  NAME: '&6Banner Point'
+  LORE:
+  ID: 2266
+  PERMISSION: 'menu.3'
+  VIEW-PERMISSION: 'menu.3'
+  KEEP-OPEN: true
+  POSITION-X: 3
+  POSITION-Y: 3
+21:
+  NAME: '&cNo Tienes Permisos'
+  LORE:
+  ID: dye:8
+  PERMISSION: 'menu.0'
+  VIEW-PERMISSION: 'menu.0'
+  KEEP-OPEN: true
+  POSITION-X: 2
+  POSITION-Y: 2
+22:
+  NAME: '&cNo Tienes Permisos'
+  LORE:
+  ID: dye:8
+  PERMISSION: 'menu.0'
+  VIEW-PERMISSION: 'menu.0'
+  KEEP-OPEN: true
+  POSITION-X: 3
+  POSITION-Y: 2
+23:
+  NAME: '&cNo Tienes Permisos'
+  LORE:
+  ID: dye:8
+  PERMISSION: 'menu.0'
+  VIEW-PERMISSION: 'menu.0'
+  KEEP-OPEN: true
+  POSITION-X: 4
+  POSITION-Y: 2
+24:
+  NAME: '&cNo Tienes Permisos'
+  LORE:
+  ID: dye:8
+  PERMISSION: 'menu.0'
+  VIEW-PERMISSION: 'menu.0'
+  KEEP-OPEN: true
+  POSITION-X: 5
+  POSITION-Y: 2
+25:
+  NAME: '&cNo Tienes Permisos'
+  LORE:
+  ID: dye:8
+  PERMISSION: 'menu.0'
+  VIEW-PERMISSION: 'menu.0'
+  KEEP-OPEN: true
+  POSITION-X: 6
+  POSITION-Y: 2
+26:
+  NAME: '&cNo Tienes Permisos'
+  LORE:
+  ID: dye:8
+  PERMISSION: 'menu.0'
+  VIEW-PERMISSION: 'menu.0'
+  KEEP-OPEN: true
+  POSITION-X: 7
+  POSITION-Y: 2
+27:
+  NAME: '&cNo Tienes Permisos'
+  LORE:
+  ID: dye:8
+  PERMISSION: 'menu.0'
+  VIEW-PERMISSION: 'menu.0'
+  KEEP-OPEN: true
+  POSITION-X: 8
+  POSITION-Y: 2
+28:
+  NAME: '&cNo Tienes Permisos'
+  LORE:
+  ID: dye:8
+  PERMISSION: 'menu.0'
+  VIEW-PERMISSION: 'menu.0'
+  KEEP-OPEN: true
+  POSITION-X: 2
+  POSITION-Y: 3
+29:
+  NAME: '&cNo Tienes Permisos'
+  LORE:
+  ID: dye:8
+  PERMISSION: 'menu.0'
+  VIEW-PERMISSION: 'menu.0'
+  KEEP-OPEN: true
+  POSITION-X: 3
+  POSITION-Y: 3
+next:
+  COMMAND: 'bannerss'
+  NAME: '&7&l[arrow_left] &eVolver'
+  LORE:
+  ID: 338
+  KEEP-OPEN: true
+  POSITION-X: 2
+  POSITION-Y: 5
+
+perfil:
+  COMMAND: 'op: perfil'
+  NAME: '&ePerfil'
+  LORE:
+    - '&7Ver &aperfil&7 estadisticas y mas'
+  ID: skull:3
+  SKULL-OWNER: commandblock
+  KEEP-OPEN: true
+  POSITION-X: 4
+  POSITION-Y: 6
+
+page:
+  NAME: '&eTienda'
+  LORE:
+    - '&7Click para entrar a la tienda'
+  ID: skull:3
+  SKULL-OWNER: chest
+  KEEP-OPEN: true
+  POSITION-X: 6
+  POSITION-Y: 6
+
+close:
+  COMMAND: 'op: menu'
+  NAME: '&cvolver atras'
+  LORE:
+  ID: 355
+  KEEP-OPEN: true
+  POSITION-X: 5
+  POSITION-Y: 6
+
+2a:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 2
+  POSITION-Y: 6
+3a:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 3
+  POSITION-Y: 6
+
+a6:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 7
+  POSITION-Y: 6
+a7:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 8
+  POSITION-Y: 6
+1a0:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 1
+  POSITION-Y: 1
+1a2:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 2
+  POSITION-Y: 1
+1a3:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 3
+  POSITION-Y: 1
+1a4:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 4
+  POSITION-Y: 1
+1a5:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 5
+  POSITION-Y: 1
+16a:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 6
+  POSITION-Y: 1
+17a:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 7
+  POSITION-Y: 1
+1a8:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 8
+  POSITION-Y: 1
+19a:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 9
+  POSITION-Y: 1
+aa:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 1
+  POSITION-Y: 2
+ba:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 1
+  POSITION-Y: 3
+c:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 1
+  POSITION-Y: 4
+d:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 9
+  POSITION-Y: 2
+e:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 9
+  POSITION-Y: 3
+f:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 9
+  POSITION-Y: 4
+as:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 1
+  POSITION-Y: 5
+cf:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 9
+  POSITION-Y: 5
+c2f:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 9
+  POSITION-Y: 6
+cassssdf:
+  NAME: ''
+  LORE:
+    - ''
+  ID: stained glass pane:15
+  KEEP-OPEN: true
+  POSITION-X: 1
+  POSITION-Y: 6

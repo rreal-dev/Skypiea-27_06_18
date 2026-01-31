@@ -1,0 +1,52 @@
+Menu-Name:
+  1: '&2&l&kii&a&lSkins Staff&2&l&kii'
+Rows: 2
+Command: 'skinsstaff'
+Open-Sound: mob.guardian.curse
+Open-Sound-Pitch: 1
+Items:
+  skin1:
+    Slot: 14
+    Material: 409
+    Frame-Delay: 15
+    Name: '&9&kii&B&lMenu skins&9&kii'
+    Lore:
+      1:
+      - '&b\u25c0 Regresa al menu skins'
+      2:
+      - '&3\u25c0 Regresa al menu skins'
+    Commands:
+      estadisticas:
+        Click-Type: left
+        Shift-Click: false
+        Commands:
+        - 'skins'
+  skin245:
+    Slot: 5
+    Material: 
+      1: skull:1:3
+    skullowner: Luisomar0361
+    Frame-Delay: 20
+    Name: '&d&ki&2&l⬥&a&lDueño&2&l⬥&d&ki&r &a&lLuisomar0361'
+    Lore:
+      - ''
+    Commands:
+      - 'skin Luisomar0361'
+  skin58:
+    Slot: 13
+    Material: 262
+    Frame-Delay: 20
+    Name: '&3&kii&bPagina anterior&3&kii'
+    Lore:
+      - ''
+    Commands:
+      - 'skinsbasicos'
+  skin57:
+    Slot: 15
+    Material: 262
+    Frame-Delay: 20
+    Name: '&3&kii&bPagina siguiente&3&kii'
+    Lore:
+      - ''
+    Commands:
+      - 'skinspersonajes'

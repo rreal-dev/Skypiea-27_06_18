@@ -1,0 +1,29 @@
+# ======================================================
+# 
+# DailyBonus Version: 2.2.1.8 build: 1 Cracked by: T0R
+# 
+# ======================================================
+# 
+# Player File
+# 
+# This file is used to store all player data based on their UUID.
+# If the server is ever stopped or restarted it will save all of
+# the current players delay times whether it be the day timer or
+# the waiting timer and restart all of them upon starting the server.
+# 
+# Because the plugin depends on this file to save vital data on stops/restarts
+# it is highly recommended that you DO NOT edit this fie while the server is on!
+# 
+# ======================================================
+
+players:
+  c69cc246-4c33-33ff-a728-430bac7c4f68:
+    name: ElTuerkas_OL
+    joined_today: false
+    consecutive_days: -1
+    date: 2018/06/23 19:39:41
+  8d77f1fa-7ce7-3e3e-a037-6a0e7b2a7903:
+    name: vatikin
+    joined_today: false
+    consecutive_days: -1
+    date: 2018/06/15 17:01:09

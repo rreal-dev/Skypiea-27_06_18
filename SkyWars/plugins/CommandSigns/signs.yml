@@ -1,0 +1,15 @@
+signs:
+  Skywars,1005,66,19:
+    redstone: false
+    owner: ItsJelly_
+    text:
+    - /rewards
+    active: true
+    cooldowns: {}
+  Skywars,991,66,19:
+    redstone: false
+    owner: ItsJelly_
+    text:
+    - /rewards
+    active: true
+    cooldowns: {}

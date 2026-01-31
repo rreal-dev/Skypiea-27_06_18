@@ -1,0 +1,160 @@
+# ======================================================
+# 
+# DailyBonus Version: 2.2.1.8 build: 1 Cracked by: T0R
+# 
+# ======================================================
+# 
+# This is the DailyBonus configuration file where all general settings
+# and other plugin toggles will be found. If you have any questions feel free
+# to ask me preferably by PM on spigot. Also if you have any feature suggestions
+# or anything like that i'm always open to new ideas.
+# 
+# Thank you for supporting this project!
+# 
+# ======================================================
+# 
+# Settings Configuration
+# 
+# If you plan on saving data to a MySQL database for use with the receiver plugin
+# use_mysql: false
+# 
+# Your MySQL settings (only required if using MySQL)
+# host: localhost
+# port: 3306
+# database: database
+# username: user
+# password: pass
+# 
+# Determines whether or not players can claim rewards on this server
+# allow_claiming: true
+# 
+# If set to true it will reward players for joining each calendar day
+# use_universal_timer: false
+# 
+# The delay in seconds before a bonus can be claimed again
+# delay_between_bonuses: 86400
+# 
+# The amount of time the player has to claim their bonus before their consecutive
+# day count is to be reset
+# claim_bonus_timeframe: 86400
+# 
+# The name you want for the bonus menu
+# menu_name: '&8Daily Bonus'
+# 
+# The size of the bonus menu, the value can be between 1-5. (1 = Smallest, 5 = Largest)
+# menu_size: 1
+# 
+# Whether or not you want the menu border items to update the lore placeholders. This is
+# mainly used to give the player the time before they can claim their next bonus
+# update_lore: true
+# 
+# Whether or not you want the menu to open on join (if a reward is pending)
+# open_on_join: true
+# 
+# Determines whether or not the menu should automatically open once a reward is available
+# open_if_online: true
+# 
+# The delay in seconds after joining before the menu opens (if reward available)
+# open_delay: 1
+# 
+# Require the player to click the pending item in the menu to be rewarded
+# click_to_claim: false
+# 
+# Determines whether or not you want the menu to close upon clicking any item within
+# close_on_click: true
+# 
+# Determines whether or not players can recieve the first reward immediately on first join
+# instant_claim: false
+# 
+# This will determine whether or not multiple players can claim their reward on the same IP adress
+# allow_same_ip: false
+# 
+# Will determine whether or not items in the menu use 1.8 item flags
+# use_item_flags: true
+# 
+# The string to use if the players delay time is equal to zero
+# placeholder_string: 'Claim your bonus now!'
+# 
+# Whether or not the player has to move before being able to claim their bonus
+# require_movement: true
+# 
+# The time in seconds that the player must be on online before receiving their reward
+# required_playtime: 300
+# 
+# The time in seconds that the player must be on online before receiving their reward
+# required_playtime: 300
+# 
+# Whether or not you want the player to recieve a message when his reward is available
+# notify_player: true
+# 
+# Whether or not you want the player's day count to reset after receiving the last reward
+# reset_after_last_reward: false
+# 
+# The value to be used in the %coloured_glass% placeholder if the reward is claimed
+# placeholder_data_claimed: 5
+# 
+# The value to be used in the %coloured_glass% placeholder if the reward is unclaimed
+# placeholder_data_unclaimed: 15
+# 
+# The item material to be used for the border of the menu (<material>;<amount>;<data value>)
+# border_item: STAINED_GLASS_PANE;1;%coloured_glass%
+# 
+# The item name to be used for the border of the menu
+# border_name: '&bDaily Bonus'
+# 
+# The lore used on the border items of the menu
+# border_lore:
+# '&7Come back every day to receive'
+# '&7your daily bonus!'
+# ''
+# '&aThe more days in a row you'
+# '&ajoin the better the reward!'
+# ''
+# '&cYou must wait: &7%dailybonus_delay%'
+# '&cbefore claiming your next bonus'
+# 
+# All DailyBonus NPC's locations will be stored here. (Recommended not to touch)
+# registered_npc: []
+# 
+# ======================================================
+
+use_mysql: false
+host: localhost
+port: 3306
+database: database
+username: user
+password: pass
+allow_claiming: true
+use_universal_timer: false
+delay_between_bonuses: 86400
+claim_bonus_timeframe: 86400
+menu_name: '&8Daily Bonus'
+menu_size: 1
+update_lore: true
+open_on_join: true
+open_if_online: true
+open_delay: 1
+click_to_claim: false
+close_on_click: true
+instant_claim: false
+use_item_flags: true
+allow_same_ip: false
+require_movement: true
+placeholder_string: Claim your bonus now!
+required_playtime: 300
+notify_player: true
+reset_after_last_reward: false
+placeholder_data_claimed: 5
+placeholder_data_unclaimed: 15
+border_item: STAINED_GLASS_PANE;1;%coloured_glass%
+border_name: '&bDaily Bonus'
+border_lore:
+- '&7Come back every day to receive'
+- '&7your daily bonus!'
+- ''
+- '&aThe more days in a row you'
+- '&ajoin the better the reward!'
+- ''
+- '&cYou must wait: &7%dailybonus_delay%'
+- '&cbefore claiming your next bonus'
+registered_npc: []

@@ -1,0 +1,47 @@
+antitab:
+# Set to true if you want to block tab for every command
+  everyTab: true
+# Announce in console when a player uses tab completion, if true
+  announceConsole: true
+# Add here every commands that might use tab completion
+  blockedcmdsInTab:
+  - /bukkit
+  - /ver
+  - /?
+  - /about
+  - /plugman
+  - //calc
+  - /pex
+# Add here every command that you want the players not to use
+# RECOMANDATION: do not use commands that you want for different ranks
+  blockedcmdsInChat: 
+  - /icanhasbukkit
+  - /bukkit
+  - /minecraft
+  - /ver
+  - /about
+  - /yum
+  - /stop
+  - /man
+  - /spigot
+  - /restart
+  - /op
+  - /deop
+  - /pex
+  messages:
+# You can use %perm% for the respective permission
+    noPerm: "&fUnknown command. Type ''/help'' for help"
+    configReloaded: "&aReloaded configuration File."
+    successfullyTabAdd: "&aSuccesfully added command: &4%cmd% &ato blocked tab commands!"
+    successfullyTabDelete: "&ASuccesfully deleted command: &4%cmd% &Ato blocked tab commands!"
+    successfullyChatAdd: "&ASuccesfully added command: &4%cmd% &Ato blocked chat commands!"
+    successfullyChatDelete: "&cSuccesfully deleted command: &4%cmd% &cto blocked chat commands!"
+    invalidArgs: "&fUnknown command. Type ''/antitab help'' for help"
+    listTabcmds: 
+      head: "&aList of all blocked tab commands"
+      item: "&7%index%&8) &2%cmd%"
+      bottom: "&c----------------------"
+    listChatcmds:
+      head: "&aList of all blocked chat commands:"
+      item: "&7%index%&8) &2%cmd%"
+      bottom: "&c----------------------"

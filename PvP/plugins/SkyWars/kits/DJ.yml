@@ -1,0 +1,21 @@
+###Kit Price (if price is 0, the kit is free)
+price: 300
+###Icon in menu
+icon:
+  ###Slot in menu (0-53)
+  slot: 14
+  ###Item in menu (ID,DATA)
+  item: 25,0
+###Description of the kit
+contents:
+  - 15 Note blocks
+  - Jukebox
+  - Blocks music disc
+  - Cat music disc
+###Item in kit
+items:
+  ###ID,AMOUNT,DATA,ECHANTMENT:LEVEL,ECHANTMENT:LEVEL,ECHANTMENT:LEVEL,..,name:&aCUSTOM NAME,lore:&7CUSTOM LORE,lore:&7CUSTOM LORE,lore:&7CUSTOM LORE,leather_color:255-0-0,...
+  - 25,15,0
+  - 84,1,0
+  - 2257,1,0
+  - 2258,1,0

@@ -1,0 +1,100 @@
+Name: Rome
+MaxPlayersPerTeam: 10
+Teams: 2
+MinPlayers: 12
+Countdown: 20
+Generators: 19
+Lobby: 6997.702050420613;169.0;3.4490738984604334;90.0;14.1008;Rome
+Center: 6997.648324455198;169.0;3.6837983927838063;90.0;14.1008;Rome
+Time: 0
+GameCountdown: 10
+FullCountdown: 10
+OldMode: false
+Team:
+  '1':
+    Spawn: 7106.376881770179;112.48861525203279;7.718886764840294;89.54999;236.70009;Rome
+    Villager: 7091.180064934553;93.0;22.78340901826432;15.300003;208.95033;Rome
+    Egg: 7106.600564726048;94.0;7.444131399681248;90.0;45.45006;Rome
+    Respawn: 7093.609917638015;93.0;15.091280784773828;89.399994;53.550232;Rome
+  '2':
+    Spawn: 6886.542019532256;115.35613112000793;-8.56775617360074;88.65;188.10037;Rome
+    Villager: 6902.456123245478;93.0;-23.470453110539037;87.45;78.000534;Rome
+    Egg: 6885.402932810702;94.0;-9.409386393156574;90.0;237.00043;Rome
+    Respawn: 6900.5264444658405;93.0;-19.52117826896543;90.0;234.15048;Rome
+Generator:
+  '1':
+    Type: iron
+    Loc: 7096.0;94.0;-17.0;0.0;0.0;Rome
+    DefLevel: 1
+  '2':
+    Type: iron
+    Loc: 6896.0;94.0;-23.0;0.0;0.0;Rome
+    DefLevel: 1
+  '3':
+    Type: iron
+    Loc: 6895.0;94.0;14.0;0.0;0.0;Rome
+    DefLevel: 1
+  '4':
+    Type: diamond
+    Loc: 6993.0;98.0;-2.0;0.0;0.0;Rome
+    DefLevel: 2
+  '5':
+    Type: gold
+    Loc: 6976.0;105.0;-4.0;0.0;0.0;Rome
+    DefLevel: 1
+  '6':
+    Type: diamond
+    Loc: 6976.0;105.0;1.0;0.0;0.0;Rome
+    DefLevel: 1
+  '7':
+    Type: gold
+    Loc: 6957.0;94.0;3.0;0.0;0.0;Rome
+    DefLevel: 2
+  '8':
+    Type: gold
+    Loc: 6906.0;95.0;-2.0;0.0;0.0;Rome
+    DefLevel: 1
+  '9':
+    Type: diamond
+    Loc: 6996.0;98.0;-1.0;0.0;0.0;Rome
+    DefLevel: 2
+  '10':
+    Type: gold
+    Loc: 7085.0;95.0;-1.0;0.0;0.0;Rome
+    DefLevel: 1
+  '11':
+    Type: gold
+    Loc: 7032.0;94.0;3.0;0.0;0.0;Rome
+    DefLevel: 2
+  '12':
+    Type: iron
+    Loc: 7104.0;95.0;-20.0;0.0;0.0;Rome
+    DefLevel: 1
+  '13':
+    Type: iron
+    Loc: 6887.0;95.0;17.0;0.0;0.0;Rome
+    DefLevel: 1
+  '14':
+    Type: gold
+    Loc: 7013.0;105.0;1.0;0.0;0.0;Rome
+    DefLevel: 1
+  '15':
+    Type: diamond
+    Loc: 7013.0;105.0;-4.0;0.0;0.0;Rome
+    DefLevel: 1
+  '16':
+    Type: gold
+    Loc: 7129.0;94.0;9.0;0.0;0.0;Rome
+    DefLevel: 0
+  '17':
+    Type: diamond
+    Loc: 6874.0;95.0;-11.0;0.0;0.0;Rome
+    DefLevel: 0
+  '18':
+    Type: iron
+    Loc: 7095.0;94.0;20.0;0.0;0.0;Rome
+    DefLevel: 1
+  '19':
+    Type: gold
+    Loc: 6862.0;94.0;-12.0;0.0;0.0;Rome
+    DefLevel: 0

@@ -1,0 +1,51 @@
+# #############################################
+# #               - EggWars -               #
+# #         - By gaelitoelquesito -         #
+# #############################################
+
+config:
+  defaultLanguage: english
+database:
+  driver: org.sqlite.JDBC
+  url: jdbc:sqlite:{DIR}{NAME}.db
+  username: bukkit
+  password: walrus
+  isolation: SERIALIZABLE
+  logging: true
+  updateSecondsDelay: 300
+signFormat:
+  line1: '{PLAYERNAME}'
+  line2: '{POSITION}'
+  line3: ''
+  line4: '{NUMBER}'
+  notFound1: ''
+  notFound2: '&cPlayer not found'
+  notFound3: ''
+  notFound4: ''
+statItems:
+  loading: '339'
+  loadingSlot: 4
+  wins: '41'
+  winsSlot: 0
+  played: '309'
+  playedSlot: 1
+  kills: '276'
+  killsSlot: 2
+  deaths: '166'
+  deathsSlot: 3
+  eggs: '122'
+  eggsSlot: 4
+  coins: '266'
+  coinsSlot: 5
+  kd: '262'
+  kdSlot: 7
+  extras: []
+hologram:
+  lines:
+  - '&6{PLAYER}''s stats'
+  - '&aWins: &f{WINS}'
+  - '&aDeaths: &f{DEATHS}'
+  - '&aKills: &f{KILLS}'
+  - '&aPlayed: &f{PLAYED}'
+  - '&aEggs: &f{EGGS}'
+  - '&6Coins: &f{COINS}'

@@ -1,0 +1,173 @@
+No-Permission: '{PREFIX}&cYou don''t have the required permission {PERMISSION}!'
+World-Disabled: '{PREFIX}&cYou don''t have permission to do that on this world!'
+Cooldown: '{PREFIX}&cYou must wait &b{COOLDOWN}s &cbefore using this!'
+Player-Not-Found: '{PREFIX}&cPlayer not found!'
+Received-Menu: '{PREFIX}&eAdded a Menu into your inventory!'
+Gave-Menu: '{PREFIX}&eYou''ve successfully gave a Menu to &b{PLAYER}&e.'
+Banners-Is-Disabled: '{PREFIX}&cCosmetic banners is disabled!'
+DiscoArmor-Is-Disabled: '{PREFIX}&cCosmetic disco armor is disabled!'
+Emotes-Is-Disabled: '{PREFIX}&cCosmetic emotes is disabled!'
+Gadgets-Is-Disabled: '{PREFIX}&cCosmetic gadgets is disabled!'
+Hats-Is-Disabled: '{PREFIX}&cCosmetic hats is disabled!'
+Morphs-Is-Disabled: '{PREFIX}&cCosmetic morphs is disabled!'
+Particles-Is-Disabled: '{PREFIX}&cCosmetic particles is disabled!'
+Pets-Is-Disabled: '{PREFIX}&cCosmetic pets is disabled!'
+Wardrobe-Is-Disabled: '{PREFIX}&cCosmetic wardrobe is disabled!'
+Select-Hat: '&eYou selected {HAT}&e.'
+Select-Particle: '&eYou selected {PARTICLE} &eparticle.'
+Select-Pet: '&eSpawned your {PET} &epet.'
+Select-Morph: '&eYou selected {MORPH}&e.'
+Select-Banner: '&eYou selected {BANNER}&e.'
+Select-Emote: '&eYou selected {EMOTE}&e.'
+Reset-Hat: '&eReset your Hat.'
+Reset-Particle: '&eReset your Particle.'
+Reset-Wardrobe: '&eReset your Wardrobe.'
+Reset-DiscoArmor: '&eReset your DiscoArmor.'
+Reset-Gadget: '&eReset your Gadget.'
+Reset-Pet: '&eReset your Pet.'
+Reset-Morph: '&eReset your Morph.'
+Reset-Banner: '&eReset your Banner.'
+Reset-Emote: '&eReset your Emote.'
+No-Pet-Spawned: '{PREFIX}&cYou don''t currently have a pet spawned!'
+Is-Not-Morphed: '&cYou''re not currently morphed!'
+Gadget-Is-Activated: '{PREFIX}&c{GADGET} Gadget is already activate!'
+Emote-Is-Activated: '{PREFIX}&cEmote is already activate!'
+Collided-Gadget: '{PREFIX}&cThere is a {GADGET} &cactivated! Please try again later.'
+Rename-Pet: '&eSet your pet''s name to &a{NAME}&e.'
+Not-Looking-At-Block: '&cYou''re not looking at block.'
+Target-A-Block: '{PREFIX}&cYou must target a block!'
+Not-Enough-Space: '{PREFIX}&cThere isn''t enough space above you!'
+Not-On-Ground: '{PREFIX}&cYou must be on the ground to use this!'
+No-Player-Nearby: '{PREFIX}&cThere aren''t any players nearby!'
+Required-Number-Format: '{PREFIX}&cA number is required!'
+Required-Positive-Number: '{PREFIX}&cA positive number is required!'
+Required-LibsDisguises-And-ProtocolLib: '{PREFIX}&cRequired LibsDisguises and ProtocolLib.'
+Purchase-Is-Disabled: '{PREFIX}&cPurchase feature has been disabled!'
+Failed-To-Purchase: '&cFailed to get your purchase item!'
+Not-Enough-Credits: '{PREFIX}&cSorry, you don''t have enough Credits to buy this item!'
+Pay-Credits-To-Self: '{PREFIX}&cYou can''t pay credits to yourself!'
+Added-Credits: '{PREFIX}&eYou''ve successfully added &b{CREDITS} &ecredits to &b{PLAYER}&e.'
+Check-Credits: '&e{PLAYER} Credits: &b{CREDITS}.'
+Received-Credits: '{PREFIX}&eYou''ve received &b{CREDITS} &ecredits from &b{PLAYER}&e.'
+Removed-Credits: '{PREFIX}&eYou''ve removed &b{CREDITS} &ecredits from &b{PLAYER}&e.'
+Sent-Credits: '{PREFIX}&eYou''ve sent &b{CREDITS} &ecredits to &b{PLAYER}&e.'
+Set-Credits: '{PREFIX}&eYou''ve set &b{CREDITS} &ecredits for &b{PLAYER}&e.'
+Removed-Credits-From-Player: '{PREFIX}&b{CREDITS} &ecredits has been removed from
+  your account.'
+Checking-For-Update: '{PREFIX}&rChecking for updates...'
+Error: '{PREFIX}&cAn error occurred while executing this command!'
+Not-Allowed-From-Console: '&cYou cannot use this command from console!'
+Reloaded-Configuration: '{PREFIX}&3Successful reload configuration.'
+Reloading-Configuration: '{PREFIX}&3Reloading configuration...'
+Length-Too-Long: '{PREFIX}&cLength is too long! Please try it again.'
+Items:
+  Go Back:
+    Name: '&eGo Back'
+    Material: '262:0'
+    Show: true
+    Lore: ''
+  Previous Page:
+    Name: '&ePrevious Page'
+    Material: '262:0'
+    Lore: ''
+  Next Page:
+    Name: '&eNext Page'
+    Material: '262:0'
+    Lore: ''
+  Already Selected:
+    Show in Lore: true
+    Lore:
+    - ''
+    - '&7Already selected'
+  Click To Select:
+    Show in Lore: true
+    Lore:
+    - ''
+    - '&eClick To Select'
+  Menu:
+    Name: '&aGadgetsMenu'
+    Material: '146:0'
+    Lore:
+    - '&7Credits: &b{CREDITS}'
+    - ''
+    - '&7Enjoy fun cosmetic features!'
+    - '&7More stuff will be added over time,'
+    - '&7make sure to check our update forums!'
+    - '&7Thanks You for supporting our server.'
+  Unlocked:
+    Lore:
+    - ''
+    - '&7Unlocked: &c{HASPERMISSION}/{SIZE} &8({PERCENTAGE}%)'
+    - ''
+    - '&eClick to browse!'
+Reset Button:
+  Reset Cosmetics:
+    Name: '&cReset Cosmetics'
+    Material: '95:14'
+    Lore: ''
+    Play Sound:
+      Enabled: true
+      Sound: ENTITY_EXPERIENCE_ORB_PICKUP
+  Reset Hat:
+    Name: '&cReset Hat'
+    Material: '95:14'
+    Lore: ''
+    Play Sound:
+      Enabled: true
+      Sound: ENTITY_EXPERIENCE_ORB_PICKUP
+  Reset Particle:
+    Name: '&cReset Particle'
+    Material: '95:14'
+    Lore: ''
+    Play Sound:
+      Enabled: true
+      Sound: ENTITY_EXPERIENCE_ORB_PICKUP
+  Reset Wardrobe:
+    Name: '&cReset Wardrobe'
+    Material: '95:14'
+    Lore: ''
+    Play Sound:
+      Enabled: true
+      Sound: ENTITY_EXPERIENCE_ORB_PICKUP
+  Reset DiscoArmor:
+    Name: '&cReset Disco Armor'
+    Material: '95:14'
+    Lore: ''
+    Play Sound:
+      Enabled: true
+      Sound: ENTITY_EXPERIENCE_ORB_PICKUP
+  Reset Gadget:
+    Name: '&cReset Gadget'
+    Material: '95:14'
+    Lore: ''
+    Play Sound:
+      Enabled: true
+      Sound: ENTITY_EXPERIENCE_ORB_PICKUP
+  Reset Pet:
+    Name: '&cReset Pet'
+    Material: '95:14'
+    Lore: ''
+    Play Sound:
+      Enabled: true
+      Sound: ENTITY_EXPERIENCE_ORB_PICKUP
+  Reset Morph:
+    Name: '&cReset Morph'
+    Material: '95:14'
+    Lore: ''
+    Play Sound:
+      Enabled: true
+      Sound: ENTITY_EXPERIENCE_ORB_PICKUP
+  Reset Banner:
+    Name: '&cReset Banner'
+    Material: '95:14'
+    Lore: ''
+    Play Sound:
+      Enabled: true
+      Sound: ENTITY_EXPERIENCE_ORB_PICKUP
+  Reset Emote:
+    Name: '&cReset Emote'
+    Material: '95:14'
+    Lore: ''
+    Play Sound:
+      Enabled: true
+      Sound: ENTITY_EXPERIENCE_ORB_PICKUP

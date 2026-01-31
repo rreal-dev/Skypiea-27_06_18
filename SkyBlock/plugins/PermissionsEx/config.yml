@@ -1,0 +1,48 @@
+# MessageAnnouncer v1.7.0 Main configuration
+announcer_enabled: true
+announcer_random: false
+announce_interval: 60
+interval_announcement_list:
+- one
+- two
+announcements:
+  one:
+  - '{"text":"&7&m                                                                                             "}'
+  - '{"text":"          &6&l⚡&b&l⚓&6&kii&b&lCelestiaLand&6&kii&b&l⚓&6&l⚡          "}'
+  - '{"text":"     &7Gracias por jugar &8%player_displayname%&7,     "}'
+  - '{"text":"     &7Recuerda invitar a tus amigos!     "}'
+  - '{"text":"          &6&l⚡&b&l⚓&6&kii&b&lCelestiaLand&6&kii&b&l⚓&6&l⚡          "}'
+  - '{"text":"&7&m                                                                                             "}'
+  two:
+  - '{"text":"&7&m                                                                                             "}'
+  - '{"text":"          &6&l⚡&b&l⚓&6&kii&b&lCelestiaLand&6&kii&b&l⚓&6&l⚡          "}'
+  - '{"text":"     &eQuieres tener un rango mayor a %vault_prefix%     "}'
+  - '{"text":"     &eentra a nuestra tienda con el comando &6/buy&7     "}'
+  - '{"text":"          &6&l⚡&b&l⚓&6&kii&b&lCelestiaLand&6&kii&b&l⚓&6&l⚡          "}'
+  - '{"text":"&7&m                                                                                             "}'
+  tree:
+  - '{"text":"&7&m                                                                                             "}'
+  - '{"text":"          &6&l⚡&b&l⚓&6&kii&b&lCelestiaLand&6&kii&b&l⚓&6&l⚡          "}'
+  - '{"text":"     &cObten rango &c&l&n ◄ &0&l&n&kii&f&l&nYou&c&l&nTuber&0&n&l&kii&c&l&n
+    ►     "}'
+  - '{"text":"     &ccon 500 suscriptores y un video del servidor.     "}'
+  - '{"text":"          &6&l⚡&b&l⚓&6&kii&b&lCelestiaLand&6&kii&b&l⚓&6&l⚡          "}'
+  - '{"text":"&7&m                                                                                             "}'
+multiserver:
+  use-netevents: true
+permissions:
+  debug: false
+  allowOps: false
+  user-add-groups-last: false
+  log-players: false
+  createUserRecords: false
+  backend: file
+  informplayers:
+    changes: false
+  basedir: plugins/PermissionsEx
+  backends:
+    file:
+      type: file
+      file: permissions.yml
+updater: true
+alwaysUpdate: false

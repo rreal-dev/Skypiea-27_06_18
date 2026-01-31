@@ -1,0 +1,27 @@
+NOT_PLAYER: '&c&lNecesitas estar dentro del juego!'
+NOT_ONLINE: '&c&lEl jugador no esta conectado!'
+SKIN_COOLDOWN: '&eNecesitas esperar para volver a cambiar &6%s &esegundos.'
+SKIN_CHANGE_SUCCESS: '&eTu nueva skin fue establecida.'
+PLAYER_HAS_NO_PERMISSION: '&cTu precisas del rango &5VIP o superior para ejecutar este comando.'
+SKIN_DISABLED: '&eTu anterior skin fue restablecida por el Staff.'
+UNKNOWN_COMMAND: '&c&lEste comando no esta disponible!'
+ALT_API_FAILED: '&cSkin Data API esta sobrecargado, intentalo de nuevo mas tarde!'
+NOT_PREMIUM: '&eEl nick del otro jugador necesita ser de un usuario PREMIUM.'
+RATE_LIMITED: "&cTienes un rango limitado para la skin! &cEspere 10 minutos antes de solicitar la misma skin nuevamente."
+GENERIC_ERROR: '&cSe ha producido un error al solicitar datos sobre la skin. Vuelve a intentarlo mas tarde.'
+SKIN_DATA_DROPPED: '&aDatos de la skin del jugador %player caida.'
+SKIN_DATA_SAVED: '&aLos datos de la skin fueron guardadas.'
+SKIN_DATA_UPDATED: '&eLos datos de la skin estan actualizadas.'
+PLAYER_HELP: |-
+   &e/clearskin &f- &7Eliminar la skin y volver a la de antes.
+   &e/skin <nick> &f- &7Utilizar para cambiar de skin.
+ADMIN_SET_SKIN: '&aConfigura %player''s skin.'
+ADMIN_HELP: |-
+   &e/skinsrestorer set <nick> <skin name> &f- &7Define la skin del jugador.
+   &e/skinsrestorer drop <nick> &f- &7Suelta los datos de skin del reproductor.
+   &e/skinsrestorer reload &f- &7Re-carga la configuracion completa!
+   &e/skinsrestorer props [nick] &f- &7Muestra la skin real de los reproductores como propiedades
+RELOAD: '&aLa configuracion fue re-establecida correctamente!'
+NO_SKIN_DATA: '&cNo se adquirieron datos de la skin. ¿Tiene este reproductor una skin?'
+OUTDATED: "&4You are running an outdated version of SKINSRESTORER!\n&cPlease update\
+  \ to latest version on Spigot: \n&ehttps://www.spigotmc.org/resources/skinsrestorer.2124/"

@@ -1,0 +1,77 @@
+NPCS:
+  '0':
+    Commands:
+    - helpop Luisomar0361 Las mejores creaciones, son las que hacemos con nuestras
+      propias manos.~~false
+  '1':
+    Commands:
+    - warps~~false
+  '2':
+    Commands:
+    - warps~~false
+  '3':
+    Commands:
+    - warps~~false
+  '4':
+    Commands:
+    - warps~~false
+  '5':
+    Commands:
+    - warps~~false
+  '6':
+    Commands:
+    - ayuda~~false
+  '7':
+    Commands:
+    - ayuda~~false
+  '8':
+    Commands:
+    - ayuda~~false
+  '9':
+    Commands:
+    - money~~false
+  '10':
+    Commands:
+    - kits~~false
+  '11':
+    Commands:
+    - kits~~false
+  '12':
+    Commands:
+    - kits~~false
+  '13':
+    Commands:
+    - kits~~false
+  '14':
+    Commands:
+    - ayuda~~false
+  '15':
+    Commands:
+    - ayuda~~false
+  '16':
+    Commands:
+    - pets~~false
+  '17':
+    Commands:
+    - pets~~false
+  '18':
+    Commands:
+    - pets~~false
+  '26':
+    Commands:
+    - island~~false
+  '27':
+    Commands:
+    - warps~~false
+  '28':
+    Commands:
+    - jobs browse~~false
+  '29':
+    Commands:
+    - warp end~essentials.kits.vip~false
+  '31':
+    Commands:
+    - tppos 0 183 14~~false
+  '32':
+    Commands:
+    - tppos 0 183 14~~false

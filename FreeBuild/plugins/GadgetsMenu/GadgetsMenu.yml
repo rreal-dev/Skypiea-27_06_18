@@ -1,0 +1,74 @@
+GadgetsMenu Menu:
+  '1':
+    Name: '&eSombreros'
+    Material: 310
+    MaterialData: 0
+    Slot: 11
+    Lore:
+    - '&7Click para ver los sombreros!'
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '2':
+    Name: '&eParticulas'
+    Material: 377
+    MaterialData: 0
+    Slot: 15
+    Lore:
+    - '&7Click para ver las particulas!'
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '3':
+    Name: '&eRopero'
+    Material: 307
+    MaterialData: 0
+    Slot: 28
+    Lore:
+    - '&7Click para ver el ropero!'
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '4':
+    Name: '&eDisco Armor'
+    Material: 351
+    MaterialData: 11
+    Slot: 30
+    Lore:
+    - '&7Click para ver el disco armor!'
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '5':
+    Name: '&eTags'
+    Material: 421
+    MaterialData: 0
+    Slot: 32
+    Lore:
+    - '&7Click para ver los tags!'
+    Run Commands:
+      Allow: false
+      Commands: ''
+  '6':
+    Name: '&eGadgets'
+    Material: 33
+    MaterialData: 0
+    Slot: 34
+    Lore:
+    - '&7Click para ver los gadgets!'
+    Run Commands:
+      Allow: false
+      Commands: ''
+Reset Cosmetics:
+  Name: '&3Reiniciar Cosmeticos'
+  Material: 95
+  MaterialData: 14
+  Slot: 49
+  Lore:
+  - '&7Eliminar todos los cosmeticos activos!'
+  Play Sound:
+    Allow: true
+    Sound: NOTE_PLING
+  Run Commands:
+    Allow: false
+    Commands: ''

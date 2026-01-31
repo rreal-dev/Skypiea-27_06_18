@@ -1,0 +1,146 @@
+[19:33:11] - [AntiBotDeluxeEX] > Licensing to IPv4-Address 187.225.121.166
+[19:33:13] - [AntiBotDeluxeEX] > You do not have connection to the internet, starting in safe mode!
+[19:33:13] - [AntiBotDeluxeEX] > java.io.FileNotFoundException: https://pastebin.com/XdPRtuPB187225121166version812license1731674185uid183709usernameaddada
+	at sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1872)
+	at sun.net.www.protocol.http.HttpURLConnection.access$200(HttpURLConnection.java:91)
+	at sun.net.www.protocol.http.HttpURLConnection$9.run(HttpURLConnection.java:1466)
+	at sun.net.www.protocol.http.HttpURLConnection$9.run(HttpURLConnection.java:1464)
+	at java.security.AccessController.doPrivileged(Native Method)
+	at java.security.AccessController.doPrivilegedWithCombiner(AccessController.java:782)
+	at sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1463)
+	at sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:254)
+	at a.b.c.d.e.f.g.h.i.j.k.l.m.n.o.p.q.r.s.t.u.v.w.x.y.z.1.2.3.4.5.6.7.8.9.0.w.z.e.f.z.u.h.f.e.s.d.g.u.z.g.d.f.v.g.j.z.z.d.a.b.c.d.e.f.g.h.i.j.k.l.m.n.o.p.q.r.s.t.u.v.w.x.y.z.1.2.3.4.5.6.7.8.9.0.w.z.e.f.z.u.h.f.e.s.d.g.u.z.g.d.f.v.g.j.z.z.d.a.b.c.d.e.f.g.h.i.j.k.l.m.n.o.p.q.r.s.t.u.v.w.x.y.z.1.2.3.4.5.6.7.8.9.0.w.z.e.f.z.u.h.f.e.s.d.g.u.z.g.d.f.v.g.j.z.z.d..IIllIIlIIllIIlIIllIIllIIIllIlllIIlIllIIlIllIIIlIIlIIllIllIIIllIIlIIlllIIIlllIIIlIllIIlIIlIlIllIlIIlIIllIlIIIllIIlIIlIlllIIlIIlllIIIlllIlllIlllIIlIlIIlIIlllIIIllIIllIlIIllIIllIIIllIIlIlIIIlIIIllIlIlIIlIlIIIlIIllIIlllIlIlIIIllIIlIllIIlIIlIIllIllIlllIIIlIIIlIIllIIlllIllIllIIllIlIl.IIllIIlIllIIlIlllIIllIIIllIIIllIlIIlIIIllIIlllIIllIllIlIIlllIIlllIlIlIIlllIIlllIIIllIIllIIlIIIllIIIlllIIIllIllIIIlllIIllIllIlllIIIllIIIllIIlIlIIllIIlIIIlllIIllIIllIllIlllIIIlIIlIIIlIIllIlIIllIlllIlIIIllIIIlIIIllIIIlIlIllIIllIlIllIIllIIIlIIIllIIIlIlIllIIllIlIll(LicenseRepository.java)
+	at de.deluxedevs.antibotdeluxeex.bungee.AntiBotDeluxeEX.onEnable(AntiBotDeluxeEX.java)
+	at net.md_5.bungee.api.plugin.PluginManager.enablePlugins(PluginManager.java:227)
+	at net.md_5.bungee.BungeeCord.start(BungeeCord.java:273)
+	at net.md_5.bungee.BungeeCordLauncher.main(BungeeCordLauncher.java:55)
+	at net.md_5.bungee.Bootstrap.main(Bootstrap.java:15)
+
+[19:33:13] - [AntiBotDeluxeEX] > Webpanel server started...
+[19:33:13] - [AntiBotDeluxeEX] > Couldn't find GeoLite2-City.mmdb, starting download-operation
+[19:33:16] - [AntiBotDeluxeEX] > Loaded Countries [Germany, Bulgaria, Austria, Switzerland, Czech Republic]
+[19:33:20] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=33&bots=0&players=0&ram=5&maxram=494&cpu=0.0&hour=7&uuid=183709&
+[19:33:54] - [AntiBotDeluxeEX] > [Ping] Ping from [127.0.0.1] has been catched!
+[19:33:59] - [AntiBotDeluxeEX] > 
+---------------------------------------------------------------
+[Task] Starting Check for [ImJelly_]
+Client will be checked with IP [127.0.0.1]
+Client [ImJelly_] has failed Whitelist [INTERN] 
+Preparing AlreadyOnlinePrevention [INTERN]
+He absolved checking AlreadyOnlinePrevention [INTERN] 
+Preparing MaxPlayersPerSecond [INTERN]
+He absolved checking MaxPlayersPerSecond [INTERN] 
+Preparing MaxConnections [INTERN]
+He absolved checking MaxConnections [INTERN] 
+Preparing GeoCheck [INTERN]
+He absolved checking GeoCheck [INTERN] 
+Preparing MaxPlayersPerIP [INTERN]
+He absolved checking MaxPlayersPerIP [INTERN] 
+Preparing APNDetection [WEBBASED]
+He absolved checking APNDetection [WEBBASED] 
+Check done in 120ms
+---------------------------------------------------------------
+
+  
+
+[19:33:59] - [AntiBotDeluxeEX] > Player [ImJelly_] has joined!
+[19:34:13] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=34&bots=0&players=0&ram=13&maxram=494&cpu=4.4&hour=7&uuid=183709&
+[19:35:13] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=35&bots=0&players=0&ram=8&maxram=494&cpu=0.2&hour=7&uuid=183709&
+[19:36:13] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=36&bots=0&players=0&ram=8&maxram=494&cpu=0.3&hour=7&uuid=183709&
+[19:37:13] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=37&bots=0&players=0&ram=8&maxram=494&cpu=0.2&hour=7&uuid=183709&
+[19:38:13] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=38&bots=0&players=0&ram=8&maxram=494&cpu=0.2&hour=7&uuid=183709&
+[19:38:54] - [AntiBotDeluxeEX] > [Ping] Ping from [127.0.0.1] ran out!
+[19:39:13] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=39&bots=0&players=0&ram=10&maxram=494&cpu=0.1&hour=7&uuid=183709&
+[19:40:13] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=40&bots=0&players=0&ram=8&maxram=494&cpu=0.2&hour=7&uuid=183709&
+[19:41:13] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=41&bots=0&players=0&ram=8&maxram=494&cpu=0.2&hour=7&uuid=183709&
+[19:42:13] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=42&bots=0&players=0&ram=10&maxram=494&cpu=0.1&hour=7&uuid=183709&
+[19:43:14] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=43&bots=0&players=0&ram=9&maxram=494&cpu=0.3&hour=7&uuid=183709&
+[19:44:13] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=44&bots=0&players=0&ram=8&maxram=494&cpu=0.2&hour=7&uuid=183709&
+[19:45:13] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=45&bots=0&players=0&ram=9&maxram=494&cpu=0.1&hour=7&uuid=183709&
+[19:45:26] - [AntiBotDeluxeEX] > 
+---------------------------------------------------------------
+[Task] Starting Check for [ImJelly_]
+Client will be checked with IP [127.0.0.1]
+Client [ImJelly_] has failed Whitelist [INTERN] 
+Preparing AlreadyOnlinePrevention [INTERN]
+He absolved checking AlreadyOnlinePrevention [INTERN] 
+Preparing MaxPlayersPerSecond [INTERN]
+He absolved checking MaxPlayersPerSecond [INTERN] 
+Preparing MaxConnections [INTERN]
+He absolved checking MaxConnections [INTERN] 
+Preparing GeoCheck [INTERN]
+He absolved checking GeoCheck [INTERN] 
+Preparing MaxPlayersPerIP [INTERN]
+He absolved checking MaxPlayersPerIP [INTERN] 
+Preparing APNDetection [WEBBASED]
+He absolved checking APNDetection [WEBBASED] 
+Check done in 85ms
+---------------------------------------------------------------
+
+  
+
+[19:45:26] - [AntiBotDeluxeEX] > Player [ImJelly_] has joined!
+[19:46:13] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=46&bots=0&players=0&ram=9&maxram=494&cpu=0.2&hour=7&uuid=183709&
+[19:46:37] - [AntiBotDeluxeEX] > 
+---------------------------------------------------------------
+[Task] Starting Check for [ImJelly_]
+Client will be checked with IP [127.0.0.1]
+Client [ImJelly_] has failed Whitelist [INTERN] 
+Preparing AlreadyOnlinePrevention [INTERN]
+He absolved checking AlreadyOnlinePrevention [INTERN] 
+Preparing MaxPlayersPerSecond [INTERN]
+He absolved checking MaxPlayersPerSecond [INTERN] 
+Preparing MaxConnections [INTERN]
+He absolved checking MaxConnections [INTERN] 
+Preparing GeoCheck [INTERN]
+He absolved checking GeoCheck [INTERN] 
+Preparing MaxPlayersPerIP [INTERN]
+He absolved checking MaxPlayersPerIP [INTERN] 
+Preparing APNDetection [WEBBASED]
+He absolved checking APNDetection [WEBBASED] 
+Check done in 110ms
+---------------------------------------------------------------
+
+  
+
+[19:46:37] - [AntiBotDeluxeEX] > Player [ImJelly_] has joined!
+[19:46:56] - [AntiBotDeluxeEX] > 
+---------------------------------------------------------------
+[Task] Starting Check for [ImJelly_]
+Client will be checked with IP [127.0.0.1]
+Client [ImJelly_] has failed Whitelist [INTERN] 
+Preparing AlreadyOnlinePrevention [INTERN]
+He absolved checking AlreadyOnlinePrevention [INTERN] 
+Preparing MaxPlayersPerSecond [INTERN]
+He absolved checking MaxPlayersPerSecond [INTERN] 
+Preparing MaxConnections [INTERN]
+He absolved checking MaxConnections [INTERN] 
+Preparing GeoCheck [INTERN]
+He absolved checking GeoCheck [INTERN] 
+Preparing MaxPlayersPerIP [INTERN]
+He absolved checking MaxPlayersPerIP [INTERN] 
+Preparing APNDetection [WEBBASED]
+He absolved checking APNDetection [WEBBASED] 
+Check done in 121ms
+---------------------------------------------------------------
+
+  
+
+[19:46:56] - [AntiBotDeluxeEX] > Player [ImJelly_] has joined!
+[19:47:15] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=47&bots=0&players=1&ram=27&maxram=494&cpu=1.3&hour=7&uuid=183709&
+[19:48:14] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=48&bots=0&players=1&ram=24&maxram=494&cpu=1.9&hour=7&uuid=183709&
+[19:49:14] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=49&bots=0&players=1&ram=26&maxram=494&cpu=1.1&hour=7&uuid=183709&
+[19:50:14] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=50&bots=0&players=1&ram=25&maxram=494&cpu=1.1&hour=7&uuid=183709&
+[19:51:14] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=51&bots=0&players=1&ram=27&maxram=494&cpu=1.3&hour=7&uuid=183709&
+[19:52:14] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=52&bots=0&players=1&ram=24&maxram=494&cpu=1.1&hour=7&uuid=183709&
+[19:52:34] - [AntiBotDeluxeEX] > [Ping] Ping from [127.0.0.1] has been catched!
+[19:53:14] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=53&bots=0&players=0&ram=25&maxram=494&cpu=0.4&hour=7&uuid=183709&
+[19:54:14] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=54&bots=0&players=0&ram=25&maxram=494&cpu=0.2&hour=7&uuid=183709&
+[19:55:14] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=55&bots=0&players=0&ram=26&maxram=494&cpu=0.3&hour=7&uuid=183709&
+[19:56:14] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=56&bots=0&players=0&ram=24&maxram=494&cpu=0.2&hour=7&uuid=183709&
+[19:57:14] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=57&bots=0&players=0&ram=24&maxram=494&cpu=0.2&hour=7&uuid=183709&
+[19:57:34] - [AntiBotDeluxeEX] > [Ping] Ping from [127.0.0.1] ran out!
+[19:58:14] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=58&bots=0&players=0&ram=24&maxram=494&cpu=0.2&hour=7&uuid=183709&
+[19:59:14] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=59&bots=0&players=0&ram=24&maxram=494&cpu=0.2&hour=7&uuid=183709&
+[20:00:14] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=&bots=0&players=0&ram=25&maxram=494&cpu=0.2&hour=8&uuid=183709&
+[20:01:14] - [AntiBotDeluxeEX] > Sending request! https://antibotdeluxe.com/antibotdeluxe/webpanel/import.php?minute=1&bots=0&players=0&ram=24&maxram=494&cpu=0.2&hour=8&uuid=183709&

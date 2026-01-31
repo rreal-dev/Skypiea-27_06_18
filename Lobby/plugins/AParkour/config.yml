@@ -1,0 +1,70 @@
+MySQL:
+  Enabled: false
+  Host: localhost
+  Database: aparkour
+  User: root
+  Password: example
+EndOptions:
+  Rewards:
+    Normal:
+      Enabled: true
+      Commands:
+      - sw coins add 10 %player%
+    Vip:
+      Enabled: true
+      Permission: aparkour.vip
+      Commands:
+      - sw coins add 5 %player%
+  Firework:
+    Enabled: true
+  TpToParkourSpawn:
+    Enabled: false
+ReturnOnFly:
+  Enabled: true
+ReturnOnFall:
+  Enabled: true
+  BlocksDistance: 5
+RestartItem:
+  Enabled: true
+  ID: 166
+  Name: '&4&lRestart'
+  Lore: '&7Return to the start of the course to start again!'
+ActionBarTimer:
+  Enabled: true
+Hologram:
+  Enabled: true
+  Location:
+    World: Cubecraft
+    X: 1928.6325343031012
+    Y: 48.200000047683716
+    Z: -91.53564023266081
+Sounds:
+  ParkourStart:
+    Enabled: true
+    Sound: CLICK
+    Volume: 10
+    Pitch: 2
+  ParkourEnd:
+    Enabled: true
+    Sound: NOTE_PLING
+    Volume: 10
+    Pitch: 1
+  Fly:
+    Enabled: true
+    Sound: BAT_TAKEOFF
+    Volume: 10
+    Pitch: 2
+  Fall:
+    Enabled: true
+    Sound: BAT_TAKEOFF
+    Volume: 10
+    Pitch: 2
+  Return:
+    Enabled: true
+    Sound: BAT_TAKEOFF
+    Volume: 10
+    Pitch: 2
+Plates:
+  Start: Cubecraft, 1927.54688037314, 47.0, -96.5382597239196
+  End: Cubecraft, 1952.2760301617063, 110.0, -103.51441738783207
+Spawnloc: Cubecraft, 1927.3057870626217, 47.0, -94.58294323451746, 182.06729, 20.08154

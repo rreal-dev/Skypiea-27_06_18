@@ -1,0 +1,16 @@
+in-maintenance: '&cThe &cserver &c<server> &cis &cunder &cmaintenance. &cReason: &c<reason>'
+in-maintenance-global: "&cThe &cnetwork &cis &cunder &cmaintenance. \n&cReason: &c<reason>"
+in-maintenance-ping-players: "&cWe &cwill &cbe &cback \n&cas &csoon &cas &cpossible"
+in-maintenance-ping-protocol: '&cMaintenance'
+no-permission: '&7You &7not &7have &7permission &7to &7use &7this &7command.'
+no-player: '&7Invalid &7player.'
+command-error: '&7Invalid &7argument. &7Use &b/maintenance &bon | &boff'
+on-command-error: '&7Invalid &7argument. &7Use &b/maintenance &bon &b<server> &b<reason>'
+off-command-error: '&7Invalid &7argument. &7Use &b/maintenance &boff &b<server>'
+no-server: '&7Server &7Not &7Found'
+maintenance-enabled: '&7Maintenance &7for &7the &7server &7<server> &7enabled. &7Reason:
+  &7<reason>'
+maintenance-disabled: '&7Maintenance &7for &7the &7server &7<server> &7disabled'
+no-reason: '&7Please &7specify &7the &7reason &7for &7maintenance.'
+no-server-command-error: '&7You &7must &7specify &7a &7server &7or &7''global'' &7for
+  &7the &7network'

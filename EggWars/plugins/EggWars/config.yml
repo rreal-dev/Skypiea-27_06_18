@@ -1,0 +1,180 @@
+# ###########################################
+# #               - EggWars -               #
+# #         - By gaelitoelquesito -         #
+# ###########################################
+
+Vault: false
+BungeeMode: false
+BungeeRestart: true
+GamesBeforeRestart: 1
+BungeeRandomArena: true
+BungeeRestoreArena: true
+database:
+  driver: org.sqlite.JDBC
+  url: jdbc:sqlite:{DIR}{NAME}.db
+  username: bukkit
+  password: walrus
+  isolation: SERIALIZABLE
+  logging: true
+CmdBlackList:
+- fly
+- gamemode
+- v
+- thor
+LeaveCommands:
+- leave
+- salir
+ArmorStandInteract: true
+TeamBalance: true
+KeepInv: true
+BlockDrop: true
+respawnDelayTicks: 0
+FinishDelayTicks: 300
+BreakableBlocks:
+- '24'
+onJoin:
+  tpToLobby: true
+kits:
+  InvItem: '339'
+  InvSlot: 0
+teams:
+  InvItem: '399'
+  InvSlot: 1
+leave:
+  InvItem: '355'
+  InvSlot: 8
+coins:
+  onKill: 10
+  onFinalKill: 20
+  onWin: 50
+  onEgg: 30
+spect:
+  enabled: true
+  canJoinInGame: true
+  canChat: false
+glass:
+  color: true
+data:
+  mainLobby: 999.5572897531657;30.0;-12.168053237890678;90.0;4.350054;Lobby
+generator:
+  infoItem: '384'
+  upgradeItem: '401'
+  openInvWithBlockBelow: false
+  items:
+    default: 50
+    iron:
+      level1: 10
+      level2: 20
+      level3: 30
+      level4: 50
+      level5: 80
+    gold:
+      level1: 5
+      level2: 10
+      level3: 15
+      level4: 20
+    diamond:
+      level1: 3
+      level2: 5
+      level3: 10
+      level4: 15
+  iron:
+    level1: iron:10,80
+    level2: iron:20,40
+    level3: gold:10,20
+    level4: gold:20,10
+    level5: diamond:20,6
+  gold:
+    level1: gold:5,150
+    level2: gold:10,75
+    level3: diamond:10,50
+    level4: diamond:20,30
+  diamond:
+    level1: diamond:10,170
+    level2: diamond:10,120
+    level3: diamond:20,70
+sign:
+  block:
+    active: true
+    lobby: '95:5'
+    starting: '95:4'
+    ingame: '95:14'
+    finished: '95:2'
+    setting: '95:9'
+deluxeChat:
+  lobbyFormat: default
+  globalFormat: default
+  teamFormat: default
+  finishFormat: default
+  spectatorFormat: default
+shop:
+  '1':
+    name: '&aBlocks'
+    mainItem: '45'
+    items:
+    - 265:1,24:3
+    - 265:1,20:2
+    - 265:2,89:1
+    - 266:3,49:1
+  '2':
+    name: '&aWeapons'
+    mainItem: '267'
+    items:
+    - 265:5,268:1:0:16;5
+    - 265:32,272:1:0:16;5
+    - 266:16,267:1:0:16;5
+    - 264:12,276:1:0:16;5
+  '3':
+    name: '&aArmor'
+    mainItem: '307'
+    items:
+    - 265:1,298:1:0:0;5
+    - 265:1,299:1:0:0;5
+    - 265:1,300:1:0:0;5
+    - 265:1,301:1:0:0;5
+    - 266:10,302:1:0:0;5
+    - 266:10,303:1:0:0;5
+    - 266:10,304:1:0:0;5
+    - 266:10,305:1:0:0;5
+    - 264:5,306:1:0:0;5
+    - 264:5,307:1:0:0;5
+    - 264:5,308:1:0:0;5
+    - 264:5,309:1:0:0;5
+    - 264:32,310:1:0:0;5
+    - 264:32,311:1:0:0;5
+    - 264:32,312:1:0:0;5
+    - 264:32,313:1:0:0;5
+  '4':
+    name: '&aFood'
+    mainItem: '391'
+    items:
+    - 265:1,391:5
+    - 265:1,364:1
+    - 265:12,354:1
+    - 266:2,322:1:0
+    - 264:32,322:1:1
+  '5':
+    name: '&aPickaxes'
+    mainItem: '257'
+    items:
+    - 265:1,274:1:0:32;2
+    - 266:5,257:1:0:32;2
+    - 266:10,278:1:0:32;3
+    - 264:10,278:1:0:32;5
+    - 264:10,278:1:0:32;8
+  '6':
+    name: '&aArchery'
+    mainItem: '261'
+    items:
+    - 264:12,261:1
+    - 264:12,261:1:0:49;1
+    - 264:15,261:1:0:48;1
+    - 266:1,262:5
+  '7':
+    name: '&aOthers'
+    mainItem: '54'
+    items:
+    - 266:1,54:1
+    - 266:10,46:1
+    - 264:10,345:1
+    - 264:64,368:1

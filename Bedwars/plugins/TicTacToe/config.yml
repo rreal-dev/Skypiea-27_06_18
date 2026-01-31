@@ -1,0 +1,5 @@
+#{0} will be replaced with the winners name and {1} will be replaced with the losers name
+#If you start the line with broadcast: it will just broadcast the message.
+on-win-commands:
+- 'broadcast:&b{0} &chas won in tic tac toe against &b{1}&c.'
+- 'say {0} has won in tic tac toe against {1}.'

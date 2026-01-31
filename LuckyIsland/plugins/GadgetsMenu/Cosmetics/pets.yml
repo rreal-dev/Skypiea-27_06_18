@@ -1,0 +1,890 @@
+Pets:
+  Cow:
+    Name: '&eCow'
+    Enabled: true
+    Lore:
+    - '&7Click here to see all pets'
+    - '&7in the Cow category!'
+    Types:
+      Cow:
+        Name: '&eCow'
+        Credits: 10
+        Enabled: true
+        Lore:
+        - '&7Type: &9Cow'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby Cow:
+        Name: '&eCow (Baby)'
+        Credits: 30
+        Enabled: true
+        Lore:
+        - '&7Type: &9Cow (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+      Mushroom Cow:
+        Name: '&eMushroom Cow'
+        Credits: 50
+        Enabled: true
+        Lore:
+        - '&7Type: &9Mushroom Cow'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby Mushroom Cow:
+        Name: '&eMushroom Cow (Baby)'
+        Credits: 90
+        Enabled: true
+        Lore:
+        - '&7Type: &9Mushroom Cow (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+  Chicken:
+    Name: '&eChicken'
+    Enabled: true
+    Lore:
+    - '&7Click here to see all pets'
+    - '&7in the Chicken category!'
+    Types:
+      Chicken:
+        Name: '&eChicken'
+        Credits: 10
+        Enabled: true
+        Lore:
+        - '&7Type: &9Chicken'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby Chicken:
+        Name: '&eChicken (Baby)'
+        Credits: 30
+        Enabled: true
+        Lore:
+        - '&7Type: &9Chicken (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+  Wolf:
+    Name: '&eWolf'
+    Enabled: true
+    Lore:
+    - '&7Click here to see all pets'
+    - '&7in the Wolf category!'
+    Types:
+      Wolf:
+        Name: '&eWolf'
+        Credits: 10
+        Enabled: true
+        Lore:
+        - '&7Type: &9Wolf'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby Wolf:
+        Name: '&eWolf (Baby)'
+        Credits: 30
+        Enabled: true
+        Lore:
+        - '&7Type: &9Wolf (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+  Pig:
+    Name: '&ePig'
+    Enabled: true
+    Lore:
+    - '&7Click here to see all pets'
+    - '&7in the Pig category!'
+    Types:
+      Pig:
+        Name: '&ePig'
+        Credits: 10
+        Enabled: true
+        Lore:
+        - '&7Type: &9Pig'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby Pig:
+        Name: '&ePig (Baby)'
+        Credits: 30
+        Enabled: true
+        Lore:
+        - '&7Type: &9Pig (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+      Pig Zombie:
+        Name: '&ePig Zombie'
+        Credits: 50
+        Enabled: true
+        Lore:
+        - '&7Type: &9Pig Zombie'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby Pig Zombie:
+        Name: '&ePig Zombie (Baby)'
+        Credits: 85
+        Enabled: true
+        Lore:
+        - '&7Type: &9Pig Zombie (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+  Silverfish:
+    Name: '&eSilverfish'
+    Enabled: true
+    Lore:
+    - '&7Click here to see all pets'
+    - '&7in the Silverfish category!'
+    Types:
+      Silverfish:
+        Name: '&eSilverfish'
+        Credits: 12
+        Enabled: true
+        Lore:
+        - '&7Type: &9Silverfish'
+        - ''
+        - '&7Click to summon this pet.'
+  Zombie:
+    Name: '&eZombie'
+    Enabled: true
+    Lore:
+    - '&7Click here to see all pets'
+    - '&7in the Zombie category!'
+    Types:
+      Zombie:
+        Name: '&eZombie'
+        Credits: 12
+        Enabled: true
+        Lore:
+        - '&7Type: &9Zombie'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby Zombie:
+        Name: '&eZombie (Baby)'
+        Credits: 30
+        Enabled: true
+        Lore:
+        - '&7Type: &9Zombie (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+  Cat:
+    Name: '&eCat'
+    Enabled: true
+    Lore:
+    - '&7Click here to see all pets'
+    - '&7in the Cat category!'
+    Types:
+      Black Cat:
+        Name: '&eCat: Black'
+        Credits: 12
+        Enabled: true
+        Lore:
+        - '&7Type: &9Cat: Black'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby Black Cat:
+        Name: '&eCat: Black (Baby)'
+        Credits: 30
+        Enabled: true
+        Lore:
+        - '&7Type: &9Cat: Black (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+      Red Cat:
+        Name: '&eCat: Red'
+        Credits: 12
+        Enabled: true
+        Lore:
+        - '&7Type: &9Cat: Red'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby Red Cat:
+        Name: '&eCat: Red (Baby)'
+        Credits: 30
+        Enabled: true
+        Lore:
+        - '&7Type: &9Cat: Red (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+      Siamese Cat:
+        Name: '&eCat: Siamese'
+        Credits: 12
+        Enabled: true
+        Lore:
+        - '&7Type: &9Cat: Siamese'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby Siamese Cat:
+        Name: '&eCat: Siamese (Baby)'
+        Credits: 30
+        Enabled: true
+        Lore:
+        - '&7Type: &9Cat: Siamese (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+      Wild Ocelot:
+        Name: '&eWild Ocelot'
+        Credits: 15
+        Enabled: true
+        Lore:
+        - '&7Type: &9Wild Ocelot'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby Wild Ocelot:
+        Name: '&eWild Ocelot (Baby)'
+        Credits: 35
+        Enabled: true
+        Lore:
+        - '&7Type: &9Wild Ocelot (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+  Sheep:
+    Name: '&eSheep'
+    Enabled: true
+    Lore:
+    - '&7Click here to see all pets'
+    - '&7in the Sheep category!'
+    Types:
+      Black Sheep:
+        Name: '&eSheep: Black'
+        Credits: 40
+        Enabled: true
+        Lore:
+        - '&7Type: &9Sheep: Black'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby Black Sheep:
+        Name: '&eSheep: Black (Baby)'
+        Credits: 75
+        Enabled: true
+        Lore:
+        - '&7Type: &9Sheep: Black (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+      Blue Sheep:
+        Name: '&eSheep: Blue'
+        Credits: 20
+        Enabled: true
+        Lore:
+        - '&7Type: &9Sheep: Blue'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby Blue Sheep:
+        Name: '&eSheep: Blue (Baby)'
+        Credits: 55
+        Enabled: true
+        Lore:
+        - '&7Type: &9Sheep: Blue (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+      Brown Sheep:
+        Name: '&eSheep: Brown'
+        Credits: 12
+        Enabled: true
+        Lore:
+        - '&7Type: &9Sheep: Brown'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby Brown Sheep:
+        Name: '&eSheep: Brown (Baby)'
+        Credits: 30
+        Enabled: true
+        Lore:
+        - '&7Type: &9Sheep: Brown (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+      Cyan Sheep:
+        Name: '&eSheep: Cyan'
+        Credits: 20
+        Enabled: true
+        Lore:
+        - '&7Type: &9Sheep: Cyan'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby Cyan Sheep:
+        Name: '&eSheep: Cyan (Baby)'
+        Credits: 55
+        Enabled: true
+        Lore:
+        - '&7Type: &9Sheep: Cyan (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+      Gray Sheep:
+        Name: '&eSheep: Gray'
+        Credits: 12
+        Enabled: true
+        Lore:
+        - '&7Type: &9Sheep: Gray'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby Gray Sheep:
+        Name: '&eSheep: Gray (Baby)'
+        Credits: 30
+        Enabled: true
+        Lore:
+        - '&7Type: &9Sheep: Gray (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+      Green Sheep:
+        Name: '&eSheep: Green'
+        Credits: 20
+        Enabled: true
+        Lore:
+        - '&7Type: &9Sheep: Green'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby Green Sheep:
+        Name: '&eSheep: Green (Baby)'
+        Credits: 55
+        Enabled: true
+        Lore:
+        - '&7Type: &9Sheep: Green (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+      Light Blue Sheep:
+        Name: '&eSheep: Light Blue'
+        Credits: 20
+        Enabled: true
+        Lore:
+        - '&7Type: &9Sheep: Light Blue'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby Light Blue Sheep:
+        Name: '&eSheep: Light Blue (Baby)'
+        Credits: 55
+        Enabled: true
+        Lore:
+        - '&7Type: &9Sheep: Light Blue (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+      Lime Sheep:
+        Name: '&eSheep: Lime'
+        Credits: 20
+        Enabled: true
+        Lore:
+        - '&7Type: &9Sheep: Lime'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby Lime Sheep:
+        Name: '&eSheep: Lime (Baby)'
+        Credits: 55
+        Enabled: true
+        Lore:
+        - '&7Type: &9Sheep: Lime (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+      Magenta Sheep:
+        Name: '&eSheep: Magenta'
+        Credits: 20
+        Enabled: true
+        Lore:
+        - '&7Type: &9Sheep: Magenta'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby Magenta Sheep:
+        Name: '&eSheep: Magenta (Baby)'
+        Credits: 55
+        Enabled: true
+        Lore:
+        - '&7Type: &9Sheep: Magenta (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+      Orange Sheep:
+        Name: '&eSheep: Orange'
+        Credits: 20
+        Enabled: true
+        Lore:
+        - '&7Type: &9Sheep: Orange'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby Orange Sheep:
+        Name: '&eSheep: Orange (Baby)'
+        Credits: 55
+        Enabled: true
+        Lore:
+        - '&7Type: &9Sheep: Orange (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+      Pink Sheep:
+        Name: '&eSheep: Pink'
+        Credits: 55
+        Enabled: true
+        Lore:
+        - '&7Type: &9Sheep: Pink'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby Pink Sheep:
+        Name: '&eSheep: Pink (Baby)'
+        Credits: 75
+        Enabled: true
+        Lore:
+        - '&7Type: &9Sheep: Pink (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+      Purple Sheep:
+        Name: '&eSheep: Purple'
+        Credits: 55
+        Enabled: true
+        Lore:
+        - '&7Type: &9Sheep: Purple'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby Purple Sheep:
+        Name: '&eSheep: Purple (Baby)'
+        Credits: 75
+        Enabled: true
+        Lore:
+        - '&7Type: &9Sheep: Purple (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+      Red Sheep:
+        Name: '&eSheep: Red'
+        Credits: 20
+        Enabled: true
+        Lore:
+        - '&7Type: &9Sheep: Red'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby Red Sheep:
+        Name: '&eSheep: Red (Baby)'
+        Credits: 55
+        Enabled: true
+        Lore:
+        - '&7Type: &9Sheep: Red (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+      Silver Sheep:
+        Name: '&eSheep: Silver'
+        Credits: 12
+        Enabled: true
+        Lore:
+        - '&7Type: &9Sheep: Silver'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby Silver Sheep:
+        Name: '&eSheep: Silver (Baby)'
+        Credits: 30
+        Enabled: true
+        Lore:
+        - '&7Type: &9Sheep: Silver (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+      White Sheep:
+        Name: '&eSheep: White'
+        Credits: 12
+        Enabled: true
+        Lore:
+        - '&7Type: &9Sheep: White'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby White Sheep:
+        Name: '&eSheep: White (Baby)'
+        Credits: 30
+        Enabled: true
+        Lore:
+        - '&7Type: &9Sheep: White (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+      Yellow Sheep:
+        Name: '&eSheep: Yellow'
+        Credits: 20
+        Enabled: true
+        Lore:
+        - '&7Type: &9Sheep: Yellow'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby Yellow Sheep:
+        Name: '&eSheep: Yellow (Baby)'
+        Credits: 55
+        Enabled: true
+        Lore:
+        - '&7Type: &9Sheep: Yellow (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+  Horse:
+    Name: '&eHorse'
+    Enabled: true
+    Lore:
+    - '&7Click here to see all pets'
+    - '&7in the Horse category!'
+    Types:
+      Black Horse:
+        Name: '&eHorse: Black'
+        Credits: 42
+        Enabled: true
+        Lore:
+        - '&7Type: &9Horse: Black'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby Black Horse:
+        Name: '&eHorse: Black (Baby)'
+        Credits: 60
+        Enabled: true
+        Lore:
+        - '&7Type: &9Horse: Black (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+      Brown Horse:
+        Name: '&eHorse: Brown'
+        Credits: 15
+        Enabled: true
+        Lore:
+        - '&7Type: &9Horse: Brown'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby Brown Horse:
+        Name: '&eHorse: Brown (Baby)'
+        Credits: 30
+        Enabled: true
+        Lore:
+        - '&7Type: &9Horse: Brown (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+      Chestnut Horse:
+        Name: '&eHorse: Chestnut'
+        Credits: 25
+        Enabled: true
+        Lore:
+        - '&7Type: &9Horse: Chestnut'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby Chestnut Horse:
+        Name: '&eHorse: Chestnut (Baby)'
+        Credits: 55
+        Enabled: true
+        Lore:
+        - '&7Type: &9Horse: Chestnut (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+      Creamy Horse:
+        Name: '&eHorse: Creamy'
+        Credits: 25
+        Enabled: true
+        Lore:
+        - '&7Type: &9Horse: Creamy'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby Creamy Horse:
+        Name: '&eHorse: Creamy (Baby)'
+        Credits: 55
+        Enabled: true
+        Lore:
+        - '&7Type: &9Horse: Creamy (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+      Dark Brown Horse:
+        Name: '&eHorse: Dark Brown'
+        Credits: 25
+        Enabled: true
+        Lore:
+        - '&7Type: &9Horse: Dark Brown'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby Dark Brown Horse:
+        Name: '&eHorse: Dark Brown (Baby)'
+        Credits: 55
+        Enabled: true
+        Lore:
+        - '&7Type: &9Horse: Dark Brown (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+      Gray Horse:
+        Name: '&eHorse: Gray'
+        Credits: 25
+        Enabled: true
+        Lore:
+        - '&7Type: &9Horse: Gray'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby Gray Horse:
+        Name: '&eHorse: Gray (Baby)'
+        Credits: 55
+        Enabled: true
+        Lore:
+        - '&7Type: &9Horse: Gray (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+      White Horse:
+        Name: '&eHorse: White'
+        Credits: 42
+        Enabled: true
+        Lore:
+        - '&7Type: &9Horse: White'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby White Horse:
+        Name: '&eHorse: White (Baby)'
+        Credits: 60
+        Enabled: true
+        Lore:
+        - '&7Type: &9Horse: White (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+      Donkey:
+        Name: '&eDonkey'
+        Credits: 27
+        Enabled: true
+        Lore:
+        - '&7Type: &9Donkey'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby Donkey:
+        Name: '&eDonkey (Baby)'
+        Credits: 40
+        Enabled: true
+        Lore:
+        - '&7Type: &9Donkey (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+      Mule:
+        Name: '&eMule'
+        Credits: 22
+        Enabled: true
+        Lore:
+        - '&7Type: &9Mule'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby Mule:
+        Name: '&eMule (Baby)'
+        Credits: 35
+        Enabled: true
+        Lore:
+        - '&7Type: &9Mule (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+      Skeleton Horse:
+        Name: '&eSkeleton Horse'
+        Credits: 65
+        Enabled: true
+        Lore:
+        - '&7Type: &9Skeleton Horse'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby Skeleton Horse:
+        Name: '&eSkeleton Horse (Baby)'
+        Credits: 85
+        Enabled: true
+        Lore:
+        - '&7Type: &9Skeleton Horse (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+      Undead Horse:
+        Name: '&eUndead Horse'
+        Credits: 63
+        Enabled: true
+        Lore:
+        - '&7Type: &9Undead Horse'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby Undead Horse:
+        Name: '&eUndead Horse (Baby)'
+        Credits: 85
+        Enabled: true
+        Lore:
+        - '&7Type: &9Undead Horse (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+  Villager:
+    Name: '&eVillager'
+    Enabled: true
+    Lore:
+    - '&7Click here to see all pets'
+    - '&7in the Villager category!'
+    Types:
+      Blacksmith Villager:
+        Name: '&eVillager: Blacksmith'
+        Credits: 22
+        Enabled: true
+        Lore:
+        - '&7Type: &9Villager: Blacksmith'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby Blacksmith Villager:
+        Name: '&eVillager: Blacksmith (Baby)'
+        Credits: 55
+        Enabled: true
+        Lore:
+        - '&7Type: &9Villager: Blacksmith (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+      Butcher Villager:
+        Name: '&eVillager: Butcher'
+        Credits: 22
+        Enabled: true
+        Lore:
+        - '&7Type: &9Villager: Butcher'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby Butcher Villager:
+        Name: '&eVillager: Butcher (Baby)'
+        Credits: 55
+        Enabled: true
+        Lore:
+        - '&7Type: &9Villager: Butcher (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+      Farmer Villager:
+        Name: '&eVillager: Farmer'
+        Credits: 22
+        Enabled: true
+        Lore:
+        - '&7Type: &9Villager: Farmer'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby Farmer Villager:
+        Name: '&eVillager: Farmer (Baby)'
+        Credits: 55
+        Enabled: true
+        Lore:
+        - '&7Type: &9Villager: Farmer (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+      Librarian Villager:
+        Name: '&eVillager: Librarian'
+        Credits: 22
+        Enabled: true
+        Lore:
+        - '&7Type: &9Villager: Librarian'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby Librarian Villager:
+        Name: '&eVillager: Librarian (Baby)'
+        Credits: 55
+        Enabled: true
+        Lore:
+        - '&7Type: &9Villager: Librarian (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+      Priest Villager:
+        Name: '&eVillager: Priest'
+        Credits: 22
+        Enabled: true
+        Lore:
+        - '&7Type: &9Villager: Priest'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby Priest Villager:
+        Name: '&eVillager: Priest (Baby)'
+        Credits: 55
+        Enabled: true
+        Lore:
+        - '&7Type: &9Villager: Priest (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+      Zombie Villager:
+        Name: '&eVillager: Zombie'
+        Credits: 52
+        Enabled: true
+        Lore:
+        - '&7Type: &9Villager: Zombie'
+        - ''
+        - '&7Click to summon this pet.'
+      Baby Zombie Villager:
+        Name: '&eVillager: Zombie (Baby)'
+        Credits: 75
+        Enabled: true
+        Lore:
+        - '&7Type: &9Villager: Zombie (Baby)'
+        - ''
+        - '&7Click to summon this pet.'
+      Witch:
+        Name: '&eWitch'
+        Credits: 45
+        Enabled: true
+        Lore:
+        - '&7Type: &9Witch'
+        - ''
+        - '&7Click to summon this pet.'
+  Spider:
+    Name: '&eSpider'
+    Enabled: true
+    Lore:
+    - '&7Click here to see all pets'
+    - '&7in the Spider category!'
+    Types:
+      Spider:
+        Name: '&eSpider'
+        Credits: 42
+        Enabled: true
+        Lore:
+        - '&7Type: &9Spider'
+        - ''
+        - '&7Click to summon this pet.'
+      Cave Spider:
+        Name: '&eCave Spider'
+        Credits: 27
+        Enabled: true
+        Lore:
+        - '&7Type: &9Cave Spider'
+        - ''
+        - '&7Click to summon this pet.'
+  Skeleton:
+    Name: '&eSkeleton'
+    Enabled: true
+    Lore:
+    - '&7Click here to see all pets'
+    - '&7in the Skeleton category!'
+    Types:
+      Skeleton:
+        Name: '&eSkeleton'
+        Credits: 50
+        Enabled: true
+        Lore:
+        - '&7Type: &9Skeleton'
+        - ''
+        - '&7Click to summon this pet.'
+      Wither Skeleton:
+        Name: '&eWither Skeleton'
+        Credits: 70
+        Enabled: true
+        Lore:
+        - '&7Type: &9Wither Skeleton'
+        - ''
+        - '&7Click to summon this pet.'
+  Blaze:
+    Name: '&eBlaze'
+    Enabled: true
+    Lore:
+    - '&7Click here to see all pets'
+    - '&7in the Blaze category!'
+    Types:
+      Blaze:
+        Name: '&eBlaze'
+        Credits: 55
+        Enabled: true
+        Lore:
+        - '&7Type: &9Blaze'
+        - ''
+        - '&7Click to summon this pet.'
+  Creeper:
+    Name: '&eCreeper'
+    Enabled: true
+    Lore:
+    - '&7Click here to see all pets'
+    - '&7in the Creeper category!'
+    Types:
+      Creeper:
+        Name: '&eCreeper'
+        Credits: 52
+        Enabled: true
+        Lore:
+        - '&7Type: &9Creeper'
+        - ''
+        - '&7Click to summon this pet.'
+      Powered Creeper:
+        Name: '&ePowered Creeper'
+        Credits: 75
+        Enabled: true
+        Lore:
+        - '&7Type: &9Powered Creeper'
+        - ''
+        - '&7Click to summon this pet.'
+  Golem:
+    Name: '&eGolem'
+    Enabled: true
+    Lore:
+    - '&7Click here to see all pets'
+    - '&7in the Golem category!'
+    Types:
+      Golem:
+        Name: '&eGolem'
+        Credits: 200
+        Enabled: true
+        Lore:
+        - '&7Type: &9Golem'
+        - ''
+        - '&7Click to summon this pet.'

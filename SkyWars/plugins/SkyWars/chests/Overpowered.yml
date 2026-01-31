@@ -1,0 +1,98 @@
+name: Overpowered
+
+item:
+
+  item: DIAMOND_HELMET
+
+  name: '&4&lOverpowered Chests'
+
+  slot: 16
+
+  description:
+
+    - '&7Chest will contain:'
+
+    - '&7Insane armour'
+
+    - '&7Dominating swords'
+
+    - '&7Huge amounts of golden apples'
+
+    - '&7And other struff'
+
+items:
+
+# CHANCE MIN-AMOUNT MAX-AMOUNT ITEM:DATA,ECHANTMENT:LEVEL,ECHANTMENT:LEVEL,ECHANTMENT:LEVEL,..,name:&aCUSTOM NAME,lore:&7CUSTOM LORE,lore:&7CUSTOM LORE,lore:&7CUSTOM LORE,leather_color:255-0-0,...
+
+
+
+# Random Stuff
+
+- 50 12 32 wood 
+
+- 70 9 14 stone 
+
+- 50 12 16 snow_ball 
+
+- 50 9 17 egg 
+
+- 35 1 1 ender_pearl 
+
+- 35 1 1 lava_bucket 
+
+
+
+# Food
+
+- 35 16 35 cooked_fish 
+
+- 30 9 14 cooked_fish 
+
+- 50 35 64 golden_apple 
+
+- 30 1 2 golden_apple:1 
+
+
+# Bow and arrows
+
+- 40 1 1 bow,PUNCH:4
+
+- 35 1 1 bow,POWER:3
+
+- 50 15 32 arrow
+
+
+
+# weapons
+
+- 35 1 1 wood_sword,KNOCKBACK:4
+
+- 30 1 1 diamond_pickaxe,EFFICIENCY:3
+
+
+
+
+
+# iron Stuff
+
+- 50 1 1 iron_helmet,PROTECTION_ENVIRONMENTAL:1,PROTECTION_FIRE:1
+
+- 50 1 1 iron_chestplate,PROTECTION_ENVIRONMENTAL:1,PROTECTION_FIRE:1
+
+
+
+# diamond Stuff
+
+- 25 1 1 diamond_helmet,PROTECTION_ENVIRONMENTAL:1,PROTECTION_FIRE:1
+
+- 45 1 1 diamond_helmet,ROTECTION:4 
+
+- 45 1 1 diamond_chestplate,ROTECTION:5,FIREPROTECTION:3
+
+- 45 1 1 diamond_leggings,PROTECCION:4,FIREPROTECTION:1
+
+- 45 1 1 diamond_boots,ROTECTION:5,FIREPROTECTION:1
+
+- 45 1 1 diamond_sword,DAMAGE_ALL:4
+
+- 55 1 1 diamond_sword,DAMAGE_ALL:3

@@ -1,0 +1,39 @@
+# MessageAnnouncer v1.8.0 Main configuration
+announcer_enabled: true
+announcer_random: false
+announce_interval: 40
+sound:
+  enabled: true
+  sound_name: ENTITY_WOLF_WHINE
+  volume: 10
+  pitch: 1
+interval_announcement_list:
+- 1
+- 2
+- 3
+announcements:
+  '1':
+  - '{"text":"&a&m                                                                                             "}'
+  - '{"text":"          &d&l♣&2&kii&aSkyblock&2&kii&d&l♣          "}'
+  - '{"text":"     &aGracias por jugar &8%player_displayname%&a,     "}'
+  - '{"text":"     &aRecuerda invitar a tus amigos!     "}'
+  - '{"text":"          &d&l♣&2&kii&aSkyblock&2&kii&d&l♣          "}'
+  - '{"text":"&a&m                                                                                             "}'
+  '2':
+  - '{"text":"&a&m                                                                                             "}'
+  - '{"text":"          &d&l♣&2&kii&aSkyblock&2&kii&d&l♣          "}'
+  - '{"text":"     &aQuieres tener un rango mayor a %vault_prefix%     "}'
+  - '{"text":"     &aentra a nuestra tienda &a&n≫ Dale click aca ≪    ","clickEvent":{"action":"run_command","value":"/BUY"},"hoverEvent":{"action":"show_text","value":{"text":"","extra":[{"text":"&aDale
+    aca para ver los packs"}]}}}]     "}'
+  - '{"text":"          &d&l♣&2&kii&aSkyblock&2&kii&d&l♣          "}'
+  - '{"text":"&a&m                                                                                             "}'
+  '3':
+  - '{"text":"&a&m                                                                                             "}'
+  - '{"text":"          &d&l♣&2&kii&aSkyblock&2&kii&d&l♣          "}'
+  - '{"text":"     &cObten rango &c&l&n ◄ &0&l&n&kii&f&l&nYou&c&l&nTuber&0&n&l&kii&c&l&n
+    ►     ","clickEvent":{"action":"open_url","value":"https://www.youtube.com/user/luisomar0361"},"hoverEvent":{"action":"show_text","value":{"text":"","extra":[{"text":"&cClick
+    para ir al canal del servidor","color":"white"}]}}}]'
+  - '{"text":"    &ccon 500 suscriptores y un video del servidor.     ","clickEvent":{"action":"open_url","value":"https://www.youtube.com/user/luisomar0361"},"hoverEvent":{"action":"show_text","value":{"text":"","extra":[{"text":"&cClick
+    para ir al canal del servidor","color":"white"}]}}}]'
+  - '{"text":"          &d&l♣&2&kii&aSkyblock&2&kii&d&l♣          "}'
+  - '{"text":"&a&m                                                                                             "}'

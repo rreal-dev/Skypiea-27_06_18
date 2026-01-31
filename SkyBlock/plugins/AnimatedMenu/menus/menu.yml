@@ -1,0 +1,615 @@
+Menu-Name:
+  1: '&a&l\u2663&d&kii&2&lSkyblock&d&kii&a&l\u2663'
+Rows: 6
+Command: 'ayuda'
+Open-Sound: entity.guardian.hurt
+Open-Sound-Pitch: 1
+Items:
+  DuckHunt:
+    Slot: 1
+    Material:
+      1: skull:1:3
+    SkullOwner: 2amSkypeCall
+    Frame-Delay: 15
+    Name: '&f&kiii&b&lAgregame a skype&f&kiii'
+    Lore:
+      1:
+      - '&f&l► &bSkype Luisomar0361'
+      2:
+      - '&b&l► &fSkype Luisomar0361'
+    Commands:
+      DuckHunt:
+        Click-Type: left
+        Shift-Click: false
+        Commands:
+        - 'op: titlemaker %player_name% &b&lSkype_del_creador &fLuisomar0361'
+  foro:
+    Slot: 9
+    Material:
+      1: skull:1:3
+    SkullOwner: G00gle_
+    Frame-Delay: 1
+    Name: '&2&kiii&a&l&nForo del servidor&2&kiii'
+    Lore:
+      1:
+      - '&6&l\u25b6 &aRegistrate en nuestro foro, es gratis'
+      2:
+      - '&f&l\u25b6 &aRegistrate en nuestro foro, es gratis'
+    Commands:
+      estadisticas:
+        Click-Type: left
+        Shift-Click: false
+        Commands:
+        - 'message: &3&kii&b&lSkyBlock&3&kii &a&lForo del servidor &a&nhttp://Tupagina.enjin.com'
+  tienda:
+    Slot: 10
+    Material:
+      1: skull:1:3
+    SkullOwner: Gold_Ore
+    Frame-Delay: 1
+    Name: '&f&kiii&b&l&nTienda del servidor&f&kiii'
+    Lore:
+      1:
+      - '&6&l\u2b27 Compra rango'
+      2:
+      - '&b&l\u2b27 Compra rango'
+      3:
+      - '&e&l\u2b27 Compra rango'
+      4:
+      - '&9&l\u2b27 Compra rango'
+    Commands:
+      estadisticas:
+        Click-Type: left
+        Shift-Click: false
+        Commands:
+        - 'message: &3&kii&b&lSkyBlock&3&kii &f&lTienda del servidor &b&nhttp://Tutienda.enjin.com/shop'
+  yt:
+    Slot: 18
+    Material:
+      1: skull:1:3
+    SkullOwner: ZachWarnerHD
+    Frame-Delay: 10
+    Name: '&f&kiii&c&l&nCanal de Youtube&f&kiii'
+    Lore:
+      1:
+      - '&6&l\u25b6 &cHecha un vistazo a nuestro canal de &f&lyou&c&ltube'
+      2:
+      - '&e&l\u25b6 &cHecha un vistazo a nuestro canal de &f&lyou&c&ltube'
+    Commands:
+      estadisticas:
+        Click-Type: left
+        Shift-Click: false
+        Commands:
+        - 'message: &3&kii&b&lSkyBlock&3&kii &c&lCanal del servidor &c&nhttps://www.youtube.com/user/luisomar0361'
+  enderchest:
+    Slot: 37
+    Material: 130
+    Frame-Delay: 10
+    Name: '&d&kiii&5&l&nEnderChest&d&kiii'
+    Lore:
+      1:
+      - '&d&l☠ &5Hecha un vistazo a tu cofre ender'
+      2:
+      - '&5&l☠ &dHecha un vistazo a tu cofre ender'
+    Commands:
+      estadisticas:
+        Click-Type: left
+        Shift-Click: false
+        Commands:
+        - 'enderchest'
+  facebook:
+    Slot: 45
+    Material:
+      1: skull:1:3
+    SkullOwner: blowenthal3
+    Frame-Delay: 10
+    Name: '&f&kiii&9&l&nFacebook del servidor&f&kiii'
+    Lore:
+      - '&9\u2714 Visita nuestra pagina con info de SkyBlock'
+    Commands:
+      estadisticas:
+        Click-Type: left
+        Shift-Click: false
+        Commands:
+        - 'message: &3&kii&b&lSkyBlock&3&kii &9&lFacebook &9&nhttps://www.Tupagina.com'
+  skin:
+    Slot: 46
+    Material: 
+      1: skull:1:3
+    SkullOwner: MHF_Cake
+    Name: '&d&l&kiii&a&lCambia tu skin&d&l&kiii'
+    Lore:
+      - '&d&l- &a&lEres no premium?'
+      - '&a&n- Cambia tu skin aqui'
+    Commands:
+      skin:
+        Click-Type: left
+        Shift-Click: false
+        Commands:
+        - 'skins'
+  slot2:
+    Slot: 2
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:13
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot3:
+    Slot: 3
+    Material:
+      1: stained_glass_pane:1:13
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot4:
+    Slot: 4
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:13
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot5:
+    Slot: 5
+    Material:
+      1: stained_glass_pane:1:13
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot6:
+    Slot: 6
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:13
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot7:
+    Slot: 7
+    Material:
+      1: stained_glass_pane:1:13
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot8:
+    Slot: 8
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:13
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot11:
+    Slot: 11
+    Material:
+      1: stained_glass_pane:1:13
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot12:
+    Slot: 12
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:13
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot13:
+    Slot: 13
+    Material:
+      1: stained_glass_pane:1:13
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot15:
+    Slot: 15
+    Material:
+      1: stained_glass_pane:1:13
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot16:
+    Slot: 16
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:13
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot16:
+    Slot: 16
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:13
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot17:
+    Slot: 17
+    Material:
+      1: stained_glass_pane:1:13
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot19:
+    Slot: 19
+    Material:
+      1: stained_glass_pane:1:13
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot20:
+    Slot: 20
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:13
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot21:
+    Slot: 21
+    Material:
+      1: stained_glass_pane:1:13
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot22:
+    Slot: 22
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:13
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot24:
+    Slot: 24
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:13
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot25:
+    Slot: 25
+    Material:
+      1: stained_glass_pane:1:13
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot26:
+    Slot: 26
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:13
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot27:
+    Slot: 27
+    Material:
+      1: stained_glass_pane:1:13
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot28:
+    Slot: 28
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:13
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot29:
+    Slot: 29
+    Material:
+      1: stained_glass_pane:1:13
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot30:
+    Slot: 30
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:13
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot34:
+    Slot: 34
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:13
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot35:
+    Slot: 35
+    Material:
+      1: stained_glass_pane:1:13
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot36:
+    Slot: 36
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:13
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot38:
+    Slot: 38
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:13
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot39:
+    Slot: 39
+    Material:
+      1: stained_glass_pane:1:13
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot40:
+    Slot: 40
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:13
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot42:
+    Slot: 42
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:13
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot43:
+    Slot: 43
+    Material:
+      1: stained_glass_pane:1:13
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot44:
+    Slot: 44
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:13
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot47:
+    Slot: 47
+    Material:
+      1: stained_glass_pane:1:13
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot48:
+    Slot: 48
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:13
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot49:
+    Slot: 49
+    Material:
+      1: stained_glass_pane:1:13
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot50:
+    Slot: 50
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:13
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot51:
+    Slot: 51
+    Material:
+      1: stained_glass_pane:1:13
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot52:
+    Slot: 52
+    Material:
+      1: stained_glass_pane:1:5
+      2: stained_glass_pane:1:13
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  slot53:
+    Slot: 53
+    Material:
+      1: stained_glass_pane:1:13
+      2: stained_glass_pane:1:5
+    Frame-Delay: 20
+    Name: '*'
+    Lore:
+      - ''
+  warps:
+    Slot: 14
+    Material:
+      1: 368
+      2: 381
+    Frame-Delay: 5
+    Name: '&6&kiii&a&l✞Warps✞&6&kiii'
+    Lore:
+      1:
+      - '&f- &6Explora nuestras zonas publicas'
+      2:
+      - '&a- &6Explora nuestras zonas publicas'
+    Commands:
+      tanque:
+        Click-Type: left
+        Shift-Click: false
+        Commands:
+        - 'menu: warps'
+  Llaves:
+    Slot: 23
+    Material:
+      1: 409
+    Frame-Delay: 16
+    Name: '&5&kiii&d&lLlaves&5&kiii'
+    Lore:
+      1:
+      - '&f&l- &d&lAbre tus &e&kii&6&lCajas misteriosas&e&kii&r &5&laqui'
+    Commands:
+      llaves:
+        Click-Type: left
+        Shift-Click: false
+        Commands:
+        - 'warp llaves'
+  kits:
+    Slot: 31
+    Material: 145
+    Frame-Delay: 16
+    Name: '&f&l&kiii&b&lKits de skyblock&f&l&kiii'
+    Lore:
+      1:
+      - '&3&l- &b&lSelecciona un kit, o compra un kit'
+      - '&3- Puedes ganar kits con las llaves'
+      2:
+      - '&3&l- &b&lSelecciona un kit, o compra un kit'
+      - '&f- Puedes ganar kits con las llaves'
+    Commands:
+      kits:
+        Click-Type: left
+        Shift-Click: false
+        Commands:
+        - 'menu: kits'
+  Mascotas:
+    Slot: 32
+    Material:
+      1: spawn-egg
+    Egg-Type: blaze
+    Frame-Delay: 16
+    Name: '&6&l&kiii&6&lMascotas&6&l&kiii'
+    Lore:
+      1:
+      - '&6&l- &6&lSelecciona una mascota'
+      - '&e- Elije una mascota para que te acompañe'
+      2:
+      - '&6&l- &6&lSelecciona una mascota'
+      - '&f- Elije una mascota para que te acompañe'
+    Commands:
+      particulas:
+        Shift-Click: false
+        Commands:
+        - 'pets'
+  trabajos:
+    Slot: 33
+    Material: 388
+    Frame-Delay: 16
+    Name: '&8&l&kiii&b&lTrabajos&8&l&kiii'
+    Lore:
+      1:
+      - '&8&l- &b&lencuentra tu empleo'
+      - '&7- Informacion de los trabajos'
+      2:
+      - '&b&l- &8&lencuentra tu empleo'
+      - '&7- Informacion de los trabajos'
+    Commands:
+      trabajos:
+        Click-Type: left
+        Shift-Click: false
+        Commands:
+        - 'jobs browse'
+  skyblock:
+    Slot: 41
+    Material: 
+      1: 2
+    Frame-Delay: 20
+    Name: '&d&l&kiii&a&lSkyblock&d&l&kiii'
+    Lore:
+      - '&a&l- &a&lMenu de tu isla'
+    Commands:
+      skyblock:
+        Click-Type: left
+        Shift-Click: false
+        Commands:
+        - 'island'
+  Luisomar0361:
+    Slot: 54
+    Material:
+      1: skull:1:3
+    SkullOwner: Luisomar0361
+    Frame-Delay: 20
+    Name: '&3&kiii&a&lServidor creado por&3&kii'
+    Lore:
+      - '&3&lLuisomar0361'
+    Commands:
+      Luisomar0361:
+        Click-Type: left
+        Shift-Click: false
+        Commands:
+        - 'console: skull Luisomar0361'
